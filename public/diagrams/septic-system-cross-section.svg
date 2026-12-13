@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" role="img" aria-label="Conventional septic system cross-section">
+<rect width="1100" height="640" fill="#FFFFFF"/>
+<text x="550" y="44" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#1F4E5F">Conventional Septic System Cross-Section</text>
+<text x="550" y="74" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#334155">House → tank layers → distribution box → drain-field trenches (soil does the treatment)</text>
+<rect x="0" y="150" width="1100" height="14" fill="#86EFAC"/>
+<rect x="0" y="164" width="1100" height="400" fill="#FEF3C7" opacity="0.55"/>
+<text x="24" y="140" font-family="Arial" font-size="14" fill="#334155">Ground surface — keep vehicles &amp; structures off the system</text>
+<!-- house -->
+<rect x="40" y="70" width="110" height="80" fill="#E7F0F3" stroke="#1F4E5F" stroke-width="2.5"/>
+<polygon points="30,72 95,30 160,72" fill="#1F4E5F"/>
+<text x="95" y="118" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1F4E5F">HOUSE</text>
+<path d="M150,140 L240,210" stroke="#0EA5E9" stroke-width="7"/>
+<text x="150" y="185" font-family="Arial" font-size="14" fill="#334155">Sewer line</text>
+<!-- tank -->
+<rect x="240" y="200" width="340" height="220" rx="14" fill="#FFFFFF" stroke="#1F4E5F" stroke-width="3"/>
+<rect x="248" y="232" width="324" height="42" fill="#FDE68A"/>
+<rect x="248" y="274" width="324" height="86" fill="#BAE6FD"/>
+<rect x="248" y="360" width="324" height="52" fill="#D6A05A"/>
+<text x="410" y="258" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#334155">Scum layer</text>
+<text x="410" y="322" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1F4E5F">Effluent (clarified liquid)</text>
+<text x="410" y="392" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#FFFFFF">Sludge layer</text>
+<rect x="262" y="208" width="16" height="90" fill="#1F4E5F"/>
+<text x="238" y="196" font-family="Arial" font-size="14" font-weight="700" fill="#334155">Inlet baffle</text>
+<rect x="542" y="208" width="16" height="90" fill="#1F4E5F"/>
+<text x="500" y="196" font-family="Arial" font-size="14" font-weight="700" fill="#334155">Outlet baffle + effluent filter</text>
+<rect x="300" y="150" width="52" height="52" fill="none" stroke="#1F4E5F" stroke-width="2.5"/>
+<rect x="468" y="150" width="52" height="52" fill="none" stroke="#1F4E5F" stroke-width="2.5"/>
+<text x="326" y="140" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Riser</text>
+<text x="494" y="140" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Riser</text>
+<text x="410" y="448" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1F4E5F">Septic tank — pump every 3–5 years (typical)</text>
+<!-- to dbox -->
+<path d="M580,240 L660,240" stroke="#0EA5E9" stroke-width="7"/>
+<rect x="660" y="212" width="90" height="64" rx="8" fill="#FFFFFF" stroke="#1F4E5F" stroke-width="2.5"/>
+<text x="705" y="240" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#1F4E5F">Distribution</text>
+<text x="705" y="260" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#1F4E5F">box</text>
+<!-- trenches -->
+<path d="M750,235 L830,265 M750,250 L830,345 M750,262 L830,425" stroke="#0EA5E9" stroke-width="5"/><rect x="830" y="249" width="220" height="34" rx="8" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/><circle cx="865" cy="266" r="4" fill="#0EA5E9"/><circle cx="925" cy="266" r="4" fill="#0EA5E9"/><circle cx="985" cy="266" r="4" fill="#0EA5E9"/><text x="940" y="305" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Trench 1 — perforated pipe in gravel</text><rect x="830" y="329" width="220" height="34" rx="8" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/><circle cx="865" cy="346" r="4" fill="#0EA5E9"/><circle cx="925" cy="346" r="4" fill="#0EA5E9"/><circle cx="985" cy="346" r="4" fill="#0EA5E9"/><text x="940" y="385" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Trench 2 — perforated pipe in gravel</text><rect x="830" y="409" width="220" height="34" rx="8" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/><circle cx="865" cy="426" r="4" fill="#0EA5E9"/><circle cx="925" cy="426" r="4" fill="#0EA5E9"/><circle cx="985" cy="426" r="4" fill="#0EA5E9"/><text x="940" y="465" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Trench 3 — perforated pipe in gravel</text>
+<text x="940" y="540" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1F4E5F">Drain field: soil treats effluent</text>
+<text x="550" y="610" text-anchor="middle" font-family="Arial" font-size="14.5" fill="#B91C1C" font-weight="700">Never enter a septic tank — gases can kill. Internal work is for licensed professionals only.</text>
+</svg>
