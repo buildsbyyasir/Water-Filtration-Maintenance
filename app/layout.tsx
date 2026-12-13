@@ -47,11 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">
             <div className="header-main">
               <Link href="/" className="logo" aria-label={`${SITE.name} home`}>
-                <img src="/logo.svg" alt="" width={48} height={48} className="logo-img" />
-                <span>
-                  WATER FILTRATION
-                  <small>&amp; MAINTENANCE</small>
-                </span>
+                <img src="/logo.svg" alt="Water Filtration and Maintenance" width={300} height={70} className="logo-lockup" />
               </Link>
               <form className="header-search" action="/search" method="get" role="search">
                 <label htmlFor="site-search" className="small muted" style={{ position: "absolute", left: -9999 }}>
@@ -80,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">
             <div className="footer-grid">
               <div>
-                <div className="footer-logo"><img src="/logo.svg" alt="" width={44} height={44} /><h3>Water Filtration<br/>&amp; Maintenance</h3></div>
+                <div className="footer-logo"><img src="/logo-white.svg" alt="Water Filtration and Maintenance" width={280} height={66} /></div>
                 <p className="small">
                   Home water, private well and septic systems for US homeowners.
                   Transparent calculators, source-backed guides, and maintenance
