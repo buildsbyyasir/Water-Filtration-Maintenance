@@ -216,3 +216,6 @@ ul.checks li::before{content:"✓";position:absolute;left:0;color:var(--green);f
 .calc-card{display:flex;flex-direction:column}
 .calc-card .btn{margin-top:auto}
 @media (max-width:640px){.home-stats div{padding:0 14px}.home-stats strong{font-size:1.3rem}}
+.logo-img{width:48px;height:48px;flex:none}
+.footer-logo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.footer-logo h3{margin:0;line-height:1.25}
