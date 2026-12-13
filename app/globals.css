@@ -185,3 +185,34 @@ ul.checks li::before{content:"✓";position:absolute;left:0;color:var(--green);f
   .btn{width:100%}
   .hero-search .btn,.header-search .btn{width:auto}
 }
+
+/* ---------- Homepage (reference hub style) ---------- */
+.home-hero{background:linear-gradient(160deg,var(--teal-dark),var(--teal) 60%,#27657A);color:#E6F0F4;
+  padding:56px 0 44px;text-align:center;border-bottom:4px solid var(--amber)}
+.home-eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#F5C87A;border:1px solid rgba(245,200,122,.45);border-radius:999px;padding:5px 14px}
+.home-hero h1{color:#fff;max-width:860px;margin:18px auto 14px;font-size:clamp(2rem,4.6vw,3.1rem)}
+.home-hero-sub{max-width:760px;margin:0 auto 26px;color:#C9DCE3;font-size:1.08rem}
+.home-search{display:flex;gap:8px;max-width:720px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.home-search input{flex:1;min-width:240px;padding:15px 18px;border:0;border-radius:var(--radius-sm);font-size:1rem}
+.home-search .btn{padding:15px 28px}
+.home-hero-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.home-hero-links a{color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  padding:6px 14px;font-size:.88rem;font-weight:600}
+.home-hero-links a:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.home-stats{display:flex;justify-content:center;gap:0;flex-wrap:wrap;margin-top:34px;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:24px}
+.home-stats div{padding:0 30px;border-right:1px solid rgba(255,255,255,.18)}
+.home-stats div:last-child{border-right:0}
+.home-stats strong{display:block;font-size:1.7rem;color:#F5C87A;line-height:1.1}
+.home-stats span{font-size:.82rem;color:#C9DCE3;text-transform:uppercase;letter-spacing:.08em}
+.home-band{background:#EFF5F8;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.task-card-num{position:relative;padding-top:20px}
+.task-num{display:block;font-size:1.5rem;font-weight:800;color:var(--amber-dark);line-height:1}
+.task-go{display:block;margin-top:12px;font-weight:700;color:var(--teal);font-size:.9rem}
+.hub-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.hub-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--teal-soft)}
+.hub-card-body{padding:20px 22px 22px}
+.calc-card{display:flex;flex-direction:column}
+.calc-card .btn{margin-top:auto}
+@media (max-width:640px){.home-stats div{padding:0 14px}.home-stats strong{font-size:1.3rem}}
