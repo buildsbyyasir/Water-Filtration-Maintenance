@@ -210,7 +210,7 @@ fs.writeFileSync(path.join(OUT, 'content', 'manifest.json'), JSON.stringify(out)
 // public assets
 fs.mkdirSync(path.join(OUT, 'public', 'images'), { recursive: true });
 fs.mkdirSync(path.join(OUT, 'public', 'diagrams'), { recursive: true });
-for (const k of Object.keys(imageBlobs)) for (const suf of ['', '-768']) {
+for (const k of fs.readdirSync(path.join(SRCDIR, 'images')).filter(f => f.endsWith('.webp') && !f.endsWith('-768.webp')).map(f => f.slice(0, -5))) for (const suf of ['', '-768']) {
   const p = path.join(SRCDIR, 'images', k + suf + '.webp');
   if (fs.existsSync(p)) fs.copyFileSync(p, path.join(OUT, 'public', 'images', k + suf + '.webp'));
 }

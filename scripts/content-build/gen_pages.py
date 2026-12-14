@@ -63,6 +63,24 @@ def expand(target, ex):
     print('expanded', target)
 
 
+def add_image(target, img):
+    import re
+    path = os.path.join(ROOT, 'source', 'canvas', target)
+    s = open(path, encoding='utf-8').read()
+    m = re.search(r'renderVals\(\) \{ return \{ page: (\{[\s\S]*\}) \}; \}', s)
+    if not m:
+        print('skip (not a topic page)', target)
+        return
+    page = json.loads(m.group(1))
+    if any(b.get('src') == img['src'] for b in page['blocks']):
+        return
+    h2 = [i for i, b in enumerate(page['blocks']) if b['t'] == 'h2']
+    page['blocks'].insert(h2[1] if len(h2) > 1 else (h2[0] if h2 else 0), img)
+    js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+    open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + js + s[m.end(1):])
+    print('image', target)
+
+
 def main():
     man_path = os.path.join(ROOT, 'source', 'seo-manifest.json')
     man = json.load(open(man_path))
@@ -71,6 +89,8 @@ def main():
         spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
+        for target, img in getattr(mod, 'IMAGES', {}).items():
+            add_image(target, img)
         for target, ex in getattr(mod, 'EXPAND', {}).items():
             expand(target, ex)
         for p in getattr(mod, 'PAGES', []):
