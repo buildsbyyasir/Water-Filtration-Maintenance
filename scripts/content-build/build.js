@@ -189,6 +189,10 @@ for (const [file, m] of Object.entries(manifest)) {
     title: m.meta_title, description: m.meta_description, h1: m.h1,
     robots: NOINDEX.has(name) ? 'noindex, follow' : (m.robots || 'index, follow'), canonical: m.canonical || SITE + m.url,
     schema: m.schema || '', template: m.template, crumbs, faq, bundle,
+    // Content images (not header/footer icons or the logo), for the image sitemap and Article schema.
+    images: [...html.matchAll(/<img[^>]*?src="(\/(?:images|diagrams)\/[^"]+)"[^>]*?alt="([^"]*)"/g)]
+      .map(x => ({ src: x[1], alt: x[2].replace(/&amp;/g, '&').replace(/&quot;/g, '"') }))
+      .filter((x, i, a) => a.findIndex(y => y.src === x.src) === i),
   });
 }
 // header/footer fragments for Next-rendered pages (search, 404)

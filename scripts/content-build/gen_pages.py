@@ -4,7 +4,7 @@ Each data module defines PAGES = [ {file, url, title, desc, h1, crumb, parent_la
 active, lead, answer, blocks, faq, sources, tools, guides, proTitle, proCta, chips} ].
 Writes source/canvas/<file> and upserts source/seo-manifest.json.
 """
-import glob, importlib.util, json, os, html
+import glob, importlib.util, json, os, html, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://waterfiltrationmaintenance.com'
@@ -116,6 +116,8 @@ def main():
             n += 1
     json.dump(man, open(man_path, 'w'), ensure_ascii=False, indent=1)
     print('generated', n)
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'brief50.py'), '--place'], check=True)
 
 
 if __name__ == '__main__':

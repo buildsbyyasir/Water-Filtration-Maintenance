@@ -21,6 +21,7 @@ export type PageEntry = {
   crumbs: Crumb[] | null;
   faq: Faq[];
   bundle: string | null;
+  images?: { src: string; alt: string }[];
 };
 
 const CONTENT = path.join(process.cwd(), 'content');
@@ -81,7 +82,10 @@ export function jsonLd(p: PageEntry): object {
       isPartOf: { '@id': SITE_URL + '/#website' }, publisher: { '@id': SITE_URL + '/#org' }, dateModified: UPDATED, inLanguage: 'en-US',
       primaryImageOfPage: { '@type': 'ImageObject', url: SITE_URL + ogImageFor(p.url), width: 1200, height: 630 },
     };
-    if (main === 'Article') { node.headline = p.h1 || p.title; node.author = { '@id': SITE_URL + '/#org' }; }
+    if (main === 'Article') {
+      node.headline = p.h1 || p.title; node.author = { '@id': SITE_URL + '/#org' };
+      if (p.images && p.images.length) node.image = p.images.slice(0, 3).map((i) => SITE_URL + i.src);
+    }
     if (main === 'WebApplication') { node.applicationCategory = 'UtilitiesApplication'; node.operatingSystem = 'Any (web browser)'; }
     graph.push(site, node);
   }
