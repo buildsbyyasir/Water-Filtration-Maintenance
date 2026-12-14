@@ -180,7 +180,7 @@ export default function ZipLookup() {
             </div>
             <div className="wf-rows">
               <div className="wf-row"><span>Public water systems found</span><span>{data.systems.length}</span></div>
-              <div className="wf-row"><span>USGS groundwater wells within ~15 km</span><span>{data.groundwater ? data.groundwater.count : 'unavailable'}</span></div>
+              <div className="wf-row"><span>USGS groundwater wells within ~15 km</span><span>{data.groundwater ? (data.groundwater.count >= 500 ? '500+' : data.groundwater.count) : 'unavailable'}</span></div>
               <div className="wf-row"><span>Median recorded well depth (USGS sites)</span><span>{data.groundwater && data.groundwater.medianDepthFt != null ? data.groundwater.medianDepthFt + ' ft' : 'no depth on record'}</span></div>
             </div>
             <p className="wf-limit">

@@ -89,8 +89,9 @@ async function waterSystems(zip: string, countyName: string | null, st: string |
   if (!areas.length && countyName && st) {
     try {
       const c = encodeURIComponent(countyName.replace(/ (County|Parish|Borough|Census Area|Municipality)$/i, ''));
-      areas = ((await getJson(`${EF}sdwis.geographic_area/county_served/equals/${c}/and/state_served/equals/${st}/1:400/json`)) as Row[]).map(low);
-      note = 'No system lists this ZIP code, so these are systems that serve ' + countyName + '.';
+      areas = ((await getJson(`${EF}sdwis.geographic_area/county_served/equals/${c}/and/state_served/equals/${st}/and/pws_type_code/equals/CWS/and/pws_activity_code/equals/A/1:400/json`)) as Row[]).map(low);
+      if (!areas.length) areas = ((await getJson(`${EF}sdwis.geographic_area/county_served/equals/${c}/and/state_served/equals/${st}/and/pws_activity_code/equals/A/1:400/json`)) as Row[]).map(low);
+      note = 'No system lists this ZIP code, so these are the largest active systems that serve ' + countyName + '.';
     } catch (e) {
       missing.push('EPA SDWIS service area lookup failed: ' + (e as Error).message);
     }
