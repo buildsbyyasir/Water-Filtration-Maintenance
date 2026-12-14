@@ -12,6 +12,27 @@ const NEEDS: [string, string][] = [
 ];
 
 const GKEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_KEY || '';
+const EMBED_KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY || '';
+
+function gmapsSearchUrl(q: string) {
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+}
+
+function EmbedMap({ query, center }: { query: string; center: { lat: number; lng: number } }) {
+  const src = 'https://www.google.com/maps/embed/v1/search?key=' + encodeURIComponent(EMBED_KEY) + '&q=' + encodeURIComponent(query) + '&center=' + center.lat + ',' + center.lng + '&zoom=10';
+  return (
+    <iframe
+      title={'Google Maps: ' + query}
+      src={src}
+      width="100%"
+      height="420"
+      style={{ border: 0, borderRadius: 10, display: 'block' }}
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+      allowFullScreen
+    />
+  );
+}
 
 function loadScript(src: string): Promise<void> {
   return new Promise((res, rej) => {
@@ -219,7 +240,14 @@ export default function ZipLookup() {
 
           <section className="wf-card">
             <h2>{NEEDS.find(([v]) => v === data.pros.need)?.[1] || 'Local professionals'} near {data.place.city}</h2>
-            <MapView center={{ lat: data.place.lat, lng: data.place.lng }} pros={data.pros.results} />
+            {EMBED_KEY && !data.pros.results.length ? (
+              <EmbedMap query={data.pros.query} center={{ lat: data.place.lat, lng: data.place.lng }} />
+            ) : (
+              <MapView center={{ lat: data.place.lat, lng: data.place.lng }} pros={data.pros.results} />
+            )}
+            <p style={{ margin: '14px 0 0' }}>
+              <a className="wf-btn wf-btn-o" href={gmapsSearchUrl(data.pros.query)} target="_blank" rel="noopener noreferrer">Open these results in Google Maps ↗</a>
+            </p>
             {data.pros.results.length ? (
               <ol style={{ listStyle: 'none', margin: '18px 0 0', padding: 0, display: 'grid', gap: 12 }}>
                 {data.pros.results.map((p, i) => (
@@ -240,7 +268,7 @@ export default function ZipLookup() {
                 ))}
               </ol>
             ) : (
-              <p className="wf-cap">{data.pros.note || 'No listings found for this search.'} Meanwhile, check your state’s official contractor license lookup on the <a href={`/states/${data.place.stateName.toLowerCase().replace(/ /g, '-')}`}>{data.place.stateName} page</a>.</p>
+              <p className="wf-cap">{EMBED_KEY ? 'Businesses shown on the map come from Google Maps.' : 'Tap the button above to see local businesses on Google Maps.'} We have not inspected, licensed or ranked these businesses — check the license on the <a href={`/states/${data.place.stateName.toLowerCase().replace(/ /g, '-')}`}>{data.place.stateName} page</a> before hiring.</p>
             )}
             {data.pros.results.length ? <p className="wf-disc">{data.pros.note} Data © Google.</p> : null}
           </section>
