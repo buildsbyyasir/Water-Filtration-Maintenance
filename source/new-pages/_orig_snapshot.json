@@ -5251,5 +5251,1768 @@
   ],
   "proTitle": "Find a licensed plumber",
   "proCta": "Get plumbing quotes"
+ },
+ "wq-watershed.dc.html": {
+  "h1": "What Is a Watershed? (And Why It Matters for Your Drinking Water)",
+  "lead": "A watershed is the area of land that drains rain and streams to a common outlet, such as a point on a river, a lake or a reservoir.",
+  "answer": "USGS describes a watershed as all the land draining to a given outflow point, so every place is in a watershed and small watersheds nest inside larger ones — NOAA notes the Mississippi River watershed covers about 1.15 million square miles. What happens on the land upstream — farming, development, septic systems — affects water quality downstream, including drinking water sources.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Rain soaks in to recharge groundwater or runs off to streams — both are part of the watershed."
+   },
+   {
+    "t": "h2",
+    "text": "Find your watershed"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "EPA How’s My Waterway: enter your ZIP code to see local waters and their condition.",
+     "USGS watershed maps (hydrologic units).",
+     "Your utility’s source water assessment (mentioned in its Consumer Confidence Report)."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Protecting it at home"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Maintain your septic system.",
+     "Use fertilizer and pesticides sparingly.",
+     "Keep yard waste and chemicals out of storm drains.",
+     "Plant buffers along streams."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Watershed moment",
+    "text": "is an idiom meaning a turning point; this page is about the land-and-water meaning."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a watershed the same as a river basin?",
+    "a": "A river basin is a large watershed; the terms overlap."
+   },
+   {
+    "q": "Does my well water come from the watershed?",
+    "a": "Groundwater recharge happens across the landscape, so land use in your area matters to wells too."
+   }
+  ],
+  "sources": [
+   "USGS Water Science School — Watersheds and drainage basins",
+   "US EPA — Watersheds; How’s My Waterway (mywaterway.epa.gov)",
+   "NOAA Ocean Service — What is a watershed (Mississippi River watershed size)"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Surface water vs groundwater",
+    "href": "wq-surface-water.dc.html"
+   },
+   {
+    "label": "What is an aquifer",
+    "href": "wq-aquifers.dc.html"
+   },
+   {
+    "label": "Consumer Confidence Report",
+    "href": "wq-ccr.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-pressure-tanks.dc.html": {
+  "h1": "Well Pressure Tanks Explained: Bladder vs Diaphragm and Drawdown Sizing",
+  "lead": "A pressure tank stores water under air pressure so the pump does not start every time you open a tap.",
+  "answer": "Bladder and diaphragm tanks both separate air and water. What matters for sizing is drawdown — the usable water between cut-in and cut-out — which should give the pump at least the minimum run time its manufacturer specifies.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "Original cutaway: air chamber, diaphragm, drawdown and controls."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Bladder",
+     "Diaphragm"
+    ],
+    "rows": [
+     [
+      "Separation",
+      "Water inside a flexible bag",
+      "Flexible sheet fixed to the tank wall"
+     ],
+     [
+      "Typical failure",
+      "Bag ruptures",
+      "Diaphragm fails"
+     ],
+     [
+      "Sign of failure",
+      "Water at air valve; short-cycling",
+      "Same"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size your tank",
+    "text": "Drawdown depends on tank volume, switch setting and pre-charge.",
+    "links": [
+     {
+      "label": "Drawdown calculator",
+      "href": "TankDrawdown.dc.html"
+     },
+     {
+      "label": "Pressure tank problems",
+      "href": "prob-pressure-tank-problems.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How a pressure tank protects the pump"
+   },
+   {
+    "t": "p",
+    "text": "A bladder or diaphragm tank stores water under air pressure so the pump does not start every time a tap opens. The tank’s drawdown — the water delivered between the pump’s cut-out and cut-in pressures — sets how long the pump rests and how long it runs. Many pump manufacturers recommend at least one minute of run time per start to limit motor heat and wear."
+   },
+   {
+    "t": "h2",
+    "text": "Signs the tank is failing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "The pump clicks on and off rapidly (short cycling) when a single tap runs",
+     "Pressure swings quickly between cut-in and cut-out",
+     "Water sprays from the air valve on top of the tank when the stem is pressed — the bladder has ruptured",
+     "The tank sounds or feels completely full of water when tapped (waterlogged)"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Checking the pre-charge"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off power to the pump at the breaker.",
+     "Open a faucet and drain the system until no water flows and the gauge reads zero.",
+     "Check air pressure at the tank’s Schrader valve with a tire gauge.",
+     "The pre-charge is commonly set about 2 psi below the cut-in pressure (38 psi on a 40/60 switch); follow the tank manufacturer’s instructions.",
+     "Add or release air, close the faucet and restore power."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Electrical safety:",
+    "text": "work on the pressure switch and pump wiring should be done by a licensed electrician or well contractor. Never open the pressure switch cover with power on."
+   },
+   {
+    "t": "cta",
+    "title": "Size or check your tank",
+    "text": "Calculate drawdown and pump run time for your tank size and switch setting.",
+    "links": [
+     {
+      "label": "Pressure tank drawdown calculator",
+      "href": "TankDrawdown.dc.html"
+     },
+     {
+      "label": "Well pump sizing",
+      "href": "tool-well-pump.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a bigger tank help?",
+    "a": "More drawdown means fewer, longer pump runs, which most pumps prefer."
+   },
+   {
+    "q": "What about constant-pressure systems?",
+    "a": "Variable-speed systems use smaller tanks — see the VFD guide."
+   },
+   {
+    "q": "How long does a well pressure tank last?",
+    "a": "Bladder tanks commonly last many years; corrosion, a ruptured bladder or a wrong pre-charge shorten that. Checking the pre-charge yearly helps both the tank and the pump."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Check tank pre-charge",
+    "href": "well-precharge.dc.html"
+   },
+   {
+    "label": "VFD constant pressure",
+    "href": "well-vfd.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-under-sink-carbon.dc.html": {
+  "h1": "Under-Sink Water Filters (Non-RO): Carbon Block Systems Explained",
+  "lead": "Under-sink carbon filters connect to the cold line and feed the main faucet or a dedicated tap, with no wastewater.",
+  "answer": "They can reduce chlorine, taste, odor and — when certified under NSF/ANSI 53 or 401 — contaminants such as lead, cysts or PFOA/PFOS. They do not reduce dissolved minerals like RO does. Match certified claims to your test and check rated flow and capacity.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Carbon under-sink",
+     "Reverse osmosis"
+    ],
+    "rows": [
+     [
+      "Wastewater",
+      "None",
+      "Yes — concentrate to drain"
+     ],
+     [
+      "Dissolved minerals (TDS)",
+      "Not reduced",
+      "Reduced"
+     ],
+     [
+      "Flow",
+      "Often higher",
+      "Lower; tank or pump"
+     ],
+     [
+      "Certification",
+      "NSF/ANSI 42, 53, 401",
+      "NSF/ANSI 58"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Under-sink filters are plumbed in."
+   },
+   {
+    "t": "cta",
+    "title": "Compare",
+    "text": "Under-sink carbon vs RO over 5 years.",
+    "links": [
+     {
+      "label": "Lifecycle cost",
+      "href": "tool-lifecycle.dc.html"
+     },
+     {
+      "label": "Under-sink RO guide",
+      "href": "filt-under-sink-ro.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Carbon or RO?",
+    "a": "If your concern is on a carbon filter’s certified list, carbon may be enough; for fluoride, nitrate or high TDS, RO is usually needed."
+   },
+   {
+    "q": "Can I install it myself?",
+    "a": "Many are DIY-friendly; follow the manual and local plumbing code."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Lifecycle cost",
+    "href": "tool-lifecycle.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Aquasana",
+    "href": "brand-aquasana.dc.html"
+   },
+   {
+    "label": "All filter types compared",
+    "href": "filt-point-of-use-types.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-test-kits-vs-labs.dc.html": {
+  "h1": "Home Water Test Kits vs Certified Laboratory Testing",
+  "lead": "Home kits — test strips, color comparators and meters — give quick screening results. State-certified laboratories use approved methods, quality control and chain-of-custody procedures.",
+  "answer": "Use home kits for quick checks such as hardness, pH or chlorine. Use a state-certified lab for health-related decisions: bacteria, nitrate, arsenic, lead and anything you will base treatment on.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Comparison"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Home test kit",
+     "Certified laboratory"
+    ],
+    "rows": [
+     [
+      "Best for",
+      "Screening, routine checks",
+      "Health decisions, treatment design"
+     ],
+     [
+      "Accuracy",
+      "Approximate ranges",
+      "Quantified results, method detection limits"
+     ],
+     [
+      "Bacteria",
+      "Limited",
+      "Sterile sampling, approved methods"
+     ],
+     [
+      "Report",
+      "Your reading",
+      "Official report with units and methods"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/water-testing-workbench.webp",
+    "alt": "Water test kits, sample bottles and meters laid out on a workbench",
+    "caption": "Water test kits, sample bottles and meters laid out on a workbench.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Choosing a lab"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use your state’s certified drinking-water laboratory list.",
+     "Check the lab is certified for each analyte you need.",
+     "Ask for sample bottles and instructions before collecting."
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · hardness test strip next to its color chart · /images/water-testing/hardness-test-strip.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are mail-in water tests reliable?",
+    "a": "Check whether the lab analyzing the sample is state-certified for each analyte."
+   },
+   {
+    "q": "How much does a lab test cost?",
+    "a": "It depends on the panel and lab. Prices appear here only with a dated source."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — Private Drinking Water Wells",
+   "State drinking-water laboratory certification programs"
+  ],
+  "tools": [
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "How to collect a water sample",
+    "href": "wq-sample-collection.dc.html"
+   },
+   {
+    "label": "Total dissolved solids",
+    "href": "wq-tds.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "bg-reverse-osmosis.dc.html": {
+  "h1": "Reverse Osmosis System Buying Guide: Certification, Daily Production and Efficiency",
+  "lead": "Reverse osmosis is one of the broadest point-of-use treatments for drinking water. Systems differ most in what they are certified to reduce, how much water they make and how much they send to drain.",
+  "answer": "Pick a system certified to NSF/ANSI 58 for the contaminants in your test, confirm its rated daily production and efficiency on the performance data sheet, check that your water pressure meets the rating, and budget for filters and the membrane.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "Specifications that matter"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Spec",
+     "Where to find it",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "Certified claims (NSF/ANSI 58)",
+      "Certifier listing / data sheet",
+      "Only listed contaminants are verified"
+     ],
+     [
+      "Daily production rate",
+      "Performance data sheet",
+      "Often lower than the marketed GPD"
+     ],
+     [
+      "Efficiency rating",
+      "Performance data sheet",
+      "Share of feed water that becomes product water"
+     ],
+     [
+      "Operating pressure range",
+      "Data sheet",
+      "Low pressure cuts output; a booster pump may be needed"
+     ],
+     [
+      "Tank vs tankless",
+      "Product documents",
+      "Tankless may need power and higher flow"
+     ],
+     [
+      "Filter and membrane life",
+      "Manual",
+      "Drives 5-year cost"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Typical five-stage layout."
+   },
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Test your water — RO is for drinking/cooking water, not whole-house in most homes.",
+     "Measure water pressure at the sink.",
+     "Check sink space, drain connection and a faucet hole.",
+     "Well water: fix bacteria and pretreat iron or hardness as the manufacturer requires."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Check performance and cost",
+    "text": "Measure TDS rejection after install and compare 5-year cost.",
+    "links": [
+     {
+      "label": "RO performance analyzer",
+      "href": "ROAnalyzer.dc.html"
+     },
+     {
+      "label": "Lifecycle cost",
+      "href": "tool-lifecycle.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does RO remove PFAS?",
+    "a": "Many systems are certified for PFOA/PFOS reduction — confirm on the listing for your model."
+   },
+   {
+    "q": "Is more stages better?",
+    "a": "Not necessarily; certification and fit matter more than stage count."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "US EPA — WaterSense specification for point-of-use RO systems",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Lifecycle cost",
+    "href": "tool-lifecycle.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Under-sink RO stages",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "iSpring",
+    "href": "brand-ispring.dc.html"
+   },
+   {
+    "label": "APEC Water",
+    "href": "brand-apec.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "tr-distillation.dc.html": {
+  "h1": "Water Distillation at Home: How It Works and Its Trade-offs",
+  "lead": "A distiller boils water and condenses the steam, leaving most dissolved minerals, metals and microbes behind.",
+  "answer": "Distillation is effective for many inorganic contaminants and microbes but is slow, uses electricity, and some volatile chemicals can carry over unless the unit has venting and a carbon post-filter. Look for NSF/ANSI 62.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Pros and cons"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Pros",
+     "Cons"
+    ],
+    "rows": [
+     [
+      "Removes most dissolved solids and microbes",
+      "Slow — batches of a few gallons"
+     ],
+     [
+      "No wastewater stream",
+      "Energy use and heat"
+     ],
+     [
+      "Simple countertop units",
+      "Some volatile organics may carry over"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Maintenance"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Descale the boiling chamber regularly.",
+     "Replace the carbon post-filter on schedule."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is distilled water safe to drink every day?",
+    "a": "It is low in minerals; most people get minerals mainly from food. Ask your doctor about specific dietary needs."
+   },
+   {
+    "q": "Distiller or RO?",
+    "a": "RO is faster with lower energy use; distillers produce no wastewater."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Lifecycle cost calculator",
+    "href": "tool-lifecycle.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-hardness-test-kits.dc.html": {
+  "h1": "Water Hardness Test Kits: Strips vs Drop Kits vs Lab Tests",
+  "lead": "Hardness test kits estimate calcium and magnesium as calcium carbonate. They differ mainly in precision.",
+  "answer": "Test strips give a quick range; titration drop kits count drops to a color change for a more precise number; a certified lab also reports iron and manganese that affect softener sizing. TDS meters do not measure hardness.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/52ee144a77c0ed1000c01b149854306e",
+    "alt": "Water hardness test strip held next to a color chart beside a glass of tap water. Labels: Color chart, Hardness test strip, Water sample.",
+    "caption": "Water hardness test strip held next to a color chart beside a glass of tap water. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "table",
+    "head": [
+     "Method",
+     "Precision",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Test strips",
+      "Range (color match)",
+      "Quick check, checking softener output"
+     ],
+     [
+      "Drop (titration) kit",
+      "About 1 gpg steps",
+      "Softener sizing at home"
+     ],
+     [
+      "Certified lab",
+      "Precise, with iron/manganese",
+      "Wells; full picture"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "TDS meters are not hardness tests:",
+    "text": "they measure all dissolved solids, not calcium and magnesium specifically."
+   },
+   {
+    "t": "cta",
+    "title": "Convert your result",
+    "text": "Convert units and size a softener.",
+    "links": [
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     },
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are hardness strips accurate?",
+    "a": "They give a range; use a drop kit or lab test for sizing."
+   },
+   {
+    "q": "What units do kits use?",
+    "a": "Often gpg or mg/L (ppm) as CaCO₃; 1 gpg = 17.1 mg/L."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "USGS — Hardness of Water",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Test kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   },
+   {
+    "label": "Hard vs soft water",
+    "href": "wq-hard-vs-soft.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-pressure-switch.dc.html": {
+  "h1": "Well Pressure Switch Settings: 30/50, 40/60 and Short-Cycling",
+  "lead": "A pressure switch starts the pump at the cut-in pressure and stops it at the cut-out pressure — for instance 40/60 psi.",
+  "answer": "Higher settings give stronger pressure but require a pump that can reach the cut-out pressure and a matching tank pre-charge. Adjusting the switch means working inside a live electrical enclosure, so have a licensed pump technician do it.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Setting",
+     "Cut-in",
+     "Cut-out",
+     "Common pre-charge*"
+    ],
+    "rows": [
+     [
+      "30/50",
+      "30 psi",
+      "50 psi",
+      "28 psi"
+     ],
+     [
+      "40/60",
+      "40 psi",
+      "60 psi",
+      "38 psi"
+     ],
+     [
+      "50/70",
+      "50 psi",
+      "70 psi",
+      "48 psi"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "*About 2 psi below cut-in is a common starting point; the tank manufacturer’s value takes priority."
+   },
+   {
+    "t": "image",
+    "src": "/images/well-pressure-switch-cut-in-cut-out-cycle.webp",
+    "alt": "Well pressure switch cycle: pump on at cut-in pressure, pump off at cut-out pressure, drawdown from the pressure tank",
+    "caption": "The pressure switch turns the pump on at cut-in pressure and off at cut-out pressure; the tank supplies the drawdown between.",
+    "w": 1250,
+    "h": 659
+   },
+   {
+    "t": "h2",
+    "text": "Homeowner role"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Read the gauge to see actual cut-in and cut-out.",
+     "Note rapid cycling and report it.",
+     "Leave the switch cover closed."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical hazard:",
+    "text": "pressure switches carry line voltage. Do not open the cover."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I switch from 30/50 to 40/60?",
+    "a": "Often, if the pump can produce the higher pressure; a technician should confirm and adjust the tank pre-charge."
+   },
+   {
+    "q": "Why does my pump short-cycle?",
+    "a": "Usually a tank problem; see pressure tank problems."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   },
+   {
+    "label": "Check tank pre-charge",
+    "href": "well-precharge.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "wq-tds.dc.html": {
+  "h1": "Total Dissolved Solids (TDS): What a TDS Meter Tells You — and What It Doesn’t",
+  "lead": "TDS is the total amount of dissolved minerals, salts and other substances in water, reported in mg/L (ppm).",
+  "answer": "EPA’s secondary guideline for TDS is 500 mg/L, based on taste and scaling. A handheld TDS meter estimates TDS from electrical conductivity; it cannot identify which substances are present, so it cannot show whether water is safe.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/c9ad5ba6cafbfbd3238aa4ad6c02f087",
+    "alt": "Handheld TDS meter dipped in a glass of tap water on a kitchen counter, display blank. Labels: TDS meter, Display (ppm), Probe in the sample.",
+    "caption": "Handheld TDS meter dipped in a glass of tap water on a kitchen counter, display blank. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "What a TDS meter does"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Measures electrical conductivity and converts it to an estimated TDS.",
+     "Useful for tracking change — for instance, RO membrane performance.",
+     "Does not detect bacteria, lead, arsenic, nitrate or most organic chemicals individually."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Typical uses"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "RO performance",
+      "t": "Compare feed and product TDS to calculate rejection."
+     },
+     {
+      "h": "Change over time",
+      "t": "A sudden change in well-water TDS is a reason to run a full lab test."
+     },
+     {
+      "h": "Taste and scale",
+      "t": "High TDS often tastes salty or bitter and leaves deposits."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Important:",
+    "text": "a low TDS reading does not mean water is free of harmful contaminants. Only specific lab tests show that."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What TDS is good for drinking water?",
+    "a": "EPA’s non-enforceable guideline is 500 mg/L for taste and scaling. Safety depends on specific contaminants, not TDS."
+   },
+   {
+    "q": "Why is my RO water TDS not zero?",
+    "a": "Membranes reject most, not all, dissolved solids; some post-filters also add minerals."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-aquifers.dc.html": {
+  "h1": "What Is an Aquifer? Groundwater, the Water Table and Your Well",
+  "lead": "An aquifer is underground rock or sediment that holds water and lets it flow to wells and springs in useful amounts.",
+  "answer": "In an unconfined aquifer the top of the saturated zone — the water table — is open to recharge from rain and snowmelt above, which also makes it more exposed to surface contamination. A confined aquifer sits below a layer of clay or dense rock that slows flow, holds water under pressure and is recharged elsewhere.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Unconfined and confined aquifers with shallow and deeper wells."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Term",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "Water table",
+      "Top of the saturated zone in an unconfined aquifer"
+     ],
+     [
+      "Recharge",
+      "Water entering an aquifer from rain, snowmelt or surface water"
+     ],
+     [
+      "Confining layer",
+      "Clay or rock that slows groundwater movement"
+     ],
+     [
+      "Static water level",
+      "Water level in a well when the pump is off"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Why it matters for your well"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Shallow wells in unconfined aquifers can respond faster to drought and surface contamination.",
+     "Geology shapes natural minerals such as hardness, iron, manganese, arsenic and radon.",
+     "Your well log shows which formations your well draws from."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Know your groundwater",
+    "text": "Plan tests based on your area and well.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Water resources by state",
+      "href": "hub-states.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is groundwater the same everywhere?",
+    "a": "No — quality and quantity vary with geology and land use."
+   },
+   {
+    "q": "Can aquifers run dry?",
+    "a": "Water levels fall when withdrawals exceed recharge, especially in drought."
+   }
+  ],
+  "sources": [
+   "USGS — Aquifers and groundwater",
+   "USGS — Groundwater: what is it?",
+   "National Ground Water Association — well owner resources"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Well yield",
+    "href": "tool-well-yield.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well anatomy",
+    "href": "well-anatomy.dc.html"
+   },
+   {
+    "label": "Radon and VOCs",
+    "href": "wq-radon-voc.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "home-wh-sizes.dc.html": {
+  "h1": "Water Heater Size Guide: 30, 40, 50 or 80 Gallons?",
+  "lead": "Tank size alone does not tell you how much hot water you get in a busy hour. DOE recommends sizing storage heaters by their first-hour rating (FHR).",
+  "answer": "Estimate your household’s peak-hour hot-water demand, then choose a model whose first-hour rating — printed on the EnergyGuide label — matches within about 1 to 2 gallons of that demand, per DOE. Tankless heaters are sized by flow rate and the temperature rise needed.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/tank-vs-tankless-water-heater.webp",
+    "alt": "Tank water heater beside a tankless water heater, with cold water in, hot water out and vent",
+    "caption": "Tank and tankless water heaters side by side.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Sizing a tank heater (DOE method)"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "List the hot-water uses in your busiest hour (showers, laundry, dishwasher).",
+     "Estimate gallons for each using DOE’s worksheet.",
+     "Add them for peak-hour demand.",
+     "Pick a heater whose first-hour rating matches within 1–2 gallons."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Spec",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "Tank capacity",
+      "Gallons stored"
+     ],
+     [
+      "First-hour rating",
+      "Hot water delivered in the first hour from a full tank — use this to size"
+     ],
+     [
+      "Recovery",
+      "How fast it reheats"
+     ],
+     [
+      "UEF",
+      "Efficiency rating"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Hard water and heaters"
+   },
+   {
+    "t": "p",
+    "text": "Scale builds on elements and tank bottoms and inside tankless heat exchangers. See our hard-water maintenance guide and the anode rod advisor."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "pumps, controls and water heaters run on line voltage (and gas heaters on fuel). Leave wiring, gas and pressure-relief work to licensed professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a 40-gallon heater enough for a family of four?",
+    "a": "It depends on the first-hour rating and your peak use — use the DOE worksheet."
+   },
+   {
+    "q": "Gas or electric?",
+    "a": "Depends on fuel availability, cost and venting; FHR sizing applies to both."
+   }
+  ],
+  "sources": [
+   "US DOE Energy Saver — Sizing a New Water Heater"
+  ],
+  "tools": [
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   },
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water heater maintenance in hard water",
+    "href": "home-wh-maintenance.dc.html"
+   },
+   {
+    "label": "Expansion tanks",
+    "href": "home-wh-expansion.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-trenchless-sewer-repair.dc.html": {
+  "h1": "Trenchless Sewer Repair: Pipe Lining (CIPP) vs Pipe Bursting",
+  "lead": "Trenchless sewer repair replaces or rebuilds a buried pipe through small access pits instead of an open trench.",
+  "answer": "The two common methods are cured-in-place pipe (CIPP) lining, where a resin-soaked liner is inverted into the old pipe and cured to form a new pipe inside it, and pipe bursting, where a bursting head breaks the old pipe outward while pulling new pipe in behind it. The International Plumbing Code covers both and calls for recorded camera surveys.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Pipe lining (CIPP)",
+     "Pipe bursting"
+    ],
+    "rows": [
+     [
+      "How",
+      "New resin pipe formed inside old pipe",
+      "Old pipe split; new HDPE pipe pulled in"
+     ],
+     [
+      "Access",
+      "Cleanout or one small pit",
+      "Entry and exit pits"
+     ],
+     [
+      "Pipe size after",
+      "Slightly smaller",
+      "Same or larger"
+     ],
+     [
+      "Not suited to",
+      "Collapsed pipe or long sags",
+      "Long sags; very close utilities"
+     ],
+     [
+      "Typical uses",
+      "Root-intruded joints, cracks",
+      "Collapsed or undersized lines"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/trenchless-sewer-pipe-lining-diagram.webp",
+    "alt": "Trenchless sewer pipe lining: a small access pit, the old cracked pipe and a new liner cured inside it, lawn left intact",
+    "caption": "Pipe lining repairs a cracked sewer line from a small access pit, without digging up the yard.",
+    "w": 835,
+    "h": 470
+   },
+   {
+    "t": "h2",
+    "text": "Before you agree to lining"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Ask for the before and after camera video.",
+     "Make sure the line is cleaned (hydro-jet or descaled) before lining.",
+     "Ask how branch connections will be reinstated.",
+     "Get the liner product, warranty and permit in writing."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Cost (HomeAdvisor / Angi, 2025)",
+     "Range"
+    ],
+    "rows": [
+     [
+      "Trenchless sewer replacement",
+      "about $60–$250 per foot"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Near me:",
+    "text": "trenchless equipment is specialized, so not every plumber offers it. Use our local finder and check the contractor’s state license."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Prices:",
+    "text": "we only publish dated, sourced ranges. Always compare itemized written quotes for your property."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is pipe lining as good as new pipe?",
+    "a": "A properly installed liner forms a new pipe inside the old one; it cannot fix a sag or a collapsed section."
+   },
+   {
+    "q": "Can you line a cast iron or clay pipe?",
+    "a": "Often yes, after cleaning, if the pipe is not collapsed."
+   },
+   {
+    "q": "Do I still need a permit?",
+    "a": "Usually; the IPC requires camera surveys for bursting and relining."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §§716–717 — replacing building sewers by pipe bursting and relining (camera survey required)",
+   "HomeAdvisor / Angi — Sewer line replacement cost (2025 data; trenchless per-foot ranges)",
+   "Your state plumbing licensing board (license lookup)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sewer line replacement",
+    "href": "home-sewer-line-replacement.dc.html"
+   },
+   {
+    "label": "Sewer line repair & replacement cost",
+    "href": "home-sewer-line-cost.dc.html"
+   },
+   {
+    "label": "Plumbing cleanouts",
+    "href": "home-cleanouts.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-clearly-filtered.dc.html": {
+  "h1": "Clearly Filtered Pitcher: Filter Life and What Is Certified vs Tested",
+  "lead": "Clearly Filtered sells a gravity pitcher whose replacement filter is rated for 100 gallons.",
+  "answer": "The company’s help center says its pitcher filter is certified to NSF/ANSI 42 (chlorine taste and odor) and NSF/ANSI 372 (lead-free materials). Its broader contaminant-reduction results come from testing by an independent laboratory (now IAPMO New Jersey) following NSF/ANSI protocols — that is testing, not certification for those claims.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Clearly Filtered: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Rated capacity",
+      "100 gallons (filter model CF-PRF)",
+      "Clearly Filtered performance data"
+     ],
+     [
+      "Certification",
+      "NSF/ANSI 42 (chlorine taste & odor); NSF/ANSI 372 (materials)",
+      "Clearly Filtered help center"
+     ],
+     [
+      "Other results",
+      "Lab testing following NSF/ANSI protocols (not certification for those claims)",
+      "Clearly Filtered performance data"
+     ],
+     [
+      "Operating temperature",
+      "38–85 °F",
+      "Clearly Filtered performance data"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Tested vs certified"
+   },
+   {
+    "t": "p",
+    "text": "“Tested to” a standard means a lab ran the test; “certified to” means a certifier (NSF, WQA, IAPMO R&T) lists the product and audits it. For health claims such as lead or PFAS, check whether the claim appears on a certifier’s listing."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check current listings:",
+    "text": "certifications change; look up the product on NSF and WQA listings before buying for a specific contaminant."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a Clearly Filtered filter last?",
+    "a": "The company rates it at 100 gallons."
+   },
+   {
+    "q": "Is Clearly Filtered NSF certified?",
+    "a": "For NSF/ANSI 42 and 372 per the company; other claims are lab-tested."
+   }
+  ],
+  "sources": [
+   "Clearly Filtered — help center: certifications",
+   "Clearly Filtered — pitcher performance data (IAPMO New Jersey testing)",
+   "NSF and WQA product listings",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   },
+   {
+    "label": "Fluoride in water",
+    "href": "wq-fluoride.dc.html"
+   },
+   {
+    "label": "Microplastics filters",
+    "href": "filt-microplastics.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-brita.dc.html": {
+  "h1": "Brita Filters: Elite vs Standard, Filter Life, Lead and Replacement",
+  "lead": "Brita makes pitcher, dispenser, bottle and faucet filters; the filter you use decides both how long it lasts and what it is certified to reduce.",
+  "answer": "Brita lists its Original (Standard, white) filter at 40 gallons or about 2 months, the Elite (blue) filter at 120 gallons or about 6 months, and the Stream filter at 40 gallons. Brita says all its filters are certified for chlorine taste and odor; the Elite (model OB06) is NSF-certified to NSF/ANSI 53 for lead reduction.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+    "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+    "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+    "w": 1161,
+    "h": 653
+   },
+   {
+    "t": "h2",
+    "text": "Brita: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Original (Standard) filter",
+      "Every 40 gallons, about 2 months",
+      "Brita FAQ"
+     ],
+     [
+      "Elite filter (OB06)",
+      "Every 120 gallons, about 6 months; NSF/ANSI 53 lead reduction",
+      "Brita FAQ; Elite product page and performance data sheet"
+     ],
+     [
+      "Stream filter",
+      "Every 40 gallons, about 2 months",
+      "Brita FAQ"
+     ],
+     [
+      "Faucet systems FF-100 / SAFF-100",
+      "Every 100 gallons, about 4 months",
+      "Brita FAQ"
+     ],
+     [
+      "Compatibility",
+      "Original and Elite filters fit Brita pitchers and dispensers (not Stream or Infinity models)",
+      "Brita FAQ; Brita customer team"
+     ],
+     [
+      "Indicator reset",
+      "Hold STATUS 2 s (Original) or 6 s (Elite)",
+      "Brita pitcher FAQ"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Does a Brita filter remove lead?"
+   },
+   {
+    "t": "p",
+    "text": "Only the filters certified for lead do. Brita states the Elite filter is NSF/ANSI 53 certified for lead; check the performance data sheet for the exact claims and capacity before relying on any filter for lead."
+   },
+   {
+    "t": "h2",
+    "text": "How to change a Brita pitcher filter"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Rinse the new filter as the package directs.",
+     "Remove the old filter from the reservoir.",
+     "Push the new filter in firmly.",
+     "Discard the first pitchers of water as Brita instructs.",
+     "Reset the indicator."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long do Brita filters last?",
+    "a": "Original and Stream: 40 gallons (~2 months). Elite: 120 gallons (~6 months). Faucet: 100 gallons (~4 months)."
+   },
+   {
+    "q": "Do Brita filters work?",
+    "a": "They are certified for the claims on each filter’s performance data sheet; the Elite has more claims, including lead."
+   },
+   {
+    "q": "What is a “Brita Filter Patrone”?",
+    "a": "German for a Brita filter cartridge; European cartridges (such as MAXTRA) are different products from US filters."
+   }
+  ],
+  "sources": [
+   "Brita — FAQ: when to replace filters; filters and compatibility",
+   "Brita — Elite filter (OB06) product page and performance data sheet",
+   "Brita — Pitcher FAQ (indicator reset)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   },
+   {
+    "label": "Lead in water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Brita vs PUR",
+    "href": "brand-brita-vs-pur.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "wq-fluoride.dc.html": {
+  "h1": "Fluoride in City and Well Water: Levels, Limits and Removal",
+  "lead": "Fluoride occurs naturally in some groundwater and is added to some public water supplies.",
+  "answer": "EPA’s enforceable limit is 4.0 mg/L and its secondary (cosmetic) guideline is 2.0 mg/L. Private wells with high natural fluoride should be tested; reverse osmosis, activated alumina and distillation can reduce fluoride.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Reference",
+     "Level"
+    ],
+    "rows": [
+     [
+      "EPA MCL",
+      "4.0 mg/L"
+     ],
+     [
+      "EPA SMCL",
+      "2.0 mg/L (dental fluorosis)"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Reduction options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Check the NSF/ANSI 58 listing for fluoride."
+     },
+     {
+      "h": "Activated alumina",
+      "t": "Specialty media; pH sensitive."
+     },
+     {
+      "h": "Distillation",
+      "t": "Point-of-use."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Community water fluoridation:",
+    "text": "practices and policies are set by states and utilities; check your utility’s CCR for your level."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do carbon filters remove fluoride?",
+    "a": "Standard carbon generally does not."
+   },
+   {
+    "q": "Should I test my well?",
+    "a": "If your area has naturally occurring fluoride, yes."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "US EPA — Secondary Drinking Water Standards",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Water distillation",
+    "href": "tr-distillation.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
  }
 }

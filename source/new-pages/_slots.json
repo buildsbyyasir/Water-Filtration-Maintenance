@@ -556,5 +556,275 @@
   "name": "portable-utility-pump-draining-water-heater",
   "alt": "Portable electric utility pump with garden hose draining water from a water heater",
   "brief": "Real-looking photo: small utility pump on floor, hoses connected to water heater drain valve and leading outside. No logos."
+ },
+ {
+  "page": "wq-watershed.dc.html",
+  "url": "/water-quality/what-is-a-watershed",
+  "after": "How to find your watershed",
+  "kind": "diagram",
+  "name": "watershed-diagram-ridges-streams-reservoir-tap",
+  "alt": "Watershed diagram: rain falling on ridges drains through streams to a river and reservoir that supplies a treatment plant and homes",
+  "brief": "Landscape illustration with ridge line outlining the watershed, arrows of runoff, farm/town/forest land uses, reservoir, treatment plant, house tap. Mobile-friendly."
+ },
+ {
+  "page": "wq-watershed.dc.html",
+  "url": "/water-quality/what-is-a-watershed",
+  "after": "What homeowners can do",
+  "kind": "image",
+  "name": "rain-garden-downspout-residential-yard",
+  "alt": "Rain garden with native plants receiving water from a house downspout",
+  "brief": "Real-looking photo: shallow planted depression in a front yard fed by a downspout extension, native flowers. No people, no logos."
+ },
+ {
+  "page": "well-pressure-tanks.dc.html",
+  "url": "/well-water/pressure-tanks",
+  "after": "Sizing by drawdown",
+  "kind": "diagram",
+  "name": "well-pressure-tank-drawdown-sizing",
+  "alt": "Pressure tank drawdown: air cushion compressing as water enters, drawdown volume between cut-out and cut-in, pump run time",
+  "brief": "Three tank cutaways at pre-charge, cut-out and cut-in pressures with drawdown volume highlighted; formula strip \"GPM × min run time\". Mobile vertical."
+ },
+ {
+  "page": "well-pressure-tanks.dc.html",
+  "url": "/well-water/pressure-tanks",
+  "after": "Replacement cost",
+  "kind": "image",
+  "name": "checking-well-pressure-tank-precharge-tire-gauge",
+  "alt": "Checking a well pressure tank’s air pre-charge with a tire gauge at the air valve",
+  "brief": "Real-looking close-up: hand pressing a tire gauge on the Schrader valve on top of a blue pressure tank. No logos."
+ },
+ {
+  "page": "filt-under-sink-carbon.dc.html",
+  "url": "/water-filtration/under-sink-water-filters",
+  "after": "Carbon block, granular carbon or reverse osmosis?",
+  "kind": "diagram",
+  "name": "under-sink-filter-installation-cold-line-faucet",
+  "alt": "Under-sink filter installation: cold water valve, filter housing, dedicated faucet or inline to the kitchen faucet",
+  "brief": "Cabinet cutaway: cold angle stop → tee → filter → dedicated faucet (option A) or inline to main faucet cold side (option B). Labels. Mobile."
+ },
+ {
+  "page": "filt-under-sink-carbon.dc.html",
+  "url": "/water-filtration/under-sink-water-filters",
+  "after": "Cost",
+  "kind": "image",
+  "name": "under-sink-carbon-filter-dedicated-faucet",
+  "alt": "Under-sink carbon block filter installed on the cold line with a dedicated drinking water faucet",
+  "brief": "Real-looking photo: open cabinet with a twin-canister under-sink filter, braided supply lines, small chrome faucet on counter above. No logos."
+ },
+ {
+  "page": "wq-test-kits-vs-labs.dc.html",
+  "url": "/water-quality/water-test-kits-vs-lab-testing",
+  "after": "Which test for which question",
+  "kind": "diagram",
+  "name": "water-test-kit-vs-certified-lab-decision",
+  "alt": "Decision chart: when a home water test kit is enough and when to use a state-certified laboratory",
+  "brief": "Yes/no flow: health contaminant? → lab. Home sale/lender? → lab. Checking filter performance or hardness? → kit OK. Mobile vertical."
+ },
+ {
+  "page": "wq-test-kits-vs-labs.dc.html",
+  "url": "/water-quality/water-test-kits-vs-lab-testing",
+  "after": "Cost",
+  "kind": "image",
+  "name": "well-water-sample-bottles-certified-lab-kit",
+  "alt": "Laboratory water sample bottles, cooler and chain-of-custody form for a well water test",
+  "brief": "Real-looking photo: lab-supplied sterile bottles, small cooler with ice packs, paperwork on a counter near a kitchen tap. No logos."
+ },
+ {
+  "page": "bg-reverse-osmosis.dc.html",
+  "url": "/products/reverse-osmosis-systems",
+  "after": "Tank vs tankless",
+  "kind": "diagram",
+  "name": "tank-vs-tankless-reverse-osmosis-comparison",
+  "alt": "Tank RO vs tankless RO under a sink: storage tank and filters versus a compact powered unit",
+  "brief": "Two cabinet cutaways side by side (mobile stacked): left 5-stage + tank; right compact tankless with outlet. Labels for space, power, flow."
+ },
+ {
+  "page": "bg-reverse-osmosis.dc.html",
+  "url": "/products/reverse-osmosis-systems",
+  "after": "Five-year cost",
+  "kind": "image",
+  "name": "reverse-osmosis-filters-membrane-replacement-set",
+  "alt": "Reverse osmosis replacement set: sediment filter, carbon filters, membrane and post-filter laid out on a counter",
+  "brief": "Real-looking product-style photo of generic RO cartridges and a membrane element on a white counter, no brand labels."
+ },
+ {
+  "page": "tr-distillation.dc.html",
+  "url": "/treatment/water-distillation",
+  "after": "How a countertop distiller works",
+  "kind": "diagram",
+  "name": "water-distiller-how-it-works",
+  "alt": "Water distiller: boiling chamber, steam rising, condensing coil with fan, carbon post-filter, distilled water collector, scale left behind",
+  "brief": "Simple cutaway of countertop distiller with arrows for steam and condensate; label scale residue and volatile vent/carbon. Mobile."
+ },
+ {
+  "page": "tr-distillation.dc.html",
+  "url": "/treatment/water-distillation",
+  "after": "Certification",
+  "kind": "image",
+  "name": "countertop-water-distiller-glass-collector",
+  "alt": "Countertop water distiller with a glass collection carafe on a kitchen counter",
+  "brief": "Real-looking photo: stainless countertop distiller, glass carafe collecting water, no brand visible."
+ },
+ {
+  "page": "wq-hardness-test-kits.dc.html",
+  "url": "/water-quality/water-hardness-test-kit",
+  "after": "Reading your result",
+  "kind": "diagram",
+  "name": "water-hardness-scale-mg-l-grains-per-gallon",
+  "alt": "Water hardness scale from soft to very hard in mg/L and grains per gallon with conversion factor 17.1",
+  "brief": "Horizontal (mobile: vertical) color scale with USGS bands and both units; small conversion box \"mg/L ÷ 17.1 = gpg\"."
+ },
+ {
+  "page": "wq-hardness-test-kits.dc.html",
+  "url": "/water-quality/water-hardness-test-kit",
+  "after": "Reading your result",
+  "kind": "image",
+  "name": "water-hardness-titration-drop-test-kit",
+  "alt": "Water hardness titration drop test kit with a sample tube changing color",
+  "brief": "Real-looking photo: small sample vial, reagent dropper bottle and color change from pink to blue; kitchen counter. No brand."
+ },
+ {
+  "page": "well-pressure-switch.dc.html",
+  "url": "/well-water/pressure-switch-settings",
+  "after": "Common settings",
+  "kind": "diagram",
+  "name": "well-pressure-switch-inside-labeled",
+  "alt": "Inside a well pressure switch: contacts, range nut, differential nut, low-pressure cutoff lever and pressure inlet",
+  "brief": "Labeled cutaway of a typical square pressure switch with the cover off; warning icon \"live voltage\". No brand."
+ },
+ {
+  "page": "well-pressure-switch.dc.html",
+  "url": "/well-water/pressure-switch-settings",
+  "after": "Cost",
+  "kind": "image",
+  "name": "well-pressure-switch-on-tank-tee",
+  "alt": "Well pressure switch with cover on, mounted on a tank tee beside a pressure gauge",
+  "brief": "Real-looking photo: gray pressure switch with conduit, gauge next to it on a brass tee near a blue tank. No logos."
+ },
+ {
+  "page": "wq-tds.dc.html",
+  "url": "/water-quality/total-dissolved-solids",
+  "after": "Reference level",
+  "kind": "diagram",
+  "name": "tds-meter-reading-guide-ro-check",
+  "alt": "TDS meter guide: tap water reading vs RO water reading and percent rejection calculation",
+  "brief": "Two meter icons (tap vs RO) with example labels “Tap TDS” and “RO TDS”, formula “rejection % = (tap − RO) ÷ tap × 100”. No invented numbers."
+ },
+ {
+  "page": "wq-tds.dc.html",
+  "url": "/water-quality/total-dissolved-solids",
+  "after": "Checking an RO system",
+  "kind": "image",
+  "name": "tds-meter-testing-glass-of-water",
+  "alt": "Pen-style TDS meter measuring a glass of tap water",
+  "brief": "Real-looking close-up: digital pen TDS meter dipped in a clear glass of water, display visible but no brand."
+ },
+ {
+  "page": "wq-aquifers.dc.html",
+  "url": "/water-quality/what-is-an-aquifer",
+  "after": "Confined vs unconfined",
+  "kind": "diagram",
+  "name": "confined-vs-unconfined-aquifer-cross-section",
+  "alt": "Cross-section of confined and unconfined aquifers with water table, clay layer, recharge area and wells",
+  "brief": "Geologic cross-section with labeled unconfined aquifer, water table, confining clay layer, confined aquifer, recharge zone, shallow and deep wells, artesian rise. Mobile."
+ },
+ {
+  "page": "wq-aquifers.dc.html",
+  "url": "/water-quality/what-is-an-aquifer",
+  "after": "What it means for your well",
+  "kind": "image",
+  "name": "sand-gravel-aquifer-outcrop-water-seep",
+  "alt": "Exposed layers of sand and gravel in a cut bank showing a water seep line",
+  "brief": "Real-looking landscape photo: road cut or riverbank exposing sand/gravel layers with darker wet band. No people."
+ },
+ {
+  "page": "home-wh-sizes.dc.html",
+  "url": "/maintenance/water-heater-size-guide",
+  "after": "Size by first-hour rating, not just gallons",
+  "kind": "diagram",
+  "name": "water-heater-first-hour-rating-sizing",
+  "alt": "Sizing a water heater by first-hour rating: add peak-hour hot water uses and compare with the FHR on the EnergyGuide label",
+  "brief": "Stacked bar of peak-hour uses (shower, shower, dishwasher, laundry) = peak demand; arrow to EnergyGuide label FHR box. No invented gallons—use variable labels."
+ },
+ {
+  "page": "home-wh-sizes.dc.html",
+  "url": "/maintenance/water-heater-size-guide",
+  "after": "Installed cost by size",
+  "kind": "image",
+  "name": "water-heater-energyguide-label-first-hour-rating",
+  "alt": "EnergyGuide label on a tank water heater showing the first-hour rating and estimated yearly energy cost",
+  "brief": "Real-looking close-up of a generic yellow EnergyGuide label on a white water heater jacket; text blurred except FHR box area. No brand."
+ },
+ {
+  "page": "home-trenchless-sewer-repair.dc.html",
+  "url": "/maintenance/trenchless-sewer-repair-pipe-lining",
+  "after": "Methods compared",
+  "kind": "diagram",
+  "name": "cured-in-place-pipe-lining-steps",
+  "alt": "Cured-in-place pipe lining steps: clean and camera, insert resin liner, inflate, cure, reopen branches, final camera",
+  "brief": "Six-step sequence of a pipe cross-section showing liner insertion, inflation bladder, curing, finished liner. Mobile vertical."
+ },
+ {
+  "page": "home-trenchless-sewer-repair.dc.html",
+  "url": "/maintenance/trenchless-sewer-repair-pipe-lining",
+  "after": "Questions to ask",
+  "kind": "image",
+  "name": "trenchless-sewer-lining-equipment-access-pit",
+  "alt": "Trenchless sewer lining crew equipment beside a small access pit in a front yard",
+  "brief": "Real-looking photo: small excavated access pit, liner hose and inversion drum on a trailer, lawn mostly intact. No logos."
+ },
+ {
+  "page": "brand-clearly-filtered.dc.html",
+  "url": "/products/brands/clearly-filtered",
+  "after": "Pitcher filters vs other options",
+  "kind": "diagram",
+  "name": "pitcher-vs-under-sink-vs-ro-filter-comparison",
+  "alt": "Comparison of pitcher filter, under-sink filter and under-sink RO by installation, capacity and speed",
+  "brief": "Three icon columns with small bars for capacity, speed, cost and contaminant range. Mobile stacked."
+ },
+ {
+  "page": "brand-clearly-filtered.dc.html",
+  "url": "/products/brands/clearly-filtered",
+  "after": "Getting the claimed performance",
+  "kind": "image",
+  "name": "water-filter-pitcher-filling-glass-kitchen",
+  "alt": "Water filter pitcher pouring into a glass on a kitchen counter",
+  "brief": "Real-looking photo: clear generic pitcher with filter cartridge visible, pouring into a glass. No brand marks."
+ },
+ {
+  "page": "brand-brita.dc.html",
+  "url": "/products/brands/brita",
+  "after": "Keeping a Brita working",
+  "kind": "diagram",
+  "name": "pitcher-filter-replacement-schedule",
+  "alt": "Pitcher filter replacement schedule: gallons used versus months, change at whichever comes first",
+  "brief": "Simple dual-track timeline (gallons bar and months bar) with “change at first limit reached” marker; no specific numbers, uses labels \"rated gallons\" and \"rated months\"."
+ },
+ {
+  "page": "brand-brita.dc.html",
+  "url": "/products/brands/brita",
+  "after": "Pitcher, faucet or under-sink?",
+  "kind": "image",
+  "name": "replacing-pitcher-filter-cartridge",
+  "alt": "Hands inserting a new filter cartridge into a water pitcher reservoir",
+  "brief": "Real-looking photo: hands pressing a cartridge into a pitcher reservoir over a sink. No brand marks."
+ },
+ {
+  "page": "wq-fluoride.dc.html",
+  "url": "/water-quality/fluoride-in-water",
+  "after": "Where things stand in 2026",
+  "kind": "diagram",
+  "name": "fluoride-levels-in-water-chart",
+  "alt": "Fluoride levels in drinking water: CDC fluoridation level 0.7 mg/L, EPA secondary standard 2.0 mg/L and EPA maximum 4.0 mg/L",
+  "brief": "Vertical scale 0–4+ mg/L with three marked lines and short labels; note \"natural levels in some wells can be higher\". Mobile."
+ },
+ {
+  "page": "wq-fluoride.dc.html",
+  "url": "/water-quality/fluoride-in-water",
+  "after": "Filters that reduce fluoride",
+  "kind": "image",
+  "name": "under-sink-ro-faucet-glass-water",
+  "alt": "Glass being filled from a dedicated reverse osmosis faucet at a kitchen sink",
+  "brief": "Real-looking photo: small chrome RO faucet filling a glass; no brand."
  }
 ]

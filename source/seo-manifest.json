@@ -789,8 +789,8 @@
  },
  "wq-tds.dc.html": {
   "url": "/water-quality/total-dissolved-solids",
-  "meta_title": "TDS in Water: Meaning, Meter Readings & Limits",
-  "meta_description": "What TDS means, how TDS meters work, EPA’s 500 mg/L guideline, and why a TDS reading cannot tell you whether water is safe.",
+  "meta_title": "Total Dissolved Solids (TDS): Meters, Levels and Limits",
+  "meta_description": "What TDS measures, EPA’s 500 mg/L secondary standard, how to use a TDS meter, what a reading can and cannot tell you, and how to check an RO system with it.",
   "h1": "Total Dissolved Solids (TDS): What a TDS Meter Tells You — and What It Doesn’t",
   "primary_keyword": "tds measurement meter",
   "volume": 9900,
@@ -798,7 +798,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/total-dissolved-solids",
   "cpc": null
@@ -886,7 +886,7 @@
  "wq-test-kits-vs-labs.dc.html": {
   "url": "/water-quality/water-test-kits-vs-lab-testing",
   "meta_title": "Water Test Kits vs Lab Testing: Which Do You Need?",
-  "meta_description": "Test strips and meters are useful for screening; certified labs use approved methods. Learn when each is appropriate and how to choose a lab.",
+  "meta_description": "When a home water test kit is enough and when you need a certified lab, what each costs, which tests well owners need yearly, how to sample.",
   "h1": "Home Water Test Kits vs Certified Laboratory Testing",
   "primary_keyword": "water test kit for well",
   "volume": 12100,
@@ -894,7 +894,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/water-test-kits-vs-lab-testing",
   "cpc": null
@@ -1029,8 +1029,8 @@
  },
  "tr-distillation.dc.html": {
   "url": "/treatment/water-distillation",
-  "meta_title": "Water Distillers: How They Work, Pros & Cons",
-  "meta_description": "Home water distillers boil and condense water, removing most minerals and microbes. Learn NSF/ANSI 62, what may carry over, and energy and time costs.",
+  "meta_title": "Water Distillers: How Distillation Works, Pros and Cons",
+  "meta_description": "How home water distillers work, what distillation removes and what can carry over, NSF/ANSI 62, energy and cleaning, distillation vs RO.",
   "h1": "Water Distillation at Home: How It Works and Its Trade-offs",
   "primary_keyword": "water distiller",
   "volume": 9900,
@@ -1038,7 +1038,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/water-distillation",
   "cpc": 0.61
@@ -1709,8 +1709,8 @@
  },
  "well-pressure-tanks.dc.html": {
   "url": "/well-water/pressure-tanks",
-  "meta_title": "Well Pressure Tanks: Bladder vs Diaphragm & Sizing",
-  "meta_description": "How well pressure tanks store water under pressure, bladder vs diaphragm designs, drawdown, and sizing to protect your pump.",
+  "meta_title": "Well Pressure Tanks: How They Work, Sizing & Pre-Charge",
+  "meta_description": "How a well pressure tank works, bladder vs diaphragm, sizing by drawdown and pump run time, setting pre-charge, waterlogging signs, replacement cost.",
   "h1": "Well Pressure Tanks Explained: Bladder vs Diaphragm and Drawdown Sizing",
   "primary_keyword": "well pressure tank",
   "volume": 14800,
@@ -1718,7 +1718,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/pressure-tanks",
   "cpc": null
@@ -1741,8 +1741,8 @@
  },
  "well-pressure-switch.dc.html": {
   "url": "/well-water/pressure-switch-settings",
-  "meta_title": "Well Pressure Switch Settings: 30/50 vs 40/60",
-  "meta_description": "What 30/50 and 40/60 pressure switch settings mean, how they relate to tank pre-charge and pump capacity, and why adjustment is professional work.",
+  "meta_title": "Well Pressure Switch Settings: 30/50, 40/60 & Adjusting",
+  "meta_description": "How a well pressure switch works, common 20/40, 30/50 and 40/60 settings, matching tank pre-charge, low-pressure cutoff, signs of failure and replacement cost.",
   "h1": "Well Pressure Switch Settings: 30/50, 40/60 and Short-Cycling",
   "primary_keyword": "well pressure switch",
   "volume": 9900,
@@ -1750,7 +1750,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/pressure-switch-settings",
   "cpc": 0.39
@@ -2124,8 +2124,8 @@
  },
  "wq-fluoride.dc.html": {
   "url": "/water-quality/fluoride-in-water",
-  "meta_title": "Fluoride in Water: Levels, Limits & Removal Options",
-  "meta_description": "Fluoride occurs naturally in some wells and is added by some utilities. EPA’s 4.0 mg/L limit and 2.0 mg/L guideline, testing and removal options.",
+  "meta_title": "Fluoride in Water: EPA Limit, CDC Level, Testing & Filters",
+  "meta_description": "Fluoride in drinking water: EPA’s 4.0 mg/L limit, CDC’s 0.7 mg/L level, EPA’s 2026 review, finding your level and filters that reduce fluoride.",
   "h1": "Fluoride in City and Well Water: Levels, Limits and Removal",
   "primary_keyword": "fluoride in water",
   "volume": 8100,
@@ -2133,7 +2133,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/fluoride-in-water",
   "cpc": 0.96
@@ -3296,8 +3296,8 @@
  },
  "bg-reverse-osmosis.dc.html": {
   "url": "/products/reverse-osmosis-systems",
-  "meta_title": "Reverse Osmosis System Buying Guide (Spec-Based)",
-  "meta_description": "How to choose an under-sink RO system: NSF/ANSI 58 claims, rated daily production, efficiency, feed pressure, tank vs tankless and filter costs.",
+  "meta_title": "Best Reverse Osmosis System: How to Choose (2026 Guide)",
+  "meta_description": "Choose a reverse osmosis system by NSF/ANSI 58 certification, tank vs tankless, efficiency, stages, pressure, faucet and filter cost. No paid rankings.",
   "h1": "Reverse Osmosis System Buying Guide: Certification, Daily Production and Efficiency",
   "primary_keyword": "best reverse osmosis system",
   "volume": 12100,
@@ -3305,7 +3305,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Buying guide",
   "parent": "/products",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/reverse-osmosis-systems",
   "cpc": null
@@ -3552,8 +3552,8 @@
  },
  "wq-aquifers.dc.html": {
   "url": "/water-quality/what-is-an-aquifer",
-  "meta_title": "What Is an Aquifer? Groundwater Basics for Well Owners",
-  "meta_description": "What aquifers are, confined vs unconfined aquifers, the water table and recharge — and why they matter for private well water quantity and quality.",
+  "meta_title": "What Is an Aquifer? Types, Water Table & Wells",
+  "meta_description": "What an aquifer is, confined vs unconfined aquifers, the water table, common aquifer rock types, how wells draw water, and contamination risk.",
   "h1": "What Is an Aquifer? Groundwater, the Water Table and Your Well",
   "primary_keyword": "what is an aquifer",
   "volume": 9900,
@@ -3561,7 +3561,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/what-is-an-aquifer",
   "cpc": null
@@ -3584,8 +3584,8 @@
  },
  "wq-hardness-test-kits.dc.html": {
   "url": "/water-quality/water-hardness-test-kit",
-  "meta_title": "Water Hardness Test Kits: Strips, Drop Kits & Labs",
-  "meta_description": "How hardness test strips, titration drop kits, digital meters and lab tests compare, how to read results in gpg and mg/L, and which to use for softener sizing.",
+  "meta_title": "Water Hardness Test Kit: Strips vs Drop Kits vs Labs",
+  "meta_description": "How to test water hardness at home: test strips, titration drop kits and lab tests compared, converting mg/L to grains per gallon, reading results.",
   "h1": "Water Hardness Test Kits: Strips vs Drop Kits vs Lab Tests",
   "primary_keyword": "water hardness test kit",
   "volume": 9900,
@@ -3593,7 +3593,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/water-hardness-test-kit",
   "cpc": null
@@ -3680,8 +3680,8 @@
  },
  "filt-under-sink-carbon.dc.html": {
   "url": "/water-filtration/under-sink-water-filters",
-  "meta_title": "Under-Sink Water Filters: Carbon Block Systems Explained",
-  "meta_description": "How under-sink carbon filters differ from reverse osmosis, which certifications matter, flow and capacity, and installation basics.",
+  "meta_title": "Under Sink Water Filters: Types, Certifications, Cost",
+  "meta_description": "Choosing an under-sink water filter: carbon block vs granular carbon vs RO, NSF certifications, flow and capacity, faucet options, cost and upkeep.",
   "h1": "Under-Sink Water Filters (Non-RO): Carbon Block Systems Explained",
   "primary_keyword": "best under sink water filter",
   "volume": 12100,
@@ -3689,7 +3689,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/under-sink-water-filters",
   "cpc": null
@@ -4332,8 +4332,8 @@
  },
  "home-wh-sizes.dc.html": {
   "url": "/maintenance/water-heater-size-guide",
-  "meta_title": "What Size Water Heater Do I Need?",
-  "meta_description": "Size a tank water heater by its first-hour rating (DOE method), why tank gallons alone mislead, and how tankless units are sized.",
+  "meta_title": "Water Heater Size Guide: 30, 40, 50 Gallon & First-Hour",
+  "meta_description": "What size water heater you need: first-hour rating, 30 vs 40 vs 50 gallon tanks, electric vs gas recovery, tankless GPM sizing, and installed cost by size.",
   "h1": "Water Heater Size Guide: 30, 40, 50 or 80 Gallons?",
   "primary_keyword": "50 gallon electric water heater",
   "volume": 9900,
@@ -4341,7 +4341,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-heater-size-guide"
  },
@@ -4437,8 +4437,8 @@
  },
  "home-trenchless-sewer-repair.dc.html": {
   "url": "/maintenance/trenchless-sewer-repair-pipe-lining",
-  "meta_title": "Trenchless Pipe Repair & Pipe Lining Explained",
-  "meta_description": "How trenchless sewer repair works: cured-in-place pipe lining, pipe bursting, when each fits, limits, the required camera survey and sourced per-foot costs.",
+  "meta_title": "Trenchless Sewer Repair: Pipe Lining vs Bursting, Cost",
+  "meta_description": "Trenchless sewer repair: cured-in-place lining, pipe bursting and spot lining, when each works, when digging is needed, and $60–$250 per foot.",
   "h1": "Trenchless Sewer Repair: Pipe Lining (CIPP) vs Pipe Bursting",
   "primary_keyword": "trenchless pipe repair",
   "volume": 9900,
@@ -4446,7 +4446,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/trenchless-sewer-repair-pipe-lining"
  },
@@ -5367,8 +5367,8 @@
  },
  "wq-watershed.dc.html": {
   "url": "/water-quality/what-is-a-watershed",
-  "meta_title": "What Is a Watershed? Definition & Diagram",
-  "meta_description": "What a watershed is (USGS/EPA), how land use upstream affects your water, how to find your watershed with EPA’s How’s My Waterway, and source water protection.",
+  "meta_title": "What Is a Watershed? How It Shapes Your Tap Water",
+  "meta_description": "What a watershed is, how to find yours, how land use upstream affects your drinking water source, source water protection, and simple steps homeowners can take.",
   "h1": "What Is a Watershed? (And Why It Matters for Your Drinking Water)",
   "primary_keyword": "what is a watershed",
   "volume": 14800,
@@ -5376,7 +5376,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/what-is-a-watershed"
  },
@@ -5487,8 +5487,8 @@
  },
  "brand-brita.dc.html": {
   "url": "/products/brands/brita",
-  "meta_title": "Brita Filter Replacement: Elite vs Standard & Lead",
-  "meta_description": "Brita filter facts from Brita: Elite vs Original vs Stream filter life, which filter is certified for lead, and how to reset the indicator.",
+  "meta_title": "Brita Filter Replacement: Filter Types, Schedule, Certs",
+  "meta_description": "Brita filter replacement: filter types, change schedules by gallons and months, documented certifications, verifying claims, Brita vs other filters.",
   "h1": "Brita Filters: Elite vs Standard, Filter Life, Lead and Replacement",
   "primary_keyword": "brita filter replacement",
   "volume": 9900,
@@ -5496,7 +5496,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/brita"
  },
@@ -5547,8 +5547,8 @@
  },
  "brand-clearly-filtered.dc.html": {
   "url": "/products/brands/clearly-filtered",
-  "meta_title": "Clearly Filtered Water Pitcher: Certified vs Tested",
-  "meta_description": "Clearly Filtered pitcher facts: 100-gallon filter, claims certified to NSF/ANSI 42 and 372, and which results come only from lab testing.",
+  "meta_title": "Clearly Filtered Pitcher: Specs, Certifications, Upkeep",
+  "meta_description": "Clearly Filtered pitcher facts from manufacturer and certifier listings, verifying claims, filter change intervals, and pitchers vs other filters.",
   "h1": "Clearly Filtered Pitcher: Filter Life and What Is Certified vs Tested",
   "primary_keyword": "clearly filtered water pitcher",
   "volume": 9900,
@@ -5556,7 +5556,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/clearly-filtered"
  },

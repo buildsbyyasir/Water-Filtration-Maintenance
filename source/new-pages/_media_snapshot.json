@@ -255,5 +255,122 @@
  ],
  "filt-refrigerator-filters.dc.html": [],
  "sep-cesspools.dc.html": [],
- "home-utility-pumps.dc.html": []
+ "home-utility-pumps.dc.html": [],
+ "wq-watershed.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Rain soaks in to recharge groundwater or runs off to streams — both are part of the watershed."
+  }
+ ],
+ "well-pressure-tanks.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "Original cutaway: air chamber, diaphragm, drawdown and controls."
+  }
+ ],
+ "filt-under-sink-carbon.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Under-sink filters are plumbed in."
+  }
+ ],
+ "wq-test-kits-vs-labs.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-testing-workbench.webp",
+   "alt": "Water test kits, sample bottles and meters laid out on a workbench",
+   "caption": "Water test kits, sample bottles and meters laid out on a workbench.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · hardness test strip next to its color chart · /images/water-testing/hardness-test-strip.webp"
+  }
+ ],
+ "bg-reverse-osmosis.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Typical five-stage layout."
+  }
+ ],
+ "tr-distillation.dc.html": [],
+ "wq-hardness-test-kits.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/52ee144a77c0ed1000c01b149854306e",
+   "alt": "Water hardness test strip held next to a color chart beside a glass of tap water. Labels: Color chart, Hardness test strip, Water sample.",
+   "caption": "Water hardness test strip held next to a color chart beside a glass of tap water. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "well-pressure-switch.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/well-pressure-switch-cut-in-cut-out-cycle.webp",
+   "alt": "Well pressure switch cycle: pump on at cut-in pressure, pump off at cut-out pressure, drawdown from the pressure tank",
+   "caption": "The pressure switch turns the pump on at cut-in pressure and off at cut-out pressure; the tank supplies the drawdown between.",
+   "w": 1250,
+   "h": 659
+  }
+ ],
+ "wq-tds.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/c9ad5ba6cafbfbd3238aa4ad6c02f087",
+   "alt": "Handheld TDS meter dipped in a glass of tap water on a kitchen counter, display blank. Labels: TDS meter, Display (ppm), Probe in the sample.",
+   "caption": "Handheld TDS meter dipped in a glass of tap water on a kitchen counter, display blank. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "wq-aquifers.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Unconfined and confined aquifers with shallow and deeper wells."
+  }
+ ],
+ "home-wh-sizes.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/tank-vs-tankless-water-heater.webp",
+   "alt": "Tank water heater beside a tankless water heater, with cold water in, hot water out and vent",
+   "caption": "Tank and tankless water heaters side by side.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-trenchless-sewer-repair.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/trenchless-sewer-pipe-lining-diagram.webp",
+   "alt": "Trenchless sewer pipe lining: a small access pit, the old cracked pipe and a new liner cured inside it, lawn left intact",
+   "caption": "Pipe lining repairs a cracked sewer line from a small access pit, without digging up the yard.",
+   "w": 835,
+   "h": 470
+  }
+ ],
+ "brand-clearly-filtered.dc.html": [],
+ "brand-brita.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+   "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+   "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+   "w": 1161,
+   "h": 653
+  }
+ ],
+ "wq-fluoride.dc.html": []
 }
