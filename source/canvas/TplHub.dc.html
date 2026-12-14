@@ -8,77 +8,120 @@
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}</style>
+<style>
+.wf-hub-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.wf-tool{display:flex;flex-direction:column;gap:10px;padding:22px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;box-shadow:0 1px 2px rgba(15,34,51,.04),0 4px 14px rgba(15,34,51,.04)}
+.wf-tool img{width:44px;height:44px}
+.wf-tool h3{margin:4px 0 0;font-size:18px;line-height:1.3;font-weight:700;color:#0F2233}
+.wf-tool p{margin:0;flex:1;font-size:14.5px;line-height:1.55;color:#475569}
+.wf-tool .wf-btn{margin-top:8px;min-height:40px;font-size:14.5px}
+.wf-sec-h{margin:0 0 16px;font-size:24px;font-weight:700;color:#0F2233;letter-spacing:-.01em}
+.wf-hub-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.wf-clu{display:flex;flex-direction:column;gap:10px;padding:22px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;box-shadow:0 1px 2px rgba(15,34,51,.04)}
+.wf-clu h3{margin:0;font-size:18px;font-weight:700;color:#0F2233}
+.wf-clu>p{margin:0;font-size:14.5px;line-height:1.55;color:#475569}
+.wf-clu ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.wf-clu li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #EEF2F6;font-size:15px;font-weight:600;color:#1F4E5F;text-decoration:none}
+.wf-clu li a:hover{color:#0F2233}
+.wf-clu li a::after{content:"→";color:#E8A33D;font-weight:700}
+.wf-em{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-radius:12px;background:#FEF2F2;border:1px solid #FECACA;color:#7F1D1D;text-decoration:none}
+.wf-em b{font-size:16px}
+.wf-statebar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.wf-statebar h2{margin:0 0 4px;font-size:19px}
+.wf-statebar p{margin:0;font-size:14.5px;color:#475569}
+.wf-go{display:flex;gap:10px;align-items:center}
+.wf-go select{height:46px;min-width:210px;padding:0 12px;border:1px solid #CBD5E1;border-radius:7px;background:#FFFFFF;font-size:15px;color:#0F2233}
+.wf-heroimg{margin:0;border-radius:12px;overflow:hidden;border:1px solid #E2E8F0;background:#FFFFFF}
+.wf-heroimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.wf-heroimg figcaption{padding:12px 16px;font-size:13.5px;color:#475569}
+.wf-pro{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center}
+.wf-pro img{width:56px;height:56px}
+.wf-pro h2{margin:0 0 6px!important}
+.wf-pro p{margin:0;font-size:14.5px;line-height:1.55;color:#475569}
+.wf-hub-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+.wf-research{margin:0;font-size:13.5px;line-height:1.6;color:#64748B;text-align:center}
+@media (max-width:1040px){.wf-hub-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.wf-hub-cols{grid-template-columns:1fr}.wf-pro{grid-template-columns:1fr}.wf-go{width:100%}.wf-go select{flex:1;min-width:0}}
+@media (max-width:520px){.wf-hub-grid4{grid-template-columns:1fr}}
+</style>
 </helmet>
-<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC">
-<section style="background-color: #1F4E5F; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 32px 32px; padding: 52px 20px 56px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
-<p style="margin: 0; padding: 6px 14px; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; font-size: 13px; color: #E2E8F0">{{ h.eyebrow }}</p>
-<h1 style="margin: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; font-weight: 800; color: #FFFFFF">{{ h.h1 }}</h1>
-<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #CBD5E1">{{ h.lead }}</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px">
-<sc-for list="{{ h.ctas }}" as="c" hint-placeholder-count="2"><a href="{{ c.href }}" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: {{ c.bg }}; color: {{ c.fg }}; border: 1px solid {{ c.border }}; font-weight: 700; text-decoration: none">{{ c.label }}</a></sc-for>
-</div>
-</div>
-</section>
-<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box">
-<sc-if value="{{ h.hasImg }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="{{ h.imgSrc }}" alt="{{ h.imgAlt }}" width="1536" height="864" fetchpriority="high" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 1536 / 864; object-fit: cover; border-radius: 14px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">{{ h.imgCap }}</figcaption></figure></sc-if>
-<sc-if value="{{ h.hasEmergency }}" hint-placeholder-val="{{ true }}">
-<a href="{{ h.emHref }}" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 22px; border-radius: 12px; background: #FEF2F2; border: 1px solid #FECACA; color: #7F1D1D; text-decoration: none"><span style="font-size: 16px; font-weight: 700">{{ h.emText }}</span><span style="font-size: 15px; font-weight: 700">What to do in the first 15 minutes →</span></a>
-</sc-if>
+<main id="main" class="wf-page">
+<header class="wf-hero">
+<h1 class="wf-h1">{{ h.h1 }}</h1>
+<p class="wf-lead">{{ h.lead }}</p>
+<p class="wf-pill wf-pill-g">{{ h.eyebrow }}</p>
+<sc-if value="{{ h.hasCtas }}" hint-placeholder-val="{{ true }}"><div class="wf-hub-ctas"><sc-for list="{{ h.ctas }}" as="c" hint-placeholder-count="2"><a class="{{ c.cls }}" href="{{ c.href }}">{{ c.label }}</a></sc-for></div></sc-if>
+</header>
+<sc-if value="{{ h.hasEmergency }}" hint-placeholder-val="{{ false }}"><a class="wf-em" href="{{ h.emHref }}"><b>{{ h.emText }}</b><span>What to do in the first 15 minutes →</span></a></sc-if>
 <sc-if value="{{ h.hasTools }}" hint-placeholder-val="{{ true }}">
-<section style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">{{ h.toolsTitle }}</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px">
-<sc-for list="{{ h.tools }}" as="t" hint-placeholder-count="4"><a href="{{ t.href }}" style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #0369A1">{{ t.unit }}</span><span style="font-size: 16px; font-weight: 700">{{ t.title }}</span><span style="font-size: 14px; color: #475569; line-height: 1.5">{{ t.body }}</span></a></sc-for>
+<section>
+<h2 class="wf-sec-h">{{ h.toolsTitle }}</h2>
+<div class="wf-hub-grid4">
+<sc-for list="{{ h.tools }}" as="t" hint-placeholder-count="4"><div class="wf-tool"><img src="{{ t.icon }}" alt="" width="44" height="44"><h3>{{ t.title }}</h3><p>{{ t.body }}</p><a class="wf-btn" href="{{ t.href }}">Launch Calculator →</a></div></sc-for>
 </div>
 </section>
 </sc-if>
-<sc-if value="{{ h.hasDiagram }}" hint-placeholder-val="{{ true }}">
-<section style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 22px; font-weight: 800">{{ h.dgTitle }}</h2>
-<div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ h.dgSrc }}" alt="{{ h.dgAlt }}" style="display: block; width: 100%; min-width: 700px; height: auto"></div>
-<p style="margin: 0; font-size: 14px; color: #475569">{{ h.dgCaption }}</p>
-</section>
-</sc-if>
-<section style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">Guides by topic</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<sc-if value="{{ h.hasImg }}" hint-placeholder-val="{{ false }}"><figure class="wf-heroimg"><img src="{{ h.imgSrc }}" alt="{{ h.imgAlt }}" width="1536" height="864" decoding="async"><figcaption>{{ h.imgCap }}</figcaption></figure></sc-if>
+<section>
+<h2 class="wf-sec-h">Guides by topic</h2>
+<div class="wf-hub-cols">
 <sc-for list="{{ h.clusters }}" as="c" hint-placeholder-count="4">
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">{{ c.h }}</h3>
-<sc-if value="{{ c.hasNote }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475569">{{ c.note }}</p></sc-if>
-<sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4"><a href="{{ l.href }}" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">{{ l.label }}</a></sc-for>
+<div class="wf-clu">
+<h3>{{ c.h }}</h3>
+<sc-if value="{{ c.hasNote }}" hint-placeholder-val="{{ false }}"><p>{{ c.note }}</p></sc-if>
+<ul><sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4"><li><a href="{{ l.href }}">{{ l.label }}</a></li></sc-for></ul>
 </div>
 </sc-for>
 </div>
 </section>
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
-<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px">{{ h.photo }}</div>
-<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 800">{{ h.proTitle }}</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">{{ h.proText }}</p>
-<a href="LocalLookup.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Search by ZIP code</a>
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Credentials are checked against official state databases where available. Referral links are disclosed.</p>
-</div>
+<sc-if value="{{ h.hasDiagram }}" hint-placeholder-val="{{ true }}">
+<section class="wf-card" aria-label="Diagram">
+<h2>{{ h.dgTitle }}</h2>
+<figure class="wf-fig"><img src="{{ h.dgSrc }}" alt="{{ h.dgAlt }}" loading="lazy" decoding="async"></figure>
+<p class="wf-cap">{{ h.dgCaption }}</p>
 </section>
-<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>How this section is researched:</b> {{ h.sourcesLine }} <a href="Methodology.dc.html" style="color: #1F4E5F">Methodology</a></p>
+</sc-if>
+<section class="wf-card wf-statebar" aria-label="State directory">
+<div><h2>{{ h.stateTitle }}</h2><p>{{ h.stateText }}</p></div>
+<form class="wf-go" data-go action="/states">
+<label for="hub-state" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Choose a state</label>
+<select id="hub-state" name="state"><option value="hub-states.dc.html">Select state…</option><sc-for list="{{ h.states }}" as="s" hint-placeholder-count="5"><option value="{{ s.v }}">{{ s.l }}</option></sc-for></select>
+<button class="wf-btn" type="submit">Go →</button>
+</form>
+</section>
+<section class="wf-card wf-pro" aria-label="Find a professional">
+<img src="/icons/map.svg" alt="" width="56" height="56">
+<div><h2>{{ h.proTitle }}</h2><p>{{ h.proText }}</p></div>
+<a class="wf-btn wf-btn-o" href="LocalLookup.dc.html">Search by ZIP code →</a>
+</section>
+<sc-if value="{{ h.sourcesLine }}" hint-placeholder-val="{{ true }}"><p class="wf-research"><b>How this section is researched:</b> {{ h.sourcesLine }} <a href="Methodology.dc.html">Methodology</a></p></sc-if>
 </main>
-</div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"hub":{"editor":null},"$preview":{"width":1440,"height":2200}}'>
+const STATES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
+function icon(t) {
+  const s = ((t.title || '') + ' ' + (t.unit || '')).toLowerCase();
+  const k = /septic|drain field/.test(s) ? 'septic' : /pressure|tank|drawdown|storage|cistern/.test(s) ? 'tank' : /cost|price|tco|\$|budget|bottled/.test(s) ? 'dollar'
+    : /test|lab|report|analy|risk/.test(s) ? 'flask' : /\.ics|planner|schedule|reminder|interval/.test(s) ? 'calendar' : /pump|flow|gpm|booster|yield/.test(s) ? 'pump'
+    : /hard|salt|softener|grain/.test(s) ? 'drop' : /size|sizing|ft²|area/.test(s) ? 'ruler' : /filter|ro |uv|iron/.test(s) ? 'filter' : /head|psi|gauge/.test(s) ? 'gauge' : 'calculator';
+  return '/icons/' + k + '.svg';
+}
 class Component extends DCLogic {
   renderVals() {
     const s = this.props.hub || { eyebrow: 'Category hub', h1: 'Hub title', lead: 'Hub introduction.', ctas: [], clusters: [], tools: [] };
     return { h: {
       eyebrow: s.eyebrow, h1: s.h1, lead: s.lead,
-      ctas: (s.ctas || []).map((c, i) => ({ label: c.label, href: c.href, bg: i === 0 ? '#E8A33D' : 'transparent', fg: i === 0 ? '#1E293B' : '#FFFFFF', border: i === 0 ? '#E8A33D' : 'rgba(255,255,255,0.5)' })),
+      hasCtas: (s.ctas || []).length > 0,
+      ctas: (s.ctas || []).map((c, i) => ({ label: c.label, href: c.href, cls: i === 0 ? 'wf-btn' : 'wf-btn wf-btn-o' })),
       hasEmergency: !!s.emergency, emText: s.emergency ? s.emergency.text : '', emHref: s.emergency ? s.emergency.href : '#',
-      hasTools: (s.tools || []).length > 0, toolsTitle: s.toolsTitle || 'Calculators and tools', tools: s.tools || [],
+      hasTools: (s.tools || []).length > 0, toolsTitle: s.toolsTitle || 'Featured calculators & tools',
+      tools: (s.tools || []).map(t => ({ title: t.title, body: t.body, href: t.href, icon: icon(t) })),
+      hasImg: !!s.img, imgSrc: s.img ? s.img.src : '', imgAlt: s.img ? s.img.alt : '', imgCap: s.img ? s.img.caption || '' : '',
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCaption: s.diagram ? s.diagram.caption : '',
       clusters: (s.clusters || []).map(c => ({ h: c.h, note: c.note || '', hasNote: !!c.note, links: c.links })),
-      photo: s.photo || 'Genuine photo slot', proTitle: s.proTitle || 'Find a qualified local professional', proText: s.proText || '', sourcesLine: s.sourcesLine || ''
+      states: STATES.map(n => ({ l: n, v: 'state-' + n.toLowerCase().replace(/ /g, '-') + '.dc.html' })),
+      stateTitle: s.stateTitle || '50-State Rules & Resources Directory', stateText: s.stateText || 'Choose a state for its well, septic and drinking-water agencies, permit offices and certified-lab lists.',
+      proTitle: s.proTitle || 'Find a qualified local professional', proText: s.proText || 'Look up licensed well, septic and water-treatment contractors and certified labs near your ZIP code.', sourcesLine: s.sourcesLine || ''
     } };
   }
 }

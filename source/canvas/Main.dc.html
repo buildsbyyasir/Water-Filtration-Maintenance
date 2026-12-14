@@ -2,325 +2,215 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Home — WaterFiltrationMaintenance.com</title>
+<title>Home Water, Private Well &amp; Septic Systems — Explained, Calculated and Maintained</title>
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F8FAFC}
-*{box-sizing:border-box}
-a{color:#1F4E5F}a:hover{color:#0F2F3A}
-input,select,button{font:inherit}
-.t{border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{border-bottom:1px solid #E2E8F0}
-.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.wf-home-hero{position:relative;overflow:hidden;background-color:#1F4E5F;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;padding:56px 24px 64px}
+.wf-home-hero>svg{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.wf-home-in{position:relative;max-width:1000px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.wf-badge-d{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#E6F0F3;font-size:13px;font-weight:600;letter-spacing:.02em}
+.wf-home-h1{margin:0;font-size:clamp(32px,4.4vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.02em;color:#FFFFFF;max-width:900px}
+.wf-home-lead{margin:0;max-width:780px;font-size:18.5px;line-height:1.6;color:#D3E3E9}
+.wf-tabs{width:100%;max-width:820px;margin-top:22px;background:#FFFFFF;border-radius:12px;box-shadow:0 20px 48px rgba(5,24,33,.35);text-align:left;overflow:hidden}
+.wf-tablist{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #E2E8F0}
+.wf-tablist button{appearance:none;border:0;background:#F1F5F9;min-height:52px;font-size:15.5px;font-weight:600;color:#475569;cursor:pointer;border-bottom:3px solid transparent}
+.wf-tablist button[aria-selected=true]{background:#FFFFFF;color:#0F2233;border-bottom-color:#E8A33D}
+.wf-tabpanel{padding:22px 22px 18px}
+.wf-tabgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+.wf-tabgrid label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600;color:#1E293B}
+.wf-tabgrid select,.wf-tabgrid input{height:46px;padding:0 12px;border:1px solid #CBD5E1;border-radius:7px;background:#FFFFFF;font-size:15px;color:#0F2233;width:100%}
+.wf-tabgo{margin-top:16px;width:100%;min-height:50px;font-size:16px}
+.wf-tabnote{margin:12px 0 0;text-align:center;font-size:13px;color:#64748B}
+.wf-tabnote b{color:#15803D}
+.wf-sec{max-width:1240px;margin:0 auto;padding:56px 24px 8px}
+.wf-sec-alt{background:#EEF3F6}
+.wf-sec-head{text-align:center;margin:0 0 28px}
+.wf-sec-head h2{margin:0;font-size:clamp(24px,2.6vw,32px);font-weight:700;color:#0F2233;letter-spacing:-.01em}
+.wf-sec-head p{margin:8px 0 0;font-size:16px;color:#64748B}
+.wf-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.wf-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.wf-hcard{display:flex;flex-direction:column;gap:10px;padding:22px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;box-shadow:0 1px 2px rgba(15,34,51,.04),0 4px 14px rgba(15,34,51,.04);text-decoration:none;color:inherit}
+a.wf-hcard:hover{border-color:#9CC3CF;box-shadow:0 8px 24px rgba(15,34,51,.08)}
+.wf-hcard img.ic{width:46px;height:46px}
+.wf-hcard h3{margin:2px 0 0;font-size:18px;line-height:1.3;font-weight:700;color:#0F2233}
+.wf-hcard p{margin:0;font-size:14.5px;line-height:1.55;color:#475569;flex:1}
+.wf-tag{align-self:flex-start;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:#E9F7EF;color:#166534}
+.wf-tag-red{background:#FEE2E2;color:#B91C1C}
+.wf-tag-amber{background:#FEF3C7;color:#92400E}
+.wf-tag-blue{background:#E0F2FE;color:#0369A1}
+.wf-checks{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#334155;flex:1}
+.wf-checks li{display:flex;gap:8px;align-items:flex-start}
+.wf-checks li::before{content:"✓";color:#15803D;font-weight:700}
+.wf-more{font-size:14.5px;font-weight:700;color:#1F4E5F}
+.wf-center{text-align:center;margin:26px 0 0}
+.wf-center a{font-size:16px;font-weight:700;color:#1F4E5F;text-decoration:none}
+.wf-pillar{padding:0;overflow:hidden}
+.wf-pillar img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#E2E8F0}
+.wf-pillar div{padding:18px 22px 22px;display:flex;flex-direction:column;gap:8px}
+.wf-count{font-size:14px;font-weight:700;color:#15803D}
+.wf-costs{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;overflow-x:auto;box-shadow:0 1px 2px rgba(15,34,51,.04)}
+.wf-costs table{width:100%;min-width:760px;border-collapse:collapse;font-size:14.5px}
+.wf-costs th{text-align:left;padding:13px 16px;background:#F8FAFC;font-size:13.5px;color:#1E293B;border-bottom:1px solid #E2E8F0}
+.wf-costs td{padding:13px 16px;border-bottom:1px solid #EEF2F6;color:#334155}
+.wf-costs tr:last-child td{border-bottom:0}
+.wf-costs td:nth-child(2){font-weight:700;color:#0F2233;white-space:nowrap}
+.wf-costs a{font-weight:700;text-decoration:none;white-space:nowrap}
+.wf-dir{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(15,34,51,.04),0 6px 18px rgba(15,34,51,.05)}
+.wf-dir-map{background:#F1F6F8;padding:22px;border-right:1px solid #E2E8F0;display:flex;align-items:center}
+.wf-dir-map svg{width:100%;height:auto}
+.wf-dir-map a rect{transition:fill .15s}
+.wf-dir-map a:hover rect{fill:#E8A33D}
+.wf-dir-body{padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.wf-dir-body h2{margin:0;font-size:24px;font-weight:700;color:#0F2233}
+.wf-dir-body p{margin:0;font-size:15.5px;line-height:1.6;color:#475569}
+.wf-dir-row{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;margin-top:6px}
+.wf-dir-row select,.wf-dir-row input{height:46px;padding:0 12px;border:1px solid #CBD5E1;border-radius:7px;font-size:15px;background:#FFFFFF;color:#0F2233;width:100%}
+.wf-dir-row button.wf-btn{background:#1F4E5F;border-color:#1F4E5F}
+.wf-dir-row button.wf-btn:hover{background:#173E4C}
+.wf-dir-ok{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#475569}
+.wf-dir-ok span::before{content:"✓ ";color:#15803D;font-weight:700}
+.wf-src{max-width:1240px;margin:0 auto;padding:22px 24px 56px;font-size:13px;line-height:1.6;color:#64748B;text-align:center}
+@media (max-width:1040px){.wf-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.wf-dir{grid-template-columns:1fr}.wf-dir-map{border-right:0;border-bottom:1px solid #E2E8F0}}
+@media (max-width:760px){.wf-g3{grid-template-columns:1fr}.wf-tabgrid{grid-template-columns:1fr}.wf-dir-row{grid-template-columns:1fr}.wf-home-hero{padding:40px 16px 48px}.wf-sec{padding:44px 16px 4px}.wf-tabpanel{padding:18px 16px 14px}}
+@media (max-width:520px){.wf-g4{grid-template-columns:1fr}.wf-tablist button{font-size:14px}}
 </style>
 </helmet>
-<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<div>
 <dc-import name="SiteHeader" crumbs="Home" active="home" hint-size="100%,160px"></dc-import>
-
-<section aria-labelledby="hero-h" style="background-color: #1F4E5F; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 32px 32px; padding: 56px 20px 64px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
-<p style="margin: 0; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; font-size: 13px; font-weight: 500; color: #E2E8F0">Free homeowner reference · Every core tool works without an account</p>
-<h1 id="hero-h" style="margin: 0; max-width: 900px; font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #FFFFFF">Home Water, Private Well &amp; Septic Systems — Explained, Calculated and Maintained</h1>
-<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.6; color: #CBD5E1">Understand your water test, troubleshoot a problem safely, size equipment with transparent calculators, and keep maintenance records — with sources and limitations shown on every page.</p>
-<div style="width: 100%; max-width: 920px; margin-top: 10px; background: #FFFFFF; border-radius: 14px; padding: 22px; box-shadow: 0 12px 32px rgba(15,23,42,0.18); text-align: left; display: flex; flex-direction: column; gap: 16px">
-<form role="search" onSubmit="{{ noSubmit }}" style="display: flex; gap: 10px; flex-wrap: wrap">
-<label for="hs" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search the site</label>
-<input id="hs" type="search" placeholder="Search a problem, contaminant, system, filter model or state…" style="flex: 1 1 320px; min-width: 0; height: 48px; padding: 0 16px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 16px; color: #1E293B; background: #FFFFFF">
-<button type="submit" style="height: 48px; padding: 0 22px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 15px; cursor: pointer">Search</button>
+<main id="main">
+<section class="wf-home-hero" aria-labelledby="home-h1">
+<svg aria-hidden="true" viewBox="0 0 1400 520" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M0 90 H260 V210 H420"/><path d="M420 190 h40 v40 h-40z"/><path d="M460 210 H620 V120 H760"/><circle cx="790" cy="120" r="30"/><path d="M820 120 H980 V300 H1120"/><rect x="1120" y="250" width="70" height="110" rx="10"/><path d="M1190 300 H1400"/><path d="M80 420 H360 V340 H520"/><rect x="520" y="310" width="90" height="60" rx="8"/><path d="M610 340 H760 V460 H1000"/><path d="M180 90 v-60 M260 150 h-40 M980 200 h40 M760 460 v40"/></g><g fill="#FFFFFF"><circle cx="260" cy="90" r="5"/><circle cx="620" cy="210" r="5"/><circle cx="980" cy="120" r="5"/><circle cx="360" cy="420" r="5"/><circle cx="760" cy="340" r="5"/></g></svg>
+<div class="wf-home-in">
+<p class="wf-badge-d"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#22C55E"/><path d="M4.8 8.2 7 10.3 11.2 5.9" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>US EPA, CDC, USGS &amp; NSF/ANSI REFERENCE SOURCES · FREE UTILITY</p>
+<h1 class="wf-home-h1" id="home-h1">Complete Home Water, Private Well &amp; Septic Reference</h1>
+<p class="wf-home-lead">Transparent sizing calculators, step-by-step troubleshooting, sourced US cost ranges and 50-state rules for wells, septic systems and home water treatment.</p>
+<div class="wf-tabs">
+<div class="wf-tablist" role="tablist" aria-label="Quick start">
+<button type="button" role="tab" id="tab-a" aria-controls="panel-a" aria-selected="{{ tabA }}" onClick="{{ showA }}">Quick System Sizing Tools</button>
+<button type="button" role="tab" id="tab-b" aria-controls="panel-b" aria-selected="{{ tabB }}" onClick="{{ showB }}">Check Local Water Data &amp; Pros</button>
+</div>
+<sc-if value="{{ isA }}" hint-placeholder-val="{{ true }}">
+<div class="wf-tabpanel" role="tabpanel" id="panel-a" aria-labelledby="tab-a">
+<div class="wf-tabgrid">
+<label>Select calculator<select value="{{ tool }}" onChange="{{ setTool }}"><sc-for list="{{ tools }}" as="t" hint-placeholder-count="5"><option value="{{ t.v }}">{{ t.l }}</option></sc-for></select></label>
+<label>Water source<select value="{{ src }}" onChange="{{ setSrc }}"><option value="well">Private well</option><option value="city">City / municipal</option></select></label>
+<label>People in home<select value="{{ ppl }}" onChange="{{ setPpl }}"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6+</option></select></label>
+</div>
+<a class="wf-btn wf-tabgo" href="{{ toolHref }}">Open {{ toolName }} →</a>
+<p class="wf-tabnote"><b>✓</b> Every formula and source shown on the page · 100% free · No email required</p>
+</div>
+</sc-if>
+<sc-if value="{{ isB }}" hint-placeholder-val="{{ false }}">
+<form class="wf-tabpanel" role="tabpanel" id="panel-b" aria-labelledby="tab-b" action="/find-a-pro" method="get">
+<div class="wf-tabgrid" style="grid-template-columns: 1fr 1fr">
+<label>ZIP code<input name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 12211" required></label>
+<label>I need<select name="need"><option value="water">Water system &amp; test data</option><option value="well">Well drilling &amp; pump service</option><option value="septic">Septic pumping &amp; inspection</option><option value="treatment">Water treatment installer</option><option value="lab">Certified testing lab</option></select></label>
+</div>
+<button class="wf-btn wf-tabgo" type="submit">Look Up My Area →</button>
+<p class="wf-tabnote"><b>✓</b> Public EPA &amp; USGS data · Real local listings · Your ZIP is not stored</p>
 </form>
-<p style="margin: 0; font-size: 13px; font-weight: 600; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">Or start with what you need to do</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px">
-<sc-for list="{{ tasks }}" as="t" hint-placeholder-count="8">
-<a href="{{ t.href }}" style="display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 10px 12px; border: 1px solid #E2E8F0; border-radius: 10px; background: #F8FAFC; color: #1E293B; text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.3">
-<span aria-hidden="true" style="flex: 0 0 34px; height: 34px; border-radius: 8px; background: #E0F2FE; color: #0369A1; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700">{{ t.n }}</span>{{ t.label }}</a>
-</sc-for>
-</div>
+</sc-if>
 </div>
 </div>
 </section>
-<div style="max-width: 1200px; margin: 32px auto 0; padding: 0 20px"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="/_blob/ba181ca6322e98401bef3ec92cbf8287" alt="Labeled illustration: utility room of a US home with a whole-house filter, water softener with brine tank and a well pressure tank, neatly plumbed. Labels: Pressure tank, Pressure switch, Sediment filter, Carbon filter, Water softener, Brine tank." width="1536" height="864" fetchpriority="high" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 1536 / 864; object-fit: cover; border-radius: 14px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">Labeled illustration: utility room of a US home with a whole-house filter, water softener with brine tank and a well pressure tank, neatly plumbed. Original drawing for this site — not a photograph of a real installation, inspection or test.</figcaption></figure></div>
-
-<section aria-labelledby="em-h" style="padding: 48px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
-<div>
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #B91C1C; text-transform: uppercase; letter-spacing: 0.06em">Emergency troubleshooting</p>
-<h2 id="em-h" style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 800; color: #0F172A">Something wrong right now? Start with the first 15 minutes</h2>
+<div class="wf-sec">
+<div class="wf-sec-head"><h2>Interactive Sizing &amp; Planning Calculators</h2><p>Every input, formula and limit is shown — no hidden assumptions</p></div>
+<div class="wf-g4">
+<a class="wf-hcard" href="SoftenerCalc.dc.html"><img class="ic" src="/icons/drop.svg" alt="" width="46" height="46"><h3>Water Softener Sizing Calculator</h3><p>Grain capacity between regenerations and resin volume from hardness, iron and household use.</p><span class="wf-tag">Compensated-hardness method · Tool</span></a>
+<a class="wf-hcard" href="TankDrawdown.dc.html"><img class="ic" src="/icons/tank.svg" alt="" width="46" height="46"><h3>Pressure Tank Drawdown Calculator</h3><p>Usable gallons per pump cycle and run time from tank size, switch setting and pre-charge.</p><span class="wf-tag">Boyle’s law · Tool</span></a>
+<a class="wf-hcard" href="tool-septic-size.dc.html"><img class="ic" src="/icons/septic.svg" alt="" width="46" height="46"><h3>Septic Tank Size Planner</h3><p>Preliminary tank capacity from bedrooms and daily flow — checked against your state’s table.</p><span class="wf-tag">State sizing tables · Tool</span></a>
+<a class="wf-hcard" href="ROAnalyzer.dc.html"><img class="ic" src="/icons/filter.svg" alt="" width="46" height="46"><h3>RO Performance Analyzer</h3><p>TDS rejection, recovery and pressure checks for under-sink reverse osmosis systems.</p><span class="wf-tag">NSF/ANSI 58 basis · Tool</span></a>
 </div>
-<a href="TroubleAssistant.dc.html" style="font-size: 15px; font-weight: 600">Open the troubleshooting assistant →</a>
+<p class="wf-center"><a href="ToolsHub.dc.html">Browse all 34 water, well &amp; septic calculators →</a></p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
-<sc-for list="{{ emergencies }}" as="e" hint-placeholder-count="4">
-<a href="{{ e.href }}" style="display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; box-shadow: 0 1px 2px rgba(15,23,42,0.05)">
-<span style="align-self: flex-start; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.03em; background: {{ e.chipBg }}; color: {{ e.chipFg }}">{{ e.chip }}</span>
-<span style="font-size: 18px; font-weight: 700; color: #0F172A">{{ e.title }}</span>
-<span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ e.body }}</span>
-<span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #1F4E5F">{{ e.cta }} →</span>
-</a>
-</sc-for>
+<div class="wf-sec-alt">
+<div class="wf-sec">
+<div class="wf-sec-head"><h2>Emergency Diagnostic &amp; Troubleshooting Hub</h2><p>Something wrong right now? Start with safe first checks</p></div>
+<div class="wf-g4">
+<a class="wf-hcard" href="Troubleshoot.dc.html"><h3>No Water From the Well? Triage Checklist</h3><span class="wf-tag wf-tag-red">▲ URGENT · WELL</span><ul class="wf-checks"><li>Check the breaker and pressure switch</li><li>Read the pressure gauge</li><li>Look for leaks or a waterlogged tank</li></ul><span class="wf-more">Start Diagnostic Triage →</span></a>
+<a class="wf-hcard" href="prob-septic-backup.dc.html"><h3>Sewage Backing Up Into the House</h3><span class="wf-tag wf-tag-red">▲ CRITICAL · SEPTIC</span><ul class="wf-checks"><li>Stop running water and flushing</li><li>Keep people and pets away</li><li>Call a licensed septic pumper</li></ul><span class="wf-more">See First 15 Minutes →</span></a>
+<a class="wf-hcard" href="prob-brown-water.dc.html"><h3>Brown, Yellow or Rusty Water</h3><span class="wf-tag wf-tag-amber">WATER QUALITY</span><ul class="wf-checks"><li>Run the cold tap and compare hot</li><li>Check for recent main or well work</li><li>Test iron and manganese</li></ul><span class="wf-more">Diagnose Discoloration →</span></a>
+<a class="wf-hcard" href="prob-rotten-egg-odor.dc.html"><h3>Rotten-Egg Smell From the Taps?</h3><span class="wf-tag wf-tag-blue">TREATMENT</span><ul class="wf-checks"><li>Hot only, cold only, or both?</li><li>Inspect the water heater anode</li><li>Test for sulfur and bacteria</li></ul><span class="wf-more">Find the Source →</span></a>
 </div>
-</div>
-</section>
-
-<section aria-labelledby="tools-h" style="padding: 56px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px; align-items: center">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #047857; text-transform: uppercase; letter-spacing: 0.06em">28 free tools · formulas shown</p>
-<h2 id="tools-h" style="margin: 0; font-size: 30px; font-weight: 800; color: #0F172A">Water calculators and tools</h2>
-<p style="margin: 0; max-width: 680px; font-size: 16px; line-height: 1.6; color: #475569">Each tool lists its inputs, units, assumptions, formula and limitations. Results are planning estimates, not engineering designs or permits.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<sc-for list="{{ tools }}" as="t" hint-placeholder-count="4">
-<a href="{{ t.href }}" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B">
-<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 10px; background: #F0F9FF; border: 1px solid #BAE6FD; color: #0369A1; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px">{{ t.unit }}</span>
-<span style="font-size: 17px; font-weight: 700; color: #0F172A">{{ t.title }}</span>
-<span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ t.body }}</span>
-<span style="margin-top: auto; align-self: flex-start; padding: 4px 10px; border-radius: 6px; background: #ECFDF5; color: #047857; font-size: 12.5px; font-weight: 600">{{ t.tag }}</span>
-</a>
-</sc-for>
-</div>
-<a href="ToolsHub.dc.html" style="align-self: center; font-size: 15px; font-weight: 600">Browse all 28 calculators and tools →</a>
-</div>
-</section>
-
-<section aria-labelledby="flagship-h" style="padding: 56px 20px 8px">
-<h2 id="flagship-h" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Flagship tools</h2>
-<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F4E5F; text-transform: uppercase; letter-spacing: 0.06em">Water Quality Report Analyzer</p>
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #0F172A">Understand your lab report in plain language</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Enter results or upload a report. Values are converted between mg/L, ppm, ppb and gpg, compared with EPA health-based limits (MCLs) and aesthetic guidelines (SMCLs), and flagged when units or sample context make a comparison unreliable.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px">
-<span style="padding: 10px 12px; border-radius: 8px; background: #ECFDF5; color: #065F46; font-size: 13.5px; font-weight: 600">Within reference limit</span>
-<span style="padding: 10px 12px; border-radius: 8px; background: #FEF2F2; color: #991B1B; font-size: 13.5px; font-weight: 600">Above reference limit</span>
-<span style="padding: 10px 12px; border-radius: 8px; background: #FFFBEB; color: #92400E; font-size: 13.5px; font-weight: 600">Not directly comparable</span>
-<span style="padding: 10px 12px; border-radius: 8px; background: #F1F5F9; color: #334155; font-size: 13.5px; font-weight: 600">Needs professional interpretation</span>
-</div>
-<a href="ReportAnalyzer.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Analyze a water test</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F4E5F; text-transform: uppercase; letter-spacing: 0.06em">Smart Water Treatment System Builder</p>
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #0F172A">From test results to an explained treatment sequence</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Answer seven short steps. Each suggested stage explains why it is included, what it treats, what it cannot treat, required maintenance and ownership cost. No single setup is recommended for every home.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: #334155">
-<span style="padding: 8px 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #F8FAFC">Sediment pre-filter</span><span aria-hidden="true" style="color: #0EA5E9">→</span>
-<span style="padding: 8px 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #F8FAFC">Water softener</span><span aria-hidden="true" style="color: #0EA5E9">→</span>
-<span style="padding: 8px 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #F8FAFC">Point-of-use RO</span>
-</div>
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Example sequence shown for illustration — your result depends on your test data.</p>
-<a href="SystemBuilder.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; text-decoration: none">Build my treatment plan</a>
+<div style="height: 48px"></div>
 </div>
 </div>
-</section>
-
-<section aria-labelledby="sys-h" style="padding: 64px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px; align-items: center">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">Explore by system</p>
-<h2 id="sys-h" style="margin: 0; font-size: 30px; font-weight: 800; color: #0F172A">Understand the systems in your home</h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
-<a href="BuyingGuide.dc.html" style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; text-decoration: none; color: #1E293B">
-<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">Photo · whole-house filter housings in a utility room · /images/water-filtration/whole-house-filter-housings.webp</div>
-<div style="padding: 20px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 19px; font-weight: 800; color: #0F172A">Water filtration &amp; softening</span>
-<span style="font-size: 14.5px; line-height: 1.55; color: #475569">Whole-house, under-sink, RO, UV, carbon, sediment, softeners and replacement cartridges.</span>
-<span style="font-size: 14px; font-weight: 600; color: #1F4E5F">Water filtration hub →</span>
-</div>
-</a>
-<a href="HubWell.dc.html" style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; text-decoration: none; color: #1E293B">
-<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">Photo · pressure tank, switch and gauge in a basement · /images/well-systems/pressure-tank-switch-gauge.webp</div>
-<div style="padding: 20px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 19px; font-weight: 800; color: #0F172A">Private well systems</span>
-<span style="font-size: 14.5px; line-height: 1.55; color: #475569">Pumps, pressure tanks and switches, testing, shock chlorination, storage and well costs.</span>
-<span style="font-size: 14px; font-weight: 600; color: #1F4E5F">Private well hub →</span>
-</div>
-</a>
-<a href="#septic" style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; text-decoration: none; color: #1E293B">
-<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">Photo · septic riser lids at grade in a lawn · /images/septic-systems/septic-riser-lids.webp</div>
-<div style="padding: 20px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 19px; font-weight: 800; color: #0F172A">Septic systems</span>
-<span style="font-size: 14.5px; line-height: 1.55; color: #475569">How tanks and drain fields work, pumping and inspection schedules, warning signs and state rules.</span>
-<span style="font-size: 14px; font-weight: 600; color: #1F4E5F">Septic systems hub →</span>
-</div>
-</a>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<a href="Guide.dc.html" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700">Water quality &amp; testing</span><span style="font-size: 14px; color: #475569; line-height: 1.5">Hardness, pH, TDS, iron, arsenic, nitrates, lead, bacteria and how to read a lab report.</span></a>
-<a href="Guide.dc.html" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700">Treatment technologies</span><span style="font-size: 14px; color: #475569; line-height: 1.5">RO, ion exchange, carbon, UV, oxidation and distillation — and what each cannot do.</span></a>
-<a href="Dashboard.dc.html" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700">Maintenance &amp; replacement</span><span style="font-size: 14px; color: #475569; line-height: 1.5">Intervals, seasonal checklists, cartridge replacement and lifecycle planning.</span></a>
-<a href="FilterFinder.dc.html" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700">Brands &amp; replacement filters</span><span style="font-size: 14px; color: #475569; line-height: 1.5">Search by brand, model, OEM cartridge number or housing size.</span></a>
+<div class="wf-sec">
+<div class="wf-sec-head"><h2>Home Water Infrastructure Pillars</h2><p>A complete reference library for the systems behind your taps</p></div>
+<div class="wf-g3">
+<a class="wf-hcard wf-pillar" href="hub-water-filtration.dc.html"><img src="/images/whole-house-filter-housings-768.webp" alt="Illustration of whole-house water filter housings plumbed on a utility-room wall" width="768" height="432" loading="lazy" decoding="async"><div><h3>1. Water Filtration &amp; Treatment</h3><p>Whole-house filters, reverse osmosis, softeners, UV and specialty media — what each removes and how to size it.</p><span class="wf-count">{{ nFilt }} guides</span></div></a>
+<a class="wf-hcard wf-pillar" href="HubWell.dc.html"><img src="/images/well-pressure-tank-switch-768.webp" alt="Illustration of a well pressure tank with pressure switch and gauge" width="768" height="432" loading="lazy" decoding="async"><div><h3>2. Private Well Systems</h3><p>Submersible and jet pumps, pressure tanks and switches, wellheads, yield, testing and disinfection.</p><span class="wf-count">{{ nWell }} guides</span></div></a>
+<a class="wf-hcard wf-pillar" href="hub-septic.dc.html"><img src="/images/concrete-septic-tank-768.webp" alt="Illustration of a concrete septic tank with inlet and outlet baffles" width="768" height="432" loading="lazy" decoding="async"><div><h3>3. Septic Systems &amp; Drain Fields</h3><p>Tanks, baffles, filters, distribution boxes, drain fields, pumping schedules and state permits.</p><span class="wf-count">{{ nSep }} guides</span></div></a>
 </div>
 </div>
-</section>
-
-<section aria-labelledby="diag-h" style="padding: 64px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: flex-end">
-<div>
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">Original technical diagram</p>
-<h2 id="diag-h" style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">How a whole-house well treatment train fits together</h2>
-</div>
-<a href="DiagramTrain.dc.html" style="font-size: 15px; font-weight: 600">Full diagram with component key →</a>
-</div>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
-<div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px">
-<img src="/_blob/16ccb283883583915a1876058a857d2c" alt="Schematic of a whole-house well water treatment train from submersible pump through pressure tank, sediment pre-filter, iron and sulfur oxidation filter, water softener, UV chamber and under-sink RO." style="display: block; width: 100%; min-width: 720px; height: auto">
-</div>
-<figcaption style="font-size: 14px; line-height: 1.55; color: #475569">Example configuration only. Not every home needs every stage — the correct sequence depends on certified laboratory results, flow demand and the equipment manufacturer's instructions.</figcaption>
-</figure>
-</div>
-</section>
-
-<section aria-labelledby="maint-h" style="padding: 64px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
-<div style="padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #B45309; text-transform: uppercase; letter-spacing: 0.06em">Free · no account</p>
-<h2 id="maint-h" style="margin: 0; font-size: 22px; font-weight: 800; color: #0F172A">Filter replacement reminder</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Pick your filter, confirm the manufacturer's interval and download a calendar file for Google Calendar or Apple Calendar. Nothing is stored on our servers.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 600; color: #334155">Filter or cartridge
-<select style="height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1E293B"><option>Sediment cartridge (10")</option><option>Carbon block cartridge</option><option>RO membrane</option><option>Refrigerator filter</option></select></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 600; color: #334155">Interval (from manual)
-<select style="height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1E293B"><option>Every 3 months</option><option>Every 6 months</option><option>Every 12 months</option><option>Custom…</option></select></label>
-</div>
-<a href="Dashboard.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Create .ics reminder</a>
-</div>
-<div style="padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F4E5F; text-transform: uppercase; letter-spacing: 0.06em">Optional · stored on your device</p>
-<h2 style="margin: 0; font-size: 22px; font-weight: 800; color: #0F172A">Home Water Management records</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Keep equipment models, water test numbers, filter changes, septic pump-outs and inspections in one place — useful at resale. Export your history any time.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.8; color: #334155">
-<li>Household maintenance calendar (.ics) and printable history (PDF)</li>
-<li>Works without registration; optional email reminders</li>
-<li>Clear data-storage and deletion controls</li>
-</ul>
-<a href="Dashboard.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; text-decoration: none">Open my water records</a>
-</div>
-</div>
-</section>
-
-<section aria-labelledby="cost-h" style="padding: 64px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
-<div style="text-align: center; display: flex; flex-direction: column; gap: 8px; align-items: center">
-<h2 id="cost-h" style="margin: 0; font-size: 30px; font-weight: 800; color: #0F172A">Water system cost guides</h2>
-<p style="margin: 0; max-width: 700px; font-size: 16px; line-height: 1.6; color: #475569">Every published range carries its source, date, geographic scope and assumptions. Where we do not yet have dated sources, we show the cost drivers instead of a number.</p>
-</div>
-<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px">
-<table class="t" style="width: 100%; min-width: 760px; font-size: 14.5px; color: #1E293B">
-<thead><tr>
-<th scope="col" style="width: 26%; text-align: left; padding: 14px 18px; background: #F8FAFC; font-size: 13px; color: #475569">Cost guide</th>
-<th scope="col" style="width: 40%; text-align: left; padding: 14px 18px; background: #F8FAFC; font-size: 13px; color: #475569">Main cost drivers</th>
-<th scope="col" style="width: 20%; text-align: left; padding: 14px 18px; background: #F8FAFC; font-size: 13px; color: #475569">Range status</th>
-<th scope="col" style="width: 14%; text-align: left; padding: 14px 18px; background: #F8FAFC; font-size: 13px; color: #475569">Next step</th>
-</tr></thead>
+<div class="wf-sec">
+<div class="wf-sec-head"><h2>Typical US Installation &amp; Service Cost Ranges</h2><p>Published national ranges with the source named on every row — your local quote will differ</p></div>
+<div class="wf-costs">
+<table>
+<thead><tr><th scope="col">Service</th><th scope="col">Published range</th><th scope="col">Main cost drivers</th><th scope="col">Source</th><th scope="col">Details</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="text-align: left; padding: 14px 18px; font-weight: 600">Water softener installation</th><td style="padding: 14px 18px; color: #475569">Grain capacity, plumbing changes, drain and bypass, permit</td><td style="padding: 14px 18px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 600">Sourcing in progress</span></td><td style="padding: 14px 18px"><a href="CostGuide.dc.html" style="font-weight: 600">Open guide</a></td></tr>
-<tr><th scope="row" style="text-align: left; padding: 14px 18px; font-weight: 600">Well pump replacement</th><td style="padding: 14px 18px; color: #475569">Pump type and depth, wire and drop pipe, pressure tank, access</td><td style="padding: 14px 18px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 600">Sourcing in progress</span></td><td style="padding: 14px 18px"><a href="CostGuide.dc.html" style="font-weight: 600">Open guide</a></td></tr>
-<tr><th scope="row" style="text-align: left; padding: 14px 18px; font-weight: 600">Septic tank pumping</th><td style="padding: 14px 18px; color: #475569">Tank size, access and riser depth, disposal fees, county rules</td><td style="padding: 14px 18px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 600">Sourcing in progress</span></td><td style="padding: 14px 18px"><a href="CostGuide.dc.html" style="font-weight: 600">Open guide</a></td></tr>
-<tr><th scope="row" style="text-align: left; padding: 14px 18px; font-weight: 600">Well drilling &amp; installation</th><td style="padding: 14px 18px; color: #475569">Depth, geology, casing, pump, trenching, permits and testing</td><td style="padding: 14px 18px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 600">Sourcing in progress</span></td><td style="padding: 14px 18px"><a href="CostGuide.dc.html" style="font-weight: 600">Open estimator</a></td></tr>
+<sc-for list="{{ costs }}" as="c" hint-placeholder-count="5"><tr><td>{{ c.s }}</td><td>{{ c.r }}</td><td>{{ c.d }}</td><td>{{ c.src }}</td><td><a href="{{ c.href }}">See cost guide →</a></td></tr></sc-for>
 </tbody>
 </table>
 </div>
 </div>
-</section>
-
-<section id="septic" aria-labelledby="state-h" style="padding: 64px 20px 8px">
-<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; align-items: start">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">State &amp; local resources</p>
-<h2 id="state-h" style="margin: 0; font-size: 28px; font-weight: 800; color: #0F172A">Water and septic rules where you live</h2>
-<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #475569">Select a state for official agencies, private-well testing programs, certified laboratories and septic permit guidance. Federal guidance, state rules and county requirements are always labeled separately.</p>
-<form onSubmit="{{ noSubmit }}" style="display: flex; gap: 10px; flex-wrap: wrap">
-<label for="zip" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">ZIP code</label>
-<input id="zip" inputmode="numeric" maxlength="5" placeholder="Enter a ZIP code" style="flex: 1 1 180px; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 15px; background: #FFFFFF">
-<a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; text-decoration: none">Look up local data</a>
+<div class="wf-sec">
+<div class="wf-dir">
+<div class="wf-dir-map">
+<svg viewBox="0 0 594 432" role="img" aria-label="Map of US states — select a state">
+<sc-for list="{{ tiles }}" as="t" hint-placeholder-count="10"><a href="{{ t.href }}" aria-label="{{ t.name }}"><rect x="{{ t.x }}" y="{{ t.y }}" width="48" height="48" rx="6" fill="{{ t.fill }}"></rect><text x="{{ t.tx }}" y="{{ t.ty }}" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF" font-family="Inter, sans-serif">{{ t.ab }}</text></a></sc-for>
+</svg>
+</div>
+<div class="wf-dir-body">
+<h2>50-State Water, Well &amp; Septic Directory</h2>
+<p>State drinking-water and well programs, septic permit offices, well-record databases, certified-lab lists and contractor licensing lookups — linked to the official agency, never guessed.</p>
+<form class="wf-dir-row" data-go action="/states">
+<label style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)" for="home-state">State</label>
+<select id="home-state"><option value="hub-states.dc.html">Select US state (all 50 + DC)</option><sc-for list="{{ states }}" as="s" hint-placeholder-count="5"><option value="{{ s.v }}">{{ s.l }}</option></sc-for></select>
+<a class="wf-btn wf-btn-o" href="LocalLookup.dc.html">Look up by ZIP code</a>
+<button class="wf-btn" type="submit">Open State Guide</button>
 </form>
-<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 600; color: #475569">Selected state</span>
-<span style="font-size: 20px; font-weight: 800; color: #0F172A">{{ stateName }}</span>
-<span style="font-size: 14px; line-height: 1.55; color: #475569">{{ stateNote }}</span>
-<a href="StatePage.dc.html" style="font-size: 14.5px; font-weight: 600">Open state resource page →</a>
+<p class="wf-dir-ok"><span>Official state agencies</span><span>EPA certified-lab lists</span><span>State contractor license lookups</span></p>
 </div>
 </div>
-<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px">
-<div role="group" aria-label="Choose a state" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px">
-<sc-for list="{{ tiles }}" as="s" hint-placeholder-count="51">
-<button type="button" onClick="{{ s.pick }}" aria-pressed="{{ s.pressed }}" aria-label="{{ s.name }}" style="grid-column: {{ s.col }}; grid-row: {{ s.row }}; aspect-ratio: 1 / 1; min-height: 32px; border: 1px solid {{ s.border }}; border-radius: 6px; background: {{ s.bg }}; color: {{ s.fg }}; font-size: 11.5px; font-weight: 700; cursor: pointer; padding: 0">{{ s.ab }}</button>
-</sc-for>
 </div>
-<p style="margin: 12px 0 0; font-size: 12.5px; color: #64748B">Tile map: each square is one state (equal size, not geographic area). Pages publish only after official sources are verified.</p>
-</div>
-</div>
-</section>
-
-<section aria-labelledby="trust-h" style="padding: 64px 20px 72px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
-<h2 id="trust-h" style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A; text-align: center">How this site is researched</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
-<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 16px; font-weight: 700">Primary sources first</span><span style="font-size: 14px; line-height: 1.55; color: #475569">EPA, CDC, USGS, NSF/ANSI standards, state agencies, utilities and manufacturer documentation — linked with dates.</span></div>
-<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 16px; font-weight: 700">Formulas you can check</span><span style="font-size: 14px; line-height: 1.55; color: #475569">Every calculator shows its inputs, assumptions, formula version and a worked example.</span></div>
-<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 16px; font-weight: 700">Honest review status</span><span style="font-size: 14px; line-height: 1.55; color: #475569">Pages show who wrote them and whether a named, qualified reviewer has checked them. No invented credentials.</span></div>
-<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 16px; font-weight: 700">Corrections are public</span><span style="font-size: 14px; line-height: 1.55; color: #475569">Report an error from any page. Material corrections are logged on the page and in the corrections policy.</span></div>
-</div>
-<p style="margin: 0; text-align: center; font-size: 14px; color: #475569">We are not affiliated with or endorsed by EPA, CDC, USGS or NSF. <a href="Methodology.dc.html" style="font-weight: 600">Read our methodology</a> · <a href="Methodology.dc.html" style="font-weight: 600">Editorial policy</a> · <a href="Methodology.dc.html" style="font-weight: 600">Engineering &amp; safety disclaimer</a></p>
-</div>
-</section>
-
+<p class="wf-src">Reference notice: WaterFiltrationMaintenance.com summarizes US EPA, CDC, USGS, state agency and NSF/ANSI guidance for educational use. Always follow your local health department, permits and a licensed professional for installation, electrical and septic work.</p>
+</main>
 <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4700}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+const TOOLS = [['SoftenerCalc.dc.html','Water softener sizing calculator'],['TankDrawdown.dc.html','Pressure tank drawdown calculator'],['tool-well-pump.dc.html','Well pump sizing calculator'],['tool-septic-size.dc.html','Septic tank size planner'],['tool-septic-pumping.dc.html','Septic pumping frequency planner'],['tool-uv-sizing.dc.html','UV sterilizer sizing calculator'],['ROAnalyzer.dc.html','RO performance analyzer'],['tool-water-usage.dc.html','Household water usage calculator'],['tool-salt.dc.html','Softener salt calculator'],['tool-tco.dc.html','Bottled vs filtered cost calculator']];
+const GRID = [['AK','Alaska',0,0],['ME','Maine',10,0],['WI','Wisconsin',5,1],['VT','Vermont',9,1],['NH','New Hampshire',10,1],['WA','Washington',0,2],['ID','Idaho',1,2],['MT','Montana',2,2],['ND','North Dakota',3,2],['MN','Minnesota',4,2],['IL','Illinois',5,2],['MI','Michigan',6,2],['NY','New York',8,2],['MA','Massachusetts',9,2],['OR','Oregon',0,3],['NV','Nevada',1,3],['WY','Wyoming',2,3],['SD','South Dakota',3,3],['IA','Iowa',4,3],['IN','Indiana',5,3],['OH','Ohio',6,3],['PA','Pennsylvania',7,3],['NJ','New Jersey',8,3],['CT','Connecticut',9,3],['RI','Rhode Island',10,3],['CA','California',0,4],['UT','Utah',1,4],['CO','Colorado',2,4],['NE','Nebraska',3,4],['MO','Missouri',4,4],['KY','Kentucky',5,4],['WV','West Virginia',6,4],['VA','Virginia',7,4],['MD','Maryland',8,4],['DE','Delaware',9,4],['AZ','Arizona',1,5],['NM','New Mexico',2,5],['KS','Kansas',3,5],['AR','Arkansas',4,5],['TN','Tennessee',5,5],['NC','North Carolina',6,5],['SC','South Carolina',7,5],['DC','District of Columbia',8,5],['OK','Oklahoma',3,6],['LA','Louisiana',4,6],['MS','Mississippi',5,6],['AL','Alabama',6,6],['GA','Georgia',7,6],['HI','Hawaii',0,7],['TX','Texas',3,7],['FL','Florida',8,7]];
+const SUN = { AZ:1, NM:1, TX:1, CA:1, NV:1, FL:1, LA:1, MS:1, AL:1, GA:1, SC:1, OK:1, HI:1 };
+const COSTS = [
+  ['New septic system (conventional)', '$3,596 – $12,465', 'Soil and perc results, tank size, drain field type, permits', 'HomeAdvisor 2025', 'cost-septic-installation.dc.html'],
+  ['Septic repair or replacement', '$5,000 – $15,000', 'Failed drain field vs single part, system type', 'US EPA', 'sep-repair-replacement.dc.html'],
+  ['Routine septic pumping & inspection', '$250 – $500', 'Tank size, access, risers, every 3–5 years', 'US EPA', 'cost-septic.dc.html'],
+  ['Well pump replacement', '$975 – $2,824', 'Submersible vs jet, depth, wire and pipe run', 'HomeAdvisor 2025', 'cost-well-pump.dc.html'],
+  ['New well drilling & installation', '$25 – $65 per foot', 'Depth, rock type, casing, pump and tank', 'Published 2026 cost guides', 'cost-well-drilling.dc.html'],
+  ['Sewer line replacement', '$1,388 – $5,323', 'Length, depth, trenchless vs open trench', 'HomeAdvisor / Angi 2025', 'home-sewer-line-cost.dc.html'],
+  ['Water softener rental', '$20 – $50 per month', 'Unit size, salt delivery, service plan', 'Angi', 'soft-rent-vs-buy.dc.html']
+];
 class Component extends DCLogic {
-  constructor(props) { super(props); this.state = { st: 'PA' }; }
+  constructor(p) { super(p); this.state = { tab: 'a', tool: TOOLS[0][0], src: 'well', ppl: '4' }; }
   renderVals() {
-    const grid = [
-      ['AK',1,1],['ME',1,12],
-      ['VT',2,11],['NH',2,12],
-      ['WA',3,2],['ID',3,3],['MT',3,4],['ND',3,5],['MN',3,6],['IL',3,7],['WI',3,8],['MI',3,9],['NY',3,10],['RI',3,11],['MA',3,12],
-      ['OR',4,2],['NV',4,3],['WY',4,4],['SD',4,5],['IA',4,6],['IN',4,7],['OH',4,8],['PA',4,9],['NJ',4,10],['CT',4,11],
-      ['CA',5,2],['UT',5,3],['CO',5,4],['NE',5,5],['MO',5,6],['KY',5,7],['WV',5,8],['VA',5,9],['MD',5,10],['DE',5,11],
-      ['AZ',6,3],['NM',6,4],['KS',6,5],['AR',6,6],['TN',6,7],['NC',6,8],['SC',6,9],['DC',6,10],
-      ['OK',7,5],['LA',7,6],['MS',7,7],['AL',7,8],['GA',7,9],
-      ['HI',8,1],['TX',8,5],['FL',8,10]
-    ];
-    const names = {AK:'Alaska',ME:'Maine',VT:'Vermont',NH:'New Hampshire',WA:'Washington',ID:'Idaho',MT:'Montana',ND:'North Dakota',MN:'Minnesota',IL:'Illinois',WI:'Wisconsin',MI:'Michigan',NY:'New York',RI:'Rhode Island',MA:'Massachusetts',OR:'Oregon',NV:'Nevada',WY:'Wyoming',SD:'South Dakota',IA:'Iowa',IN:'Indiana',OH:'Ohio',PA:'Pennsylvania',NJ:'New Jersey',CT:'Connecticut',CA:'California',UT:'Utah',CO:'Colorado',NE:'Nebraska',MO:'Missouri',KY:'Kentucky',WV:'West Virginia',VA:'Virginia',MD:'Maryland',DE:'Delaware',AZ:'Arizona',NM:'New Mexico',KS:'Kansas',AR:'Arkansas',TN:'Tennessee',NC:'North Carolina',SC:'South Carolina',DC:'Washington, D.C.',OK:'Oklahoma',LA:'Louisiana',MS:'Mississippi',AL:'Alabama',GA:'Georgia',HI:'Hawaii',TX:'Texas',FL:'Florida'};
-    const st = this.state.st;
-    const tiles = grid.map(([ab,row,col]) => {
-      const on = ab === st;
-      return { ab, row, col, name: names[ab], pressed: on ? 'true' : 'false',
-        bg: on ? '#1F4E5F' : '#F1F5F9', fg: on ? '#FFFFFF' : '#1E293B', border: on ? '#1F4E5F' : '#E2E8F0',
-        pick: () => this.setState({ st: ab }) };
-    });
-    const tasks = [
-      { n:'01', label:'Test my water', href:'LocalLookup.dc.html' },
-      { n:'02', label:'Understand my water quality', href:'ReportAnalyzer.dc.html' },
-      { n:'03', label:'Choose a water filter', href:'SystemBuilder.dc.html' },
-      { n:'04', label:'Calculate water requirements', href:'ToolsHub.dc.html' },
-      { n:'05', label:'Troubleshoot a water problem', href:'TroubleAssistant.dc.html' },
-      { n:'06', label:'Maintain my water system', href:'Dashboard.dc.html' },
-      { n:'07', label:'Understand my septic system', href:'Guide.dc.html' },
-      { n:'08', label:'Find local water professionals', href:'LocalLookup.dc.html' }
-    ];
-    const emergencies = [
-      { chip:'URGENT · WELL', chipBg:'#FEF2F2', chipFg:'#991B1B', title:'No water from the well', body:'Safe first checks, when to stop, and why not to open electrical boxes.', cta:'First 15 minutes', href:'Troubleshoot.dc.html' },
-      { chip:'URGENT · WATER SAFETY', chipBg:'#FEF2F2', chipFg:'#991B1B', title:'Positive coliform or E. coli result', body:'Stop drinking untreated water, use a safe alternative and contact your health department.', cta:'What to do now', href:'Troubleshoot.dc.html' },
-      { chip:'URGENT · SEPTIC', chipBg:'#FEF2F2', chipFg:'#991B1B', title:'Sewage backing up', body:'Reduce water use, keep people and pets away, and never enter or lean into a tank.', cta:'Septic backup steps', href:'Troubleshoot.dc.html' },
-      { chip:'ADVISORY · LEAK', chipBg:'#FFFBEB', chipFg:'#92400E', title:'Leaking filter or tank', body:'Where to shut off water, how to relieve pressure safely and what to photograph.', cta:'Stop the leak safely', href:'Troubleshoot.dc.html' }
-    ];
-    const tools = [
-      { unit:'gpg', title:'Water softener sizing', body:'Daily grain load, required capacity and resin volume from hardness, iron and household use.', tag:'Calculator · formula shown', href:'SoftenerCalc.dc.html' },
-      { unit:'psi', title:'Pressure tank drawdown', body:'Usable gallons per pump cycle for 30/50, 40/60 and 50/70 switch settings.', tag:'Calculator · formula shown', href:'TankDrawdown.dc.html' },
-      { unit:'TDS', title:'RO performance analyzer', body:'Percent rejection from feed and product TDS, compared with your manual.', tag:'Calculator · formula shown', href:'ROAnalyzer.dc.html' },
-      { unit:'gal', title:'Septic pumping planner', body:'Suggested review window from tank size and household — confirmed by inspection.', tag:'Planner · EPA guidance', href:'tool-septic-pumping.dc.html' }
-    ];
-    const notes = { PA:'Resource page in research. Official agency links, private-well programs and septic rules publish only after verification.', TX:'Resource page in research. Federal, state and county requirements will be listed separately with dates.' };
-    return { tiles, tasks, emergencies, tools, stateName: names[st], stateNote: notes[st] || 'Resource page in research — this page stays noindex until it holds verified state-specific information.', noSubmit: (e) => { e.preventDefault(); } };
+    const s = this.state;
+    const t = TOOLS.find(x => x[0] === s.tool) || TOOLS[0];
+    return {
+      tabA: s.tab === 'a' ? 'true' : 'false', tabB: s.tab === 'b' ? 'true' : 'false', isA: s.tab === 'a', isB: s.tab === 'b',
+      showA: () => this.setState({ tab: 'a' }), showB: () => this.setState({ tab: 'b' }),
+      tools: TOOLS.map(([v, l]) => ({ v, l })), tool: s.tool, toolHref: t[0], toolName: t[1].replace(/^./, c => c.toLowerCase()),
+      setTool: (e) => this.setState({ tool: e.target.value }), src: s.src, setSrc: (e) => this.setState({ src: e.target.value }), ppl: s.ppl, setPpl: (e) => this.setState({ ppl: e.target.value }),
+      nFilt: 68, nWell: 26, nSep: 34,
+      costs: COSTS.map(([s1, r, d, src, href]) => ({ s: s1, r, d, src, href })),
+      tiles: GRID.map(([ab, name, c, r]) => ({ ab, name, x: c * 54, y: r * 54, tx: c * 54 + 24, ty: r * 54 + 29, fill: '#3E7487', href: 'state-' + name.toLowerCase().replace(/ /g, '-') + '.dc.html' })),
+      states: GRID.slice().sort((a, b) => a[1].localeCompare(b[1])).map(([ab, name]) => ({ l: name, v: 'state-' + name.toLowerCase().replace(/ /g, '-') + '.dc.html' }))
+    };
   }
 }
 </script>

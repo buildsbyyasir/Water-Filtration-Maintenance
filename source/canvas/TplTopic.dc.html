@@ -9,10 +9,21 @@
 <x-dc>
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}</style>
+<style>
+.wf-art{max-width:1240px;margin:0 auto;padding:36px 24px 72px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start;font-family:Inter,system-ui,sans-serif;color:#1E293B}
+.wf-art-main{min-width:0;display:flex;flex-direction:column;gap:22px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;box-shadow:0 1px 2px rgba(15,34,51,.04),0 6px 18px rgba(15,34,51,.04);padding:36px 40px}
+.wf-art-main h1{color:#0F2233!important}
+.wf-art-main h2{color:#0F2233!important;scroll-margin-top:16px}
+.wf-art-main figure img{max-width:100%}
+.wf-art-side{min-width:0;display:flex;flex-direction:column;gap:16px;position:sticky;top:16px}
+.wf-art-side>nav,.wf-art-side>div{box-shadow:0 1px 2px rgba(15,34,51,.04),0 4px 14px rgba(15,34,51,.04)}
+.wf-art-main details{background:#F8FAFC}
+@media (max-width:1000px){.wf-art{grid-template-columns:1fr;padding:24px 16px 56px}.wf-art-side{position:static}}
+@media (max-width:640px){.wf-art-main{padding:22px 18px;border-radius:12px}.wf-art-main table{font-size:13.5px}}
+</style>
 </helmet>
-<main id="main" style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; box-sizing: border-box">
-<article style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<main id="main" class="wf-art">
+<article class="wf-art-main">
 <header style="display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{ p.chips }}" as="c" hint-placeholder-count="2"><span style="padding: 4px 10px; border-radius: 6px; background: {{ c.bg }}; color: {{ c.fg }}; font-size: 12.5px; font-weight: 700">{{ c.text }}</span></sc-for>
@@ -51,10 +62,10 @@
 <sc-if value="{{ b.isDiy }}" hint-placeholder-val="{{ false }}"><div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><table style="width: 100%; min-width: 600px; border-collapse: separate; border-spacing: 0; font-size: 14.5px"><thead><tr><th scope="col" style="width: 44%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Task</th><th scope="col" style="width: 22%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Who</th><th scope="col" style="width: 34%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Why</th></tr></thead><tbody><sc-for list="{{ b.rows }}" as="r" hint-placeholder-count="3"><tr><th scope="row" style="text-align: left; padding: 12px 16px; font-weight: 600; border-bottom: 1px solid #E2E8F0">{{ r.task }}</th><td style="padding: 12px 16px; border-bottom: 1px solid #E2E8F0"><span style="padding: 3px 8px; border-radius: 6px; background: {{ r.bg }}; color: {{ r.fg }}; font-size: 12.5px; font-weight: 700">{{ r.who }}</span></td><td style="padding: 12px 16px; border-bottom: 1px solid #E2E8F0; color: #475569">{{ r.why }}</td></tr></sc-for></tbody></table></div></sc-if>
 <sc-if value="{{ b.isCallout }}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 18px; border-radius: 12px; background: {{ b.bg }}; border: 1px solid {{ b.border }}; color: {{ b.fg }}; font-size: 15px; line-height: 1.6"><b>{{ b.title }}</b> {{ b.text }}</div></sc-if>
 <sc-if value="{{ b.isDiagram }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px"><div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ b.src }}" alt="{{ b.alt }}" style="display: block; width: 100%; min-width: 640px; height: auto"></div><figcaption style="font-size: 14px; line-height: 1.55; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
-<sc-if value="{{ b.isPhoto }}" hint-placeholder-val="{{ false }}"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 7; border-radius: 12px; background: #F1F5F9; color: #475569; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">{{ b.text }}</div></sc-if>
+
 <sc-if value="{{ b.isForm }}" hint-placeholder-val="{{ false }}"><form onsubmit="return false" style="padding: 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 18px; font-weight: 800; color: #0F172A">{{ b.title }}</span><sc-for list="{{ b.fields }}" as="f" hint-placeholder-count="3"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ true }}"><input type="{{ f.type }}" name="{{ f.name }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></sc-if><sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea name="{{ f.name }}" rows="5" style="padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></textarea></sc-if><sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select name="{{ f.name }}" style="min-height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option>{{ o.v }}</option></sc-for></select></sc-if><span style="font-size: 12.5px; font-weight: 400; color: #64748B">{{ f.hint }}</span></label></sc-for><button type="submit" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font: inherit; font-weight: 700; cursor: pointer">{{ b.submit }}</button><span style="font-size: 13px; color: #475569; line-height: 1.55">{{ b.note }}</span></form></sc-if>
 <sc-if value="{{ b.isImage }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="{{ b.src }}" alt="{{ b.alt }}" width="{{ b.w }}" height="{{ b.h }}" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: {{ b.w }} / {{ b.h }}; object-fit: cover; border-radius: 12px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
-<sc-if value="{{ b.isCta }}" hint-placeholder-val="{{ false }}"><div style="padding: 20px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; flex-direction: column; gap: 4px; max-width: 560px"><span style="font-size: 17px; font-weight: 800; color: #0F172A">{{ b.title }}</span><span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ b.text }}</span></div><div style="display: flex; flex-wrap: wrap; gap: 10px"><sc-for list="{{ b.links }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: {{ l.bg }}; color: {{ l.fg }}; border: 1px solid {{ l.border }}; font-weight: 700; font-size: 14px; text-decoration: none">{{ l.label }}</a></sc-for></div></div></sc-if>
+<sc-if value="{{ b.isCta }}" hint-placeholder-val="{{ false }}"><div style="padding: 20px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; flex-direction: column; gap: 4px; max-width: 560px"><span style="font-size: 17px; font-weight: 800; color: #0F172A">{{ b.title }}</span><span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ b.text }}</span></div><div style="display: flex; flex-wrap: wrap; gap: 10px"><sc-for list="{{ b.links }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" class="{{ l.cls }}">{{ l.label }}</a></sc-for></div></div></sc-if>
 </sc-for>
 <sc-if value="{{ p.hasFaq }}" hint-placeholder-val="{{ true }}">
 <section aria-label="Questions homeowners ask" style="display: flex; flex-direction: column; gap: 10px">
@@ -65,10 +76,10 @@
 <section aria-label="Sources and methodology" style="padding: 20px; background: #F1F5F9; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
 <h2 id="sources" style="margin: 0; font-size: 17px; font-weight: 700; color: #0F172A">Sources &amp; methodology</h2>
 <ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #334155"><sc-for list="{{ p.sources }}" as="s" hint-placeholder-count="3"><li>{{ s }} [link · published date · checked date]</li></sc-for></ul>
-<p style="margin: 0; font-size: 13.5px; color: #475569">Federal guidance is general; state and county rules may be stricter. Educational information only — not a laboratory interpretation, licensed design or emergency advice. <a href="StatePage.dc.html" style="color: #1F4E5F">Rules in your state</a> · <a href="Methodology.dc.html" style="color: #1F4E5F">Report a correction</a></p>
+<p style="margin: 0; font-size: 13.5px; color: #475569">Federal guidance is general; state and county rules may be stricter. Educational information only — not a laboratory interpretation, licensed design or emergency advice. <a href="hub-states.dc.html" style="color: #1F4E5F">Rules in your state</a> · <a href="trust-corrections.dc.html" style="color: #1F4E5F">Report a correction</a></p>
 </section>
 </article>
-<aside aria-label="Related" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<aside aria-label="Related" class="wf-art-side">
 <nav aria-label="On this page" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
 <span style="font-size: 12.5px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">On this page</span>
 <sc-for list="{{ p.toc }}" as="t" hint-placeholder-count="4"><a href="#{{ t.id }}" style="color: #1F4E5F">{{ t.text }}</a></sc-for>
@@ -83,7 +94,7 @@
 </div>
 <div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 16px; font-weight: 700">{{ p.proTitle }}</h2>
-<a href="LocalLookup.dc.html" style="display: inline-flex; justify-content: center; align-items: center; min-height: 44px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">{{ p.proCta }}</a>
+<a href="LocalLookup.dc.html" class="wf-btn wf-btn-block">{{ p.proCta }}</a>
 <p style="margin: 0; font-size: 12.5px; line-height: 1.5; color: #64748B">Referral disclosure: we may be paid when you request a quote. Details are shared only after you confirm.</p>
 </div>
 </aside>
@@ -105,7 +116,7 @@ class Component extends DCLogic {
       if (o.isTable) return Object.assign(o, { head: b.head, rows: b.rows.map(r => ({ cells: r.map((v, i) => ({ v, w: i === 0 ? 600 : 400, f: (typeof v === 'string' && /^[<>≤≥~]?[\d.,]+(\s|$)/.test(v)) ? "'JetBrains Mono', monospace" : 'inherit' })) })) });
       if (o.isDiy) return Object.assign(o, { rows: b.rows.map(([task, w, why]) => ({ task, who: w, why, bg: (who[w] || who['Manual-guided'])[0], fg: (who[w] || who['Manual-guided'])[1] })) });
       if (o.isCallout) { const t = tone[b.tone] || tone.info; return Object.assign(o, { title: b.title || '', text: b.text, bg: t[0], border: t[1], fg: t[2] }); }
-      if (o.isCta) return Object.assign(o, { title: b.title, text: b.text, links: b.links.map((l, i) => ({ label: l.label, href: l.href, bg: i === 0 ? '#E8A33D' : '#FFFFFF', fg: i === 0 ? '#1E293B' : '#1F4E5F', border: i === 0 ? '#E8A33D' : '#CBD5E1' })) });
+      if (o.isCta) return Object.assign(o, { title: b.title, text: b.text, links: b.links.map((l, i) => ({ label: l.label, href: l.href, cls: i === 0 ? 'wf-btn' : 'wf-btn wf-btn-o' })) });
       return Object.assign(o, b);
     });
     const faq = src.faq || [];

@@ -3,210 +3,181 @@
 <div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
 
 
-<header style="font-family: Inter, system-ui, sans-serif; color: #1E293B; width: 100%">
-<a href="#main" style="position: absolute; left: -9999px; top: 0; background: #E8A33D; color: #1E293B; padding: 10px 14px; font-weight: 700">Skip to content</a>
-<div style="background: #1F4E5F">
-<div style="max-width: 1200px; margin: 0 auto; padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; min-height: 68px">
-<a href="/" aria-label="WaterFiltrationMaintenance.com home" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
-<svg aria-hidden="true" width="34" height="40" viewBox="0 0 34 40"><path d="M14 2 C14 2 3 15 3 23 a11 11 0 0 0 22 0 C25 15 14 2 14 2z" fill="#7DD3FC"></path><path d="M27 18 C27 18 21 25 21 29 a6 6 0 0 0 12 0 C33 25 27 18 27 18z" fill="#E8A33D"></path><path d="M9 24 a5 5 0 0 0 5 5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.05"><span style="font-size: 16px; font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">WATER FILTRATION</span><span style="font-size: 16px; font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">&amp; MAINTENANCE</span></span>
+<header class="wf-hdr">
+<a class="wf-skip" href="#main">Skip to content</a>
+<div class="wf-top">
+<div class="wf-top-in">
+<a class="wf-logo" href="/" aria-label="WaterFiltrationMaintenance.com home">
+<svg aria-hidden="true" width="40" height="44" viewBox="0 0 40 44"><path d="M15 3 C15 3 3 17 3 26 a12 12 0 0 0 24 0 C27 17 15 3 15 3z" fill="#7DD3FC"></path><path d="M15 3 C15 3 3 17 3 26 a12 12 0 0 0 12 12z" fill="#38BDF8" opacity=".55"></path><path d="M31 15 C31 15 24 23 24 27.5 a7 7 0 0 0 14 0 C38 23 31 15 31 15z" fill="#E8A33D"></path><path d="M9 27 a6 6 0 0 0 6 6" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round"></path></svg>
+<span class="wf-logo-t"><span>WATER FILTRATION</span><span>&amp; MAINTENANCE</span></span>
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: 0 1 auto; min-width: 0">
-<form role="search" data-dc-submit="0" style="display: flex; align-items: center; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; height: 42px; padding: 0 10px; width: 280px; max-width: 100%">
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#64748B" stroke-width="1.6" fill="none"></circle><path d="M11 11 L14 14" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"></path></svg>
-<label for="hdr-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</label>
-<input id="hdr-q" type="search" placeholder="Search guides, tools, models…" style="border: 0; flex: 1; min-width: 0; height: 38px; padding: 0 8px; font: inherit; font-size: 14px; color: #1E293B; background: transparent">
+<form class="wf-search" role="search" data-dc-submit="0" action="/search">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6" fill="none" style="color:#CBD5E1"></circle><path d="M11 11 L14 14" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"></path></svg>
+<label for="hdr-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</label>
+<input id="hdr-q" name="q" type="search" placeholder="Search guides, tools, models…" autocomplete="off">
 </form>
-<a href="/my-records" style="display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 12px; border: 1px solid rgba(255,255,255,0.45); border-radius: 8px; color: #FFFFFF; font-size: 14px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5" stroke="#FFFFFF" stroke-width="1.5" fill="none"></rect><path d="M5 6 H11 M5 9 H11 M5 12 H8" stroke="#FFFFFF" stroke-width="1.5"></path></svg>My Water Records</a>
-<a href="/tools/water-report-analyzer" style="display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-size: 14px; font-weight: 700; text-decoration: none">Analyze Water Test</a>
-</div>
-</div>
-<nav aria-label="Primary" style="border-top: 1px solid rgba(255,255,255,0.16)">
-<ul style="list-style: none; margin: 0 auto; max-width: 1200px; padding: 0 12px; display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 2px">
-
-<li style="flex: 0 0 auto"><a href="/reviews/whole-house-water-filters" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Water Filtration<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/well-water" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Well Water<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/#septic" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Septic Systems<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/water-quality/iron-and-manganese" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Water Quality<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/my-records" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Maintenance<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/tools" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Tools &amp; Calculators<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/tools/filter-compatibility-finder" aria-current="page" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid #E8A33D">Products<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-<li style="flex: 0 0 auto"><a href="/states" aria-current="false" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent">Resources<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg></a></li>
-
-</ul>
+<a class="wf-rec" href="/my-records"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5" stroke="#FFFFFF" stroke-width="1.5" fill="none"></rect><path d="M5 6 H11 M5 9 H11 M5 12 H8" stroke="#FFFFFF" stroke-width="1.5"></path></svg>My Water Records</a>
+<details class="wf-burger">
+<summary aria-label="Open menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M3 6 H19 M3 11 H19 M3 16 H19" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg></summary>
+<nav class="wf-mnav" aria-label="Mobile">
+<a href="/tools">Calculators &amp; Tools</a><a href="/water-filtration">Water Filtration</a><a href="/well-water">Well Systems</a><a href="/septic">Septic Care</a><a href="/water-quality">Water Quality</a><a href="/maintenance">Maintenance</a><a href="/reviews" aria-current="page">Products</a><a href="/states">50-State Directory</a>
+<a href="/my-records">My Water Records</a>
+<a class="wf-btn" href="/tools/water-report-analyzer">Analyze Water Test</a>
 </nav>
+</details>
 </div>
-<div style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0">
-<nav aria-label="Breadcrumb" style="max-width: 1200px; margin: 0 auto; padding: 0 20px; min-height: 44px; display: flex; align-items: center">
-<ol style="list-style: none; margin: 0; padding: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px">
+</div>
+<nav class="wf-nav" aria-label="Primary">
+<div class="wf-nav-in">
+<ul>
+<li><a href="/tools">Calculators &amp; Tools</a></li><li><a href="/water-filtration">Water Filtration</a></li><li><a href="/well-water">Well Systems</a></li><li><a href="/septic">Septic Care</a></li><li><a href="/water-quality">Water Quality</a></li><li><a href="/maintenance">Maintenance</a></li><li><a href="/reviews" aria-current="page">Products</a></li><li><a href="/states">50-State Directory</a></li>
+</ul>
+<a class="wf-btn wf-cta" href="/tools/water-report-analyzer">Analyze Water Test</a>
+</div>
+</nav>
 
-<li style="display: flex; align-items: center; gap: 6px">
-<a href="/" style="color: #1F4E5F; font-weight: 500">Home</a><span aria-hidden="true" style="color: #94A3B8">›</span>
-
-</li>
-
-<li style="display: flex; align-items: center; gap: 6px">
-
-<span aria-current="page" style="color: #334155; font-weight: 600">Products &amp; Buying Guides</span>
-</li>
-
+<nav class="wf-crumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="/">Home</a><span class="wf-sep" aria-hidden="true"> › </span></li><li aria-current="page">Products &amp; Buying Guides</li>
 </ol>
 </nav>
-</div>
+
 </header>
 
 
 
-<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC">
-<section style="background-color: #1F4E5F; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 32px 32px; padding: 52px 20px 56px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
-<p style="margin: 0; padding: 6px 14px; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; font-size: 13px; color: #E2E8F0">Category hub · Products</p>
-<h1 style="margin: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; font-weight: 800; color: #FFFFFF">Products &amp; Buying Guides</h1>
-<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #CBD5E1">Specification-based guides: flow rate, capacity, micron rating, verified certifications, replacement parts, warranty and five-year cost of ownership. We do not publish unsupported rankings or fake hands-on reviews.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px">
-<a href="/tools/water-filter-comparison-tool" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #E8A33D; color: #1E293B; border: 1px solid #E8A33D; font-weight: 700; text-decoration: none">Compare products side by side</a><a href="/tools/filter-compatibility-finder" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: transparent; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.5); font-weight: 700; text-decoration: none">Find a replacement filter</a>
-</div>
-</div>
-</section>
-<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box">
+<main id="main" class="wf-page">
+<header class="wf-hero">
+<h1 class="wf-h1">Products &amp; Buying Guides</h1>
+<p class="wf-lead">Specification-based guides: flow rate, capacity, micron rating, verified certifications, replacement parts, warranty and five-year cost of ownership. We do not publish unsupported rankings or fake hands-on reviews.</p>
+<p class="wf-pill wf-pill-g">Category hub · Products</p>
+<div class="wf-hub-ctas"><a class="wf-btn" href="/tools/water-filter-comparison-tool">Compare products side by side</a><a class="wf-btn wf-btn-o" href="/tools/filter-compatibility-finder">Find a replacement filter</a></div>
+</header>
 
 
-
-<section style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">Calculators and tools</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px">
-<a href="/tools/water-filter-comparison-tool" style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #0369A1">5 yr</span><span style="font-size: 16px; font-weight: 700">Side-by-side comparison</span><span style="font-size: 14px; color: #475569; line-height: 1.5">Up to four products, your specs.</span></a><a href="/tools/bottled-water-vs-filter-cost" style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #0369A1">$</span><span style="font-size: 16px; font-weight: 700">TCO comparison</span><span style="font-size: 14px; color: #475569; line-height: 1.5">Bottled vs pitcher vs RO vs whole-house.</span></a>
+<section>
+<h2 class="wf-sec-h">Featured calculators &amp; tools</h2>
+<div class="wf-hub-grid4">
+<div class="wf-tool"><img src="/icons/calculator.svg" alt="" width="44" height="44"><h3>Side-by-side comparison</h3><p>Up to four products, your specs.</p><a class="wf-btn" href="/tools/water-filter-comparison-tool">Launch Calculator →</a></div><div class="wf-tool"><img src="/icons/dollar.svg" alt="" width="44" height="44"><h3>TCO comparison</h3><p>Bottled vs pitcher vs RO vs whole-house.</p><a class="wf-btn" href="/tools/bottled-water-vs-filter-cost">Launch Calculator →</a></div>
 </div>
 </section>
 
 
-<section style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">Guides by topic</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<section>
+<h2 class="wf-sec-h">Guides by topic</h2>
+<div class="wf-hub-cols">
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Filtration</h3>
+<div class="wf-clu">
+<h3>Filtration</h3>
 
-<a href="/products/whole-house-water-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Whole-house water filters</a><a href="/products/reverse-osmosis-systems" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Reverse osmosis systems</a><a href="/water-filtration/under-sink-reverse-osmosis" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Under-sink water filters</a><a href="/tools/filter-compatibility-finder" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Replacement cartridges</a>
+<ul><li><a href="/products/whole-house-water-filters">Whole-house water filters</a></li><li><a href="/products/reverse-osmosis-systems">Reverse osmosis systems</a></li><li><a href="/water-filtration/under-sink-reverse-osmosis">Under-sink water filters</a></li><li><a href="/tools/filter-compatibility-finder">Replacement cartridges</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Softening &amp; disinfection</h3>
+<div class="wf-clu">
+<h3>Softening &amp; disinfection</h3>
 
-<a href="/products/water-softeners" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Water softeners</a><a href="/products/uv-water-systems" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">UV water treatment systems</a>
+<ul><li><a href="/products/water-softeners">Water softeners</a></li><li><a href="/products/uv-water-systems">UV water treatment systems</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Well &amp; septic equipment</h3>
+<div class="wf-clu">
+<h3>Well &amp; septic equipment</h3>
 
-<a href="/products/well-pumps" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Well water pumps</a><a href="/products/pressure-tanks" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Pressure tanks</a><a href="/products/septic-components" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Septic system components</a><a href="/costs/septic-system-cost" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Septic system costs</a><a href="/costs/well-drilling-cost" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Well drilling costs</a>
+<ul><li><a href="/products/well-pumps">Well water pumps</a></li><li><a href="/products/pressure-tanks">Pressure tanks</a></li><li><a href="/products/septic-components">Septic system components</a></li><li><a href="/costs/septic-system-cost">Septic system costs</a></li><li><a href="/costs/well-drilling-cost">Well drilling costs</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Testing</h3>
+<div class="wf-clu">
+<h3>Testing</h3>
 
-<a href="/water-quality/water-test-kits-vs-lab-testing" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Water testing kits vs certified labs</a><a href="/reviews/whole-house-water-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Water treatment accessories</a>
+<ul><li><a href="/water-quality/water-test-kits-vs-lab-testing">Water testing kits vs certified labs</a></li><li><a href="/reviews/whole-house-water-filters">Water treatment accessories</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Valves &amp; components</h3>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475569">Specs from manufacturer documents.</p>
-<a href="/products/brands/fleck" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Fleck control valves</a><a href="/products/brands/clack-ws1" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Clack WS1 valve</a><a href="/products/brands/pentair-big-blue" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Pentair Big Blue housings</a><a href="/products/brands/viqua" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">VIQUA UV systems</a>
+<div class="wf-clu">
+<h3>Valves &amp; components</h3>
+<p>Specs from manufacturer documents.</p>
+<ul><li><a href="/products/brands/fleck">Fleck control valves</a></li><li><a href="/products/brands/clack-ws1">Clack WS1 valve</a></li><li><a href="/products/brands/pentair-big-blue">Pentair Big Blue housings</a></li><li><a href="/products/brands/viqua">VIQUA UV systems</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Softener &amp; filter brands</h3>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475569">No rankings or paid placement.</p>
-<a href="/products/brands/culligan" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Culligan</a><a href="/products/brands/kinetico" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Kinetico</a><a href="/products/brands/springwell" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">SpringWell</a><a href="/products/brands/pelican" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Pentair Pelican</a>
+<div class="wf-clu">
+<h3>Softener &amp; filter brands</h3>
+<p>No rankings or paid placement.</p>
+<ul><li><a href="/products/brands/culligan">Culligan</a></li><li><a href="/products/brands/kinetico">Kinetico</a></li><li><a href="/products/brands/springwell">SpringWell</a></li><li><a href="/products/brands/pelican">Pentair Pelican</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Drinking water brands</h3>
+<div class="wf-clu">
+<h3>Drinking water brands</h3>
 
-<a href="/products/brands/ispring" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">iSpring</a><a href="/products/brands/apec" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">APEC Water</a><a href="/products/brands/aquasana" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Aquasana</a><a href="/products/brands/ao-smith" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">A. O. Smith</a>
+<ul><li><a href="/products/brands/ispring">iSpring</a></li><li><a href="/products/brands/apec">APEC Water</a></li><li><a href="/products/brands/aquasana">Aquasana</a></li><li><a href="/products/brands/ao-smith">A. O. Smith</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">Pitcher, faucet &amp; fridge filter brands</h3>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475569">Facts from manufacturer documents only.</p>
-<a href="/products/brands/brita" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Brita</a><a href="/products/brands/pur" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">PUR</a><a href="/products/brands/brita-vs-pur" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Brita vs PUR</a><a href="/products/brands/zerowater" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Culligan ZeroWater</a><a href="/products/brands/clearly-filtered" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Clearly Filtered</a><a href="/products/brands/everydrop-whirlpool-kitchenaid" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">everydrop (Whirlpool)</a><a href="/products/brands/samsung-refrigerator-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Samsung filters</a><a href="/products/brands/frigidaire-puresource" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Frigidaire PureSource</a><a href="/products/brands/lg-refrigerator-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">LG filters</a><a href="/products/brands/bosch-refrigerator-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Bosch filters</a>
+<div class="wf-clu">
+<h3>Pitcher, faucet &amp; fridge filter brands</h3>
+<p>Facts from manufacturer documents only.</p>
+<ul><li><a href="/products/brands/brita">Brita</a></li><li><a href="/products/brands/pur">PUR</a></li><li><a href="/products/brands/brita-vs-pur">Brita vs PUR</a></li><li><a href="/products/brands/zerowater">Culligan ZeroWater</a></li><li><a href="/products/brands/clearly-filtered">Clearly Filtered</a></li><li><a href="/products/brands/everydrop-whirlpool-kitchenaid">everydrop (Whirlpool)</a></li><li><a href="/products/brands/samsung-refrigerator-filters">Samsung filters</a></li><li><a href="/products/brands/frigidaire-puresource">Frigidaire PureSource</a></li><li><a href="/products/brands/lg-refrigerator-filters">LG filters</a></li><li><a href="/products/brands/bosch-refrigerator-filters">Bosch filters</a></li></ul>
 </div>
 
-<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-size: 18px; font-weight: 800">More brands</h3>
+<div class="wf-clu">
+<h3>More brands</h3>
 
-<a href="/products/brands/canopy-shower-filters" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Canopy shower filters</a><a href="/products/brands/3m-aqua-pure" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Aqua-Pure (formerly 3M)</a><a href="/products/brands/multipure" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Multipure</a><a href="/products/brands/puronics" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">Puronics</a>
+<ul><li><a href="/products/brands/canopy-shower-filters">Canopy shower filters</a></li><li><a href="/products/brands/3m-aqua-pure">Aqua-Pure (formerly 3M)</a></li><li><a href="/products/brands/multipure">Multipure</a></li><li><a href="/products/brands/puronics">Puronics</a></li></ul>
 </div>
 
-</div>
-</section>
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
-<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px">Licensed manufacturer product images only, with source and date.</div>
-<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 800">Prefer professional installation?</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Compare written quotes; check licences and whether permits are included.</p>
-<a href="/find-a-pro" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Search by ZIP code</a>
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Credentials are checked against official state databases where available. Referral links are disclosed.</p>
 </div>
 </section>
-<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>How this section is researched:</b> Manufacturer specifications and manuals, NSF/ANSI certification listings and dated price checks. Affiliate links are disclosed beside each module. <a href="/methodology" style="color: #1F4E5F">Methodology</a></p>
+
+<section class="wf-card wf-statebar" aria-label="State directory">
+<div><h2>50-State Rules &amp; Resources Directory</h2><p>Choose a state for its well, septic and drinking-water agencies, permit offices and certified-lab lists.</p></div>
+<form class="wf-go" data-go="" action="/states">
+<label for="hub-state" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Choose a state</label>
+<select id="hub-state" name="state"><option value="/states">Select state…</option><option value="/states/alabama">Alabama</option><option value="/states/alaska">Alaska</option><option value="/states/arizona">Arizona</option><option value="/states/arkansas">Arkansas</option><option value="/states/california">California</option><option value="/states/colorado">Colorado</option><option value="/states/connecticut">Connecticut</option><option value="/states/delaware">Delaware</option><option value="/states/district-of-columbia">District of Columbia</option><option value="/states/florida">Florida</option><option value="/states/georgia">Georgia</option><option value="/states/hawaii">Hawaii</option><option value="/states/idaho">Idaho</option><option value="/states/illinois">Illinois</option><option value="/states/indiana">Indiana</option><option value="/states/iowa">Iowa</option><option value="/states/kansas">Kansas</option><option value="/states/kentucky">Kentucky</option><option value="/states/louisiana">Louisiana</option><option value="/states/maine">Maine</option><option value="/states/maryland">Maryland</option><option value="/states/massachusetts">Massachusetts</option><option value="/states/michigan">Michigan</option><option value="/states/minnesota">Minnesota</option><option value="/states/mississippi">Mississippi</option><option value="/states/missouri">Missouri</option><option value="/states/montana">Montana</option><option value="/states/nebraska">Nebraska</option><option value="/states/nevada">Nevada</option><option value="/states/new-hampshire">New Hampshire</option><option value="/states/new-jersey">New Jersey</option><option value="/states/new-mexico">New Mexico</option><option value="/states/new-york">New York</option><option value="/states/north-carolina">North Carolina</option><option value="/states/north-dakota">North Dakota</option><option value="/states/ohio">Ohio</option><option value="/states/oklahoma">Oklahoma</option><option value="/states/oregon">Oregon</option><option value="/states/pennsylvania">Pennsylvania</option><option value="/states/rhode-island">Rhode Island</option><option value="/states/south-carolina">South Carolina</option><option value="/states/south-dakota">South Dakota</option><option value="/states/tennessee">Tennessee</option><option value="/states/texas">Texas</option><option value="/states/utah">Utah</option><option value="/states/vermont">Vermont</option><option value="/states/virginia">Virginia</option><option value="/states/washington">Washington</option><option value="/states/west-virginia">West Virginia</option><option value="/states/wisconsin">Wisconsin</option><option value="/states/wyoming">Wyoming</option></select>
+<button class="wf-btn" type="submit">Go →</button>
+</form>
+</section>
+<section class="wf-card wf-pro" aria-label="Find a professional">
+<img src="/icons/map.svg" alt="" width="56" height="56">
+<div><h2>Prefer professional installation?</h2><p>Compare written quotes; check licences and whether permits are included.</p></div>
+<a class="wf-btn wf-btn-o" href="/find-a-pro">Search by ZIP code →</a>
+</section>
+<p class="wf-research"><b>How this section is researched:</b> Manufacturer specifications and manuals, NSF/ANSI certification listings and dated price checks. Affiliate links are disclosed beside each module. <a href="/methodology">Methodology</a></p>
 </main>
-</div>
 
 
 
-<footer style="font-family: Inter, system-ui, sans-serif; background: #1F4E5F; color: #E2E8F0; width: 100%">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 20px 28px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Water Filtration</h2>
-<a href="/products/whole-house-water-filters" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Whole-house filters</a>
-<a href="/products/reverse-osmosis-systems" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Reverse osmosis systems</a>
-<a href="/products/water-softeners" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water softeners</a>
-<a href="/tools/filter-compatibility-finder" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Replacement filters</a>
-<a href="/treatment" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Treatment technologies</a>
+<footer class="wf-foot">
+<div class="wf-foot-in">
+<div class="wf-foot-grid">
+<section><h2>Water Filtration</h2><ul>
+<li><a href="/products/whole-house-water-filters">Whole-house filters</a></li>
+<li><a href="/products/reverse-osmosis-systems">Reverse osmosis systems</a></li>
+<li><a href="/products/water-softeners">Water softeners</a></li>
+<li><a href="/treatment">Treatment technologies</a></li>
+<li><a href="/reviews">Brands &amp; replacement filters</a></li>
+</ul></section>
+<section><h2>Well &amp; Septic</h2><ul>
+<li><a href="/well-water">Private well systems</a></li>
+<li><a href="/well-water/pressure-tanks">Pumps &amp; pressure tanks</a></li>
+<li><a href="/septic">Septic care</a></li>
+<li><a href="/problems">Problems &amp; troubleshooting</a></li>
+<li><a href="/costs/septic-system-cost">Cost guides</a></li>
+</ul></section>
+<section><h2>Calculators &amp; Data</h2><ul>
+<li><a href="/tools">All calculators &amp; tools</a></li>
+<li><a href="/tools/water-report-analyzer">Water test analyzer</a></li>
+<li><a href="/tools/water-treatment-system-builder">Treatment system builder</a></li>
+<li><a href="/states">50-state directory</a></li>
+<li><a href="/find-a-pro">ZIP water lookup</a></li>
+</ul></section>
+<section><h2>About &amp; Policies</h2><ul>
+<li><a href="/about">About us</a></li>
+<li><a href="/editorial-policy">Editorial policy</a></li>
+<li><a href="/methodology">Calculation methodology</a></li>
+<li><a href="/corrections">Corrections policy</a></li>
+<li><a href="/contact">Contact us</a></li>
+</ul></section>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Well &amp; Septic</h2>
-<a href="/well-water" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Private well systems</a>
-<a href="/well-water" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Well pumps &amp; pressure tanks</a>
-<a href="/septic" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Septic systems</a>
-<a href="/problems/no-water-from-well" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Problems &amp; troubleshooting</a>
-<a href="/costs/septic-system-cost" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Cost guides</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Tools &amp; Data</h2>
-<a href="/tools" style="color: #CBD5E1; font-size: 14px; text-decoration: none">All 34 tools</a>
-<a href="/tools/water-report-analyzer" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water quality report analyzer</a>
-<a href="/tools/water-treatment-system-builder" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Treatment system builder</a>
-<a href="/states" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water resources by state</a>
-<a href="/find-a-pro" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Find a professional</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">About &amp; Policies</h2>
-<a href="/about" style="color: #CBD5E1; font-size: 14px; text-decoration: none">About us</a>
-<a href="/editorial-policy" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Editorial policy</a>
-<a href="/methodology" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Research &amp; calculation methodology</a>
-<a href="/corrections" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Corrections policy</a>
-<a href="/contact" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Contact us</a>
-</div>
-</div>
-<p style="margin: 0; padding: 16px 18px; border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; font-size: 13.5px; line-height: 1.6; color: #CBD5E1">Educational information only. It does not replace certified laboratory interpretation, public-health instructions, licensed design, local permits, manufacturer instructions or emergency services. Some links are affiliate or referral links; we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure" style="color: #FFFFFF; font-weight: 600">Affiliate &amp; advertising disclosure</a></p>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 13.5px">
-<span style="color: #CBD5E1">© 2026 WaterFiltrationMaintenance.com</span>
-<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 6px 18px">
-<a href="/privacy" style="color: #CBD5E1">Privacy</a>
-<a href="/terms" style="color: #CBD5E1">Terms of use</a>
-<a href="/disclaimer" style="color: #CBD5E1">Engineering &amp; safety disclaimer</a>
-<a href="/accessibility" style="color: #CBD5E1">Accessibility statement</a>
-</nav>
+<p class="wf-foot-note">Educational reference only. It does not replace certified laboratory results, public-health instructions, licensed design, local permits, manufacturer instructions or emergency services. Some links are affiliate or referral links; we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure">Affiliate &amp; advertising disclosure</a></p>
+<div class="wf-foot-bar">
+<span>© 2026 WaterFiltrationMaintenance.com</span>
+<nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/disclaimer">Safety Disclaimer</a><a href="/accessibility">Accessibility</a></nav>
 </div>
 </div>
 </footer>

@@ -8,104 +8,241 @@
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}</style>
+<style>
+.wf-page{max-width:1240px;margin:0 auto;padding:40px 24px 72px;display:flex;flex-direction:column;gap:28px}
+.wf-hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:4px 0 6px}
+.wf-h1{margin:0;font-size:clamp(28px,3.4vw,42px);line-height:1.15;font-weight:800;letter-spacing:-.02em;color:#0F2233;max-width:1000px}
+.wf-lead{margin:0;max-width:860px;font-size:18px;line-height:1.6;color:#475569}
+.wf-pill{display:inline-flex;align-items:center;gap:6px;margin:4px 0 0;padding:7px 14px;border-radius:999px;background:#EAF0F3;color:#334155;font-size:13.5px;font-weight:500}
+.wf-pill-g{background:#E9F7EF;color:#166534;border:1px solid #BBE5CB}
+.wf-card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;box-shadow:0 1px 2px rgba(15,34,51,.04),0 4px 14px rgba(15,34,51,.04);padding:26px}
+.wf-card h2{margin:0 0 18px;font-size:21px;font-weight:700;color:#0F2233;letter-spacing:-.01em}
+.wf-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.wf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 16px}
+.wf-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.wf-field label,.wf-lbl{font-size:14.5px;font-weight:600;color:#1E293B;display:flex;flex-direction:column;gap:7px}
+.wf-in{display:flex;align-items:stretch;border:1px solid #CBD5E1;border-radius:7px;background:#FFFFFF;overflow:hidden}
+.wf-in:focus-within{border-color:#1F4E5F;box-shadow:0 0 0 3px rgba(31,78,95,.15)}
+.wf-in input,.wf-in select{flex:1;min-width:0;height:46px;border:0;padding:0 12px;font-size:16px;font-weight:500;color:#0F2233;background:transparent;outline:none}
+.wf-in select{cursor:pointer}
+.wf-unit{display:flex;align-items:center;padding:0 12px;background:#F8FAFC;border-left:1px solid #E2E8F0;color:#64748B;font-size:14px;white-space:nowrap}
+.wf-in[data-bad=true]{border-color:#B91C1C}
+.wf-help{font-size:13px;line-height:1.45;color:#64748B}
+.wf-check{flex-direction:row!important;align-items:center;gap:10px!important;font-weight:500!important;min-height:46px}
+.wf-check input{width:20px;height:20px;accent-color:#1F4E5F}
+.wf-assume{margin:18px 0 0;padding:12px 14px;border-radius:8px;background:#F8FAFC;border:1px solid #E2E8F0;font-size:14px;line-height:1.55;color:#334155}
+.wf-calc{margin-top:20px;min-height:50px;text-transform:uppercase;letter-spacing:.03em}
+.wf-result{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:26px 18px;border-radius:10px;background:#F5F8FA;border:1px solid #E2E8F0}
+.wf-result-l{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1E3A4A}
+.wf-result-v{font-size:clamp(32px,4vw,46px);line-height:1.1;font-weight:800;color:#1F4E5F;letter-spacing:-.01em;word-break:break-word}
+.wf-result-s{font-size:15px;line-height:1.5;color:#334155;max-width:520px}
+.wf-rows{margin-top:16px;border-radius:10px;background:#F8FAFC;border:1px solid #EEF2F6;padding:4px 18px}
+.wf-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid #E5EAF0}
+.wf-row:last-child{border-bottom:0}
+.wf-row span:first-child{font-size:15px;font-weight:600;color:#1E293B}
+.wf-row span:last-child{font-size:15.5px;font-weight:700;color:#0F2233;text-align:right}
+.wf-note{margin:14px 0 0;padding:12px 14px;border-radius:8px;font-size:14.5px;line-height:1.55;border-left:4px solid}
+.wf-how{margin-top:16px;padding:14px 16px;border-radius:8px;background:#FFFFFF;border:1px solid #E2E8F0}
+.wf-how p{margin:0 0 8px;font-size:14.5px;font-weight:700;color:#0F2233}
+.wf-how ol{margin:0;padding-left:20px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;line-height:1.75;color:#334155}
+.wf-alert{padding:16px 18px;border-radius:10px;background:#FEF2F2;border:1px solid #FECACA;color:#7F1D1D;font-size:15px;line-height:1.55}
+.wf-ctas{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.wf-disc{margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#64748B}
+.wf-limit{margin:14px 0 0;font-size:13.5px;line-height:1.55;color:#475569}
+.wf-fig{margin:0;overflow-x:auto;border-radius:10px;border:1px solid #EEF2F6;background:#FFFFFF}
+.wf-fig img{display:block;width:100%;min-width:640px;height:auto}
+.wf-cap{margin:12px 0 0;font-size:14px;line-height:1.55;color:#475569}
+.wf-tbl-wrap{overflow-x:auto;margin:0 -26px -26px;border-top:1px solid #E2E8F0}
+.wf-tbl{width:100%;min-width:640px;border-collapse:collapse;font-size:14.5px}
+.wf-tbl th{text-align:left;padding:13px 16px;background:#F8FAFC;color:#1E293B;font-size:13.5px;font-weight:700;border-bottom:1px solid #E2E8F0}
+.wf-tbl td{padding:13px 16px;border-bottom:1px solid #EEF2F6;color:#334155;vertical-align:top}
+.wf-tbl tr:last-child td{border-bottom:0}
+.wf-tbl td:first-child{font-weight:600;color:#0F2233}
+.wf-chart{width:100%;height:auto;display:block;min-width:600px}
+.wf-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:13.5px;color:#334155}
+.wf-legend span{display:inline-flex;align-items:center;gap:7px}
+.wf-legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
+.wf-meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.wf-meta ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;color:#334155}
+.wf-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
+.wf-links a{font-size:14.5px;font-weight:600}
+.wf-status{margin:14px 0 0;padding:11px 13px;border-radius:8px;background:#F1F5F9;font-size:13.5px;line-height:1.55;color:#334155}
+@media (max-width:900px){.wf-two,.wf-meta{grid-template-columns:1fr}.wf-page{padding:28px 16px 56px;gap:22px}.wf-card{padding:20px}.wf-tbl-wrap{margin:0 -20px -20px}}
+@media (max-width:520px){.wf-fields{grid-template-columns:1fr}.wf-lead{font-size:16.5px}}
+</style>
 </helmet>
-<main id="main" style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; max-width: 1200px; margin: 0 auto; padding: 44px 20px 72px; display: flex; flex-direction: column; gap: 26px; box-sizing: border-box">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
-<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">{{ c.h1 }}</h1>
-<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">{{ c.lead }}</p>
-<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">{{ c.badge }}</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; align-items: start">
-<form onSubmit="{{ c.noSubmit }}" aria-label="Inputs" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">{{ c.inTitle }}</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px">
+<main id="main" class="wf-page">
+<header class="wf-hero">
+<h1 class="wf-h1">{{ c.h1 }}</h1>
+<p class="wf-lead">{{ c.lead }}</p>
+<p class="wf-pill">{{ c.badge }}</p>
+</header>
+<div class="wf-two">
+<form class="wf-card" onSubmit="{{ c.noSubmit }}" aria-label="Inputs">
+<h2>{{ c.inTitle }}</h2>
+<div class="wf-fields">
 <sc-for list="{{ c.fields }}" as="f" hint-placeholder-count="4">
-<div style="display: flex; flex-direction: column; gap: 6px; grid-column: {{ f.span }}">
-<sc-if value="{{ f.isNum }}" hint-placeholder-val="{{ true }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<span style="display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 12px; border: 1px solid {{ f.border }}; border-radius: 8px; background: #FFFFFF"><input type="number" step="any" value="{{ f.value }}" onChange="{{ f.onChange }}" aria-invalid="{{ f.invalid }}" style="flex: 1; min-width: 0; border: 0; height: 40px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A; background: transparent"><span style="font-size: 13px; color: #64748B; white-space: nowrap">{{ f.unit }}</span></span></label></sc-if>
-<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ false }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<input value="{{ f.value }}" onChange="{{ f.onChange }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 15px"></label></sc-if>
-<sc-if value="{{ f.isDate }}" hint-placeholder-val="{{ false }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<input type="date" value="{{ f.value }}" onChange="{{ f.onChange }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 15px"></label></sc-if>
-<sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<select value="{{ f.value }}" onChange="{{ f.onChange }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; font-size: 15px; color: #0F172A"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option value="{{ o.v }}">{{ o.l }}</option></sc-for></select></label></sc-if>
-<sc-if value="{{ f.isCheck }}" hint-placeholder-val="{{ false }}"><label style="display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 12px; border: 1px solid #E2E8F0; border-radius: 8px; font-size: 14.5px; font-weight: 600; color: #334155; cursor: pointer"><input type="checkbox" checked="{{ f.checked }}" onChange="{{ f.onChange }}" style="width: 20px; height: 20px; accent-color: #1F4E5F">{{ f.label }}</label></sc-if>
-<sc-if value="{{ f.hasHelp }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12.5px; line-height: 1.45; color: {{ f.helpColor }}">{{ f.help }}</span></sc-if>
+<div class="wf-field" style="grid-column: {{ f.span }}">
+<sc-if value="{{ f.isNum }}" hint-placeholder-val="{{ true }}"><label>{{ f.label }}<span class="wf-in" data-bad="{{ f.invalid }}"><input type="number" step="any" inputmode="decimal" value="{{ f.value }}" onChange="{{ f.onChange }}" aria-invalid="{{ f.invalid }}"><sc-if value="{{ f.unit }}" hint-placeholder-val="{{ true }}"><span class="wf-unit">{{ f.unit }}</span></sc-if></span></label></sc-if>
+<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ false }}"><label>{{ f.label }}<span class="wf-in"><input value="{{ f.value }}" onChange="{{ f.onChange }}"></span></label></sc-if>
+<sc-if value="{{ f.isDate }}" hint-placeholder-val="{{ false }}"><label>{{ f.label }}<span class="wf-in"><input type="date" value="{{ f.value }}" onChange="{{ f.onChange }}"></span></label></sc-if>
+<sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><label>{{ f.label }}<span class="wf-in"><select value="{{ f.value }}" onChange="{{ f.onChange }}"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option value="{{ o.v }}">{{ o.l }}</option></sc-for></select></span></label></sc-if>
+<sc-if value="{{ f.isCheck }}" hint-placeholder-val="{{ false }}"><label class="wf-check"><input type="checkbox" checked="{{ f.checked }}" onChange="{{ f.onChange }}">{{ f.label }}</label></sc-if>
+<sc-if value="{{ f.hasHelp }}" hint-placeholder-val="{{ false }}"><span class="wf-help" style="color: {{ f.helpColor }}">{{ f.help }}</span></sc-if>
 </div>
 </sc-for>
 </div>
-<sc-if value="{{ c.hasAssume }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0; font-size: 13px; line-height: 1.55; color: #475569"><b>Default assumptions:</b> {{ c.assume }}</p></sc-if>
+<sc-if value="{{ c.hasAssume }}" hint-placeholder-val="{{ true }}"><p class="wf-assume"><b>Assumptions:</b> {{ c.assume }}</p></sc-if>
+<a class="wf-btn wf-btn-block wf-calc" href="#results">{{ c.calcLabel }}</a>
 </form>
-<section aria-label="Results" aria-live="polite" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">{{ c.outTitle }}</h2>
+<section class="wf-card" id="results" aria-label="Results" aria-live="polite">
+<h2>{{ c.outTitle }}</h2>
 <sc-if value="{{ c.ok }}" hint-placeholder-val="{{ true }}">
-<div style="padding: 20px; border-radius: 12px; background: #1F4E5F; color: #FFFFFF; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; font-weight: 600; color: #BAE6FD; text-transform: uppercase; letter-spacing: 0.06em">{{ c.headLabel }}</span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 34px; font-weight: 700; line-height: 1.2">{{ c.headValue }}</span>
-<span style="font-size: 14.5px; line-height: 1.5; color: #E2E8F0">{{ c.headSub }}</span>
+<div class="wf-result">
+<span class="wf-result-l">{{ c.headLabel }}</span>
+<span class="wf-result-v">{{ c.headValue }}</span>
+<span class="wf-result-s">{{ c.headSub }}</span>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
-<sc-for list="{{ c.tiles }}" as="t" hint-placeholder-count="4"><div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">{{ t.label }}</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 19px; font-weight: 700; color: #0F172A">{{ t.value }}</span></div></sc-for>
-</div>
-<sc-for list="{{ c.notes }}" as="n" hint-placeholder-count="1"><p role="note" style="margin: 0; padding: 12px 14px; border-radius: 10px; background: {{ n.bg }}; border: 1px solid {{ n.border }}; color: {{ n.fg }}; font-size: 14px; line-height: 1.5"><b>{{ n.title }}</b> {{ n.text }}</p></sc-for>
-<sc-if value="{{ c.hasSteps }}" hint-placeholder-val="{{ true }}">
-<div style="padding: 14px 16px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0">
-<p style="margin: 0 0 8px; font-size: 14px; font-weight: 700; color: #0F172A">How this was calculated</p>
-<ol style="margin: 0; padding-left: 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.85; color: #334155"><sc-for list="{{ c.steps }}" as="s" hint-placeholder-count="3"><li>{{ s }}</li></sc-for></ol>
-</div>
+<sc-if value="{{ c.hasTiles }}" hint-placeholder-val="{{ true }}"><div class="wf-rows"><sc-for list="{{ c.tiles }}" as="t" hint-placeholder-count="4"><div class="wf-row"><span>{{ t.label }}</span><span>{{ t.value }}</span></div></sc-for></div></sc-if>
+<sc-for list="{{ c.notes }}" as="n" hint-placeholder-count="1"><p role="note" class="wf-note" style="background: {{ n.bg }}; border-color: {{ n.border }}; color: {{ n.fg }}"><b>{{ n.title }}</b> {{ n.text }}</p></sc-for>
+<sc-if value="{{ c.hasSteps }}" hint-placeholder-val="{{ true }}"><div class="wf-how"><p>How this was calculated</p><ol><sc-for list="{{ c.steps }}" as="s" hint-placeholder-count="3"><li>{{ s }}</li></sc-for></ol></div></sc-if>
 </sc-if>
-</sc-if>
-<sc-if value="{{ c.bad }}" hint-placeholder-val="{{ false }}">
-<div role="alert" style="padding: 18px; border-radius: 12px; background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B; font-size: 15px; line-height: 1.5"><b>Check your inputs.</b> {{ c.error }}</div>
-</sc-if>
-<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #475569">{{ c.limit }}</p>
-<div style="padding: 18px; border-radius: 12px; border: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #0F172A">Next steps</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px"><sc-for list="{{ c.next }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: {{ l.bg }}; color: {{ l.fg }}; border: 1px solid {{ l.border }}; font-weight: 700; font-size: 14px; text-decoration: none">{{ l.label }}</a></sc-for></div>
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Disclosure: product and quote links may be affiliate or referral links. Results never depend on them. <a href="Methodology.dc.html" style="color: #1F4E5F">How we make money</a></p>
-</div>
+<sc-if value="{{ c.bad }}" hint-placeholder-val="{{ false }}"><div role="alert" class="wf-alert"><b>Check your inputs.</b> {{ c.error }}</div></sc-if>
+<p class="wf-limit">{{ c.limit }}</p>
+<div class="wf-ctas"><sc-for list="{{ c.next }}" as="l" hint-placeholder-count="2"><a class="{{ l.cls }}" href="{{ l.href }}">{{ l.label }} →</a></sc-for></div>
+<p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="trust-affiliate-disclosure.dc.html">How we make money</a></p>
 </section>
 </div>
+<sc-if value="{{ c.hasChart }}" hint-placeholder-val="{{ false }}">
+<section class="wf-card" aria-label="Chart">
+<h2>{{ c.ch.title }}</h2>
+<div style="overflow-x: auto">
+<svg class="wf-chart" viewBox="0 0 960 380" role="img" aria-label="{{ c.ch.title }}">
+<sc-for list="{{ c.ch.grid }}" as="g" hint-placeholder-count="5"><line x1="80" x2="940" y1="{{ g.y }}" y2="{{ g.y }}" stroke="#E2E8F0" stroke-width="1"></line><text x="70" y="{{ g.ty }}" text-anchor="end" font-size="13" fill="#64748B" font-family="Inter, sans-serif">{{ g.label }}</text></sc-for>
+<sc-for list="{{ c.ch.bars }}" as="b" hint-placeholder-count="6"><rect x="{{ b.x }}" y="{{ b.y }}" width="{{ b.w }}" height="{{ b.h }}" fill="{{ b.fill }}" rx="2"><title>{{ b.tip }}</title></rect><sc-if value="{{ b.showVal }}" hint-placeholder-val="{{ false }}"><text x="{{ b.tx }}" y="{{ b.ty }}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#FFFFFF" font-family="Inter, sans-serif">{{ b.val }}</text></sc-if></sc-for>
+<sc-for list="{{ c.ch.lines }}" as="l" hint-placeholder-count="2"><polyline points="{{ l.points }}" fill="none" stroke="{{ l.color }}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><sc-for list="{{ l.dots }}" as="d" hint-placeholder-count="5"><circle cx="{{ d.x }}" cy="{{ d.y }}" r="5" fill="{{ l.color }}" stroke="#FFFFFF" stroke-width="2"><title>{{ d.tip }}</title></circle></sc-for></sc-for>
+<sc-for list="{{ c.ch.tops }}" as="t" hint-placeholder-count="6"><text x="{{ t.x }}" y="{{ t.y }}" text-anchor="middle" font-size="13" font-weight="700" fill="#0F2233" font-family="Inter, sans-serif">{{ t.label }}</text></sc-for>
+<sc-for list="{{ c.ch.xl }}" as="x" hint-placeholder-count="6"><text x="{{ x.x }}" y="352" text-anchor="middle" font-size="13" fill="#475569" font-family="Inter, sans-serif">{{ x.label }}</text></sc-for>
+<line x1="80" x2="940" y1="320" y2="320" stroke="#94A3B8" stroke-width="1.2"></line>
+</svg>
+</div>
+<div class="wf-legend"><sc-for list="{{ c.ch.legend }}" as="g" hint-placeholder-count="3"><span><i style="background: {{ g.color }}"></i>{{ g.name }}</span></sc-for></div>
+<sc-if value="{{ c.ch.note }}" hint-placeholder-val="{{ false }}"><p class="wf-cap">{{ c.ch.note }}</p></sc-if>
+</section>
+</sc-if>
 <sc-if value="{{ c.hasDiagram }}" hint-placeholder-val="{{ false }}">
-<section aria-label="Diagram" style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">{{ c.dgTitle }}</h2>
-<div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ c.dgSrc }}" alt="{{ c.dgAlt }}" style="display: block; width: 100%; min-width: 680px; height: auto"></div>
+<section class="wf-card" aria-label="Diagram">
+<h2>{{ c.dgTitle }}</h2>
+<figure class="wf-fig"><img src="{{ c.dgSrc }}" alt="{{ c.dgAlt }}" loading="lazy" decoding="async"></figure>
+<sc-if value="{{ c.dgCap }}" hint-placeholder-val="{{ false }}"><p class="wf-cap">{{ c.dgCap }}</p></sc-if>
 </section>
 </sc-if>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; align-items: start">
-<section aria-label="Methodology" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">Methodology &amp; formula</h2>
-<ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.7; color: #334155"><sc-for list="{{ c.method }}" as="m" hint-placeholder-count="3"><li>{{ m }}</li></sc-for></ul>
+<sc-if value="{{ c.hasTable }}" hint-placeholder-val="{{ false }}">
+<section class="wf-card" aria-label="Reference table">
+<h2>{{ c.tb.title }}</h2>
+<sc-if value="{{ c.tb.sub }}" hint-placeholder-val="{{ false }}"><p class="wf-cap" style="margin: -8px 0 16px">{{ c.tb.sub }}</p></sc-if>
+<div class="wf-tbl-wrap"><table class="wf-tbl"><thead><tr><sc-for list="{{ c.tb.head }}" as="h" hint-placeholder-count="4"><th scope="col">{{ h }}</th></sc-for></tr></thead><tbody><sc-for list="{{ c.tb.rows }}" as="r" hint-placeholder-count="4"><tr><sc-for list="{{ r.cells }}" as="v" hint-placeholder-count="4"><td>{{ v }}</td></sc-for></tr></sc-for></tbody></table></div>
 </section>
-<section aria-label="Sources" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">Sources &amp; related guides</h2>
-<ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #334155"><sc-for list="{{ c.sources }}" as="s" hint-placeholder-count="2"><li>{{ s }} [link · dates]</li></sc-for></ul>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 16px"><sc-for list="{{ c.related }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" style="font-size: 14.5px; font-weight: 600; color: #1F4E5F">{{ l.label }}</a></sc-for></div>
-<p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.55; color: #334155"><b>Editorial status:</b> Written by [Author name, role]. Formula not yet reviewed by a named, qualified specialist. <a href="Methodology.dc.html" style="color: #1F4E5F">Report a correction</a></p>
+</sc-if>
+<div class="wf-meta">
+<section class="wf-card" aria-label="Methodology">
+<h2>Methodology &amp; formula</h2>
+<ul><sc-for list="{{ c.method }}" as="m" hint-placeholder-count="3"><li>{{ m }}</li></sc-for></ul>
+</section>
+<section class="wf-card" aria-label="Sources">
+<h2>Sources &amp; related guides</h2>
+<ul><sc-for list="{{ c.sources }}" as="s" hint-placeholder-count="2"><li>{{ s }}</li></sc-for></ul>
+<div class="wf-links"><sc-for list="{{ c.related }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}">{{ l.label }}</a></sc-for></div>
+<p class="wf-status"><b>Editorial status:</b> Written by the WaterFiltrationMaintenance.com editorial team. Formula not yet reviewed by a named, qualified specialist. <a href="trust-corrections.dc.html">Report a correction</a></p>
 </section>
 </div>
 </main>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"calc":{"editor":null},"$preview":{"width":1440,"height":2200}}'>
+<script type="text/x-dc" data-dc-script data-props='{"calc":{"editor":null},"$preview":{"width":1440,"height":2400}}'>
+const PAL = ['#1F4E5F', '#4A8A9E', '#9CC3CF', '#2E9E6A', '#E8A33D', '#94A3B8'];
+function nice(max) {
+  if (!(max > 0)) return 1;
+  const p = Math.pow(10, Math.floor(Math.log10(max)));
+  const f = max / p;
+  return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
+}
+function short(v, unit) {
+  const a = Math.abs(v);
+  const s = a >= 1e6 ? (v / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : a >= 10000 ? Math.round(v / 1000) + 'k' : Math.round(v).toLocaleString('en-US');
+  return unit === '$' ? '$' + s : s + (unit ? ' ' + unit : '');
+}
+function chart(ch) {
+  if (!ch || !ch.labels || !ch.labels.length || !ch.series || !ch.series.length) return null;
+  const X0 = 80, X1 = 940, Y0 = 320, Y1 = 30, n = ch.labels.length, unit = ch.unit || '';
+  const series = ch.series.map((s, i) => ({ name: s.name, values: s.values.map(v => (isFinite(v) ? v : 0)), color: s.color || PAL[i % PAL.length] }));
+  const stacked = ch.kind !== 'line' && ch.kind !== 'grouped';
+  let max = 0;
+  for (let i = 0; i < n; i++) {
+    if (stacked) max = Math.max(max, series.reduce((a, s) => a + Math.max(0, s.values[i]), 0));
+    else series.forEach(s => { max = Math.max(max, s.values[i]); });
+  }
+  const top = nice(max * 1.08);
+  const yy = (v) => Y0 - (v / top) * (Y0 - Y1);
+  const grid = [0, 0.25, 0.5, 0.75, 1].map(f => ({ y: yy(top * f), ty: yy(top * f) + 4, label: short(top * f, unit) }));
+  const step = (X1 - X0) / n;
+  const xl = ch.labels.map((l, i) => ({ x: X0 + step * (i + 0.5), label: l }));
+  const bars = [], tops = [], lines = [];
+  if (ch.kind === 'line') {
+    series.forEach(s => {
+      const dots = s.values.map((v, i) => ({ x: X0 + step * (i + 0.5), y: yy(v), tip: s.name + ' · ' + ch.labels[i] + ': ' + short(v, unit) }));
+      lines.push({ color: s.color, points: dots.map(d => d.x.toFixed(1) + ',' + d.y.toFixed(1)).join(' '), dots });
+      const last = dots[dots.length - 1];
+      tops.push({ x: last.x, y: last.y - 12, label: short(s.values[s.values.length - 1], unit) });
+    });
+  } else if (ch.kind === 'grouped') {
+    const bw = Math.min(46, (step * 0.78) / series.length);
+    for (let i = 0; i < n; i++) series.forEach((s, j) => {
+      const v = Math.max(0, s.values[i]), x = X0 + step * (i + 0.5) - (bw * series.length) / 2 + j * bw, y = yy(v);
+      bars.push({ x, y, w: bw - 4, h: Y0 - y, fill: s.color, tip: s.name + ' · ' + ch.labels[i] + ': ' + short(v, unit), showVal: false });
+      tops.push({ x: x + (bw - 4) / 2, y: y - 7, label: short(v, unit) });
+    });
+  } else {
+    const bw = Math.min(70, step * 0.62);
+    for (let i = 0; i < n; i++) {
+      let acc = 0;
+      const x = X0 + step * (i + 0.5) - bw / 2;
+      series.forEach(s => {
+        const v = Math.max(0, s.values[i]);
+        if (!v) return;
+        const y = yy(acc + v), h = yy(acc) - y;
+        bars.push({ x, y, w: bw, h, fill: s.color, tip: s.name + ' · ' + ch.labels[i] + ': ' + short(v, unit), showVal: h > 22 && bw > 44, tx: x + bw / 2, ty: y + h / 2 + 4.5, val: short(v, unit) });
+        acc += v;
+      });
+      tops.push({ x: x + bw / 2, y: yy(acc) - 8, label: short(acc, unit) });
+    }
+  }
+  return { title: ch.title || 'Chart', grid, xl, bars, lines, tops, note: ch.note || '', legend: series.map(s => ({ name: s.name, color: s.color })) };
+}
 class Component extends DCLogic {
   renderVals() {
     const s = this.props.calc || { h1: 'Calculator', lead: 'Tool pages pass inputs, results and methodology into this template.', fields: [], ok: false, bad: false, method: [], sources: [], related: [], next: [] };
-    const toneMap = { warn: ['#FFFBEB','#FDE68A','#92400E'], danger: ['#FEF2F2','#FECACA','#991B1B'], ok: ['#ECFDF5','#A7F3D0','#065F46'], info: ['#F0F9FF','#BAE6FD','#0C4A6E'] };
+    const toneMap = { warn: ['#FFFBEB','#E8A33D','#92400E'], danger: ['#FEF2F2','#DC2626','#991B1B'], ok: ['#ECFDF5','#16A34A','#065F46'], info: ['#F0F9FF','#0284C7','#0C4A6E'] };
     const fields = (s.fields || []).map(f => {
       const type = f.type || 'number';
       return { label: f.label, unit: f.unit || '', value: f.value, onChange: f.onChange, options: f.options || [], checked: !!f.checked,
         isNum: type === 'number', isText: type === 'text', isDate: type === 'date', isSelect: type === 'select', isCheck: type === 'check',
-        span: f.wide ? '1 / -1' : 'auto', border: f.error ? '#B91C1C' : '#CBD5E1', invalid: f.error ? 'true' : 'false',
+        span: f.wide ? '1 / -1' : 'auto', invalid: f.error ? 'true' : 'false',
         help: f.error || f.help || '', hasHelp: !!(f.error || f.help), helpColor: f.error ? '#B91C1C' : '#64748B' };
     });
+    const ch = s.ok ? chart(s.chart) : null;
+    const tb = s.table && s.table.rows && s.table.rows.length ? { title: s.table.title, sub: s.table.sub || '', head: s.table.head, rows: s.table.rows.map(r => ({ cells: r })) } : null;
     return { c: {
-      h1: s.h1, lead: s.lead, badge: s.badge || 'Formula v1.0 · Last verified [date] · Technical review: not yet reviewed',
-      inTitle: s.inTitle || '1. Your inputs', outTitle: s.outTitle || '2. Estimated result', fields,
-      hasAssume: !!s.assume, assume: s.assume || '',
+      h1: s.h1, lead: s.lead, badge: s.badge || 'Formula v1.0 · Sources cited below · Updated December 2026',
+      inTitle: s.inTitle || '1. Enter your details', outTitle: s.outTitle || '2. Your result', fields,
+      calcLabel: s.calcLabel || 'Calculate', hasAssume: !!s.assume, assume: s.assume || '',
       ok: !!s.ok, bad: !!s.bad, error: s.error || '', headLabel: s.headLabel || '', headValue: s.headValue || '', headSub: s.headSub || '',
-      tiles: s.tiles || [], steps: s.steps || [], hasSteps: (s.steps || []).length > 0,
+      tiles: s.tiles || [], hasTiles: (s.tiles || []).length > 0, steps: s.steps || [], hasSteps: (s.steps || []).length > 0,
       notes: (s.notes || []).map(n => { const t = toneMap[n.tone] || toneMap.warn; return { title: n.title || '', text: n.text, bg: t[0], border: t[1], fg: t[2] }; }),
       limit: s.limit || 'Planning estimate only.',
-      next: (s.next || []).map((l, i) => ({ label: l.label, href: l.href, bg: i === 0 ? '#E8A33D' : '#FFFFFF', fg: i === 0 ? '#1E293B' : '#1F4E5F', border: i === 0 ? '#E8A33D' : '#CBD5E1' })),
-      hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '',
+      next: (s.next || []).map((l, i) => ({ label: l.label, href: l.href, cls: i === 0 ? 'wf-btn wf-btn-block' : 'wf-btn wf-btn-o wf-btn-block' })),
+      hasChart: !!ch, ch: ch || {},
+      hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCap: s.diagram ? s.diagram.caption || '' : '',
+      hasTable: !!tb, tb: tb || {},
       method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault()
     } };
   }

@@ -200,7 +200,7 @@ fs.writeFileSync(path.join(pagesDir, '_footer.html'), new Renderer(REG, { link, 
 let css = '';
 const seenCss = new Set();
 for (const h of helmetAll.keys()) for (const m of h.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
-  for (const line of m[1].split('\n').map(x => x.trim()).filter(Boolean)) if (!seenCss.has(line)) { seenCss.add(line); css += line + '\n'; }
+  const block = m[1].trim(); if (!seenCss.has(block)) { seenCss.add(block); css += block + '\n'; }
 }
 fs.writeFileSync(path.join(OUT, 'app', 'globals.css'), '/* Generated from the canvas components by sitebuild/build.js */\n' + css);
 fs.copyFileSync(path.join(__dirname, 'src', 'site.js'), path.join(OUT, 'public', '_dc', 'site.js'));
@@ -212,6 +212,8 @@ for (const k of Object.keys(imageBlobs)) for (const suf of ['', '-768']) {
   const p = path.join(SRCDIR, 'images', k + suf + '.webp');
   if (fs.existsSync(p)) fs.copyFileSync(p, path.join(OUT, 'public', 'images', k + suf + '.webp'));
 }
+fs.mkdirSync(path.join(OUT, 'public', 'icons'), { recursive: true });
+for (const f of fs.readdirSync(path.join(SRCDIR, 'icons'))) fs.copyFileSync(path.join(SRCDIR, 'icons', f), path.join(OUT, 'public', 'icons', f));
 for (const k of Object.values(DIAG)) fs.copyFileSync(path.join(SRCDIR, 'diagrams', k + '.svg'), path.join(OUT, 'public', 'diagrams', k + '.svg'));
 
 console.log(JSON.stringify({ pages: out.length, interactive: out.filter(p => p.bundle).length, faqPages: out.filter(p => p.faq.length).length,

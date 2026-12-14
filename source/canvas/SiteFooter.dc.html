@@ -8,54 +8,57 @@
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}</style>
+<style>
+.wf-foot{background:#1B4352;color:#CFE0E6;margin-top:0}
+.wf-foot-in{max-width:1240px;margin:0 auto;padding:52px 24px 28px}
+.wf-foot-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.wf-foot h2{margin:0 0 14px;font-size:16px;font-weight:700;color:#FFFFFF}
+.wf-foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.wf-foot a{color:#CFE0E6;text-decoration:none;font-size:14.5px}
+.wf-foot a:hover{color:#FFFFFF;text-decoration:underline}
+.wf-foot-note{margin:36px 0 0;font-size:13px;line-height:1.6;color:#A9C4CE;text-align:center;max-width:860px;margin-left:auto;margin-right:auto}
+.wf-foot-bar{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:#A9C4CE}
+.wf-foot-bar nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:860px){.wf-foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.wf-foot-grid{grid-template-columns:1fr}.wf-foot-in{padding:40px 18px 24px}}
+</style>
 </helmet>
-<footer style="font-family: Inter, system-ui, sans-serif; background: #1F4E5F; color: #E2E8F0; width: 100%">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 20px 28px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Water Filtration</h2>
-<a href="bg-whole-house-filters.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Whole-house filters</a>
-<a href="bg-reverse-osmosis.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Reverse osmosis systems</a>
-<a href="bg-water-softeners.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water softeners</a>
-<a href="FilterFinder.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Replacement filters</a>
-<a href="hub-treatment.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Treatment technologies</a>
+<footer class="wf-foot">
+<div class="wf-foot-in">
+<div class="wf-foot-grid">
+<section><h2>Water Filtration</h2><ul>
+<li><a href="bg-whole-house-filters.dc.html">Whole-house filters</a></li>
+<li><a href="bg-reverse-osmosis.dc.html">Reverse osmosis systems</a></li>
+<li><a href="bg-water-softeners.dc.html">Water softeners</a></li>
+<li><a href="hub-treatment.dc.html">Treatment technologies</a></li>
+<li><a href="hub-products.dc.html">Brands &amp; replacement filters</a></li>
+</ul></section>
+<section><h2>Well &amp; Septic</h2><ul>
+<li><a href="HubWell.dc.html">Private well systems</a></li>
+<li><a href="well-pressure-tanks.dc.html">Pumps &amp; pressure tanks</a></li>
+<li><a href="hub-septic.dc.html">Septic care</a></li>
+<li><a href="hub-problems.dc.html">Problems &amp; troubleshooting</a></li>
+<li><a href="cost-septic.dc.html">Cost guides</a></li>
+</ul></section>
+<section><h2>Calculators &amp; Data</h2><ul>
+<li><a href="ToolsHub.dc.html">All calculators &amp; tools</a></li>
+<li><a href="ReportAnalyzer.dc.html">Water test analyzer</a></li>
+<li><a href="SystemBuilder.dc.html">Treatment system builder</a></li>
+<li><a href="hub-states.dc.html">50-state directory</a></li>
+<li><a href="LocalLookup.dc.html">ZIP water lookup</a></li>
+</ul></section>
+<section><h2>About &amp; Policies</h2><ul>
+<li><a href="trust-about.dc.html">About us</a></li>
+<li><a href="trust-editorial-policy.dc.html">Editorial policy</a></li>
+<li><a href="Methodology.dc.html">Calculation methodology</a></li>
+<li><a href="trust-corrections.dc.html">Corrections policy</a></li>
+<li><a href="trust-contact.dc.html">Contact us</a></li>
+</ul></section>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Well &amp; Septic</h2>
-<a href="HubWell.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Private well systems</a>
-<a href="HubWell.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Well pumps &amp; pressure tanks</a>
-<a href="hub-septic.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Septic systems</a>
-<a href="Troubleshoot.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Problems &amp; troubleshooting</a>
-<a href="cost-septic.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Cost guides</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">Tools &amp; Data</h2>
-<a href="ToolsHub.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">All 34 tools</a>
-<a href="ReportAnalyzer.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water quality report analyzer</a>
-<a href="SystemBuilder.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Treatment system builder</a>
-<a href="hub-states.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Water resources by state</a>
-<a href="LocalLookup.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Find a professional</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #FFFFFF">About &amp; Policies</h2>
-<a href="trust-about.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">About us</a>
-<a href="trust-editorial-policy.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Editorial policy</a>
-<a href="Methodology.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Research &amp; calculation methodology</a>
-<a href="trust-corrections.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Corrections policy</a>
-<a href="trust-contact.dc.html" style="color: #CBD5E1; font-size: 14px; text-decoration: none">Contact us</a>
-</div>
-</div>
-<p style="margin: 0; padding: 16px 18px; border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; font-size: 13.5px; line-height: 1.6; color: #CBD5E1">Educational information only. It does not replace certified laboratory interpretation, public-health instructions, licensed design, local permits, manufacturer instructions or emergency services. Some links are affiliate or referral links; we may earn a commission at no extra cost to you. <a href="trust-affiliate-disclosure.dc.html" style="color: #FFFFFF; font-weight: 600">Affiliate &amp; advertising disclosure</a></p>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 13.5px">
-<span style="color: #CBD5E1">© 2026 WaterFiltrationMaintenance.com</span>
-<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 6px 18px">
-<a href="trust-privacy.dc.html" style="color: #CBD5E1">Privacy</a>
-<a href="trust-terms.dc.html" style="color: #CBD5E1">Terms of use</a>
-<a href="trust-disclaimer.dc.html" style="color: #CBD5E1">Engineering &amp; safety disclaimer</a>
-<a href="trust-accessibility.dc.html" style="color: #CBD5E1">Accessibility statement</a>
-</nav>
+<p class="wf-foot-note">Educational reference only. It does not replace certified laboratory results, public-health instructions, licensed design, local permits, manufacturer instructions or emergency services. Some links are affiliate or referral links; we may earn a commission at no extra cost to you. <a href="trust-affiliate-disclosure.dc.html">Affiliate &amp; advertising disclosure</a></p>
+<div class="wf-foot-bar">
+<span>© 2026 WaterFiltrationMaintenance.com</span>
+<nav aria-label="Legal"><a href="trust-privacy.dc.html">Privacy Policy</a><a href="trust-terms.dc.html">Terms of Use</a><a href="trust-disclaimer.dc.html">Safety Disclaimer</a><a href="trust-accessibility.dc.html">Accessibility</a></nav>
 </div>
 </div>
 </footer>

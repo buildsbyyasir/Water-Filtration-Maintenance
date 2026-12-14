@@ -13,6 +13,13 @@
       window.location.href = '/search' + (q ? '?q=' + encodeURIComponent(q) : '');
       return;
     }
+    if (f.hasAttribute('data-go')) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var sel = f.querySelector('select');
+      if (sel && sel.value) window.location.href = sel.value;
+      return;
+    }
     if (f.getAttribute('onsubmit') === 'return false') {
       var note = f.querySelector('[data-form-note]');
       if (!note) {
