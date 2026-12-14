@@ -22,7 +22,7 @@ const DIAG_BLOB = { train: '16ccb283883583915a1876058a857d2c', ro: 'e1c4137a7c80
   pou: 'db8d67af39f38ebf2e4514bd44e250b0', di: '1d3577abe8e92da0821fc3d3a510d171', sewer: '42f7896cd31ac702e863de9e00a01712',
   expansion: '5542506be5a6b57ff757e0c3cb3f8358', sump: '51beffb0f38434e730c673b40b26e103', frenchdrain: '504fa957f5a40e07a4eb47f3c07c41a2',
   rain: 'a814bdd3a60026be945aff4225f803a1' };
-const SRC = {};
+const SRC = { '/_blob/f690a8a09e4b315a9cdad5015ef408ca': '/brand/logo-header.webp' };
 for (const [k, b] of Object.entries(imageBlobs)) SRC[b] = '/images/' + k + '.webp';
 for (const [k, b] of Object.entries(DIAG_BLOB)) SRC['/_blob/' + b] = '/diagrams/' + DIAG[k] + '.svg';
 
