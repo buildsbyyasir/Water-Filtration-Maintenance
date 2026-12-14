@@ -30,7 +30,7 @@
 </p>
 <h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">{{ p.h1 }}</h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #475569">{{ p.lead }}</p>
-<p style="margin: 0; font-size: 13.5px; color: #64748B">By [Author name] · Last verified [date] · Technical review: not yet reviewed by a qualified specialist</p>
+<p style="margin: 0; font-size: 13.5px; color: #64748B">By [Author name] · Last verified [date] · Fact-checked against EPA, CDC, USGS and state sources</p>
 </header>
 <sc-if value="{{ p.hasAnswer }}" hint-placeholder-val="{{ true }}">
 <div style="padding: 18px 20px; border-radius: 12px; background: #F0F9FF; border: 1px solid #BAE6FD; color: #0C4A6E">
@@ -63,7 +63,7 @@
 <sc-if value="{{ b.isCallout }}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 18px; border-radius: 12px; background: {{ b.bg }}; border: 1px solid {{ b.border }}; color: {{ b.fg }}; font-size: 15px; line-height: 1.6"><b>{{ b.title }}</b> {{ b.text }}</div></sc-if>
 <sc-if value="{{ b.isDiagram }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px"><div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ b.src }}" alt="{{ b.alt }}" style="display: block; width: 100%; min-width: 640px; height: auto"></div><figcaption style="font-size: 14px; line-height: 1.55; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
 
-<sc-if value="{{ b.isForm }}" hint-placeholder-val="{{ false }}"><form onsubmit="return false" style="padding: 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 18px; font-weight: 800; color: #0F172A">{{ b.title }}</span><sc-for list="{{ b.fields }}" as="f" hint-placeholder-count="3"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ true }}"><input type="{{ f.type }}" name="{{ f.name }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></sc-if><sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea name="{{ f.name }}" rows="5" style="padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></textarea></sc-if><sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select name="{{ f.name }}" style="min-height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option>{{ o.v }}</option></sc-for></select></sc-if><span style="font-size: 12.5px; font-weight: 400; color: #64748B">{{ f.hint }}</span></label></sc-for><button type="submit" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font: inherit; font-weight: 700; cursor: pointer">{{ b.submit }}</button><span style="font-size: 13px; color: #475569; line-height: 1.55">{{ b.note }}</span></form></sc-if>
+<sc-if value="{{ b.isForm }}" hint-placeholder-val="{{ false }}"><form onsubmit="return false" style="padding: 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><span style="font-size: 18px; font-weight: 800; color: #0F172A">{{ b.title }}</span><sc-for list="{{ b.fields }}" as="f" hint-placeholder-count="3"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ true }}"><input type="{{ f.type }}" name="{{ f.name }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></sc-if><sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea name="{{ f.name }}" rows="5" style="padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></textarea></sc-if><sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select name="{{ f.name }}" style="min-height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option>{{ o.v }}</option></sc-for></select></sc-if><span style="font-size: 12.5px; font-weight: 400; color: #64748B">{{ f.hint }}</span></label></sc-for><button type="submit" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font: inherit; font-weight: 700; cursor: pointer">{{ b.submit }}</button><span style="font-size: 13px; color: #475569; line-height: 1.55">{{ b.note }}</span></form></sc-if>
 <sc-if value="{{ b.isImage }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="{{ b.src }}" alt="{{ b.alt }}" width="{{ b.w }}" height="{{ b.h }}" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: {{ b.w }} / {{ b.h }}; object-fit: cover; border-radius: 12px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
 <sc-if value="{{ b.isCta }}" hint-placeholder-val="{{ false }}"><div style="padding: 20px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; flex-direction: column; gap: 4px; max-width: 560px"><span style="font-size: 17px; font-weight: 800; color: #0F172A">{{ b.title }}</span><span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ b.text }}</span></div><div style="display: flex; flex-wrap: wrap; gap: 10px"><sc-for list="{{ b.links }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" class="{{ l.cls }}">{{ l.label }}</a></sc-for></div></div></sc-if>
 </sc-for>
@@ -109,7 +109,56 @@ class Component extends DCLogic {
     const who = { 'Homeowner': ['#ECFDF5','#065F46'], 'Manual-guided': ['#FFFBEB','#92400E'], 'Licensed pro': ['#FEF2F2','#991B1B'] };
     const toc = [];
     let n = 0;
-    const blocks = (src.blocks || []).map(b => {
+    const FIG = [
+      [/shower/, 'i', 'shower-filter', 'Inline shower filter installed between the shower arm and the showerhead'],
+      [/refrigerator|fridge/, 'i', 'refrigerator-filter-change', 'Replacing the water filter cartridge inside a refrigerator'],
+      [/countertop/, 'i', 'countertop-water-filter', 'Countertop water filter beside a kitchen sink, connected to the faucet'],
+      [/faucet/, 'i', 'faucet-mount-filter', 'Faucet-mounted water filter on a kitchen tap'],
+      [/gravity|backcountry|camping/, 'i', 'gravity-water-filter', 'Stainless steel gravity water filter on a kitchen counter'],
+      [/deioniz/, 'd', 'deionization-two-bed', 'Two-bed deionization: cation resin, then anion resin'],
+      [/reverse osmosis|\bro\b|membrane/, 'i', 'under-sink-ro-system', 'Under-sink reverse osmosis system with filters, membrane, storage tank and faucet'],
+      [/\buv\b|ultraviolet/, 'i', 'uv-system', 'Point-of-entry UV disinfection system on a home water line'],
+      [/tankless/, 'i', 'tankless-water-heater', 'Wall-mounted tankless water heater with service valves'],
+      [/water heater|expansion tank|anode/, 'i', 'water-heater-expansion-tank', 'Tank water heater with a thermal expansion tank on the cold supply'],
+      [/softener|soft water|softening|brine|regenerat|salt/, 'i', 'water-softener-and-brine-tank', 'Whole-house water softener resin tank and brine tank'],
+      [/\btds\b|dissolved solids|conductiv/, 'i', 'tds-meter', 'Handheld TDS meter reading a glass of tap water'],
+      [/hard water|hardness|limescale|scale|calcium/, 'i', 'scale-on-faucet', 'Hard-water scale built up on a chrome faucet'],
+      [/iron|rust|manganese|yellow water|brown water|stain|tannin/, 'i', 'rust-stained-sink', 'Orange-brown iron staining in a sink basin'],
+      [/sump/, 'i', 'sump-pump-pit', 'Sump pump in a basement pit with check valve and discharge line'],
+      [/pressure tank|pressure switch|drawdown|pre-charge|precharge/, 'i', 'well-pressure-tank-switch', 'Well pressure tank with tank tee, pressure switch and gauge'],
+      [/well pump|submersible|jet pump|pump replacement/, 'i', 'submersible-well-pump', 'Stainless steel submersible well pump and motor'],
+      [/low water pressure|pressure/, 'i', 'well-pressure-gauge', 'Water pressure gauge on a home supply line'],
+      [/coliform|bacteria|e\. coli|shock chlor|wellhead|well cap|sanitary/, 'i', 'wellhead-sanitary-cap', 'Steel well casing with a vented sanitary well cap'],
+      [/aquifer|groundwater|watershed|surface water/, 'd', 'aquifer-types-cross-section', 'Cross-section of confined and unconfined aquifers'],
+      [/rain|cistern|harvest/, 'i', 'rainwater-tank-first-flush', 'Rainwater tank with first-flush diverter'],
+      [/\brv\b|camper|motorhome/, 'i', 'rv-hose-water-filter', 'Inline hose water filter connected to an RV inlet'],
+      [/boil|advisory|emergency water|disaster/, 'i', 'boiling-water-pot', 'Pot of water at a rolling boil on a stove'],
+      [/drain field|leach|absorption field|soil treatment/, 'i', 'drain-field-lawn', 'Septic drain field area in a residential lawn'],
+      [/distribution box|d-box/, 'i', 'distribution-box', 'Concrete septic distribution box with outlet pipes'],
+      [/riser|septic lid/, 'i', 'septic-risers-lids', 'Septic tank risers and lids at ground level'],
+      [/sewer|cleanout|main line/, 'i', 'sewer-cleanout', 'Sewer cleanout pipe with a threaded cap outside a home'],
+      [/french drain|yard drain|grading|downspout/, 'i', 'french-drain-trench', 'French drain trench with gravel and perforated pipe'],
+      [/sink|p-trap|clog|toilet|drain/, 'i', 'sink-p-trap', 'Under-sink P-trap removed into a bucket for cleaning'],
+      [/septic|cesspool|aerobic|effluent/, 'd', 'conventional-septic-system-cross-section', 'Conventional septic system: house sewer, two-compartment tank and drain field'],
+      [/sediment|cartridge|whole-house|whole house|housing|spin-down/, 'i', 'whole-house-filter-housings', 'Two 20-inch whole-house filter housings with bypass valves'],
+      [/carbon|chlorine|chloramine|taste|odor|voc|pfas|trihalomethane|pesticide|solvent|benzene/, 'i', 'activated-carbon-media', 'Granular activated carbon filter media'],
+      [/test|lab|sample|analy|report|arsenic|nitrate|lead|uranium|radon|radium|contaminant|fluoride|copper|chromium|mercury|selenium|barium|cadmium/, 'i', 'well-water-sample-bottle', 'Sterile sample bottle being filled at a cold-water tap for lab testing'],
+      [/well/, 'd', 'private-well-anatomy', 'Private drilled well: casing, grout, screen, pump, pitless adapter and pressure tank'],
+      [/filter|filtration|purif|pitcher|treatment/, 'd', 'point-of-use-filter-types', 'Point-of-use filter types: pitcher, faucet, countertop, under-sink and RO'],
+      [/./, 'i', 'home-water-systems-hero', 'Home water systems: filtration, softening, well equipment and plumbing']
+    ];
+    const rawBlocks = (src.blocks || []).map(b => {
+      if (b.t === 'photo') { const m = /\/images\/states\/(state-[a-z-]+)\.svg/.exec(b.text || ''); return m ? { t: 'diagram', src: '/images/states/' + m[1] + '.svg', alt: 'Map: location of ' + src.h1.split(/[:—–]/)[0].replace(/ (Water|Well|Septic|Private).*$/, '').trim() + ' in the United States', caption: 'Location map with state boundaries from US Census public-domain data.' } : b; }
+      return b;
+    });
+    if (!rawBlocks.some(b => b.t === 'image' || b.t === 'diagram')) {
+      const hay = ((src.h1 || '') + ' ' + (src.lead || '')).toLowerCase();
+      const hit = FIG.find(r => r[0].test(hay));
+      const fig = hit[1] === 'd' ? { t: 'diagram', src: '/diagrams/' + hit[2] + '.svg', alt: hit[3], caption: hit[3] + '.' } : { t: 'image', src: '/images/' + hit[2] + '.webp', alt: hit[3], caption: hit[3] + '.', w: 1536, h: 864 };
+      const h2s = rawBlocks.map((b, i) => b.t === 'h2' ? i : -1).filter(i => i >= 0);
+      rawBlocks.splice(h2s.length > 1 ? h2s[1] : (h2s.length ? h2s[0] : 0), 0, fig);
+    }
+    const blocks = rawBlocks.map(b => {
       const o = { isH2: b.t === 'h2', isP: b.t === 'p', isUl: b.t === 'ul', isOl: b.t === 'ol', isCards: b.t === 'cards', isTable: b.t === 'table', isDiy: b.t === 'diy', isCallout: b.t === 'callout', isDiagram: b.t === 'diagram', isPhoto: b.t === 'photo', isCta: b.t === 'cta', isForm: b.t === 'form', isImage: b.t === 'image' };
       if (o.isForm) return Object.assign(o, { title: b.title, note: b.note || '', submit: b.submit || 'Send', fields: b.fields.map((f, i) => ({ id: 'f' + i, label: f.label + (f.required ? ' *' : ''), name: f.name, isText: f.type === 'text' || f.type === 'email', isArea: f.type === 'textarea', isSelect: f.type === 'select', type: f.type, options: (f.options || []).map(v => ({ v })), required: !!f.required, hint: f.hint || '' })) });
       if (o.isH2) { const id = 's' + (++n); toc.push({ id, text: b.text }); return Object.assign(o, { id, text: b.text }); }

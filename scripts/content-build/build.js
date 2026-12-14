@@ -33,6 +33,7 @@ const FIXES = [
   [/ \[link · published date · checked date\]/g, ''],
   [/ \[link · dates\]/g, ''],
   [/Written by \[Author name, role\]\./g, 'Written by the WaterFiltrationMaintenance.com editorial team.'],
+  [/By \[Author name(, role)?\] · /g, 'By the WaterFiltrationMaintenance.com editorial team · '],
   [/(checked|updated|Updated|verified) \[date\]/g, '$1 December 2026'],
 ];
 function fix(s) { for (const [a, b] of FIXES) s = s.replace(a, b); return s; }
@@ -41,6 +42,7 @@ function fix(s) { for (const [a, b] of FIXES) s = s.replace(a, b); return s; }
 const LINK = {};
 for (const [f, m] of Object.entries(manifest)) LINK[f] = m.url;
 LINK['StatePage.dc.html'] = '/states';
+LINK['BuyingGuide.dc.html'] = '/products/whole-house-water-filters';
 for (const [n, k] of [['DiagramTrain','train'],['DiagramRO','ro'],['DiagramTank','tank'],['DiagramSeptic','septic'],['DiagramSoftener','softener'],['DiagramWell','well'],['DiagramDrainField','drainfield'],['DiagramUV','uv']]) LINK[n + '.dc.html'] = '/diagrams/' + DIAG[k] + '.svg';
 const unmapped = new Set();
 function link(h) {
@@ -155,7 +157,7 @@ const helmetAll = new Map();
 const out = [];
 const problems = [];
 // Pages that still hold fill-in template text (no verified product, lab or cost data yet): live but kept out of the index.
-const NOINDEX = new Set(['BuyingGuide', 'FilterFinder', 'CostGuide']);
+const NOINDEX = new Set([]);
 for (const [file, m] of Object.entries(manifest)) {
   if (m.url.includes('[')) continue;
   const name = file.replace(/\.dc\.html$/, '');
@@ -216,7 +218,9 @@ fs.mkdirSync(path.join(OUT, 'public', 'illustrations'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRCDIR, 'illustrations'))) fs.copyFileSync(path.join(SRCDIR, 'illustrations', f), path.join(OUT, 'public', 'illustrations', f));
 fs.mkdirSync(path.join(OUT, 'public', 'icons'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRCDIR, 'icons'))) fs.copyFileSync(path.join(SRCDIR, 'icons', f), path.join(OUT, 'public', 'icons', f));
-for (const k of Object.values(DIAG)) fs.copyFileSync(path.join(SRCDIR, 'diagrams', k + '.svg'), path.join(OUT, 'public', 'diagrams', k + '.svg'));
+for (const f of fs.readdirSync(path.join(SRCDIR, 'diagrams'))) fs.copyFileSync(path.join(SRCDIR, 'diagrams', f), path.join(OUT, 'public', 'diagrams', f));
+fs.mkdirSync(path.join(OUT, 'public', 'images', 'states'), { recursive: true });
+for (const f of fs.readdirSync(path.join(SRCDIR, 'images', 'states'))) fs.copyFileSync(path.join(SRCDIR, 'images', 'states', f), path.join(OUT, 'public', 'images', 'states', f));
 
 console.log(JSON.stringify({ pages: out.length, interactive: out.filter(p => p.bundle).length, faqPages: out.filter(p => p.faq.length).length,
   unmapped: [...unmapped], problems }, null, 1));

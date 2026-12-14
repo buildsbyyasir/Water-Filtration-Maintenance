@@ -1,0 +1,93 @@
+# Buying and selection guides that close keyword gaps found in the December 2026 competitor review
+# (Semrush US database: "best water softener", "best water softener system" — waterfilterguru.com ranks #1–2).
+# No product rankings, test claims or reviews: selection criteria only, from NSF/WQA standards and cited cost data.
+
+NSF = 'NSF International — NSF/ANSI 42, 44, 53, 55, 58 and 61 standards and certified product listings'
+WQA = 'Water Quality Association — Gold Seal product certification listings'
+
+PAGES = [
+    dict(file='soft-best-water-softener.dc.html', url='/water-filtration/best-water-softener',
+         title='Best Water Softener for Your Home: How to Choose (2026 Guide)',
+         desc='How to choose the best water softener for your home: size by grains, NSF/ANSI 44 certification, salt efficiency, valve type, twin-tank vs single, iron, cost and local rules.',
+         keyword='best water softener', crumb='Best water softener: how to choose',
+         parent_label='Water Filtration', parent_file='hub-water-filtration.dc.html', parent_url='/water-filtration', active='filtration',
+         chips=[["info", "Buying guide"], ["ok", "Uses our sizing calculator"]],
+         h1='Best Water Softener for Your Home: How to Choose the Right One',
+         lead='The best water softener is the one sized to your hardness and household, certified to do what it claims, efficient with salt and water, and serviceable where you live. Brand matters less than those five checks.',
+         answer='Start with a hardness test and our sizing calculator to find the grain capacity you need. Then choose a metered (demand-initiated) ion-exchange softener certified to NSF/ANSI 44 — ideally with the standard’s high-efficiency rating — with a control valve your local installers can service. Add iron pre-treatment if iron is above what the softener’s listing allows, and check local rules before installing a brine-discharging unit.',
+         blocks=[
+             {"t": "h2", "text": "Step 1 — Know your hardness and water use"},
+             {"t": "p", "text": "Test hardness in grains per gallon (gpg) or mg/L — a city water report, a test strip or a lab test works. Also note iron and manganese, which use up softener capacity. Multiply hardness by daily household water use to get the grains removed per day; a softener should regenerate no more often than every few days at that load."},
+             {"t": "cta", "title": "Size it before you shop", "text": "Enter hardness, iron and household size to get a grain capacity and regeneration setting.", "links": [{"label": "Water softener sizing calculator", "href": "SoftenerCalc.dc.html"}, {"label": "Hardness converter", "href": "tool-hardness-converter.dc.html"}]},
+             {"t": "h2", "text": "Step 2 — Pick the type"},
+             {"t": "table", "head": ["Type", "What it does", "Best for"], "rows": [
+                 ["Single-tank ion exchange (salt)", "Removes calcium and magnesium; regenerates with brine at night", "Most homes"],
+                 ["Twin-tank ion exchange", "One tank serves while the other regenerates — soft water 24/7", "Large families, very hard water, homes with no quiet regeneration window"],
+                 ["Salt-free conditioner (TAC/NAC)", "Changes how minerals form scale; does not remove hardness", "Scale reduction where brine discharge is restricted; does not give soft-water feel"],
+                 ["Magnetic or electronic devices", "No removal; performance evidence is limited", "Not a replacement for softening"],
+             ]},
+             {"t": "h2", "text": "Step 3 — Check certification, not marketing"},
+             {"t": "ul", "items": [
+                 "NSF/ANSI 44 is the standard for residential cation-exchange softeners. A listed softener has been tested for hardness reduction capacity, structural integrity and materials safety.",
+                 "The NSF/ANSI 44 efficiency rating applies to demand-initiated softeners that deliver at least 3,350 grains of hardness removed per pound of salt and use no more than 5 gallons of water per 1,000 grains removed.",
+                 "If you want reduction of barium or radium, the listing must name those contaminants.",
+                 "WQA’s Gold Seal program also certifies softeners to NSF/ANSI 44; either listing is checkable online by model number.",
+             ]},
+             {"t": "h2", "text": "Step 4 — The parts that decide long-term cost"},
+             {"t": "cards", "items": [
+                 {"h": "Control valve", "t": "Metered (demand) valves regenerate by gallons used, saving salt and water over timer valves. Choose a valve brand local technicians stock parts for."},
+                 {"h": "Resin", "t": "Standard 8% cross-link resin suits most city and well water; 10% cross-link resin tolerates chlorine better."},
+                 {"h": "Brine tank and salt", "t": "A larger brine tank means fewer refills; plan where 40-lb bags will be stored."},
+                 {"h": "Bypass and drain", "t": "A bypass valve lets you isolate the unit; the drain line needs an air gap under most plumbing codes."},
+             ]},
+             {"t": "h2", "text": "What it costs"},
+             {"t": "p", "text": "Angi’s 2026 data puts the national average for an installed water softener at about $1,500, with single-tank units at $500–$1,700 and twin-tank units at $1,000–$5,000. Ongoing costs are salt (use our salt calculator), occasional service and resin replacement after many years."},
+             {"t": "h2", "text": "Check local rules first"},
+             {"t": "p", "text": "Some communities — notably several in California — restrict or ban self-regenerating softeners that discharge brine to the sewer, because salt passes through wastewater treatment into rivers and recycled water. Homes on septic should follow the septic designer’s or health department’s guidance on where softener backwash may discharge."},
+         ],
+         faq=[{"q": "What size water softener do I need?", "a": "Multiply hardness (gpg, adding about 3–5 gpg per 1 mg/L of iron as many manufacturers advise) by gallons used per day, then choose a softener that covers several days between regenerations. Our calculator does this for you."},
+              {"q": "Is a salt-free water softener as good?", "a": "It is not a softener. Salt-free conditioners can reduce scale formation but leave hardness in the water, so soap and stain behavior do not change the way they do with ion exchange."},
+              {"q": "How long do water softeners last?", "a": "Control valves and resin commonly last 10–15 years or more with maintenance; chlorine and iron shorten resin life."}],
+         sources=[NSF, WQA, 'Angi — How much does water softener installation cost (2026 data)', 'Local wastewater agency rules on self-regenerating softeners'],
+         tools=[{"label": "Water softener sizing calculator", "href": "SoftenerCalc.dc.html"}, {"label": "Softener salt calculator", "href": "tool-salt.dc.html"}, {"label": "Hardness converter", "href": "tool-hardness-converter.dc.html"}],
+         guides=[{"label": "How ion-exchange softening works", "href": "tr-ion-exchange-softening.dc.html"}, {"label": "Salt-free conditioner vs softener", "href": "filt-salt-free-vs-softener.dc.html"}, {"label": "High-efficiency water softeners", "href": "soft-high-efficiency.dc.html"}, {"label": "Softener installation cost", "href": "CostGuide.dc.html"}],
+         proTitle='Get softener installation quotes', proCta='Get local quotes'),
+
+    dict(file='FilterFinder.dc.html', url='/tools/filter-compatibility-finder',
+         title='Replacement Water Filter Cartridge Guide: Sizes & Compatibility',
+         desc='Find the right replacement filter cartridge: standard housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and when to change it.',
+         keyword='replacement water filter cartridge', crumb='Replacement filter cartridge guide',
+         parent_label='Tools & Calculators', parent_file='ToolsHub.dc.html', parent_url='/tools', active='tools',
+         chips=[["info", "Compatibility guide"]],
+         h1='Replacement Water Filter Cartridges: Sizes, Part Numbers and Compatibility',
+         lead='Most whole-house and under-sink housings take standard-size cartridges, so you are rarely locked into one brand. Matching the size is the first step; matching the job and the certification is what makes the replacement actually work.',
+         answer='Measure the old cartridge’s length and diameter (or read the housing label), then match the size class — 2.5″ × 10″ “slim”, 4.5″ × 10″ or 4.5″ × 20″ “Big Blue” are the most common. Then match the media type, micron rating and flow rate, and check the NSF/ANSI listing of the replacement for the contaminants you need reduced. Refrigerator and pitcher filters use the maker’s OEM part number instead.',
+         blocks=[
+             {"t": "table", "head": ["Size class", "Nominal size", "Typical use", "Typical flow"], "rows": [
+                 ["Standard (slim)", "2.5″ × 9.75″", "Under-sink and RO pre-filters", "Low — single fixture"],
+                 ["Slim 20″", "2.5″ × 20″", "Light-duty whole-house, small homes", "Moderate"],
+                 ["Big Blue 10″", "4.5″ × 10″", "Whole-house sediment or carbon", "Higher; more dirt capacity"],
+                 ["Big Blue 20″", "4.5″ × 20″", "Whole-house, well water", "Highest of the standard sizes"],
+             ]},
+             {"t": "callout", "tone": "info", "title": "Length tip:", "text": "“10-inch” cartridges usually measure about 9.75 inches. Measure the old cartridge, including end caps, before ordering."},
+             {"t": "h2", "text": "Five things to match"},
+             {"t": "ol", "items": [
+                 "Size class — diameter and length, plus the center hole and end-cap style (open/flat ends vs a fin or gasket).",
+                 "Media — sediment (spun or pleated polypropylene), carbon block, granular carbon, KDF, phosphate or specialty media.",
+                 "Micron rating — sediment filters are often staged from coarse (20–50 micron) to fine (5 micron or less). A rating marked “absolute” is stricter than “nominal”.",
+                 "Flow rate — the cartridge’s rated gallons per minute should meet your peak demand, or pressure will drop.",
+                 "Certification — the replacement needs its own NSF/ANSI 42, 53, 58 or 401 listing; certification of the housing or the original cartridge does not carry over.",
+             ]},
+             {"t": "h2", "text": "Brand-specific filters"},
+             {"t": "p", "text": "Refrigerator, pitcher, faucet-mount and many RO systems use proprietary shapes. Use the original equipment manufacturer (OEM) part number printed on the filter or in the manual. Third-party “compatible” filters can fit but may not carry the same certification; look up the replacement’s own listing on NSF’s website before buying."},
+             {"t": "h2", "text": "When to change it"},
+             {"t": "ul", "items": ["At the maker’s gallon or month rating, whichever comes first", "When pressure drops noticeably across a sediment filter", "When taste or odor returns through a carbon filter", "After a well or plumbing repair that stirred up sediment"]},
+             {"t": "cta", "title": "Plan your change schedule", "text": "Estimate cartridge life from your water use and the cartridge’s rating.", "links": [{"label": "Filter change interval calculator", "href": "tool-filter-interval.dc.html"}, {"label": "How to change a filter cartridge", "href": "filt-cartridge-replacement.dc.html"}]},
+         ],
+         faq=[{"q": "Can I use a different brand cartridge in my housing?", "a": "Usually yes, if the size class and end caps match. Check that the replacement is certified for what you need."},
+              {"q": "What does 5 micron mean?", "a": "The filter is rated to capture particles of about 5 micrometers. Smaller numbers catch finer particles but clog faster."}],
+         sources=[NSF, 'Manufacturer housing and cartridge specification sheets', 'Water Quality Association — filter terminology'],
+         tools=[{"label": "Filter change interval calculator", "href": "tool-filter-interval.dc.html"}, {"label": "Peak flow calculator", "href": "tool-peak-flow.dc.html"}],
+         guides=[{"label": "Refrigerator filters by brand", "href": "filt-fridge-brands.dc.html"}, {"label": "Sediment filtration", "href": "tr-sediment-filtration.dc.html"}, {"label": "Whole-house water filters", "href": "bg-whole-house-filters.dc.html"}],
+         proTitle='Find a water treatment installer', proCta='Get local quotes'),
+]

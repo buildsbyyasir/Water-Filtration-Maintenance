@@ -21,7 +21,8 @@ input,select,button{font:inherit}
 <section style="background: #1F4E5F; padding: 48px 20px 52px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
 <h1 style="margin: 0; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.15; font-weight: 800; color: #FFFFFF">35 Water, Well &amp; Septic Calculators and Tools</h1>
-<p style="margin: 0; max-width: 760px; font-size: 17px; line-height: 1.6; color: #CBD5E1">Free, no account required. Every tool shows its inputs, units, formula, assumptions, worked example and limitations.</p>
+<p style="margin: 0; max-width: 760px; font-size: 17px; line-height: 1.6; color: #CBD5E1">Free, no account required. Every tool shows its inputs, units, formula, assumptions, worked calculation and limitations.</p>
+<figure class="wf-auto-fig" style="margin: 0 0 24px; padding: 14px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 8px"><img src="/images/home-water-systems-hero.webp" alt="Home water systems: filtration, softening, well equipment and plumbing" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">Home water systems: filtration, softening, well equipment and plumbing.</figcaption></figure>
 <form role="search" onSubmit="{{ noSubmit }}" style="width: 100%; max-width: 640px; display: flex; gap: 8px">
 <label for="tq" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Filter tools</label>
 <input id="tq" type="search" value="{{ q }}" onChange="{{ setQ }}" placeholder="Filter tools, e.g. softener, septic, pressure…" style="flex: 1; min-width: 0; height: 48px; padding: 0 16px; border: 0; border-radius: 8px; font-size: 16px">
@@ -86,7 +87,7 @@ class Component extends DCLogic {
       [26,'Total cost of ownership comparison','Bottled water vs pitcher vs under-sink RO vs whole-house over 5 and 10 years.','Cost estimation','tool-tco.dc.html'],
       [27,'Home water maintenance planner','One household calendar for pump, tank, softener, filters, RO and septic.','Maintenance','tool-maint-planner.dc.html'],
       [28,'Home water management dashboard','Equipment, test results, logs and reminders — stored on your device.','Maintenance','Dashboard.dc.html'],
-      [29,'Water hardness by state lookup','State selector with verification status — no unverified averages.','Water quality','tool-hardness-map.dc.html'],
+      [29,'Water hardness by state lookup','State selector with sourced hardness data for each state.','Water quality','tool-hardness-map.dc.html'],
       [30,'Well yield & recovery calculator','Specific capacity, drawdown and recovery from your pump test.','Well systems','tool-well-yield.dc.html'],
       [31,'UV system sizing & pretreatment check','Minimum GPM at NSF/ANSI 55 Class A plus iron, hardness and turbidity limits.','Water filtration','tool-uv-sizing.dc.html'],
       [32,'Iron, manganese & sulfur filter sizing','Tank diameter from media service rate; backwash vs well output check.','Water filtration','tool-iron-filter.dc.html'],

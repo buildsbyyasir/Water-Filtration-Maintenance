@@ -1,0 +1,102 @@
+"""Generate TplTopic pages from data files in source/new-pages/*.py.
+
+Each data module defines PAGES = [ {file, url, title, desc, h1, crumb, parent_label, parent_file,
+active, lead, answer, blocks, faq, sources, tools, guides, proTitle, proCta, chips} ].
+Writes source/canvas/<file> and upserts source/seo-manifest.json.
+"""
+import glob, importlib.util, json, os, html
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+SITE = 'https://waterfiltrationmaintenance.com'
+
+WRAP = '''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{title}</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{{margin:0;background:#F8FAFC}}
+*{{box-sizing:border-box}}
+a{{color:#1F4E5F}}a:hover{{color:#0F2F3A}}
+input,select,button{{font:inherit}}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|{parent_label}={parent_file}|{crumb}" active="{active}" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{{{ page }}}}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{{"$preview":{{"width":1440,"height":3400}}}}'>
+class Component extends DCLogic {{
+  renderVals() {{ return {{ page: {page} }}; }}
+}}
+</script>
+</body>
+</html>
+'''
+
+
+def esc_attr(s):
+    return html.escape(s, quote=True)
+
+
+def expand(target, ex):
+    import re
+    path = os.path.join(ROOT, 'source', 'canvas', target)
+    s = open(path, encoding='utf-8').read()
+    m = re.search(r'renderVals\(\) \{ return \{ page: (\{[\s\S]*\}) \}; \}', s)
+    page = json.loads(m.group(1))
+    first = ex['blocks'][0].get('text')
+    if any(b.get('text') == first for b in page['blocks']):
+        return
+    page['blocks'].extend(ex['blocks'])
+    page['faq'] = page.get('faq', []) + ex.get('faq', [])
+    js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+    s = s[:m.start(1)] + js + s[m.end(1):]
+    open(path, 'w', encoding='utf-8').write(s)
+    print('expanded', target)
+
+
+def main():
+    man_path = os.path.join(ROOT, 'source', 'seo-manifest.json')
+    man = json.load(open(man_path))
+    n = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, 'source', 'new-pages', '*.py'))):
+        spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for target, ex in getattr(mod, 'EXPAND', {}).items():
+            expand(target, ex)
+        for p in getattr(mod, 'PAGES', []):
+            page = {
+                'h1': p['h1'], 'lead': p['lead'], 'answer': p['answer'],
+                'chips': p.get('chips', [['info', 'Water quality guide']]), 'emergency': p.get('emergency'),
+                'blocks': p['blocks'], 'faq': p.get('faq', []), 'sources': p['sources'],
+                'tools': p.get('tools', []), 'guides': p.get('guides', []),
+                'proTitle': p.get('proTitle', 'Find a state-certified laboratory'),
+                'proCta': p.get('proCta', 'Find a certified lab'),
+            }
+            js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+            out = WRAP.format(title=html.escape(p['title']), parent_label=esc_attr(p['parent_label']),
+                              parent_file=p['parent_file'], crumb=esc_attr(p['crumb']), active=p.get('active', 'quality'),
+                              page=js)
+            open(os.path.join(ROOT, 'source', 'canvas', p['file']), 'w', encoding='utf-8').write(out)
+            man[p['file']] = {
+                'url': p['url'], 'meta_title': p['title'], 'meta_description': p['desc'], 'h1': p['h1'],
+                'primary_keyword': p.get('keyword', ''), 'template': p.get('template', 'Article'),
+                'parent': p.get('parent_url', ''), 'schema': 'Article, BreadcrumbList, FAQPage' if p.get('faq') else 'Article, BreadcrumbList',
+                'robots': 'index, follow', 'canonical': SITE + p['url'],
+            }
+            n += 1
+    json.dump(man, open(man_path, 'w'), ensure_ascii=False, indent=1)
+    print('generated', n)
+
+
+if __name__ == '__main__':
+    main()

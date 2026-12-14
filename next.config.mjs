@@ -5,6 +5,9 @@ const nextConfig = {
   poweredByHeader: false,
   images: { unoptimized: true },
   outputFileTracingIncludes: { '/**': ['./content/**/*'] },
+  async redirects() {
+    return [{ source: '/reviews/whole-house-water-filters', destination: '/products/whole-house-water-filters', permanent: true }];
+  },
   async headers() {
     return [
       {

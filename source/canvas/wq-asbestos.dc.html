@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asbestos in Drinking Water: AC Pipe, 7 MFL Limit and Filters</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=hub-water-quality.dc.html|Asbestos in drinking water" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Asbestos in Drinking Water and Asbestos-Cement Pipe", "lead": "Many US water systems still have asbestos-cement (AC) mains installed between the 1940s and 1970s. As these pipes age, fibers can be released into the water, especially where water is aggressive to cement.", "answer": "EPA limits asbestos fibers longer than 10 micrometers to 7 million fibers per liter (7 MFL), with the same health goal. The health concern listed by EPA for drinking it is an increased risk of benign intestinal polyps. Carbon block and RO filters certified to NSF/ANSI 53 or 58 for asbestos reduction remove fibers at the tap.", "chips": [["info", "Water quality guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Reference", "Level"], "rows": [["EPA MCL and MCLG", "7 million fibers/L (fibers > 10 µm)"], ["Health effect listed by EPA", "Increased risk of developing benign intestinal polyps"], ["Common sources", "Decay of asbestos-cement water mains; natural deposits"]]}, {"t": "h2", "text": "Do you have asbestos-cement mains?"}, {"t": "p", "text": "Your utility can tell you what pipe materials serve your street; many publish this in capital plans or lead service line inventories. AC pipe inside a home is rare, but some older homes have AC service lines. Do not cut or sand AC pipe yourself — fibers in air are the far greater health hazard, and removal is regulated."}, {"t": "h2", "text": "Treatment"}, {"t": "p", "text": "Fibers are particles, so fine filtration removes them. Choose a carbon block or RO system whose NSF/ANSI 53 or 58 listing includes asbestos reduction, and replace cartridges on schedule."}, {"t": "h2", "text": "How to test for asbestos"}, {"t": "ol", "items": ["City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.", "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.", "Asbestos analysis uses transmission electron microscopy (EPA Method 100.2); few labs offer it, so call ahead.", "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."]}], "faq": [{"q": "Is showering in water with asbestos dangerous?", "a": "The main risk from waterborne fibers is swallowing them; airborne fibers from dried residue are a smaller concern than from building materials, but keep humidifiers filled with treated water if levels are high."}], "sources": ["US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026", "US EPA — Asbestos in drinking water (basic information)", "AWWA — Asbestos-cement pipe in water distribution systems", "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"], "tools": [{"label": "Water test report analyzer", "href": "ReportAnalyzer.dc.html"}, {"label": "Well water testing planner", "href": "tool-well-testing.dc.html"}, {"label": "ZIP water lookup", "href": "LocalLookup.dc.html"}], "guides": [{"label": "Sediment filtration", "href": "tr-sediment-filtration.dc.html"}, {"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}], "proTitle": "Find a state-certified laboratory", "proCta": "Find a certified lab"} }; }
+}
+</script>
+</body>
+</html>

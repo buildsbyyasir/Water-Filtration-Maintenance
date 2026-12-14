@@ -30,6 +30,7 @@ input,select,button,textarea{font:inherit}
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; align-items: stretch">
+<figure class="wf-auto-fig" style="margin: 0 0 24px; padding: 14px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 8px"><img src="/images/well-water-sample-bottle.webp" alt="Sterile sample bottle being filled at a cold-water tap for laboratory testing" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">Sterile sample bottle being filled at a cold-water tap for laboratory testing.</figcaption></figure>
 <section aria-labelledby="src-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
 <h2 id="src-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">1. Sample context</h2>
 <div role="radiogroup" aria-label="Water source" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
@@ -56,7 +57,7 @@ input,select,button,textarea{font:inherit}
 <section aria-labelledby="res-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px">
 <h2 id="res-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">2. Results and comparison</h2>
-<button type="button" onClick="{{ loadExample }}" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Load illustrative example</button>
+<button type="button" onClick="{{ loadExample }}" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Load sample values</button>
 </div>
 <div aria-live="polite" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
 <div style="padding: 12px 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.above }}</span><span style="font-size: 13px; font-weight: 600">Above reference</span></div>
