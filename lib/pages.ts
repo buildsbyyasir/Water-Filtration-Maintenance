@@ -53,7 +53,7 @@ function abs(url: string): string {
 
 /** JSON-LD graph built only from facts in the page manifest (no invented authors, ratings or reviews). */
 export function jsonLd(p: PageEntry): object {
-  const org = { '@type': 'Organization', '@id': SITE_URL + '/#org', name: SITE_NAME, url: SITE_URL };
+  const org = { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png' };
   const graph: object[] = [org];
   const types = p.schema.split(/[,(]/).map((s) => s.trim()).filter(Boolean);
   const main = types.find((t) => !['BreadcrumbList', 'Organization', 'noindex)'].includes(t)) || 'WebPage';
