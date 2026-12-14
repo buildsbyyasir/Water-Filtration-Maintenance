@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 686" width="800" height="686" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+<title id="t">Well inspection and water testing cost</title>
+<desc id="d">HomeGuide · well inspection: $250 to $550; HomeAdvisor · well inspection: $300 to $600; Thumbtack · well inspection: $300 to $500; HomeGuide · well water testing: $100 to $350; HomeGuide · well + septic, same visit: $400 to $650</desc>
+<rect width="800" height="686" fill="#F4F8FB"/>
+<rect width="800" height="96" fill="#0C2C55"/>
+<text x="32" y="44" font-size="27" font-weight="800" fill="#FFFFFF">Well inspection and water testing cost</text>
+<text x="32" y="78" font-size="17" fill="#BAE6FD">Published national ranges · 2026</text>
+<line x1="32.0" y1="136" x2="32.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32.0" y="128" font-size="17" text-anchor="start" fill="#475569">$0</text>
+<line x1="216.0" y1="136" x2="216.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="216.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$200</text>
+<line x1="400.0" y1="136" x2="400.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="400.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$400</text>
+<line x1="584.0" y1="136" x2="584.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="584.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$600</text>
+<line x1="768.0" y1="136" x2="768.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="768.0" y="128" font-size="17" text-anchor="end" fill="#475569">$800</text>
+<text x="32" y="172" font-size="21" fill="#1E293B">HomeGuide · well inspection</text>
+<rect x="262.0" y="184" width="276.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="550.0" y="206" font-size="21" font-weight="700" fill="#0C2C55">$250 – $550</text>
+<text x="32" y="260" font-size="21" fill="#1E293B">HomeAdvisor · well inspection</text>
+<rect x="308.0" y="272" width="276.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="596.0" y="294" font-size="21" font-weight="700" fill="#0C2C55">$300 – $600</text>
+<text x="32" y="348" font-size="21" fill="#1E293B">Thumbtack · well inspection</text>
+<rect x="308.0" y="360" width="184.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="504.0" y="382" font-size="21" font-weight="700" fill="#0C2C55">$300 – $500</text>
+<text x="32" y="436" font-size="21" fill="#1E293B">HomeGuide · well water testing</text>
+<rect x="124.0" y="448" width="230.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="366.0" y="470" font-size="21" font-weight="700" fill="#0C2C55">$100 – $350</text>
+<text x="32" y="524" font-size="21" fill="#1E293B">HomeGuide · well + septic, same visit</text>
+<rect x="400.0" y="536" width="230.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="642.0" y="558" font-size="21" font-weight="700" fill="#0C2C55">$400 – $650</text>
+<text x="32" y="620" font-size="16" fill="#475569">Sources: HomeGuide; HomeAdvisor; Thumbtack. Checked Dec 14, 2026. Ranges as</text>
+<text x="32" y="642" font-size="16" fill="#475569">published; local quotes vary. Not a quote from WaterFiltrationMaintenance.com.</text>
+</svg>

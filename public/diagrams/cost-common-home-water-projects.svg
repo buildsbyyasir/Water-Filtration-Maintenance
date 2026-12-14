@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 950" width="800" height="950" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+<title id="t">Common home water projects: published cost ranges</title>
+<desc id="d">Septic tank pumping · HomeAdvisor: $291 to $561; Well inspection · HomeGuide: $250 to $550; Under-sink RO, installed · HomeGuide: $300 to $950; Sump pump install · HomeAdvisor: $642 to $2,085; Water heater replacement · HomeAdvisor: $882 to $1,812; Whole-house filter · HomeAdvisor: $1,129 to $3,540; Tankless water heater · This Old House: $1,200 to $3,500; Slab leak repair · HomeAdvisor: $630 to $4,400</desc>
+<rect width="800" height="950" fill="#F4F8FB"/>
+<rect width="800" height="96" fill="#0C2C55"/>
+<text x="32" y="44" font-size="27" font-weight="800" fill="#FFFFFF">Common home water projects: published cost</text>
+<text x="32" y="76" font-size="27" font-weight="800" fill="#FFFFFF">ranges</text>
+<line x1="32.0" y1="136" x2="32.0" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32.0" y="128" font-size="17" text-anchor="start" fill="#475569">$0</text>
+<line x1="179.2" y1="136" x2="179.2" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="179.2" y="128" font-size="17" text-anchor="middle" fill="#475569">$1,000</text>
+<line x1="326.4" y1="136" x2="326.4" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="326.4" y="128" font-size="17" text-anchor="middle" fill="#475569">$2,000</text>
+<line x1="473.6" y1="136" x2="473.6" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="473.6" y="128" font-size="17" text-anchor="middle" fill="#475569">$3,000</text>
+<line x1="620.8" y1="136" x2="620.8" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="620.8" y="128" font-size="17" text-anchor="middle" fill="#475569">$4,000</text>
+<line x1="768.0" y1="136" x2="768.0" y2="834" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="768.0" y="128" font-size="17" text-anchor="end" fill="#475569">$5,000</text>
+<text x="32" y="172" font-size="21" fill="#1E293B">Septic tank pumping · HomeAdvisor</text>
+<rect x="74.8" y="184" width="39.7" height="28" rx="14" fill="#1F6FB2"/>
+<text x="126.6" y="206" font-size="21" font-weight="700" fill="#0C2C55">$291 – $561</text>
+<text x="32" y="260" font-size="21" fill="#1E293B">Well inspection · HomeGuide</text>
+<rect x="68.8" y="272" width="44.2" height="28" rx="14" fill="#1F6FB2"/>
+<text x="125.0" y="294" font-size="21" font-weight="700" fill="#0C2C55">$250 – $550</text>
+<text x="32" y="348" font-size="21" fill="#1E293B">Under-sink RO, installed · HomeGuide</text>
+<rect x="76.2" y="360" width="95.7" height="28" rx="14" fill="#1F6FB2"/>
+<text x="183.8" y="382" font-size="21" font-weight="700" fill="#0C2C55">$300 – $950</text>
+<text x="32" y="436" font-size="21" fill="#1E293B">Sump pump install · HomeAdvisor</text>
+<rect x="126.5" y="448" width="212.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="350.9" y="470" font-size="21" font-weight="700" fill="#0C2C55">$642 – $2,085</text>
+<text x="32" y="524" font-size="21" fill="#1E293B">Water heater replacement · HomeAdvisor</text>
+<rect x="161.8" y="536" width="136.9" height="28" rx="14" fill="#1F6FB2"/>
+<text x="310.7" y="558" font-size="21" font-weight="700" fill="#0C2C55">$882 – $1,812</text>
+<text x="32" y="612" font-size="21" fill="#1E293B">Whole-house filter · HomeAdvisor</text>
+<rect x="198.2" y="624" width="354.9" height="28" rx="14" fill="#1F6FB2"/>
+<text x="565.1" y="646" font-size="21" font-weight="700" fill="#0C2C55">$1,129 – $3,540</text>
+<text x="32" y="700" font-size="21" fill="#1E293B">Tankless water heater · This Old House</text>
+<rect x="208.6" y="712" width="338.6" height="28" rx="14" fill="#1F6FB2"/>
+<text x="559.2" y="734" font-size="21" font-weight="700" fill="#0C2C55">$1,200 – $3,500</text>
+<text x="32" y="788" font-size="21" fill="#1E293B">Slab leak repair · HomeAdvisor</text>
+<rect x="124.7" y="800" width="554.9" height="28" rx="14" fill="#1F6FB2"/>
+<text x="402.2" y="821" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">$630 – $4,400</text>
+<text x="32" y="884" font-size="16" fill="#475569">Sources: HomeAdvisor; HomeGuide; This Old House. Checked Dec 14, 2026. Ranges as</text>
+<text x="32" y="906" font-size="16" fill="#475569">published; local quotes vary. Not a quote from WaterFiltrationMaintenance.com.</text>
+</svg>

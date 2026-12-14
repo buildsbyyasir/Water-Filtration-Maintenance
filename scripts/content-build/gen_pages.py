@@ -57,6 +57,7 @@ def expand(target, ex):
         return
     page['blocks'].extend(ex['blocks'])
     page['faq'] = page.get('faq', []) + ex.get('faq', [])
+    page['sources'] = page.get('sources', []) + [x for x in ex.get('sources', []) if x not in page.get('sources', [])]
     js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
     s = s[:m.start(1)] + js + s[m.end(1):]
     open(path, 'w', encoding='utf-8').write(s)

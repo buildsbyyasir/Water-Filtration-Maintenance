@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 686" width="800" height="686" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+<title id="t">Whole-house water filter cost, installed</title>
+<desc id="d">HomeAdvisor (2026): $1,129 to $3,540; HomeGuide: $850 to $5,400; Bob Vila: $1,000 to $4,200; HomeGuide · well-water system: $800 to $4,000; HomeAdvisor · UV unit + labor: $500 to $1,500</desc>
+<rect width="800" height="686" fill="#F4F8FB"/>
+<rect width="800" height="96" fill="#0C2C55"/>
+<text x="32" y="44" font-size="27" font-weight="800" fill="#FFFFFF">Whole-house water filter cost, installed</text>
+<text x="32" y="78" font-size="17" fill="#BAE6FD">Published national ranges · 2026</text>
+<line x1="32.0" y1="136" x2="32.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32.0" y="128" font-size="17" text-anchor="start" fill="#475569">$0</text>
+<line x1="216.0" y1="136" x2="216.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="216.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$2,000</text>
+<line x1="400.0" y1="136" x2="400.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="400.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$4,000</text>
+<line x1="584.0" y1="136" x2="584.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="584.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$6,000</text>
+<line x1="768.0" y1="136" x2="768.0" y2="570" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="768.0" y="128" font-size="17" text-anchor="end" fill="#475569">$8,000</text>
+<text x="32" y="172" font-size="21" fill="#1E293B">HomeAdvisor (2026)</text>
+<rect x="135.9" y="184" width="221.8" height="28" rx="14" fill="#1F6FB2"/>
+<text x="369.7" y="206" font-size="21" font-weight="700" fill="#0C2C55">$1,129 – $3,540</text>
+<text x="32" y="260" font-size="21" fill="#1E293B">HomeGuide</text>
+<rect x="110.2" y="272" width="418.6" height="28" rx="14" fill="#1F6FB2"/>
+<text x="540.8" y="294" font-size="21" font-weight="700" fill="#0C2C55">$850 – $5,400</text>
+<text x="32" y="348" font-size="21" fill="#1E293B">Bob Vila</text>
+<rect x="124.0" y="360" width="294.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="430.4" y="382" font-size="21" font-weight="700" fill="#0C2C55">$1,000 – $4,200</text>
+<text x="32" y="436" font-size="21" fill="#1E293B">HomeGuide · well-water system</text>
+<rect x="105.6" y="448" width="294.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="412.0" y="470" font-size="21" font-weight="700" fill="#0C2C55">$800 – $4,000</text>
+<text x="32" y="524" font-size="21" fill="#1E293B">HomeAdvisor · UV unit + labor</text>
+<rect x="78.0" y="536" width="92.0" height="28" rx="14" fill="#1F6FB2"/>
+<text x="182.0" y="558" font-size="21" font-weight="700" fill="#0C2C55">$500 – $1,500</text>
+<text x="32" y="620" font-size="16" fill="#475569">Sources: HomeAdvisor; HomeGuide; Bob Vila. Checked Dec 14, 2026. Ranges as</text>
+<text x="32" y="642" font-size="16" fill="#475569">published; local quotes vary. Not a quote from WaterFiltrationMaintenance.com.</text>
+</svg>
