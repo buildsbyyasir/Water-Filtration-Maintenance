@@ -63,8 +63,55 @@ input,select,button,textarea{font:inherit}
 .wf-mnav a[aria-current=page]{color:var(--wf-teal)}
 .wf-mnav .wf-btn{margin-top:12px;width:100%;border-bottom:0}
 .wf-hdr{position:relative}
+.wf-hh{background:#FFFFFF;border-bottom:1px solid #E2E8F0;position:relative}
+.wf-hh-in{max-width:1640px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:22px;min-height:76px}
+.wf-hh .wf-logo-t{color:#0F2233;font-size:17px}
+.wf-hh-sub{display:block;margin-top:3px;font-size:11.5px;font-weight:500;letter-spacing:0;color:#475569}
+.wf-hh-nav{display:flex;align-items:center;gap:2px;margin:0 auto;list-style:none;padding:0;flex:0 0 auto}
+.wf-hh-nav a{display:flex;align-items:center;min-height:44px;padding:0 clamp(5px,.55vw,10px);color:#0F2233;font-size:clamp(13.5px,1.02vw,15px);font-weight:500;text-decoration:none;white-space:nowrap;border-radius:6px}
+.wf-hh-nav a:hover{background:#F1F5F9;color:#1F4E5F}
+.wf-hh-search{display:flex;align-items:center;gap:8px;height:40px;flex:0 1 210px;min-width:150px;padding:0 10px;border:1px solid #CBD5E1;border-radius:7px;background:#FFFFFF}
+.wf-hh-search input{flex:1;min-width:0;border:0;outline:none;font-size:14px;color:#0F2233;background:transparent}
+.wf-hh-search:focus-within{border-color:#1F4E5F;box-shadow:0 0 0 3px rgba(31,78,95,.12)}
+.wf-hh .wf-burger>summary{border-color:#CBD5E1}
+.wf-hh-sicon{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid #CBD5E1;border-radius:7px}
+@media (max-width:1660px){.wf-hh-search{display:none}.wf-hh-sicon{display:inline-flex}.wf-hh-in{gap:14px}.wf-hh-nav a{padding:0 7px}}
+@media (max-width:1320px){.wf-hh-sub{display:none}.wf-hh .wf-logo-t{font-size:15px}.wf-hh .wf-cta{padding:0 14px;font-size:14px}.wf-hh-in{padding:12px 20px;gap:10px}}
+@media (max-width:1240px){.wf-hh-nav a{padding:0 7px;font-size:14px}.wf-hh .wf-logo-t{font-size:15.5px}}
+@media (max-width:1250px){.wf-hh-nav,.wf-hh-search,.wf-hh-sicon,.wf-hh .wf-cta{display:none}.wf-hh .wf-burger{display:block;margin-left:auto}}
+@media (max-width:520px){.wf-hh-sub{display:none}.wf-hh-in{padding:12px 16px}.wf-hh .wf-logo-t{font-size:14px;max-width:190px}.wf-hh .wf-logo{min-width:0;flex:1}}
 </style>
 </helmet>
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}">
+<header class="wf-hh">
+<a class="wf-skip" href="#main">Skip to content</a>
+<div class="wf-hh-in">
+<a class="wf-logo" href="Main.dc.html" aria-label="WaterFiltrationMaintenance.com home">
+<svg aria-hidden="true" width="40" height="44" viewBox="0 0 40 44"><path d="M15 3 C15 3 3 17 3 26 a12 12 0 0 0 24 0 C27 17 15 3 15 3z" fill="#7DD3FC"/><path d="M15 3 C15 3 3 17 3 26 a12 12 0 0 0 12 12z" fill="#0EA5E9" opacity=".55"/><path d="M31 15 C31 15 24 23 24 27.5 a7 7 0 0 0 14 0 C38 23 31 15 31 15z" fill="#E8A33D"/><path d="M9 27 a6 6 0 0 0 6 6" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+<span class="wf-logo-t"><span>WATER FILTRATION &amp; MAINTENANCE</span><span class="wf-hh-sub">Home Water, Private Well &amp; Septic Reference</span></span>
+</a>
+<ul class="wf-hh-nav" aria-label="Primary">
+<sc-for list="{{ homeNav }}" as="n" hint-placeholder-count="6"><li><a href="{{ n.href }}">{{ n.label }}</a></li></sc-for>
+</ul>
+<form class="wf-hh-search" role="search" onSubmit="{{ noSubmit }}" action="/search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#64748B" stroke-width="1.6" fill="none"/><path d="M11 11 L14 14" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/></svg>
+<label for="hh-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</label>
+<input id="hh-q" name="q" type="search" placeholder="Search GPG, codes, models…" autocomplete="off">
+</form>
+<a class="wf-hh-sicon" href="/search" aria-label="Search"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#334155" stroke-width="1.6" fill="none"/><path d="M11 11 L14 14" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+<a class="wf-btn wf-cta" href="SoftenerCalc.dc.html" style="margin-left:0">Size Your System</a>
+<details class="wf-burger">
+<summary aria-label="Open menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M3 6 H19 M3 11 H19 M3 16 H19" stroke="#0F2233" stroke-width="2" stroke-linecap="round"/></svg></summary>
+<nav class="wf-mnav" aria-label="Mobile">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{ n.href }}">{{ n.label }}</a></sc-for>
+<a href="Dashboard.dc.html">My Water Records</a>
+<a class="wf-btn" href="SoftenerCalc.dc.html">Size Your System</a>
+</nav>
+</details>
+</div>
+</header>
+</sc-if>
+<sc-if value="{{ notHome }}" hint-placeholder-val="{{ true }}">
 <header class="wf-hdr">
 <a class="wf-skip" href="#main">Skip to content</a>
 <div class="wf-top">
@@ -105,6 +152,7 @@ input,select,button,textarea{font:inherit}
 </nav>
 </sc-if>
 </header>
+</sc-if>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"crumbs":{"editor":"text","default":"Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator"},"active":{"editor":"enum","options":["home","filtration","well","septic","quality","maintenance","tools","products","resources"],"default":"tools"},"$preview":{"width":1440,"height":200}}'>
 class Component extends DCLogic {
@@ -128,7 +176,9 @@ class Component extends DCLogic {
       const last = i === parts.length - 1;
       return { label, href: href || '#', link: !last, last, cur: last ? 'page' : null };
     });
-    return { nav, crumbs, hasCrumbs: parts.length > 1, noSubmit: (e) => e.preventDefault() };
+    const homeNav = [['Calculators & Tools','ToolsHub.dc.html'],['Water Filtration','hub-water-filtration.dc.html'],['Well Systems','HubWell.dc.html'],['Septic Care','hub-septic.dc.html'],['Water Quality','hub-water-quality.dc.html'],['50-State Directory','hub-states.dc.html']].map(([label, href]) => ({ label, href }));
+    const isHome = this.props.variant === 'home';
+    return { nav, homeNav, isHome, notHome: !isHome, crumbs, hasCrumbs: parts.length > 1, noSubmit: (e) => e.preventDefault() };
   }
 }
 </script>

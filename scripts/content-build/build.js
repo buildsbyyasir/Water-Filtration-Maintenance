@@ -212,6 +212,8 @@ for (const k of Object.keys(imageBlobs)) for (const suf of ['', '-768']) {
   const p = path.join(SRCDIR, 'images', k + suf + '.webp');
   if (fs.existsSync(p)) fs.copyFileSync(p, path.join(OUT, 'public', 'images', k + suf + '.webp'));
 }
+fs.mkdirSync(path.join(OUT, 'public', 'illustrations'), { recursive: true });
+for (const f of fs.readdirSync(path.join(SRCDIR, 'illustrations'))) fs.copyFileSync(path.join(SRCDIR, 'illustrations', f), path.join(OUT, 'public', 'illustrations', f));
 fs.mkdirSync(path.join(OUT, 'public', 'icons'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRCDIR, 'icons'))) fs.copyFileSync(path.join(SRCDIR, 'icons', f), path.join(OUT, 'public', 'icons', f));
 for (const k of Object.values(DIAG)) fs.copyFileSync(path.join(SRCDIR, 'diagrams', k + '.svg'), path.join(OUT, 'public', 'diagrams', k + '.svg'));

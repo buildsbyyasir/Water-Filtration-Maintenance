@@ -16,6 +16,8 @@
     if (f.hasAttribute('data-go')) {
       e.preventDefault();
       e.stopImmediatePropagation();
+      var z = f.querySelector('input[name="zip"]');
+      if (z && /^\d{5}$/.test(z.value.trim())) { window.location.href = '/find-a-pro?zip=' + z.value.trim(); return; }
       var sel = f.querySelector('select');
       if (sel && sel.value) window.location.href = sel.value;
       return;
