@@ -43,7 +43,7 @@ const UA = { 'User-Agent': 'WaterFiltrationMaintenance.com ZIP lookup (+https://
 
 async function getJson(url: string, init?: RequestInit & { next?: { revalidate: number } }): Promise<unknown> {
   const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), 12000);
+  const t = setTimeout(() => ctl.abort(), 9000);
   try {
     const r = await fetch(url, { ...init, headers: { ...UA, ...(init?.headers || {}) }, signal: ctl.signal, next: init?.next ?? { revalidate: DAY } } as RequestInit);
     if (!r.ok) throw new Error(url.split('?')[0] + ' → HTTP ' + r.status);
@@ -55,7 +55,7 @@ async function getJson(url: string, init?: RequestInit & { next?: { revalidate: 
 
 async function getText(url: string): Promise<string> {
   const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), 12000);
+  const t = setTimeout(() => ctl.abort(), 9000);
   try {
     const r = await fetch(url, { headers: UA, signal: ctl.signal, next: { revalidate: DAY } } as RequestInit);
     if (!r.ok) throw new Error(url.split('?')[0] + ' → HTTP ' + r.status);
@@ -142,17 +142,30 @@ async function waterSystems(zip: string, countyName: string | null, st: string |
 async function groundwater(lat: number, lng: number, missing: string[]): Promise<LookupResult['groundwater']> {
   const d = 0.15;
   const bbox = [lng - d, lat - d, lng + d, lat + d].map((x) => x.toFixed(4)).join(',');
+  const summarize = (sites: { id: string; name: string; depthFt: number | null }[]) => {
+    const depths = sites.map((s) => s.depthFt).filter((x): x is number => x != null && isFinite(x) && x > 0).sort((a, b) => a - b);
+    return { count: sites.length, medianDepthFt: depths.length ? depths[Math.floor(depths.length / 2)] : null, deepestFt: depths.length ? depths[depths.length - 1] : null, sites: sites.slice(0, 8) };
+  };
+  for (const ver of ['v0', 'v1']) {
+    try {
+      const j = (await getJson(`https://api.waterdata.usgs.gov/ogcapi/${ver}/collections/monitoring-locations/items?f=json&bbox=${bbox}&site_type_code=GW&limit=500&properties=monitoring_location_name,well_constructed_depth,hole_constructed_depth`)) as { features?: { id?: string; properties?: Record<string, unknown> }[] };
+      if (!Array.isArray(j.features)) continue;
+      return summarize(j.features.map((f) => {
+        const p = f.properties || {};
+        const dep = p.well_constructed_depth ?? p.hole_constructed_depth;
+        return { id: String(f.id ?? ''), name: str(p.monitoring_location_name), depthFt: dep != null && dep !== '' ? Number(dep) : null };
+      }));
+    } catch {
+      /* try next */
+    }
+  }
   try {
     const txt = await getText(`https://waterservices.usgs.gov/nwis/site/?format=rdb&bBox=${bbox}&siteType=GW&siteOutput=expanded&siteStatus=all`);
     const lines = txt.split('\n').filter((l) => l && !l.startsWith('#'));
-    if (lines.length < 3) return { count: 0, medianDepthFt: null, deepestFt: null, sites: [] };
+    if (lines.length < 3) return summarize([]);
     const head = lines[0].split('\t');
     const iId = head.indexOf('site_no'), iName = head.indexOf('station_nm'), iDepth = head.indexOf('well_depth_va');
-    const rows = lines.slice(2).map((l) => l.split('\t'));
-    const sites = rows.map((r) => ({ id: r[iId], name: r[iName], depthFt: iDepth >= 0 && r[iDepth] ? Number(r[iDepth]) : null }));
-    const depths = sites.map((s) => s.depthFt).filter((x): x is number => x != null && isFinite(x) && x > 0).sort((a, b) => a - b);
-    const med = depths.length ? depths[Math.floor(depths.length / 2)] : null;
-    return { count: sites.length, medianDepthFt: med, deepestFt: depths.length ? depths[depths.length - 1] : null, sites: sites.slice(0, 8) };
+    return summarize(lines.slice(2).map((l) => l.split('\t')).map((r) => ({ id: r[iId], name: r[iName], depthFt: iDepth >= 0 && r[iDepth] ? Number(r[iDepth]) : null })));
   } catch (e) {
     missing.push('USGS groundwater site lookup failed: ' + (e as Error).message);
     return null;
