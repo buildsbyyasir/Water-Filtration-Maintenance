@@ -6090,5 +6090,113 @@
   "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/costs/slab-leak-repair-cost"
+ },
+ "soft-repair-cost.dc.html": {
+  "url": "/water-filtration/water-softener-repair",
+  "meta_title": "Water Softener Repair Cost (2026): Parts, Service & Fixes",
+  "meta_description": "Water softener repair costs about $150–$975 (HomeGuide, HomeAdvisor), averaging $430–$550. Costs by part, simple checks first, and when to replace.",
+  "h1": "Water Softener Repair: What It Costs, What Fails and When to Replace",
+  "primary_keyword": "water softener repair",
+  "template": "Article",
+  "parent": "/water-filtration",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-repair"
+ },
+ "home-sump-pump-repair.dc.html": {
+  "url": "/maintenance/sump-pump-repair",
+  "meta_title": "Sump Pump Repair (2026): Not Working? Costs & Fixes",
+  "meta_description": "Sump pump repair costs about $200–$870 (HomeGuide); a float switch fix $75–$150 (Fixr). Safe checks when it won’t run or runs nonstop, and when to replace.",
+  "h1": "Sump Pump Repair: Why It Stops Working, What Fixes Cost and When to Replace",
+  "primary_keyword": "sump pump repair",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/sump-pump-repair"
+ },
+ "home-tank-vs-tankless.dc.html": {
+  "url": "/maintenance/tank-vs-tankless-water-heater",
+  "meta_title": "Tank vs Tankless Water Heater: Cost, Lifespan, Pros & Cons",
+  "meta_description": "Tank vs tankless water heaters compared: installed cost, 10–15 vs about 20-year life (DOE, ENERGY STAR), hot water supply, fuel needs and who each one suits.",
+  "h1": "Tank vs Tankless Water Heater: Which Is Right for Your Home?",
+  "primary_keyword": "tankless vs tank water heater",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/tank-vs-tankless-water-heater"
+ },
+ "home-water-heater-repair.dc.html": {
+  "url": "/maintenance/water-heater-repair",
+  "meta_title": "Water Heater Repair Cost (2026): By Part, Gas & Electric",
+  "meta_description": "Water heater repair costs about $150–$750 (Fixr), averaging $616 in Angi’s 2026 data. Prices by part, safe homeowner checks, and repair vs replace.",
+  "h1": "Water Heater Repair: Common Fixes, Costs by Part and When to Replace",
+  "primary_keyword": "water heater repair",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-heater-repair"
+ },
+ "home-propane-tankless.dc.html": {
+  "url": "/maintenance/propane-tankless-water-heaters",
+  "meta_title": "Propane Tankless Water Heaters: Cost, Sizing & Supply",
+  "meta_description": "Propane tankless water heaters cost about $1,400–$3,500 installed (This Old House, Fixr). Sizing, propane tank and regulator checks, venting, conversion.",
+  "h1": "Propane Tankless Water Heaters: Cost, Sizing and What Your Propane System Needs",
+  "primary_keyword": "propane tankless water heater",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/propane-tankless-water-heaters"
+ },
+ "home-tankless-repair.dc.html": {
+  "url": "/maintenance/tankless-water-heater-repair",
+  "meta_title": "Tankless Water Heater Repair (2026): Costs & Descaling",
+  "meta_description": "Tankless water heater repair costs about $100–$650 (Fixr); descaling service $150–$350 (HomeGuide). Common problems, what to check, when to call a pro.",
+  "h1": "Tankless Water Heater Repair: Common Problems, Costs and Descaling",
+  "primary_keyword": "tankless water heater repair",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/tankless-water-heater-repair"
+ },
+ "prob-water-heater-leaking.dc.html": {
+  "url": "/problems/water-heater-leaking",
+  "meta_title": "Water Heater Leaking From the Bottom or Top: Causes & Fixes",
+  "meta_description": "Why a water heater leaks from the bottom, top or relief valve, what to do right away, and repair costs (T&P valve $75–$150, Angi). When a leak means replacing.",
+  "h1": "Water Heater Leaking: Find the Source, Stop the Water and Know the Fix",
+  "primary_keyword": "hot water heater leaking",
+  "template": "Article",
+  "parent": "/problems",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/problems/water-heater-leaking"
+ },
+ "home-backup-sump-pumps.dc.html": {
+  "url": "/maintenance/battery-backup-sump-pumps",
+  "meta_title": "Battery Backup Sump Pumps: Cost, Run Time & Water-Powered",
+  "meta_description": "Battery backup sump pumps cost $600–$2,000+ installed (HomeGuide). How long batteries run, battery types and lifespans, and how water-powered backups compare.",
+  "h1": "Battery Backup Sump Pumps: Cost, Run Time and Water-Powered Alternatives",
+  "primary_keyword": "battery backup sump pump",
+  "template": "Article",
+  "parent": "/maintenance",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/maintenance/battery-backup-sump-pumps"
+ },
+ "prob-no-hot-water.dc.html": {
+  "url": "/problems/water-heater-no-hot-water",
+  "meta_title": "Water Heater On But No Hot Water? Causes, Checks & Costs",
+  "meta_description": "Why a gas or electric water heater runs but gives no hot or lukewarm water, safe checks to try, and repair costs for elements, thermostats and valves.",
+  "h1": "Water Heater On but No Hot Water: Causes, Safe Checks and Repair Costs",
+  "primary_keyword": "water heater working no hot water",
+  "template": "Article",
+  "parent": "/problems",
+  "schema": "Article, BreadcrumbList, FAQPage",
+  "robots": "index, follow",
+  "canonical": "https://waterfiltrationmaintenance.com/problems/water-heater-no-hot-water"
  }
 }

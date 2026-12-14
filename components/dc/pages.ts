@@ -367,4 +367,13 @@ export const PAGE_COMPONENTS: Record<string, () => Promise<PageModule>> = {
   "cost-hydro-jetting": () => import('./cost-hydro-jetting'),
   "cost-repipe": () => import('./cost-repipe'),
   "cost-slab-leak": () => import('./cost-slab-leak'),
+  "soft-repair-cost": () => import('./soft-repair-cost'),
+  "home-sump-pump-repair": () => import('./home-sump-pump-repair'),
+  "home-tank-vs-tankless": () => import('./home-tank-vs-tankless'),
+  "home-water-heater-repair": () => import('./home-water-heater-repair'),
+  "home-propane-tankless": () => import('./home-propane-tankless'),
+  "home-tankless-repair": () => import('./home-tankless-repair'),
+  "prob-water-heater-leaking": () => import('./prob-water-heater-leaking'),
+  "home-backup-sump-pumps": () => import('./home-backup-sump-pumps'),
+  "prob-no-hot-water": () => import('./prob-no-hot-water'),
 };

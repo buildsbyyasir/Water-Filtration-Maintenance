@@ -161,6 +161,8 @@ def page(base, **kw):
     p.update(kw)
     p.setdefault('chips', CHIPS)
     p.setdefault('template', 'C · Cost guide')
+    if not p.get('tools'):
+        p['tools'] = [{"label": "Home maintenance planner", "href": "tool-maint-planner.dc.html"}]
     p['guides'] = p.get('guides', []) + [COSTS_HUB]
     return p
 
@@ -230,7 +232,9 @@ PAGES = [
               {"label": "Tankless water heater cost", "href": "cost-tankless-water-heater.dc.html"},
               {"label": "Gas water heaters", "href": "home-gas-water-heaters.dc.html"},
               {"label": "Water heater expansion tanks", "href": "home-wh-expansion.dc.html"},
-              {"label": "Water heater maintenance", "href": "home-wh-maintenance.dc.html"}],
+              {"label": "Water heater maintenance", "href": "home-wh-maintenance.dc.html"},
+              {"label": "Water heater repair", "href": "home-water-heater-repair.dc.html"},
+              {"label": "Tank vs tankless water heater", "href": "home-tank-vs-tankless.dc.html"}],
       proTitle='Get water heater replacement quotes', proCta='Get local quotes'),
 
  # 2 ─────────────────────────────── Tankless
@@ -285,7 +289,10 @@ PAGES = [
       guides=[{"label": "Tankless water heaters: sizing & descaling", "href": "home-tankless-water-heaters.dc.html"},
               {"label": "Water heater replacement cost", "href": "cost-water-heater-replacement.dc.html"},
               {"label": "Water heater size guide", "href": "home-wh-sizes.dc.html"},
-              {"label": "High-efficiency water heaters", "href": "home-high-efficiency-water-heaters.dc.html"}],
+              {"label": "High-efficiency water heaters", "href": "home-high-efficiency-water-heaters.dc.html"},
+              {"label": "Tank vs tankless water heater", "href": "home-tank-vs-tankless.dc.html"},
+              {"label": "Propane tankless water heaters", "href": "home-propane-tankless.dc.html"},
+              {"label": "Tankless water heater repair", "href": "home-tankless-repair.dc.html"}],
       proTitle='Get tankless installation quotes', proCta='Get local quotes'),
 
  # 3 ─────────────────────────────── Whole-house filter
@@ -739,7 +746,9 @@ PAGES = [
       tools=[],
       guides=[{"label": "Sump pumps", "href": "home-sump-pumps.dc.html"},
               {"label": "Sump pump types and sizing", "href": "home-sump-pump-sizing.dc.html"},
-              {"label": "Sewage ejector and grinder pumps", "href": "home-sewage-pumps.dc.html"}],
+              {"label": "Sewage ejector and grinder pumps", "href": "home-sewage-pumps.dc.html"},
+              {"label": "Sump pump repair", "href": "home-sump-pump-repair.dc.html"},
+              {"label": "Battery backup sump pumps", "href": "home-backup-sump-pumps.dc.html"}],
       proTitle='Get sump pump quotes', proCta='Get local quotes'),
 
  # 11 ─────────────────────────────── Well inspection
@@ -1071,3 +1080,47 @@ EXPAND = {
      {"t": "cta", "title": "Pricing a pump job?", "text": "See published installation ranges, backup options and what a quote should list.",
       "links": [{"label": "Sump pump installation cost", "href": "cost-sump-pump.dc.html"}, {"label": "All cost guides", "href": "hub-costs.dc.html"}]}]},
 }
+
+# Charts for the repair and comparison pages in repairs.py (same rules: published, named sources only).
+CHARTS.update({
+ 'water-softener-repair-cost': dict(
+     title='Water softener repair and service cost',
+     rows=[('HomeAdvisor · typical repair', 161, 975), ('HomeGuide · typical repair', 150, 600), ('Modernize (2026) · typical repair', 150, 600),
+           ('HomeAdvisor · resin replacement', 200, 400), ('HomeAdvisor · brine tank replacement', 125, 700), ('HomeGuide · annual service plan', 100, 250)],
+     sources='HomeAdvisor; HomeGuide; Modernize'),
+ 'sump-pump-repair-cost': dict(
+     title='Sump pump repair cost',
+     rows=[('HomeGuide · typical repair', 200, 870), ('Fixr · float switch repair', 75, 125), ('Fixr · float switch replacement', 100, 150),
+           ('Fixr · motor replacement', 250, 500), ('Fixr · discharge pipe replacement', 175, 600), ('Angi · pump replacement', 309, 749)],
+     sources='HomeGuide; Fixr; Angi'),
+ 'tank-vs-tankless-cost': dict(
+     title='Tank vs tankless: installed cost',
+     rows=[('Tank · 40-gallon (Fixr 2026)', 700, 2300), ('Tank · 50-gallon (Fixr 2026)', 900, 2500),
+           ('Tankless (This Old House 2026)', 1200, 3500), ('Tankless (Angi 2026)', 1404, 3901)],
+     sources='Fixr; This Old House; Angi'),
+ 'water-heater-repair-cost': dict(
+     title='Water heater repair cost',
+     rows=[('Fixr · typical repair', 150, 750), ('Thumbtack (Oct 2026)', 297, 1198), ('HomeGuide · element, thermostat, thermocouple and similar', 100, 350),
+           ('HomeGuide · gas control valve', 150, 550), ('HomeGuide · flushing', 75, 250), ('Angi · T&P relief valve', 75, 150)],
+     sources='Fixr; Thumbtack; HomeGuide; Angi'),
+ 'propane-tankless-cost': dict(
+     title='Tankless water heater cost by fuel, installed',
+     rows=[('Propane · This Old House', 1400, 3500), ('Propane · Fixr', 1400, 3500), ('Natural gas · This Old House', 1650, 3500),
+           ('Electric · This Old House', 650, 2500)],
+     sources='This Old House; Fixr'),
+ 'tankless-repair-cost': dict(
+     title='Tankless water heater repair and service cost',
+     rows=[('Fixr · typical repair', 100, 650), ('HomeAdvisor · repair and service', 75, 1300), ('HomeGuide · routine flush / descaling', 150, 350),
+           ('HomeGuide · minor repair', 50, 300), ('HomeGuide · major repair', 300, 1300)],
+     sources='Fixr; HomeAdvisor; HomeGuide'),
+ 'backup-sump-pump-cost': dict(
+     title='Backup sump pump cost',
+     rows=[('HomeGuide · battery backup, installed', 600, 2000), ('Angi · battery backup, installed', 600, 1200),
+           ('HomeGuide · water-powered backup, installed', 300, 1000), ('Angi · standard battery (3–5 yr)', 100, 200), ('Angi · deep-cycle battery', 200, 400)],
+     sources='HomeGuide; Angi'),
+ 'no-hot-water-repair-cost': dict(
+     title='Common “no hot water” repair costs',
+     rows=[('Heating element · HomeAdvisor', 200, 300), ('Thermostat · HomeAdvisor', 150, 200), ('Thermocouple · HomeGuide', 100, 325),
+           ('Gas control valve · HomeGuide', 150, 550), ('Circuit breaker · Fixr', 100, 225)],
+     sources='HomeAdvisor; HomeGuide; Fixr'),
+})

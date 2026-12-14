@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 598" width="800" height="598" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+<title id="t">Tankless water heater cost by fuel, installed</title>
+<desc id="d">Propane · This Old House: $1,400 to $3,500; Propane · Fixr: $1,400 to $3,500; Natural gas · This Old House: $1,650 to $3,500; Electric · This Old House: $650 to $2,500</desc>
+<rect width="800" height="598" fill="#F4F8FB"/>
+<rect width="800" height="96" fill="#0C2C55"/>
+<text x="32" y="44" font-size="27" font-weight="800" fill="#FFFFFF">Tankless water heater cost by fuel, installed</text>
+<text x="32" y="78" font-size="17" fill="#BAE6FD">Published national ranges · 2026</text>
+<line x1="32.0" y1="136" x2="32.0" y2="482" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="32.0" y="128" font-size="17" text-anchor="start" fill="#475569">$0</text>
+<line x1="216.0" y1="136" x2="216.0" y2="482" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="216.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$1,000</text>
+<line x1="400.0" y1="136" x2="400.0" y2="482" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="400.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$2,000</text>
+<line x1="584.0" y1="136" x2="584.0" y2="482" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="584.0" y="128" font-size="17" text-anchor="middle" fill="#475569">$3,000</text>
+<line x1="768.0" y1="136" x2="768.0" y2="482" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="768.0" y="128" font-size="17" text-anchor="end" fill="#475569">$4,000</text>
+<text x="32" y="172" font-size="21" fill="#1E293B">Propane · This Old House</text>
+<rect x="289.6" y="184" width="386.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="277.6" y="206" font-size="21" font-weight="700" text-anchor="end" fill="#0C2C55">$1,400 – $3,500</text>
+<text x="32" y="260" font-size="21" fill="#1E293B">Propane · Fixr</text>
+<rect x="289.6" y="272" width="386.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="277.6" y="294" font-size="21" font-weight="700" text-anchor="end" fill="#0C2C55">$1,400 – $3,500</text>
+<text x="32" y="348" font-size="21" fill="#1E293B">Natural gas · This Old House</text>
+<rect x="335.6" y="360" width="340.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="323.6" y="382" font-size="21" font-weight="700" text-anchor="end" fill="#0C2C55">$1,650 – $3,500</text>
+<text x="32" y="436" font-size="21" fill="#1E293B">Electric · This Old House</text>
+<rect x="151.6" y="448" width="340.4" height="28" rx="14" fill="#1F6FB2"/>
+<text x="504.0" y="470" font-size="21" font-weight="700" fill="#0C2C55">$650 – $2,500</text>
+<text x="32" y="532" font-size="16" fill="#475569">Sources: This Old House; Fixr. Checked Dec 14, 2026. Ranges as published; local</text>
+<text x="32" y="554" font-size="16" fill="#475569">quotes vary. Not a quote from WaterFiltrationMaintenance.com.</text>
+</svg>
