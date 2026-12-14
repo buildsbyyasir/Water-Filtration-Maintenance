@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Specialty Water Treatment Media Explained</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|Specialty Treatment Media" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Specialty Treatment Media: Arsenic, Nitrate, Tannins and Low pH", "lead": "Some contaminants need media designed for them rather than general filtration.", "answer": "Specialty media work only within their design conditions — pH, competing ions and flow. They should be selected from a full lab report, sized by a professional and verified with follow-up testing.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "h2", "text": "Common specialty media"}, {"t": "table", "head": ["Problem", "Media", "Watch for"], "rows": [["Arsenic", "Iron-based adsorptive media", "pH, phosphate, silica; arsenic form"], ["Nitrate", "Nitrate-selective anion resin", "Sulfate competition; regeneration"], ["Tannins", "Anion resin for organics", "Hardness and iron upstream"], ["Low pH", "Calcite / magnesium oxide", "Adds hardness; media top-ups"]]}, {"t": "callout", "tone": "warn", "title": "Verify:", "text": "retest after installation and on a schedule; media exhaustion is not visible."}], "faq": [{"q": "Can one system handle several contaminants?", "a": "Sometimes, but combined problems usually need staged treatment."}, {"q": "Are these certified?", "a": "Check the certifier listing for the specific contaminant and system."}], "sources": ["NSF — Home water treatment standards and certified product listings", "State cooperative extension water quality fact sheets", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}, {"label": "Water quality report analyzer", "href": "ReportAnalyzer.dc.html"}], "guides": [{"label": "Arsenic in water", "href": "wq-arsenic.dc.html"}, {"label": "Nitrates in water", "href": "wq-nitrate.dc.html"}, {"label": "Water pH", "href": "wq-ph.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

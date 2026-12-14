@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700" role="img" aria-labelledby="t d">
+<title id="t">Conventional septic system cross-section</title>
+<desc id="d">Cross-section of a conventional gravity septic system. Wastewater leaves the house through the house sewer line into the septic tank through an inlet baffle. Inside the tank, solids separate into a floating scum layer on top, a clear effluent zone in the middle and a settled sludge layer on the bottom. Effluent leaves through the outlet baffle fitted with an effluent filter. Inspection risers with secured lids bring access to grade over the inlet and outlet. Effluent flows to a distribution box that splits it into perforated drain-field pipes laid in gravel trenches, where it percolates into the soil.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0EA5E9"/></marker>
+<pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#EFE7DA"/><circle cx="3" cy="4" r="1.2" fill="#C9B99B"/><circle cx="10" cy="10" r="1" fill="#C9B99B"/></pattern>
+<pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#D6D3D1"/><circle cx="4" cy="4" r="3" fill="#A8A29E"/><circle cx="12" cy="11" r="3.5" fill="#A8A29E"/><circle cx="12" cy="3" r="1.5" fill="#A8A29E"/></pattern>
+<style>text{font-family:Inter,Arial,Helvetica,sans-serif;fill:#1E293B}.l{font-size:15px;font-weight:600}.s{font-size:13px;fill:#475569}.lead{stroke:#64748B;stroke-width:1.2;fill:none}.dot{fill:#1F4E5F}.p{fill:none;stroke:#334155;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#0EA5E9;stroke-width:3;marker-end:url(#a)}</style>
+</defs>
+<rect width="1400" height="700" fill="#fff"/>
+<text x="24" y="40" class="l" style="font-size:20px">Conventional Septic System Cross-Section</text>
+<text x="24" y="64" class="s">Not to scale. Tank size, setbacks, burial depth and drain-field layout are set by your state and local permit.</text>
+<!-- grass + soil -->
+<rect x="0" y="230" width="1400" height="470" fill="url(#soil)"/>
+<rect x="0" y="222" width="1400" height="10" fill="#65A30D"/>
+<!-- house -->
+<path d="M30 222 V120 L110 80 L190 120 V222 Z" fill="#F8FAFC" stroke="#334155" stroke-width="3"/>
+<rect x="96" y="160" width="30" height="62" fill="#CBD5E1"/>
+<!-- sewer line -->
+<path d="M150 260 L360 290" class="p"/>
+<!-- tank -->
+<rect x="360" y="270" width="420" height="250" rx="12" fill="#E2E8F0" stroke="#334155" stroke-width="5"/>
+<rect x="366" y="276" width="408" height="238" rx="8" fill="#F8FAFC"/>
+<rect x="366" y="300" width="408" height="34" fill="#A3876A"/>
+<rect x="366" y="334" width="408" height="110" fill="#BAE6FD"/>
+<rect x="366" y="444" width="408" height="70" fill="#6B5A45"/>
+<text x="540" y="322" class="s" style="fill:#fff;font-weight:600">Scum layer</text>
+<text x="520" y="392" class="l" style="fill:#075985">Clear effluent zone</text>
+<text x="540" y="486" class="s" style="fill:#fff;font-weight:600">Sludge layer</text>
+<!-- baffles -->
+<path d="M392 290 V380" stroke="#334155" stroke-width="8"/>
+<path d="M360 290 H392" stroke="#334155" stroke-width="8"/>
+<path d="M748 290 V390" stroke="#334155" stroke-width="8"/>
+<rect x="736" y="350" width="24" height="44" rx="4" fill="#E8A33D" stroke="#334155" stroke-width="2"/>
+<path d="M748 290 H790" stroke="#334155" stroke-width="8"/>
+<!-- risers -->
+<rect x="376" y="196" width="40" height="76" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
+<rect x="368" y="190" width="56" height="10" rx="2" fill="#1F4E5F"/>
+<rect x="728" y="196" width="40" height="76" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="190" width="56" height="10" rx="2" fill="#1F4E5F"/>
+<!-- to dbox -->
+<path d="M790 290 H900 L930 300" class="p" style="stroke-width:8"/>
+<rect x="930" y="282" width="70" height="50" rx="4" fill="#CBD5E1" stroke="#334155" stroke-width="3"/>
+<!-- drain field trenches (cross-section) -->
+<rect x="1030" y="300" width="80" height="90" fill="url(#gravel)" stroke="#78716C"/>
+<rect x="1150" y="300" width="80" height="90" fill="url(#gravel)" stroke="#78716C"/>
+<rect x="1270" y="300" width="80" height="90" fill="url(#gravel)" stroke="#78716C"/>
+<g fill="#F8FAFC" stroke="#334155" stroke-width="3"><circle cx="1070" cy="322" r="14"/><circle cx="1190" cy="322" r="14"/><circle cx="1310" cy="322" r="14"/></g>
+<g fill="#334155"><circle cx="1062" cy="330" r="2"/><circle cx="1078" cy="330" r="2"/><circle cx="1182" cy="330" r="2"/><circle cx="1198" cy="330" r="2"/><circle cx="1302" cy="330" r="2"/><circle cx="1318" cy="330" r="2"/></g>
+<path d="M1000 300 H1310" stroke="#334155" stroke-width="3" stroke-dasharray="2 4" fill="none"/>
+<g stroke="#0EA5E9" stroke-width="2" fill="none" opacity=".8"><path d="M1060 392 V430 M1080 392 V440 M1180 392 V430 M1200 392 V440 M1300 392 V430 M1320 392 V440"/></g>
+<!-- flow -->
+<path d="M180 240 L320 260" class="flow"/>
+<path d="M800 270 H880" class="flow"/>
+<path d="M1010 272 H1120" class="flow"/>
+<!-- labels -->
+<path d="M210 280 V560 H240" class="lead"/><circle cx="210" cy="276" r="3" class="dot"/><text x="248" y="564" class="l">House sewer line</text>
+<circle cx="392" cy="372" r="3" class="dot"/><path d="M392 372 V600 H420" class="lead"/><text x="428" y="604" class="l">Inlet baffle</text><text x="428" y="622" class="s">Directs flow down, slows it, keeps scum away</text>
+<circle cx="380" cy="196" r="3" class="dot"/><path d="M380 196 V150 H420" class="lead"/><text x="428" y="146" class="l">Inspection risers &amp; secured lids</text><text x="428" y="164" class="s">Access at grade; never enter a septic tank</text>
+<circle cx="748" cy="372" r="3" class="dot"/><path d="M760 372 H800 V560 H830" class="lead"/><text x="838" y="556" class="l">Outlet baffle + effluent filter</text><text x="838" y="574" class="s">Holds back solids; filter needs periodic cleaning</text>
+<circle cx="965" cy="282" r="3" class="dot"/><path d="M965 282 V200 H990" class="lead"/><text x="998" y="196" class="l">Distribution box</text><text x="998" y="214" class="s">Splits effluent evenly to trenches</text>
+<path d="M1190 392 V480" class="lead"/><circle cx="1190" cy="306" r="3" class="dot"/><text x="1060" y="500" class="l">Perforated drain-field trenches</text><text x="1060" y="518" class="s">Pipe in gravel; effluent percolates into soil</text>
+<text x="1236" y="462" class="s" style="font-size:12px">Trench cross-sections</text>
+<text x="380" y="545" class="l">Septic tank</text>
+</svg>

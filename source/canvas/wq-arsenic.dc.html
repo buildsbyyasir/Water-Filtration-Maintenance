@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arsenic in Well Water: Limit, Testing &amp; Treatment</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=hub-water-quality.dc.html|Arsenic in Well Water" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Arsenic in Well Water: Testing, the 10 ppb Limit and Treatment Options", "lead": "Arsenic is a naturally occurring element found in some groundwater. You cannot see, smell or taste it, so testing is the only way to know.", "answer": "EPA’s MCL for arsenic is 0.010 mg/L (10 ppb). Long-term exposure is linked to cancer and other health effects. Treatment options include reverse osmosis, adsorptive media and anion exchange; arsenic’s chemical form (arsenite or arsenate) affects which works.", "chips": [["info", "Water quality guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Key facts"}, {"t": "table", "head": ["Item", "Value / note"], "rows": [["EPA MCL", "0.010 mg/L (10 ppb)"], ["Common forms", "Arsenite As(III) and arsenate As(V)"], ["Boiling", "Does not remove arsenic; concentrates it"]]}, {"t": "h2", "text": "Testing"}, {"t": "ul", "items": ["Use a state-certified lab; ask whether speciation (As III vs As V) is available if you plan treatment.", "Retest after installing treatment, then periodically."]}, {"t": "h2", "text": "Treatment options and limits"}, {"t": "cards", "items": [{"h": "Reverse osmosis (point-of-use)", "t": "Look for NSF/ANSI 58 certification listing arsenic reduction; As(III) is removed less effectively."}, {"h": "Adsorptive media", "t": "Iron-based media bind arsenic; capacity depends on pH and competing ions."}, {"h": "Pre-oxidation", "t": "Converting As(III) to As(V) improves removal by several methods."}]}, {"t": "callout", "tone": "warn", "title": "Ask a professional:", "text": "arsenic treatment design depends on form, pH, iron, phosphate and silica. Have a qualified professional design it and confirm with retesting."}], "faq": [{"q": "Is arsenic in well water common?", "a": "It depends heavily on local geology. Your state health department or USGS data may show regional patterns, but only a test shows your well."}, {"q": "Does a pitcher filter remove arsenic?", "a": "Only if it is certified for arsenic reduction. Check the certifier’s listing."}], "sources": ["US EPA — National Primary Drinking Water Regulations", "USGS — Arsenic in groundwater", "CDC — Private Ground Water Wells: testing and treatment", "NSF — Home water treatment standards and certified product listings"], "tools": [{"label": "Water quality report analyzer", "href": "ReportAnalyzer.dc.html"}, {"label": "Well water testing planner", "href": "tool-well-testing.dc.html"}, {"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}, {"label": "Find a certified lab", "href": "LocalLookup.dc.html"}], "guides": [{"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}, {"label": "Specialty contaminant media", "href": "tr-specialty-media.dc.html"}], "proTitle": "Find a state-certified laboratory", "proCta": "Find a certified lab"} }; }
+}
+</script>
+</body>
+</html>

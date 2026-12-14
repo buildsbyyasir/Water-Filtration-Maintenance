@@ -1,16 +1,22 @@
-import Link from "next/link";
+import fs from 'node:fs';
+import path from 'node:path';
+
+function part(name: string): string {
+  return fs.readFileSync(path.join(process.cwd(), 'content', 'pages', name + '.html'), 'utf8');
+}
+
 export default function NotFound() {
   return (
-    <div className="container">
-      <div className="page-head" style={{ padding: "60px 0" }}>
-        <span style={{ fontSize: "3rem" }} aria-hidden="true">💧</span>
-        <h1>Page not found</h1>
-        <p>That page does not exist (or has moved). Search the site or start from the tools hub.</p>
-        <p>
-          <Link href="/tools" className="btn">All 28 tools</Link>{" "}
-          <Link href="/" className="btn btn-outline">Homepage</Link>
+    <>
+      <div dangerouslySetInnerHTML={{ __html: part('_header-notfound') }} />
+      <main id="main" style={{ fontFamily: 'Inter, system-ui, sans-serif', color: '#1E293B', maxWidth: 880, margin: '0 auto', padding: '56px 20px 80px' }}>
+        <h1 style={{ margin: '0 0 12px', fontSize: 36, fontWeight: 800, color: '#0F172A' }}>Page not found</h1>
+        <p style={{ fontSize: 17, lineHeight: 1.6, color: '#475569' }}>
+          The page you asked for does not exist or has moved. Try the <a href="/search">search page</a>, the{' '}
+          <a href="/sitemap">site map</a> or go back to the <a href="/">home page</a>.
         </p>
-      </div>
-    </div>
+      </main>
+      <div dangerouslySetInnerHTML={{ __html: part('_footer') }} />
+    </>
   );
 }

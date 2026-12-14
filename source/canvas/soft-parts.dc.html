@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Softener Parts Explained (With Diagram)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Water Softener Parts" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Water Softener Parts: Control Valve, Resin Tank, Brine Tank and Bypass", "lead": "A softener has a control valve on top of a resin tank, a brine tank with a float and brine line, a drain line and a bypass valve.", "answer": "The control valve runs the regeneration cycle; the resin tank holds the ion-exchange beads; the brine tank supplies salt solution. Seals, pistons, injectors, floats and resin are replaceable parts on most residential units — use the valve maker’s part numbers.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "image", "src": "/_blob/14480aa2dd95a2f01bab0602079d0ab0", "alt": "Labeled illustration: close-up of a water softener control valve head on a resin tank, generic unbranded. Labels: Control valve, Display and settings, Resin tank, Water in, Soft water out.", "caption": "Labeled illustration: close-up of a water softener control valve head on a resin tank, generic unbranded. Original drawing for this site — not a photograph of a real installation, inspection or test.", "w": 1536, "h": 864}, {"t": "diagram", "src": "/_blob/5b0d75bada4664799919a23586db11ee", "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.", "caption": "Service, backwash, brine draw, rinse and refill."}, {"t": "table", "head": ["Part", "Job", "Serviceable?"], "rows": [["Control valve", "Times and directs regeneration", "Seals, piston, injector, motor"], ["Resin tank & distributor", "Holds resin; spreads flow", "Resin re-bed, distributor tube"], ["Brine tank, float, brine line", "Makes and delivers brine", "Float, check valve, cleaning"], ["Drain line & flow control", "Sends backwash to drain", "Must keep an air gap"], ["Bypass valve", "Isolates the softener", "O-rings, handle"]]}, {"t": "callout", "tone": "info", "title": "Compatibility:", "text": "only use parts the valve manufacturer lists for your model; similar-looking parts may not fit or seal."}], "faq": [{"q": "What is the most common part to fail?", "a": "Valve seals and brine-system parts, depending on water and age."}, {"q": "Does the drain line need an air gap?", "a": "Yes — codes require an air gap to prevent backflow."}], "sources": ["Manufacturer installation and service manuals for the equipment discussed", "Water Quality Association — hardness and treatment technical resources"], "tools": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}], "guides": [{"label": "Bypass valve", "href": "filt-softener-bypass.dc.html"}, {"label": "Brine tank maintenance", "href": "filt-brine-tank.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

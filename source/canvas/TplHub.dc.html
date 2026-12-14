@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Template · Category hub</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC">
+<section style="background-color: #1F4E5F; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 32px 32px; padding: 52px 20px 56px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; padding: 6px 14px; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; font-size: 13px; color: #E2E8F0">{{ h.eyebrow }}</p>
+<h1 style="margin: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; font-weight: 800; color: #FFFFFF">{{ h.h1 }}</h1>
+<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #CBD5E1">{{ h.lead }}</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px">
+<sc-for list="{{ h.ctas }}" as="c" hint-placeholder-count="2"><a href="{{ c.href }}" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: {{ c.bg }}; color: {{ c.fg }}; border: 1px solid {{ c.border }}; font-weight: 700; text-decoration: none">{{ c.label }}</a></sc-for>
+</div>
+</div>
+</section>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box">
+<sc-if value="{{ h.hasImg }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="{{ h.imgSrc }}" alt="{{ h.imgAlt }}" width="1536" height="864" fetchpriority="high" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 1536 / 864; object-fit: cover; border-radius: 14px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">{{ h.imgCap }}</figcaption></figure></sc-if>
+<sc-if value="{{ h.hasEmergency }}" hint-placeholder-val="{{ true }}">
+<a href="{{ h.emHref }}" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 22px; border-radius: 12px; background: #FEF2F2; border: 1px solid #FECACA; color: #7F1D1D; text-decoration: none"><span style="font-size: 16px; font-weight: 700">{{ h.emText }}</span><span style="font-size: 15px; font-weight: 700">What to do in the first 15 minutes →</span></a>
+</sc-if>
+<sc-if value="{{ h.hasTools }}" hint-placeholder-val="{{ true }}">
+<section style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">{{ h.toolsTitle }}</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px">
+<sc-for list="{{ h.tools }}" as="t" hint-placeholder-count="4"><a href="{{ t.href }}" style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; text-decoration: none; color: #1E293B; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #0369A1">{{ t.unit }}</span><span style="font-size: 16px; font-weight: 700">{{ t.title }}</span><span style="font-size: 14px; color: #475569; line-height: 1.5">{{ t.body }}</span></a></sc-for>
+</div>
+</section>
+</sc-if>
+<sc-if value="{{ h.hasDiagram }}" hint-placeholder-val="{{ true }}">
+<section style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800">{{ h.dgTitle }}</h2>
+<div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ h.dgSrc }}" alt="{{ h.dgAlt }}" style="display: block; width: 100%; min-width: 700px; height: auto"></div>
+<p style="margin: 0; font-size: 14px; color: #475569">{{ h.dgCaption }}</p>
+</section>
+</sc-if>
+<section style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #0F172A">Guides by topic</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<sc-for list="{{ h.clusters }}" as="c" hint-placeholder-count="4">
+<div style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 800">{{ c.h }}</h3>
+<sc-if value="{{ c.hasNote }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475569">{{ c.note }}</p></sc-if>
+<sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4"><a href="{{ l.href }}" style="color: #1F4E5F; font-size: 15px; line-height: 1.45">{{ l.label }}</a></sc-for>
+</div>
+</sc-for>
+</div>
+</section>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px">{{ h.photo }}</div>
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">{{ h.proTitle }}</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">{{ h.proText }}</p>
+<a href="LocalLookup.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Search by ZIP code</a>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Credentials are checked against official state databases where available. Referral links are disclosed.</p>
+</div>
+</section>
+<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>How this section is researched:</b> {{ h.sourcesLine }} <a href="Methodology.dc.html" style="color: #1F4E5F">Methodology</a></p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"hub":{"editor":null},"$preview":{"width":1440,"height":2200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.props.hub || { eyebrow: 'Category hub', h1: 'Hub title', lead: 'Hub introduction.', ctas: [], clusters: [], tools: [] };
+    return { h: {
+      eyebrow: s.eyebrow, h1: s.h1, lead: s.lead,
+      ctas: (s.ctas || []).map((c, i) => ({ label: c.label, href: c.href, bg: i === 0 ? '#E8A33D' : 'transparent', fg: i === 0 ? '#1E293B' : '#FFFFFF', border: i === 0 ? '#E8A33D' : 'rgba(255,255,255,0.5)' })),
+      hasEmergency: !!s.emergency, emText: s.emergency ? s.emergency.text : '', emHref: s.emergency ? s.emergency.href : '#',
+      hasTools: (s.tools || []).length > 0, toolsTitle: s.toolsTitle || 'Calculators and tools', tools: s.tools || [],
+      hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCaption: s.diagram ? s.diagram.caption : '',
+      clusters: (s.clusters || []).map(c => ({ h: c.h, note: c.note || '', hasNote: !!c.note, links: c.links })),
+      photo: s.photo || 'Genuine photo slot', proTitle: s.proTitle || 'Find a qualified local professional', proText: s.proText || '', sourcesLine: s.sourcesLine || ''
+    } };
+  }
+}
+</script>
+</body>
+</html>

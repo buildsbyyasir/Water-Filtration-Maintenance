@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How to Check Pressure Tank Air Pre-Charge</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|How to Check a Well Pressure Tank’s Air Pre-Charge" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "How to Check a Well Pressure Tank’s Air Pre-Charge", "lead": "The air pre-charge sets how much water your tank can deliver. It must be checked with the tank empty of water and the pump off.", "answer": "A common starting point is about 2 psi below the pump’s cut-in pressure — for example 38 psi on a 40/60 switch — but the tank manufacturer’s instruction takes priority. If water comes out of the air valve, the bladder or diaphragm has failed.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Steps (manual-guided)"}, {"t": "ol", "items": ["Switch off the pump breaker.", "Open a nearby tap until water stops and the gauge reads zero.", "Remove the air valve cap and check pressure with a tyre gauge.", "Compare with the tank manual; add air or release air to match.", "Close the tap, restore power and watch a full pump cycle."]}, {"t": "callout", "tone": "warn", "title": "Stop if:", "text": "water comes from the air valve, the tank is rusted through, or you are unsure — call a well professional."}, {"t": "diagram", "src": "/_blob/2142a591676e9858b1c32d4679876509", "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.", "caption": "Schrader valve at the top of the tank; pressure gauge on the tank tee."}], "faq": [{"q": "How often should I check pre-charge?", "a": "Follow the tank manual; many owners check yearly."}, {"q": "Why measure with the tank empty?", "a": "Water pressure in the tank would add to the reading."}], "sources": ["Manufacturer installation and service manuals for the equipment discussed", "Water Systems Council — wellcare® well owner information"], "tools": [{"label": "Pressure tank drawdown", "href": "TankDrawdown.dc.html"}], "guides": [{"label": "Pressure tank problems", "href": "prob-pressure-tank-problems.dc.html"}, {"label": "Pressure switch settings", "href": "well-pressure-switch.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

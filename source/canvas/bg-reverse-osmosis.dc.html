@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reverse Osmosis System Buying Guide (Spec-Based)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Reverse Osmosis System Buying Guide" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Reverse Osmosis System Buying Guide: Certification, Daily Production and Efficiency", "lead": "Reverse osmosis is one of the broadest point-of-use treatments for drinking water. Systems differ most in what they are certified to reduce, how much water they make and how much they send to drain.", "answer": "Pick a system certified to NSF/ANSI 58 for the contaminants in your test, confirm its rated daily production and efficiency on the performance data sheet, check that your water pressure meets the rating, and budget for filters and the membrane.", "chips": [["info", "Buying guide"], ["ok", "Spec-based · no rankings"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "How this guide works:", "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."}, {"t": "h2", "text": "Specifications that matter"}, {"t": "table", "head": ["Spec", "Where to find it", "Why it matters"], "rows": [["Certified claims (NSF/ANSI 58)", "Certifier listing / data sheet", "Only listed contaminants are verified"], ["Daily production rate", "Performance data sheet", "Often lower than the marketed GPD"], ["Efficiency rating", "Performance data sheet", "Share of feed water that becomes product water"], ["Operating pressure range", "Data sheet", "Low pressure cuts output; a booster pump may be needed"], ["Tank vs tankless", "Product documents", "Tankless may need power and higher flow"], ["Filter and membrane life", "Manual", "Drives 5-year cost"]]}, {"t": "diagram", "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd", "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.", "caption": "Typical five-stage layout."}, {"t": "h2", "text": "Before you buy"}, {"t": "ul", "items": ["Test your water — RO is for drinking/cooking water, not whole-house in most homes.", "Measure water pressure at the sink.", "Check sink space, drain connection and a faucet hole.", "Well water: fix bacteria and pretreat iron or hardness as the manufacturer requires."]}, {"t": "cta", "title": "Check performance and cost", "text": "Measure TDS rejection after install and compare 5-year cost.", "links": [{"label": "RO performance analyzer", "href": "ROAnalyzer.dc.html"}, {"label": "Lifecycle cost", "href": "tool-lifecycle.dc.html"}]}], "faq": [{"q": "Does RO remove PFAS?", "a": "Many systems are certified for PFOA/PFOS reduction — confirm on the listing for your model."}, {"q": "Is more stages better?", "a": "Not necessarily; certification and fit matter more than stage count."}], "sources": ["NSF — Home water treatment standards and certified product listings", "US EPA — WaterSense specification for point-of-use RO systems", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "RO performance analyzer", "href": "ROAnalyzer.dc.html"}, {"label": "Lifecycle cost", "href": "tool-lifecycle.dc.html"}, {"label": "Compare products", "href": "tool-compare.dc.html"}, {"label": "Report analyzer", "href": "ReportAnalyzer.dc.html"}], "guides": [{"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}, {"label": "Under-sink RO stages", "href": "filt-under-sink-ro.dc.html"}, {"label": "iSpring", "href": "brand-ispring.dc.html"}, {"label": "APEC Water", "href": "brand-apec.dc.html"}], "proTitle": "Prefer professional installation?", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

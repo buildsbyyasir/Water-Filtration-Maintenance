@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trenchless Pipe Repair &amp; Pipe Lining Explained</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Trenchless Sewer Repair" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Trenchless Sewer Repair: Pipe Lining (CIPP) vs Pipe Bursting", "lead": "Trenchless sewer repair replaces or rebuilds a buried pipe through small access pits instead of an open trench.", "answer": "The two common methods are cured-in-place pipe (CIPP) lining, where a resin-soaked liner is inverted into the old pipe and cured to form a new pipe inside it, and pipe bursting, where a bursting head breaks the old pipe outward while pulling new pipe in behind it. The International Plumbing Code covers both and calls for recorded camera surveys.", "chips": [["info", "Home water systems guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Pipe lining (CIPP)", "Pipe bursting"], "rows": [["How", "New resin pipe formed inside old pipe", "Old pipe split; new HDPE pipe pulled in"], ["Access", "Cleanout or one small pit", "Entry and exit pits"], ["Pipe size after", "Slightly smaller", "Same or larger"], ["Not suited to", "Collapsed pipe or long sags", "Long sags; very close utilities"], ["Typical uses", "Root-intruded joints, cracks", "Collapsed or undersized lines"]]}, {"t": "h2", "text": "Before you agree to lining"}, {"t": "ul", "items": ["Ask for the before and after camera video.", "Make sure the line is cleaned (hydro-jet or descaled) before lining.", "Ask how branch connections will be reinstated.", "Get the liner product, warranty and permit in writing."]}, {"t": "table", "head": ["Cost (HomeAdvisor / Angi, 2025)", "Range"], "rows": [["Trenchless sewer replacement", "about $60–$250 per foot"]]}, {"t": "callout", "tone": "info", "title": "Near me:", "text": "trenchless equipment is specialized, so not every plumber offers it. Use our local finder and check the contractor’s state license."}, {"t": "callout", "tone": "info", "title": "Prices:", "text": "we only publish dated, sourced ranges. Always compare itemized written quotes for your property."}, {"t": "callout", "tone": "info", "title": "Permits:", "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."}], "faq": [{"q": "Is pipe lining as good as new pipe?", "a": "A properly installed liner forms a new pipe inside the old one; it cannot fix a sag or a collapsed section."}, {"q": "Can you line a cast iron or clay pipe?", "a": "Often yes, after cleaning, if the pipe is not collapsed."}, {"q": "Do I still need a permit?", "a": "Usually; the IPC requires camera surveys for bursting and relining."}], "sources": ["International Plumbing Code §§716–717 — replacing building sewers by pipe bursting and relining (camera survey required)", "HomeAdvisor / Angi — Sewer line replacement cost (2025 data; trenchless per-foot ranges)", "Your state plumbing licensing board (license lookup)"], "tools": [{"label": "Find local services", "href": "LocalLookup.dc.html"}], "guides": [{"label": "Sewer line replacement", "href": "home-sewer-line-replacement.dc.html"}, {"label": "Sewer line repair & replacement cost", "href": "home-sewer-line-cost.dc.html"}, {"label": "Plumbing cleanouts", "href": "home-cleanouts.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">Well pressure tank and pressure switch cutaway</title>
+<desc id="d">Cutaway of a diaphragm-style well pressure tank. A pre-charged air chamber sits above a flexible diaphragm; the Schrader air valve on top is used to check and set the pre-charge with the tank empty of water. Below the diaphragm is the water chamber; the volume of water delivered between pump cut-out and cut-in pressure is the drawdown. Water from the well passes a check valve into the tank tee, which carries the pressure switch, pressure gauge and the connection to the tank and to the house. Example settings: a 40/60 switch cuts in at 40 psi and cuts out at 60 psi; a common starting pre-charge is 2 psi below cut-in, subject to the tank manufacturer's instructions.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0EA5E9"/></marker>
+<linearGradient id="shell" x1="0" x2="1"><stop offset="0" stop-color="#94A3B8"/><stop offset=".45" stop-color="#E2E8F0"/><stop offset="1" stop-color="#94A3B8"/></linearGradient>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#BAE6FD"/><line x1="0" y1="0" x2="0" y2="10" stroke="#7DD3FC" stroke-width="4"/></pattern>
+<style>text{font-family:Inter,Arial,Helvetica,sans-serif;fill:#1E293B}.l{font-size:15px;font-weight:600}.s{font-size:13px;fill:#475569}.lead{stroke:#64748B;stroke-width:1.2;fill:none}.dot{fill:#1F4E5F}.p{fill:none;stroke:#334155;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}.flow{fill:none;stroke:#0EA5E9;stroke-width:3;marker-end:url(#a)}</style>
+</defs>
+<rect width="1200" height="720" fill="#fff"/>
+<text x="24" y="40" class="l" style="font-size:20px">Well Pressure Tank &amp; Pressure Switch Cutaway</text>
+<text x="24" y="64" class="s">Diaphragm-type tank shown. Bladder tanks work the same way with water held inside a flexible bag.</text>
+<!-- tank shell -->
+<rect x="330" y="110" width="260" height="470" rx="120" fill="url(#shell)" stroke="#334155" stroke-width="3"/>
+<rect x="344" y="124" width="232" height="442" rx="108" fill="#F8FAFC"/>
+<!-- air chamber -->
+<path d="M344 232 Q344 124 460 124 Q576 124 576 232 V360 Q460 392 344 360 Z" fill="#FFFFFF"/>
+<text x="400" y="260" class="l" style="fill:#1F4E5F">Air chamber</text>
+<text x="388" y="282" class="s">(pre-charged air)</text>
+<!-- diaphragm -->
+<path d="M344 360 Q460 392 576 360" fill="none" stroke="#1F4E5F" stroke-width="5"/>
+<!-- water -->
+<path d="M344 360 Q460 392 576 360 V458 Q576 566 460 566 Q344 566 344 458 Z" fill="#BAE6FD"/>
+<path d="M344 360 Q460 392 576 360 V430 H344 Z" fill="url(#hatch)" opacity=".9"/>
+<line x1="344" y1="430" x2="576" y2="430" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="392" y="470" class="l" style="fill:#075985">Water chamber</text>
+<!-- schrader -->
+<rect x="450" y="88" width="20" height="26" rx="3" fill="#334155"/>
+<rect x="455" y="74" width="10" height="16" rx="2" fill="#E8A33D"/>
+<!-- base & tee -->
+<rect x="446" y="580" width="28" height="40" fill="#334155"/>
+<path d="M160 640 H860" class="p"/>
+<path d="M460 620 V640" class="p"/>
+<!-- check valve -->
+<rect x="196" y="624" width="56" height="32" rx="6" fill="#1F4E5F"/>
+<path d="M236 640 L214 628 V652 Z" fill="#E8A33D"/>
+<!-- switch -->
+<path d="M620 640 V560" stroke="#334155" stroke-width="6"/>
+<rect x="590" y="488" width="64" height="72" rx="6" fill="#1F4E5F"/>
+<rect x="602" y="500" width="40" height="18" rx="3" fill="#E2E8F0"/>
+<circle cx="610" cy="536" r="5" fill="#E8A33D"/><circle cx="634" cy="536" r="5" fill="#E8A33D"/>
+<!-- gauge -->
+<path d="M720 640 V600" stroke="#334155" stroke-width="6"/>
+<circle cx="720" cy="576" r="26" fill="#fff" stroke="#334155" stroke-width="4"/>
+<path d="M702 586 A22 22 0 1 1 738 586" fill="none" stroke="#CBD5E1" stroke-width="3"/>
+<line x1="720" y1="576" x2="733" y2="562" stroke="#B91C1C" stroke-width="3"/>
+<!-- flow -->
+<path d="M100 618 H180" class="flow"/>
+<path d="M780 618 H860" class="flow"/>
+<text x="40" y="606" class="s">From well pump</text>
+<text x="800" y="606" class="s">To treatment / house</text>
+<!-- drawdown bracket -->
+<path d="M600 362 H616 V430 H600" fill="none" stroke="#0369A1" stroke-width="2"/>
+<!-- labels with leaders -->
+<circle cx="460" cy="78" r="3" class="dot"/><path d="M460 78 H640" class="lead"/><text x="648" y="74" class="l">Schrader (air) valve</text><text x="648" y="92" class="s">Pre-charge air valve: check and set pressure only with the tank drained</text>
+<circle cx="560" cy="366" r="3" class="dot"/><path d="M560 366 L640 300 H660" class="lead"/><text x="668" y="296" class="l">Diaphragm / bladder</text><text x="668" y="314" class="s">Flexible barrier separating air from water</text>
+<path d="M616 396 H660" class="lead"/><text x="668" y="392" class="l">Drawdown volume</text><text x="668" y="410" class="s">Water delivered between cut-out and cut-in pressure</text>
+<circle cx="622" cy="500" r="3" class="dot"/><path d="M654 500 H760" class="lead"/><text x="768" y="496" class="l">Pressure switch</text><text x="768" y="514" class="s">Cut-in (pump starts) / cut-out (pump stops), e.g. 40/60 psi</text>
+<path d="M746 576 H900" class="lead"/><text x="908" y="572" class="l">Pressure gauge</text><text x="908" y="590" class="s">Confirms actual cut-in and cut-out</text>
+<path d="M460 660 V690 H520" class="lead"/><text x="528" y="694" class="l">Tank tee</text><text x="600" y="694" class="s">Manifold joining tank, switch, gauge and service lines</text>
+<path d="M224 656 V690 H160" class="lead"/><text x="40" y="694" class="l">Check valve</text>
+<!-- settings panel -->
+<g transform="translate(24 120)">
+<rect width="270" height="262" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="18" y="32" class="l">Cut-in / cut-out examples</text>
+<text x="18" y="62" class="s">Switch</text><text x="96" y="62" class="s">Cut-in</text><text x="170" y="62" class="s">Pre-charge*</text>
+<line x1="18" y1="72" x2="252" y2="72" stroke="#E2E8F0"/>
+<text x="18" y="98" style="font-family:'JetBrains Mono',monospace;font-size:14px">30/50</text><text x="96" y="98" style="font-family:'JetBrains Mono',monospace;font-size:14px">30 psi</text><text x="170" y="98" style="font-family:'JetBrains Mono',monospace;font-size:14px">28 psi</text>
+<text x="18" y="126" style="font-family:'JetBrains Mono',monospace;font-size:14px">40/60</text><text x="96" y="126" style="font-family:'JetBrains Mono',monospace;font-size:14px">40 psi</text><text x="170" y="126" style="font-family:'JetBrains Mono',monospace;font-size:14px">38 psi</text>
+<text x="18" y="154" style="font-family:'JetBrains Mono',monospace;font-size:14px">50/70</text><text x="96" y="154" style="font-family:'JetBrains Mono',monospace;font-size:14px">50 psi</text><text x="170" y="154" style="font-family:'JetBrains Mono',monospace;font-size:14px">48 psi</text>
+<text x="18" y="190" class="s">*Common starting point: 2 psi</text>
+<text x="18" y="208" class="s">below cut-in, measured with the</text>
+<text x="18" y="226" class="s">tank drained and power off. The tank</text>
+<text x="18" y="244" class="s">manufacturer's value takes priority.</text>
+</g>
+</svg>

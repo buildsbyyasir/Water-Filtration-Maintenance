@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Septic Aerator &amp; Aerobic Septic Tank Guide</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Septic Aerators and Aerobic Treatment Units (ATUs)" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Septic Aerators and Aerobic Treatment Units (ATUs): Upkeep and Contracts", "lead": "An aerobic treatment unit (ATU) pumps air into wastewater so oxygen-loving bacteria treat it more completely than a standard septic tank.", "answer": "EPA notes ATUs need regular lifetime maintenance. Many states require ATUs certified to NSF/ANSI 40 and a maintenance contract — Iowa requires one for the life of the system, and Florida requires an operating and maintenance contract. The aerator (air compressor) and its filter are common service items.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Main parts"}, {"t": "ul", "items": ["Trash or pretreatment tank", "Aeration chamber with aerator/compressor and diffusers", "Clarifier", "Disinfection (chlorinator or UV) where required", "Pump tank and spray heads or drip, depending on design", "Alarm panel"]}, {"t": "table", "head": ["Service item (example approved contract, Oregon)", "Estimated interval"], "rows": [["Air filter cleaning/replacement", "about 6 months"], ["Compressor diaphragm replacement", "2–3 years"], ["Compressor replacement", "6–8 years"], ["Residuals pumping", "2–5 years"]]}, {"t": "callout", "tone": "info", "title": "Estimates only:", "text": "intervals depend on use and the manufacturer; follow your unit’s manual and contract."}, {"t": "h2", "text": "If the alarm sounds"}, {"t": "ol", "items": ["Reduce water use.", "Check the breaker for the aerator and pump.", "Call your service provider — do not open the tanks."]}, {"t": "callout", "tone": "danger", "title": "Safety:", "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."}], "faq": [{"q": "Can I maintain my own aerobic system?", "a": "Some states allow trained owners; many require a certified provider."}, {"q": "Is an aerator the same as an ATU?", "a": "The aerator is the air pump inside an ATU."}], "sources": ["US EPA — Types of Septic Systems (conventional, chamber, drip, ATU, mound, sand filter, ET, wetland, cluster)", "Texas A&M AgriLife OSSF — Aerobic treatment units (L-5302) and service contracts (B-6171)", "Iowa Admin. Code 567—69.14 — ATUs certified to NSF/ANSI 40; maintenance contract for the life of the system", "Florida DEP / Fla. Admin. Code 62-6 — ATU approval and required operating and maintenance contracts", "Oklahoma DEQ — Residential aerobic treatment systems fact sheet (2025)", "Oregon DEQ-approved ATU service contract (component replacement intervals, estimates)"], "tools": [{"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}], "guides": [{"label": "Alternative septic systems", "href": "sep-alternative-systems.dc.html"}, {"label": "Types of septic systems", "href": "sep-types-of-systems.dc.html"}, {"label": "Choose a septic company", "href": "sep-choosing-company.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

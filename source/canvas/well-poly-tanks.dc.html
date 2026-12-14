@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Plastic &amp; Poly Water Tanks: Sizes and Choices</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|Water Storage Tanks for Sale" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Water Storage Tanks for Sale: Plastic (Poly), Steel and Underground Tanks", "lead": "For drinking water, choose a tank certified for potable use (for example to NSF/ANSI/CAN 61) and sized to your daily need and refill rate.", "answer": "Polyethylene (poly) tanks are light and common above ground; dark or opaque colors limit algae. Steel and galvanized tanks are strong but can corrode; fiberglass and special poly tanks are made for burial. Storage tanks are used with low-yield wells, hauled water, rainwater and emergency supply.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Type", "Good for", "Watch for"], "rows": [["Vertical poly (above ground)", "Low-yield wells, rainwater", "UV exposure; needs a level pad"], ["Underground (cistern-rated)", "Freeze protection, space", "Must be rated for burial"], ["Stainless steel", "Durable, cleanable", "Higher cost"], ["Galvanized steel", "Livestock, non-potable", "Zinc and corrosion; check potable rating"], ["Truck-bed / transfer tank", "Hauling water", "Potable rating; weight"]]}, {"t": "h2", "text": "Sizing"}, {"t": "p", "text": "Multiply daily household use by the days of storage you want, then check the refill rate (well yield or delivery). Our cistern calculator does this."}, {"t": "h2", "text": "Keep it safe"}, {"t": "ul", "items": ["Screened vent and overflow; tight lid", "Air-gap fill (float valve or switch)", "Periodic cleaning and disinfection", "Test the water if the tank feeds drinking water"]}, {"t": "callout", "tone": "warn", "title": "Weight:", "text": "water weighs about 8.34 lb per gallon — a 1,000-gallon tank needs a solid, level base."}], "faq": [{"q": "What size water tank do I need for a house?", "a": "Daily use × days of storage, adjusted for refill rate."}, {"q": "Are blue or black tanks better?", "a": "Opaque, dark tanks limit light and algae; check potable certification either way."}], "sources": ["NSF/ANSI/CAN 61 — Drinking water system components (potable tank materials)", "CDC — Creating and storing an emergency water supply", "Water Systems Council — wellcare® well owner information (pressure tanks, pitless adapters, drop pipe)"], "tools": [{"label": "Cistern & storage calculator", "href": "tool-storage.dc.html"}, {"label": "Household water usage", "href": "tool-water-usage.dc.html"}], "guides": [{"label": "Water storage tanks (well systems)", "href": "well-storage-tanks.dc.html"}, {"label": "Float valves", "href": "home-float-valves.dc.html"}, {"label": "Low-yield wells & cisterns", "href": "well-low-yield-cistern.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Radon &amp; VOCs in Well Water: Testing &amp; Treatment</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=hub-water-quality.dc.html|Radon and Volatile Organic Compounds (VOCs) in Private Well Water" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Radon and Volatile Organic Compounds (VOCs) in Private Well Water", "lead": "Radon is a radioactive gas from some bedrock that can dissolve in groundwater; VOCs are chemicals such as fuel components and solvents that can reach wells from spills or industry.", "answer": "Test for radon in water where your state indicates risk — most radon exposure comes from air, and radon in water adds to it, especially during showering. Test for VOCs if you are near fuel storage, industry or a known spill. Treatment includes aeration or GAC for radon and GAC or aeration for many VOCs, designed by professionals.", "chips": [["info", "Water quality guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Contaminant", "Typical source", "Treatment options"], "rows": [["Radon", "Granite and other bedrock", "Aeration; GAC (with radioactive build-up considerations)"], ["VOCs", "Fuel, solvents, industry", "GAC; aeration; point-of-use certified units"]]}, {"t": "callout", "tone": "info", "title": "Regulation:", "text": "EPA has proposed but not finalized a radon-in-water standard; follow your state’s guidance. Many VOCs have EPA MCLs for public water."}, {"t": "callout", "tone": "danger", "title": "Fuel or solvent odor:", "text": "stop drinking the water and contact your health department."}], "faq": [{"q": "Should I test my well for radon?", "a": "If your state or local geology suggests risk, yes — and test indoor air too."}, {"q": "Does a carbon filter remove VOCs?", "a": "Many, if certified for those compounds; check the listing."}], "sources": ["US EPA — National Primary Drinking Water Regulations", "US EPA — Radon in drinking water", "CDC — Private Ground Water Wells: testing and treatment", "State radon programs"], "tools": [{"label": "Well testing planner", "href": "tool-well-testing.dc.html"}, {"label": "Report analyzer", "href": "ReportAnalyzer.dc.html"}, {"label": "Find a certified lab", "href": "LocalLookup.dc.html"}], "guides": [{"label": "Activated carbon filtration", "href": "tr-activated-carbon.dc.html"}, {"label": "Water odor", "href": "prob-water-odor.dc.html"}], "proTitle": "Find a state-certified laboratory", "proCta": "Find a certified lab"} }; }
+}
+</script>
+</body>
+</html>

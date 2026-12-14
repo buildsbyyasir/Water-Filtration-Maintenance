@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>State Water, Well &amp; Septic Resources — Template</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,button{font:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #E2E8F0}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Resources by State=StatePage.dc.html|[State]" active="resources" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<article style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<header style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">State resource page · template</p>
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">[State] Private Well, Water Testing &amp; Septic Resources</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #475569">Official agencies, private-well testing programs, certified laboratories and septic permit rules for [State] — with federal guidance, state rules and county requirements kept separate.</p>
+<p style="margin: 0; font-size: 13.5px; color: #64748B">Last verified [date] by [editor] · Each rule links to its official source</p>
+</header>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
+<div style="padding: 14px 16px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E2E8F0; border-top: 4px solid #0369A1"><span style="display: block; font-size: 12.5px; font-weight: 700; color: #0369A1">LAYER 1 · FEDERAL</span><span style="font-size: 14px; line-height: 1.5">EPA / CDC guidance — general, not state law</span></div>
+<div style="padding: 14px 16px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E2E8F0; border-top: 4px solid #1F4E5F"><span style="display: block; font-size: 12.5px; font-weight: 700; color: #1F4E5F">LAYER 2 · STATE</span><span style="font-size: 14px; line-height: 1.5">Administrative code and agency programs</span></div>
+<div style="padding: 14px 16px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E2E8F0; border-top: 4px solid #B45309"><span style="display: block; font-size: 12.5px; font-weight: 700; color: #B45309">LAYER 3 · COUNTY / LOCAL</span><span style="font-size: 14px; line-height: 1.5">Health department and municipal rules — can be stricter</span></div>
+</div>
+<section aria-labelledby="ag-h" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="ag-h" style="margin: 0; font-size: 24px; font-weight: 800">Official agencies</h2>
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px">
+<table class="t" style="width: 100%; min-width: 620px; font-size: 14.5px">
+<thead><tr><th scope="col" style="width: 34%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Topic</th><th scope="col" style="width: 40%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Agency</th><th scope="col" style="width: 26%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Checked</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Private well construction &amp; permits</th><td style="padding: 12px 14px">[Agency name + official link]</td><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[date]</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Drinking-water lab certification</th><td style="padding: 12px 14px">[Agency + certified lab list link]</td><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[date]</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Onsite wastewater (septic)</th><td style="padding: 12px 14px">[Agency + rule citation]</td><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[date]</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Contractor licensing lookup</th><td style="padding: 12px 14px">[Licensing board + search link]</td><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[date]</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section aria-labelledby="ru-h" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="ru-h" style="margin: 0; font-size: 24px; font-weight: 800">Rules and guidance</h2>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; flex-wrap: wrap; gap: 6px"><span style="padding: 3px 8px; border-radius: 6px; background: #FEF2F2; color: #991B1B; font-size: 12px; font-weight: 700">MANDATORY RULE</span><span style="padding: 3px 8px; border-radius: 6px; background: #EEF2F6; color: #1F4E5F; font-size: 12px; font-weight: 700">STATE</span></span>
+<span style="font-size: 16px; font-weight: 700">Minimum well-to-septic setback distance</span>
+<span style="font-size: 15px; color: #334155">[Distance] — [rule citation, section] · effective [date] · checked [date]</span>
+<span style="font-size: 13px; color: #64748B">Shown only when officially documented. Counties may require more.</span>
+</div>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; flex-wrap: wrap; gap: 6px"><span style="padding: 3px 8px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12px; font-weight: 700">RECOMMENDATION</span><span style="padding: 3px 8px; border-radius: 6px; background: #EFF6FF; color: #0369A1; font-size: 12px; font-weight: 700">FEDERAL</span></span>
+<span style="font-size: 16px; font-weight: 700">Test private wells at least once a year</span>
+<span style="font-size: 15px; color: #334155">CDC recommends annual testing for total coliform bacteria, nitrates, total dissolved solids and pH. [CDC link · checked date]</span>
+</div>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; flex-wrap: wrap; gap: 6px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12px; font-weight: 700">CHECK LOCALLY</span><span style="padding: 3px 8px; border-radius: 6px; background: #FFF7ED; color: #B45309; font-size: 12px; font-weight: 700">COUNTY</span></span>
+<span style="font-size: 16px; font-weight: 700">Septic inspection at property sale</span>
+<span style="font-size: 15px; color: #334155">[Verified county list or “Not verified — contact your county health department”]</span>
+</div>
+</section>
+<section aria-labelledby="co-h" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="co-h" style="margin: 0; font-size: 24px; font-weight: 800">County resources</h2>
+<p style="margin: 0; font-size: 15px; color: #475569">County pages are listed only where verified, location-specific information exists.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 8px 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #E2E8F0; font-size: 14px">[County] — verified</span><span style="padding: 8px 12px; border-radius: 8px; background: #F1F5F9; border: 1px dashed #CBD5E1; font-size: 14px; color: #64748B">[County] — research pending</span></div>
+</section>
+</article>
+<aside aria-label="Indexing quality gate" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">Editorial quality gate</h2>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #475569">Internal view (hidden from visitors). Toggle what is verified to see the robots status.</p>
+<sc-for list="{{ gate }}" as="g" hint-placeholder-count="5">
+<label style="display: flex; align-items: flex-start; gap: 10px; min-height: 40px; font-size: 14px; line-height: 1.45; cursor: pointer"><input type="checkbox" checked="{{ g.on }}" onChange="{{ g.toggle }}" style="width: 20px; height: 20px; margin-top: 1px; accent-color: #1F4E5F">{{ g.label }}</label>
+</sc-for>
+<div aria-live="polite" style="padding: 12px 14px; border-radius: 10px; background: {{ stBg }}; color: {{ stFg }}"><span style="display: block; font-size: 12.5px; font-weight: 700">ROBOTS META</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700">{{ robots }}</span></div>
+<p style="margin: 0; font-size: 12px; color: #64748B">Passing the gate allows indexing; it does not guarantee it.</p>
+</div>
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">In [State]</h2>
+<a href="LocalLookup.dc.html">Certified water testing labs</a>
+<a href="LocalLookup.dc.html">Licensed well &amp; septic professionals</a>
+<a href="ToolsHub.dc.html">Septic tank size planner</a>
+</div>
+</aside>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2500}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { g: [true, true, false, true, true] }; }
+  renderVals() {
+    const L = ['At least 3 meaningful verified local data points','At least 1 genuinely state-specific fact','Official source link for every rule','Useful homeowner information beyond agency links','No name-swapped template paragraphs'];
+    const g = this.state.g;
+    const pass = g.every(Boolean);
+    return {
+      gate: L.map((label, i) => ({ label, on: g[i], toggle: () => { const n = this.state.g.slice(); n[i] = !n[i]; this.setState({ g: n }); } })),
+      robots: pass ? 'index, follow' : 'noindex, follow', stBg: pass ? '#ECFDF5' : '#FFFBEB', stFg: pass ? '#065F46' : '#92400E'
+    };
+  }
+}
+</script>
+</body>
+</html>

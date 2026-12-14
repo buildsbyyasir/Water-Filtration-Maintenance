@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Softener Sizing Calculator</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #E2E8F0}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator" active="tools" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 44px 20px 72px; display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Water Softener Sizing Calculator</h1>
+<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.6; color: #475569">Estimate your daily hardness load, the grain capacity needed between regenerations and a resin volume range — with every assumption visible and editable.</p>
+<p style="margin: 0; display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Formula v1.0 · Last verified [date] · Technical review: not yet reviewed</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; align-items: start">
+<form onSubmit="{{ noSubmit }}" aria-labelledby="in-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 18px">
+<h2 id="in-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">1. Your household and water test</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">People in household
+<input type="number" min="1" max="20" step="1" value="{{ v.people }}" onChange="{{ on.people }}" aria-describedby="people-e" style="height: 46px; padding: 0 12px; border: 1px solid {{ err.peopleBorder }}; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Gallons / person / day
+<input type="number" min="20" max="200" step="5" value="{{ v.gpd }}" onChange="{{ on.gpd }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A"></label>
+</div>
+<p id="people-e" style="margin: -8px 0 0; font-size: 13px; color: {{ err.peopleColor }}">{{ err.peopleMsg }}</p>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 10px; align-items: end">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Measured total hardness
+<input type="number" min="0" step="0.1" value="{{ v.hard }}" onChange="{{ on.hard }}" style="height: 46px; padding: 0 12px; border: 1px solid {{ err.hardBorder }}; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Unit
+<select value="{{ v.unit }}" onChange="{{ on.unit }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #0F172A"><option value="gpg">gpg</option><option value="mgl">mg/L as CaCO₃</option><option value="ppm">ppm as CaCO₃</option></select></label>
+</div>
+<p style="margin: -8px 0 0; font-size: 13px; color: {{ err.hardColor }}">{{ err.hardMsg }}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Iron (mg/L)
+<input type="number" min="0" step="0.1" value="{{ v.fe }}" onChange="{{ on.fe }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Manganese (mg/L)
+<input type="number" min="0" step="0.01" value="{{ v.mn }}" onChange="{{ on.mn }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: #0F172A"></label>
+</div>
+<details style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 12px 14px; background: #F8FAFC">
+<summary style="cursor: pointer; font-size: 14.5px; font-weight: 700; color: #1F4E5F">Advanced assumptions</summary>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Iron/Mn compensation (gpg per mg/L)
+<input type="number" min="0" max="10" step="0.5" value="{{ v.fac }}" onChange="{{ on.fac }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Days between regenerations
+<input type="number" min="2" max="14" step="1" value="{{ v.days }}" onChange="{{ on.days }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155; grid-column: 1 / -1">Salt dose setting
+<select value="{{ v.dose }}" onChange="{{ on.dose }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF"><option value="6">6 lb/ft³ — about 20,000 grains/ft³ (efficient)</option><option value="10">10 lb/ft³ — about 25,000 grains/ft³</option><option value="15">15 lb/ft³ — about 30,000 grains/ft³ (high dose)</option></select></label>
+</div>
+<p style="margin: 10px 0 0; font-size: 12.5px; line-height: 1.5; color: #475569">Defaults: 75 gal/person/day starting assumption; 4 gpg per mg/L of iron + manganese (a common industry rule of thumb — use your manufacturer's value); resin capacities are typical published values and vary by resin and valve.</p>
+</details>
+<button type="button" onClick="{{ reset }}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Load illustrative example</button>
+</form>
+
+<section aria-labelledby="out-h" aria-live="polite" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 18px">
+<h2 id="out-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">2. Estimated sizing</h2>
+<sc-if value="{{ r.ok }}" hint-placeholder-val="{{ true }}">
+<div style="padding: 20px; border-radius: 12px; background: #1F4E5F; color: #FFFFFF; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600; color: #BAE6FD; text-transform: uppercase; letter-spacing: 0.06em">Capacity needed between regenerations</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 38px; font-weight: 700">{{ r.cap }} grains</span>
+<span style="font-size: 14.5px; color: #E2E8F0">Suggested resin volume: <b style="font-family: 'JetBrains Mono', monospace">{{ r.resinPick }} ft³</b> at {{ r.dose }} lb/ft³ salt — often marketed as a {{ r.nominal }}-grain unit</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
+<div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">Compensated hardness</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: #0F172A">{{ r.comp }} gpg</span></div>
+<div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">Daily water use</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: #0F172A">{{ r.gal }} gal</span></div>
+<div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">Daily hardness load</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: #0F172A">{{ r.daily }} gr</span></div>
+<div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">Minimum resin</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: #0F172A">{{ r.resinMin }} ft³</span></div>
+</div>
+<sc-if value="{{ r.ironWarn }}" hint-placeholder-val="{{ false }}">
+<p role="note" style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #FFFBEB; border: 1px solid #FDE68A; color: #92400E; font-size: 14px; line-height: 1.5"><b>Advisory:</b> iron or manganese at this level may exceed what a softener is rated to handle. Check the model's iron rating and consider a dedicated iron filter ahead of the softener.</p>
+</sc-if>
+<div style="padding: 14px 16px; border-radius: 10px; background: #F8FAFC; border: 1px solid #E2E8F0">
+<p style="margin: 0 0 8px; font-size: 14px; font-weight: 700; color: #0F172A">How this was calculated</p>
+<ol style="margin: 0; padding-left: 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.9; color: #334155">
+<li>{{ r.s1 }}</li><li>{{ r.s2 }}</li><li>{{ r.s3 }}</li><li>{{ r.s4 }}</li><li>{{ r.s5 }}</li>
+</ol>
+</div>
+</sc-if>
+<sc-if value="{{ r.bad }}" hint-placeholder-val="{{ false }}">
+<div role="alert" style="padding: 18px; border-radius: 12px; background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B; font-size: 15px; line-height: 1.5"><b>Check your inputs.</b> {{ r.badMsg }}</div>
+</sc-if>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #475569">Planning estimate only. Final selection should follow the manufacturer's sizing tables, your peak flow rate (GPM) and a certified laboratory hardness result.</p>
+<div style="padding: 18px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #0F172A">Next steps for a {{ r.nominal }}-grain class softener</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="BuyingGuide.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px; text-decoration: none">Compare softeners in this range</a>
+<a href="TankDrawdown.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px; text-decoration: none">Check peak flow rate</a>
+<a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px; text-decoration: none">Get local installation quotes</a>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Disclosure: product and quote links may be affiliate or referral links. Recommendations never depend on them. <a href="Methodology.dc.html">How we make money</a></p>
+</div>
+</section>
+</div>
+
+<section aria-labelledby="dg-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<h2 id="dg-h" style="margin: 0; font-size: 22px; font-weight: 700; color: #0F172A">How a softener regenerates</h2>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="/_blob/5b0d75bada4664799919a23586db11ee" alt="Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill." style="display: block; width: 100%; min-width: 760px; height: auto"></div>
+<figcaption style="font-size: 14px; line-height: 1.55; color: #475569">Original schematic. Capacity used per regeneration is what this calculator sizes; the salt dose setting controls how much capacity each regeneration restores.</figcaption>
+</figure>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; align-items: start">
+<section aria-labelledby="cls-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="cls-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">Hardness classification reference</h2>
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 420px; font-size: 14px">
+<thead><tr>
+<th scope="col" style="width: 34%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Classification</th>
+<th scope="col" style="width: 33%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">gpg</th>
+<th scope="col" style="width: 33%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">mg/L as CaCO₃</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Soft</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">&lt; 1.0</td><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">&lt; 17.1</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Slightly hard</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">1.0 – 3.5</td><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">17.1 – 60</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Moderately hard</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">3.5 – 7.0</td><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">60 – 120</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Hard</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">7.0 – 10.5</td><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">120 – 180</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Very hard</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">&gt; 10.5</td><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace">&gt; 180</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #475569">Water Quality Association scale; 1 gpg = 17.1 mg/L as CaCO₃. USGS uses a different four-class scale (soft 0–60 mg/L). Hardness is an aesthetic and scaling concern; there is no federal drinking-water limit for it.</p>
+</section>
+<section aria-labelledby="m-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="m-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">Methodology, limitations &amp; sources</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.7; color: #334155">
+<li>Compensated hardness = hardness + factor × (iron + manganese).</li>
+<li>Daily load = people × gal/person/day × compensated hardness.</li>
+<li>Capacity = daily load × days between regenerations; resin = capacity ÷ grains per ft³ at the chosen salt dose, rounded up to a common resin size.</li>
+<li>Does not size for peak flow (GPM), tannins, very high iron, or hydrogen sulfide.</li>
+</ul>
+<p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #475569"><b>Sources to cite on launch:</b> Water Quality Association hardness scale; USGS "Hardness of Water"; resin manufacturer capacity data sheets; softener manufacturer sizing tables. Each source shows its publication date and our last-checked date.</p>
+<p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.55; color: #334155"><b>Editorial status:</b> Written by [Author name, role]. Not yet reviewed by a named, qualified water-treatment specialist. <a href="Methodology.dc.html">Report a correction</a></p>
+</section>
+</div>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2900}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { people: '4', gpd: '75', hard: '15', unit: 'gpg', fe: '0.5', mn: '0', fac: '4', days: '7', dose: '10' }; }
+  renderVals() {
+    const s = this.state;
+    const set = (k) => (e) => this.setState({ [k]: e.target.value });
+    const on = {}; ['people','gpd','hard','unit','fe','mn','fac','days','dose'].forEach(k => on[k] = set(k));
+    const num = (x) => { const n = parseFloat(x); return isFinite(n) ? n : NaN; };
+    const people = num(s.people), gpd = num(s.gpd), fe = num(s.fe) || 0, mn = num(s.mn) || 0, fac = num(s.fac) || 0, days = num(s.days), dose = num(s.dose);
+    let hard = num(s.hard); if (s.unit !== 'gpg') hard = hard / 17.1;
+    const err = { peopleMsg: 'Whole number, 1–20.', peopleColor: '#64748B', peopleBorder: '#CBD5E1', hardMsg: '1 gpg = 17.1 mg/L (ppm) as CaCO₃. Use a lab or reliable test-kit result.', hardColor: '#64748B', hardBorder: '#CBD5E1' };
+    let bad = '';
+    if (!(people >= 1 && people <= 20 && Number.isInteger(people))) { bad = 'Enter the number of people as a whole number from 1 to 20.'; err.peopleMsg = 'Enter a whole number from 1 to 20.'; err.peopleColor = '#B91C1C'; err.peopleBorder = '#B91C1C'; }
+    if (!(hard > 0 && hard <= 120)) { bad = bad || 'Enter a measured hardness greater than 0 (up to 120 gpg).'; err.hardMsg = 'Enter a hardness value greater than 0.'; err.hardColor = '#B91C1C'; err.hardBorder = '#B91C1C'; }
+    if (!(gpd >= 20 && gpd <= 200)) bad = bad || 'Gallons per person per day should be between 20 and 200.';
+    if (!(days >= 2 && days <= 14)) bad = bad || 'Days between regenerations should be between 2 and 14.';
+    const perFt3 = dose === 6 ? 20000 : dose === 15 ? 30000 : 25000;
+    const fmt = (n) => Math.round(n).toLocaleString('en-US');
+    let r = { ok: !bad, bad: !!bad, badMsg: bad, nominal: 'suitable' };
+    if (!bad) {
+      const comp = hard + fac * (fe + mn);
+      const gal = people * gpd;
+      const daily = gal * comp;
+      const cap = daily * days;
+      const resinMin = cap / perFt3;
+      const sizes = [0.75, 1, 1.5, 2, 2.5, 3, 4, 5];
+      const pick = sizes.find(z => z >= resinMin) || null;
+      r = Object.assign(r, {
+        comp: comp.toFixed(1), gal: fmt(gal), daily: fmt(daily), cap: fmt(cap), resinMin: resinMin.toFixed(2),
+        resinPick: pick ? String(pick) : '> 5', nominal: pick ? fmt(pick * 32000) : 'commercial', dose: String(dose),
+        ironWarn: (fe + mn) > 1,
+        s1: 'Hardness ' + hard.toFixed(1) + ' gpg + ' + fac + ' × (' + fe + ' + ' + mn + ') = ' + comp.toFixed(1) + ' gpg',
+        s2: people + ' people × ' + gpd + ' gal = ' + fmt(gal) + ' gal/day',
+        s3: fmt(gal) + ' gal × ' + comp.toFixed(1) + ' gpg = ' + fmt(daily) + ' grains/day',
+        s4: fmt(daily) + ' × ' + days + ' days = ' + fmt(cap) + ' grains',
+        s5: fmt(cap) + ' ÷ ' + fmt(perFt3) + ' gr/ft³ = ' + resinMin.toFixed(2) + ' ft³ → ' + (pick || '> 5') + ' ft³'
+      });
+    }
+    return { v: s, on, err, r, noSubmit: (e) => e.preventDefault(), reset: () => this.setState({ people: '4', gpd: '75', hard: '15', unit: 'gpg', fe: '0.5', mn: '0', fac: '4', days: '7', dose: '10' }) };
+  }
+}
+</script>
+</body>
+</html>

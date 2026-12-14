@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Well Shock Chlorination: When &amp; Who Should Do It</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|Shock Chlorination of a Private Well" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Shock Chlorination of a Private Well: When It Is Needed and Who Should Do It", "lead": "Shock chlorination uses a strong chlorine solution to disinfect a well and plumbing after bacterial contamination, flooding or well work.", "answer": "It is a temporary fix: it kills bacteria present now but does not stop new contamination. Find the cause first, have the procedure done by a well professional or follow your health department’s instructions exactly, then retest before drinking.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "When it is used"}, {"t": "ul", "items": ["Positive coliform test (after finding the cause)", "After flooding", "After pump or well repairs", "New wells before use"]}, {"t": "h2", "text": "Process overview"}, {"t": "ol", "items": ["Identify and fix the contamination pathway.", "Bypass or protect treatment equipment as directed.", "Introduce and circulate the chlorine solution per the official procedure.", "Allow the required contact time.", "Flush thoroughly away from septic systems and sensitive areas.", "Retest at a certified lab."]}, {"t": "callout", "tone": "danger", "title": "Chemical hazard:", "text": "concentrated chlorine causes burns and dangerous gases if mixed with other chemicals. Use protective equipment and follow official instructions; we do not publish dosing."}], "faq": [{"q": "How long after shock chlorination can I test?", "a": "Follow the lab and health department; testing too soon can give false results."}, {"q": "Will it fix sulfur bacteria?", "a": "It can reduce them temporarily; recurring problems need professional treatment."}], "sources": ["CDC — Private Ground Water Wells: testing and treatment", "State health department well disinfection procedures", "Water Systems Council — wellcare® well owner information"], "tools": [{"label": "Well testing planner", "href": "tool-well-testing.dc.html"}, {"label": "Report analyzer", "href": "ReportAnalyzer.dc.html"}], "guides": [{"label": "Coliform or E. coli positive", "href": "prob-bacteria-positive.dc.html"}, {"label": "Well cap & wellhead", "href": "well-cap-wellhead.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

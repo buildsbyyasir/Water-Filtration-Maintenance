@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hard Water vs Soft Water: Signs, Effects &amp; Options</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=hub-water-quality.dc.html|Hard Water vs Soft Water" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Hard Water vs Soft Water: Signs, Effects and When to Soften", "lead": "Hard water carries dissolved calcium and magnesium; soft water has little of either.", "answer": "Signs of hard water include white scale on fixtures, spotty dishes, poor soap lather and shortened water heater life. Hardness is not a federal health standard; test it, then decide whether softening is worth it for your home.", "chips": [["info", "Water quality guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Hard water", "Soft water"], "rows": [["Minerals", "Calcium and magnesium", "Low; softened water contains sodium or potassium instead"], ["Scale", "Builds up in heaters and fixtures", "Little to none"], ["Soap", "Poor lather, film", "Easy lather"]]}, {"t": "h2", "text": "Common signs"}, {"t": "ul", "items": ["White crust on faucets and shower heads", "Spots on glassware", "Stiff laundry and soap scum", "Scale in kettles and water heaters"]}, {"t": "cta", "title": "Measure and convert", "text": "Convert gpg and mg/L, then size a softener.", "links": [{"label": "Hardness converter", "href": "tool-hardness-converter.dc.html"}, {"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}]}, {"t": "diagram", "src": "/_blob/5b0d75bada4664799919a23586db11ee", "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.", "caption": "How ion-exchange softening works."}], "faq": [{"q": "Is soft water safe to drink?", "a": "Softened water adds some sodium; people on low-sodium diets can ask their doctor or keep an unsoftened drinking tap."}, {"q": "Is hard water bad for health?", "a": "Hardness is not regulated as a health contaminant; its effects are mostly scale and soap."}], "sources": ["Water Quality Association — hardness and treatment technical resources", "USGS — Hardness of Water", "US EPA — Secondary Drinking Water Standards"], "tools": [{"label": "Hardness converter", "href": "tool-hardness-converter.dc.html"}, {"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}], "guides": [{"label": "Water hardness explained", "href": "wq-hardness.dc.html"}, {"label": "Salt-free vs softener", "href": "filt-salt-free-vs-softener.dc.html"}], "proTitle": "Find a state-certified laboratory", "proCta": "Find a certified lab"} }; }
+}
+</script>
+</body>
+</html>

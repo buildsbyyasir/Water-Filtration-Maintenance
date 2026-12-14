@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Side-by-Side Water Filter Comparison Tool (Up to 4)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Tools=ToolsHub.dc.html|Product comparison" active="tools" hint-size="100%,160px"></dc-import>
+<dc-import name="TplCalc" calc="{{ calc }}" hint-size="100%,2000px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+const DEF = {"need": "8", "n1": "Product A", "p1": "", "y1": "", "g1": "", "n2": "Product B", "p2": "", "y2": "", "g2": "", "n3": "Product C", "p3": "", "y3": "", "g3": "", "n4": "", "p4": "", "y4": "", "g4": ""};
+const META = {"h1": "Side-by-Side Product Comparison Tool", "lead": "Compare up to four products on the numbers that matter over time — not just the sticker price.", "assume": "Nothing is pre-filled with product data. Enter specs from manufacturer documentation and certifier listings.", "limit": "Comparison of the values you enter. Certifications, micron ratings and warranty terms should be compared in the buying guide table.", "method": ["5-year TCO = price + yearly consumables × 5", "Flow compared with your peak demand"], "sources": ["Manufacturer performance data sheets", "NSF/ANSI certification listings"], "related": [{"label": "Whole-house filter buying guide", "href": "BuyingGuide.dc.html"}, {"label": "Lifecycle cost calculator", "href": "tool-lifecycle.dc.html"}], "next": [{"label": "Read the buying guides", "href": "hub-products.dc.html"}, {"label": "Get installation quotes", "href": "LocalLookup.dc.html"}]};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('need', 'Your peak flow requirement', 'GPM', { wide: true, help: 'From the peak flow calculator.' })];
+    [1, 2, 3, 4].forEach(i => { fields.push({ type: 'text', label: 'Product ' + i + ' name', value: s['n' + i], onChange: (e) => this.setState({ ['n' + i]: e.target.value }) }); fields.push(F('p' + i, 'Price', '$')); fields.push(F('y' + i, 'Yearly consumables', '$')); fields.push(F('g' + i, 'Rated flow', 'GPM')); });
+    const prods = [1, 2, 3, 4].filter(i => (s['n' + i] || '').trim() && isFinite(n('p' + i))).map(i => ({ name: s['n' + i], tco: n('p' + i) + (isFinite(n('y' + i)) ? n('y' + i) : 0) * 5, gpm: n('g' + i) }));
+    if (prods.length < 2) r = { bad: true, error: 'Enter a name and price for at least two products, from manufacturer specifications.', fields };
+    else {
+      const best = prods.reduce((a, b) => (b.tco < a.tco ? b : a)); const need = n('need');
+      r = { ok: true, fields, headLabel: 'Lowest 5-year cost of ownership', headValue: best.name + ' · ' + money(best.tco), headSub: 'Cost is one factor. Check certification scope for your contaminants and that flow meets demand.',
+        tiles: prods.map(p => ({ label: p.name + (isFinite(p.gpm) && isFinite(need) && p.gpm < need ? ' — below your GPM' : ''), value: money(p.tco) + (isFinite(p.gpm) ? ' · ' + p.gpm + ' GPM' : '') })),
+        steps: ['5-year TCO = price + yearly consumables × 5'],
+        notes: [{ tone: 'info', title: 'Enter verified data:', text: 'use the manufacturer’s performance data sheet and the certifier’s listing for each product, and note the date.' }] };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+</script>
+</body>
+</html>

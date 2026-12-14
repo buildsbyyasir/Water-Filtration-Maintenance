@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Well Pump Problems: Symptoms, Safe Checks &amp; When to Call</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Problems=hub-problems.dc.html|Problems" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,3100px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3700}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Well Pump Problems: Running Nonstop, Not Starting, Cycling or Sputtering", "lead": "Pump symptoms usually point to one of four areas: electrical supply and controls, the pressure switch and tank, the pump and drop pipe, or the well’s water level.", "answer": "Observe without opening anything: watch the pressure gauge, note how long the pump runs, and check the breaker once. Anything electrical, inside the well or involving the pump itself is a job for a licensed well or pump professional.", "chips": [["urgent", "URGENT · PRIVATE WELL"], ["info", "Troubleshooting guide"]], "emergency": {"steps": ["If you smell burning, see sparking or hear a motor humming with no water, switch the well-pump breaker off at the main panel.", "If the breaker has tripped, reset it once only. If it trips again, leave it off.", "Note the pressure gauge reading and what you observed.", "Set aside bottled water and stop using water until the pump is checked.", "Call a licensed well or pump professional."], "doNot": "open the pressure switch or control box, touch wiring, pull the well cap or run the pump repeatedly to \"test\" it."}, "blocks": [{"t": "h2", "text": "Symptom guide"}, {"t": "table", "head": ["Symptom", "Possible causes"], "rows": [["Runs constantly", "Leak, worn pump, broken drop pipe, low water level, switch fault"], ["Will not start", "No power, tripped breaker, failed control or switch, failed motor"], ["Starts and stops rapidly", "Waterlogged pressure tank, switch issue, stuck check valve"], ["Sputtering or air", "Low water level, leak in drop pipe"], ["Trips the breaker", "Electrical fault — stop resetting it"]]}, {"t": "diagram", "src": "/_blob/16ccb283883583915a1876058a857d2c", "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.", "caption": "Where the pump, pitless adapter and pressure tank sit in a well system."}, {"t": "h2", "text": "DIY or professional?"}, {"t": "diy", "rows": [["Watch gauge, time pump runs, check breaker once", "Homeowner", "Observation only"], ["Check tank pre-charge (tank drained, power off)", "Manual-guided", "Per tank manual"], ["Pressure switch, control box, wiring", "Licensed pro", "Shock hazard"], ["Pulling the pump", "Licensed pro", "Heavy equipment, contamination risk"]]}], "faq": [{"q": "How long should a well pump run?", "a": "It depends on tank size and use. Many pump manufacturers specify a minimum run time per start; very short cycles suggest a tank problem."}, {"q": "Should I test water after pump work?", "a": "Yes. After a well is opened for repair, ask about disinfection and test for total coliform bacteria before drinking."}], "sources": ["Water Systems Council — wellcare® well owner information", "National Ground Water Association — well owner resources", "CDC — Private Ground Water Wells: testing and treatment", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Troubleshooting assistant", "href": "TroubleAssistant.dc.html"}, {"label": "Pressure tank drawdown calculator", "href": "TankDrawdown.dc.html"}, {"label": "Well pump sizing estimator", "href": "tool-well-pump.dc.html"}], "guides": [{"label": "No water from well", "href": "Troubleshoot.dc.html"}, {"label": "Pressure tank problems", "href": "prob-pressure-tank-problems.dc.html"}, {"label": "Low water pressure", "href": "prob-low-water-pressure.dc.html"}], "proTitle": "Find a licensed pump technician", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

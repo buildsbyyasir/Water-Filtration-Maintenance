@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clogged Main Sewer Line: Signs &amp; Next Steps</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Main Sewer Line Clog" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Main Sewer Line Clog: Signs, What to Do and Who to Call", "lead": "When several drains back up at once — especially at the lowest fixture, such as a basement floor drain or a tub — the main sewer line is likely clogged.", "answer": "Stop using water immediately; every flush or load of laundry adds to the backup. A plumber or sewer contractor clears the main line from a cleanout with a sewer machine or water jet, then should camera-inspect to find the cause (roots, grease, a sag or a broken pipe).", "chips": [["info", "Home water systems guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Main line or single drain?"}, {"t": "table", "head": ["Sign", "Points to"], "rows": [["One fixture slow", "That fixture’s drain"], ["Toilet gurgles when the sink drains", "Main line or venting"], ["Water rises in the tub or floor drain when you flush", "Main line"], ["Backup in several rooms", "Main line"]]}, {"t": "h2", "text": "Do this now"}, {"t": "ol", "items": ["Stop all water use and tell everyone in the house.", "Keep people and pets away from sewage.", "Find the cleanout, but do not open it if the line is full.", "Call a plumber or sewer contractor; on septic, call the septic company too."]}, {"t": "h2", "text": "Why not DIY?"}, {"t": "p", "text": "Rental sewer machines are powerful enough to injure hands and arms, and an open cleanout on a full line can release sewage under pressure. A professional can also camera the line and tell you if the clog will return."}, {"t": "callout", "tone": "danger", "title": "Sewage safety:", "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."}], "faq": [{"q": "How much does main line cleaning cost?", "a": "It varies by access and method; compare written quotes and ask whether a camera inspection is included."}, {"q": "Will homeowner’s insurance pay for a sewer backup?", "a": "Often only with a sewer-backup endorsement; check your policy."}], "sources": ["International Plumbing Code §708 — cleanouts (100-ft spacing, building drain/sewer junction, direction changes, access clearance)", "HomeAdvisor / Angi — Sewer line replacement cost (2025 data; trenchless per-foot ranges)"], "tools": [{"label": "Find local services", "href": "LocalLookup.dc.html"}, {"label": "Troubleshooting assistant", "href": "TroubleAssistant.dc.html"}], "guides": [{"label": "Sewer backup: what to do", "href": "home-sewer-backup.dc.html"}, {"label": "Sewer & main drain cleaning", "href": "home-sewer-cleaning.dc.html"}, {"label": "Plumbing cleanouts", "href": "home-cleanouts.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

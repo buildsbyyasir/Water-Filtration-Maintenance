@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy policy | WaterFiltrationMaintenance.com</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Privacy policy" active="resources" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,1800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Privacy policy", "lead": "What we collect, why, for how long and how to delete it.", "answer": "What we collect, why, for how long and how to delete it.", "chips": [["info", "Trust & legal"], ["ok", "Policy page"]], "emergency": null, "blocks": [{"t": "h2", "text": "Tools"}, {"t": "p", "text": "Calculators run in your browser; inputs are not stored unless you choose to save them."}, {"t": "h2", "text": "My Water Records"}, {"t": "p", "text": "Stored on your device by default; optional account sync; export or delete any time."}, {"t": "h2", "text": "Uploads"}, {"t": "p", "text": "Lab reports are processed for your session and not used for advertising or training without explicit consent."}, {"t": "h2", "text": "Quote requests"}, {"t": "p", "text": "Shared with a named partner only after you confirm."}], "faq": [], "sources": ["WaterFiltrationMaintenance.com site policies"], "tools": [], "guides": [{"label": "About us", "href": "trust-about.dc.html"}, {"label": "Contact us", "href": "trust-contact.dc.html"}, {"label": "Editorial policy", "href": "trust-editorial-policy.dc.html"}, {"label": "Research & calculation methodology", "href": "Methodology.dc.html"}, {"label": "Corrections policy", "href": "trust-corrections.dc.html"}, {"label": "Terms of use", "href": "trust-terms.dc.html"}], "proTitle": "Questions about this policy?", "proCta": "Contact us"} }; }
+}
+</script>
+</body>
+</html>

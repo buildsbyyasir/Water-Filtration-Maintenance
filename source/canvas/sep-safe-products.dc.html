@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Septic-Safe Products &amp; What Not to Flush</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Septic-Safe Habits" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Septic-Safe Habits: Products, Cleaners and What Not to Flush", "lead": "A septic tank relies on settling and bacteria. What you flush or pour can clog the system or upset that process.", "answer": "Flush only human waste and toilet paper. Normal household cleaning in normal amounts is generally fine; large doses of harsh chemicals, grease, wipes and medications are the problems.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Keep out of drains"}, {"t": "ul", "items": ["Wipes — even “flushable” ones", "Grease, fats and cooking oil", "Paper towels, feminine products, dental floss", "Cat litter and coffee grounds", "Medications, paints and solvents"]}, {"t": "h2", "text": "Use in moderation"}, {"t": "ul", "items": ["Bleach and disinfectants", "Drain cleaners — use mechanical methods instead", "Antibacterial soaps in large volumes"]}, {"t": "callout", "tone": "info", "title": "Additives:", "text": "EPA does not recommend relying on septic additives; they are not a substitute for pumping."}], "faq": [{"q": "Is toilet paper safe?", "a": "Yes. Some prefer faster-dissolving types, but regular pumping matters more."}, {"q": "Can I use a garbage disposal?", "a": "It adds solids and shortens the pumping interval — see the disposal guide."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources"], "tools": [{"label": "Septic pumping planner", "href": "tool-septic-pumping.dc.html"}], "guides": [{"label": "Garbage disposals & softeners", "href": "sep-disposal-softener.dc.html"}, {"label": "Septic warning signs", "href": "prob-septic-warning-signs.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

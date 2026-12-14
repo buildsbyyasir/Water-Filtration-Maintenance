@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Well Water Filtration Systems: Match Treatment to Test</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Well Water Filtration Systems" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Well Water Filtration Systems: Build Treatment From Your Test Results", "lead": "There is no single “well water filter.” A well system is built stage by stage from your lab results.", "answer": "Test for bacteria, nitrate, hardness, iron, manganese, pH, TDS and any local concerns. Add only the stages you need — sediment, oxidation for iron and sulfur, a softener, UV for bacteria and RO for drinking water — in an order that protects each stage.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "diagram", "src": "/_blob/16ccb283883583915a1876058a857d2c", "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.", "caption": "A complete example; most wells need only some stages."}, {"t": "table", "head": ["Test result", "Stage to consider"], "rows": [["Sand / sediment", "Spin-down or cartridge prefilter"], ["Iron, manganese, rotten-egg odor", "Oxidizing filter"], ["Hardness", "Softener"], ["Coliform bacteria", "Fix the source, disinfect, then Class A UV"], ["Low pH", "Acid neutralizer"], ["Arsenic, nitrate, PFAS", "Certified point-of-use RO or specialty media"]]}, {"t": "cta", "title": "Build your treatment plan", "text": "Enter your results to get an ordered plan.", "links": [{"label": "Build my plan", "href": "SystemBuilder.dc.html"}, {"label": "Well testing planner", "href": "tool-well-testing.dc.html"}]}], "faq": [{"q": "Do I need a filter if my well water looks clean?", "a": "Appearance tells you little — test for bacteria and nitrate at least yearly."}, {"q": "Which stage goes first?", "a": "Particles, then oxidation, softening, UV, and RO at the tap — see the treatment train guide."}], "sources": ["CDC — Private Ground Water Wells: testing and treatment", "Water Quality Association — hardness and treatment technical resources", "NSF — Home water treatment standards and certified product listings"], "tools": [{"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}, {"label": "Well testing planner", "href": "tool-well-testing.dc.html"}, {"label": "Iron filter sizing", "href": "tool-iron-filter.dc.html"}, {"label": "UV sizing", "href": "tool-uv-sizing.dc.html"}], "guides": [{"label": "Treatment train order", "href": "filt-treatment-train.dc.html"}, {"label": "Well water treatment hub", "href": "HubWell.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

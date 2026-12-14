@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water, Well &amp; Septic Problems: Symptom-First Troubleshooting</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Problems &amp; Troubleshooting" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplHub" hub="{{ hub }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { hub: {"eyebrow": "Category hub · Problems", "h1": "Problems & Troubleshooting", "lead": "Start from the symptom. Each guide gives safe homeowner checks, likely causes, recommended tests and the clear point to call a professional.", "ctas": [{"label": "Open the troubleshooting assistant", "href": "TroubleAssistant.dc.html"}], "emergency": {"text": "Emergency: no water, bacteria, sewage backup, active leak?", "href": "Troubleshoot.dc.html"}, "tools": [], "diagram": null, "clusters": [{"h": "Water supply & pressure", "note": "", "links": [{"label": "No water from well", "href": "Troubleshoot.dc.html"}, {"label": "Low water pressure", "href": "prob-low-water-pressure.dc.html"}, {"label": "Well pump problems", "href": "prob-well-pump-problems.dc.html"}, {"label": "Pressure tank problems", "href": "prob-pressure-tank-problems.dc.html"}]}, {"h": "Appearance, taste & odor", "note": "", "links": [{"label": "Cloudy water", "href": "prob-cloudy-water.dc.html"}, {"label": "Brown water", "href": "prob-brown-water.dc.html"}, {"label": "Yellow water", "href": "prob-yellow-water.dc.html"}, {"label": "Bad water taste", "href": "prob-bad-water-taste.dc.html"}, {"label": "Water odor", "href": "prob-water-odor.dc.html"}, {"label": "Rotten egg smell", "href": "prob-rotten-egg-odor.dc.html"}]}, {"h": "Treatment equipment", "note": "Whole-system performance issues are handled here rather than on a separate page.", "links": [{"label": "Hard water deposits", "href": "prob-hard-water-deposits.dc.html"}, {"label": "Water filter leaks", "href": "prob-water-filter-leak.dc.html"}, {"label": "Water filter clogging", "href": "prob-water-filter-clogging.dc.html"}, {"label": "Slow RO output", "href": "prob-slow-ro-output.dc.html"}, {"label": "RO system problems", "href": "prob-ro-system-problems.dc.html"}, {"label": "Water softener problems", "href": "prob-water-softener-problems.dc.html"}]}, {"h": "Septic & safety", "note": "", "links": [{"label": "Septic drainage problems", "href": "prob-septic-drainage-problems.dc.html"}, {"label": "Septic warning signs", "href": "prob-septic-warning-signs.dc.html"}, {"label": "Septic backup", "href": "prob-septic-backup.dc.html"}, {"label": "Coliform or E. coli positive", "href": "prob-bacteria-positive.dc.html"}]}], "photo": "Genuine photo · homeowner reading a well pressure gauge · /images/troubleshooting/reading-pressure-gauge.webp", "proTitle": "Need help now?", "proText": "Licensed plumbers, well technicians and septic professionals near you.", "sourcesLine": "CDC, US EPA, Water Systems Council, NGWA and manufacturer manuals; safety-reviewed before publication."} }; }
+}
+</script>
+</body>
+</html>

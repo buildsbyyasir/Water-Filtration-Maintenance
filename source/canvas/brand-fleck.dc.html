@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fleck 5600SXT Valve Guide: Specs, Modes &amp; Service</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Fleck" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Fleck Control Valves (Pentair): 5600SXT Guide, Settings and Service", "lead": "Fleck is Pentair’s line of control valves used by many water softener and filter brands. The 5600SXT is one of the most widely installed residential models.", "answer": "The 5600SXT is a fiber-reinforced polymer valve with an electronic SXT timer. Pentair documents a continuous flow rate of 20 GPM, backwash capacity for softener tanks up to 12 inches (10 inches for filters), four regeneration modes and a minimum of 20 psi for proper operation.", "chips": [["info", "Brand guide"], ["ok", "Specs from manufacturer documents"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "Independent page:", "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."}, {"t": "h2", "text": "Fleck: documented facts"}, {"t": "table", "head": ["Item", "What the manufacturer documents", "Source"], "rows": [["Continuous flow", "20 GPM", "Pentair 5600SXT spec sheet"], ["Tank size (backwash)", "Softener tanks up to 12\"; filters up to 10\"", "Pentair 5600SXT spec sheet"], ["Regeneration modes", "Immediate meter, delayed meter, delayed time clock, day of week", "Pentair 5600SXT spec sheet"], ["Power backup", "48-hour capacitor keeps time during outages", "Pentair 5600SXT spec sheet"], ["Minimum water pressure", "20 psi", "Fleck 5600SXT service manual"], ["Flow direction", "Downflow or upflow versions", "Pentair 5600SXT spec sheet"]]}, {"t": "h2", "text": "Meter immediate vs meter delayed"}, {"t": "p", "text": "Pentair’s SXT manual explains that a meter-immediate valve regenerates as soon as the calculated capacity is used, while a meter-delayed valve waits for the programmed regeneration time (commonly at night). Both also use a regeneration-day override."}, {"t": "h2", "text": "Owner tasks"}, {"t": "ul", "items": ["Keep the job specification sheet from the manual with your settings.", "Re-enter the time of day after long power outages.", "Check that hardness and capacity settings match a current water test.", "Leave internal seals, spacers and pistons to a trained technician."]}, {"t": "callout", "tone": "warn", "title": "Compatibility rule:", "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."}, {"t": "h2", "text": "Verify a certification claim"}, {"t": "ol", "items": ["Find the exact model number on the unit or manual.", "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).", "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.", "Compare the listed rated capacity, flow and daily production with the marketing figures."]}], "faq": [{"q": "Is Fleck a brand of softener?", "a": "Fleck makes the control valve. Many system sellers use Fleck valves on their own tanks."}, {"q": "Where do I find my manual?", "a": "Pentair publishes Fleck manuals by valve model; match the model on the valve label."}], "sources": ["Pentair — Fleck 5600SXT control valve specification sheet", "Pentair — Fleck 5600SXT downflow service manual", "Pentair — Fleck SXT timer service manual", "NSF — Home water treatment standards and certified product listings", "WQA and IAPMO R&T product certification listings"], "tools": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}, {"label": "Filter compatibility finder", "href": "FilterFinder.dc.html"}], "guides": [{"label": "Ion exchange & softening", "href": "tr-ion-exchange-softening.dc.html"}, {"label": "Water softener problems", "href": "prob-water-softener-problems.dc.html"}], "proTitle": "Find a water treatment professional", "proCta": "Search by ZIP code"} }; }
+}
+</script>
+</body>
+</html>

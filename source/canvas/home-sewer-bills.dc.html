@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What Is the Sewer Charge on My Water Bill?</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Sewer Bills Explained" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Sewer Bills Explained: What the Sewer Charge Is and How It’s Calculated", "lead": "The sewer charge pays your local utility to collect and treat the wastewater that leaves your home at a publicly owned treatment works (POTW).", "answer": "Homes don’t have sewer meters, so most utilities estimate sewer use from water use. Many, including Seattle, Portland, Plano and Arlington (Texas), base residential sewer charges on winter water use — when little water goes outdoors — and cap or set the year’s sewer charge from that average. Others bill on actual monthly use. A fixed base charge is also common.", "chips": [["info", "Home water systems guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Billing method", "How it works", "What it means for you"], "rows": [["Winter average", "Sewer volume set from winter water use", "Fix leaks and save water in winter"], ["Actual use", "Each month’s water use", "Lawn watering raises sewer charges"], ["Flat/base charge", "Fixed fee per account or meter size", "Applies even with low use"]]}, {"t": "h2", "text": "Ways to lower it"}, {"t": "ul", "items": ["Fix leaks — EPA WaterSense says household leaks can waste nearly 10,000 gallons a year.", "Keep winter water use low if your utility uses winter averaging.", "Ask about a separate irrigation meter if outdoor water is billed as sewer.", "Request an adjustment after a documented leak repair."]}, {"t": "h2", "text": "No sewer charge?"}, {"t": "p", "text": "If your bill has no sewer line item, you may be on a septic system. Find out — septic systems need regular pumping and inspection."}], "faq": [{"q": "What does POTW mean?", "a": "Publicly owned treatment works — the municipal wastewater plant."}, {"q": "Why is my sewer bill higher than my water bill?", "a": "Wastewater treatment is often more expensive than drinking water treatment; rates are set locally."}], "sources": ["City utility billing pages (Seattle, Portland, Plano, Arlington TX) — winter-average sewer billing", "US EPA WaterSense — Fix a Leak Week (household leak statistics)"], "tools": [{"label": "Household water usage", "href": "tool-water-usage.dc.html"}], "guides": [{"label": "Leaking pipes", "href": "home-leaking-pipes.dc.html"}, {"label": "Find your septic tank", "href": "sep-find-tank.dc.html"}, {"label": "Main water line repair", "href": "home-water-main-line.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Filter Replacement Calculator + Free Calendar Reminder</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Tools=ToolsHub.dc.html|Filter replacement interval" active="tools" hint-size="100%,160px"></dc-import>
+<dc-import name="TplCalc" calc="{{ calc }}" hint-size="100%,2000px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+const DEF = {"cap": "500", "mo": "6", "ppl": "4", "use": "1", "start": "2026-12-13", "mode": "pou"};
+const META = {"h1": "Water Filter Replacement Interval Calculator", "lead": "Find the replacement date for a filter cartridge from its rated gallons and your household use — then save a free .ics reminder without an account.", "assume": "Point-of-use default is 1 gallon of filtered drinking water per person per day; change it to match your use.", "limit": "Always follow the manufacturer’s replacement instructions. Actual life varies with water quality and use.", "method": ["Days by capacity = rated gallons ÷ (people × gallons per person per day)", "Days by time = maximum months × 30.4", "Replacement date = install date + the smaller number of days"], "sources": ["Cartridge manufacturer performance data sheets", "NSF/ANSI certified capacity listings"], "related": [{"label": "Filter compatibility finder", "href": "FilterFinder.dc.html"}, {"label": "Water filter clogging", "href": "prob-water-filter-clogging.dc.html"}], "next": [{"label": "Create the .ics reminder", "href": "Dashboard.dc.html"}, {"label": "Find a compatible replacement", "href": "FilterFinder.dc.html"}]};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [Sel('mode', 'Filter type', [['pou', 'Drinking-water (point-of-use)'], ['whole', 'Whole-house']]), F('cap', 'Rated capacity', 'gal', { help: 'From the cartridge label or manual.' }), F('mo', 'Manufacturer maximum interval', 'months'), F('ppl', 'People', ''), F('use', s.mode === 'pou' ? 'Filtered water per person per day' : 'Water per person per day', 'gal'), { type: 'date', label: 'Installed on', value: s.start, onChange: (e) => this.setState({ start: e.target.value }) }];
+    const cap = n('cap'), mo = n('mo'), p = n('ppl'), u = n('use');
+    if (!(cap > 0 && mo > 0 && p >= 1 && u > 0 && /^\d{4}-\d{2}-\d{2}$/.test(s.start))) r = { bad: true, error: 'Enter capacity, maximum interval, people, daily use and the install date.', fields };
+    else {
+      const daily = p * u, byCap = cap / daily, byTime = mo * 30.4, days = Math.min(byCap, byTime);
+      const d = new Date(s.start + 'T12:00:00'); d.setDate(d.getDate() + Math.floor(days));
+      const due = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+      r = { ok: true, fields, headLabel: 'Replace by', headValue: due, headSub: (byCap < byTime ? 'Capacity is reached first' : 'The manufacturer’s time limit comes first') + ' — after about ' + fmt(days) + ' days.',
+        tiles: [{ label: 'Daily filtered water', value: fmt(daily, 1) + ' gal' }, { label: 'Days by capacity', value: fmt(byCap) }, { label: 'Days by time limit', value: fmt(byTime) }],
+        steps: ['Days by capacity = ' + cap + ' ÷ ' + fmt(daily, 1) + ' = ' + fmt(byCap), 'Days by time = ' + mo + ' × 30.4 = ' + fmt(byTime), 'Replace at the smaller of the two'],
+        notes: [{ tone: 'info', title: 'Manual first:', text: 'heavy sediment, iron or chlorine load can shorten life. Replace sooner if flow drops or taste returns.' }] };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+</script>
+</body>
+</html>

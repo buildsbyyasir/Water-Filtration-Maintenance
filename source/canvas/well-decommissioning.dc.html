@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abandoned Well Decommissioning: Why &amp; How</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|Decommissioning and Plugging Abandoned Water Wells" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Decommissioning and Plugging Abandoned Water Wells", "lead": "An abandoned or unused well is an open pathway for contamination into the aquifer — and an open hole can be a fall hazard.", "answer": "States generally require unused wells to be properly decommissioned (plugged) by a licensed contractor with approved sealing materials, and the work recorded. Check your state’s rules.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Why it matters"}, {"t": "ul", "items": ["Protects groundwater for you and neighbors.", "Removes a safety hazard.", "Often required at property sale or when a new well is drilled."]}, {"t": "h2", "text": "What professionals do"}, {"t": "ul", "items": ["Remove pump and debris.", "Fill the well with approved sealing materials.", "File a decommissioning record with the state."]}, {"t": "callout", "tone": "danger", "title": "Hazard:", "text": "cover and mark any open well immediately and keep children away."}], "faq": [{"q": "Can I fill an old well myself?", "a": "Most states require licensed contractors and specific materials."}, {"q": "How do I find old wells?", "a": "Old pipes, depressions or records; the state well database may help."}], "sources": ["National Ground Water Association — well owner resources", "State well decommissioning rules", "US EPA — Private Drinking Water Wells"], "tools": [], "guides": [{"label": "Well anatomy", "href": "well-anatomy.dc.html"}, {"label": "Well rules by state", "href": "hub-states.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

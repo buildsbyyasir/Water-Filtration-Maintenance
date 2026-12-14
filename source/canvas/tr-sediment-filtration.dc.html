@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sediment Filters: Micron Ratings &amp; Choosing One</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|Sediment Filtration" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Sediment Filtration: Micron Ratings, Spin-Down Screens and Cartridges", "lead": "Sediment filters physically strain out particles — sand, silt, rust and scale — to protect fixtures and downstream equipment.", "answer": "Choose by particle type and flow, not just the finest micron rating. Staging from coarse to fine, a spin-down screen for sand, and larger housings extend cartridge life. Sediment filters do not remove dissolved iron, minerals, chemicals or microbes.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "h2", "text": "Micron ratings"}, {"t": "table", "head": ["Term", "Meaning"], "rows": [["Nominal rating", "Captures a stated percentage of particles of that size"], ["Absolute rating", "Captures essentially all particles at or above that size under test conditions"]]}, {"t": "h2", "text": "Options"}, {"t": "cards", "items": [{"h": "Spin-down screen", "t": "Washable; for sand and grit."}, {"h": "Pleated cartridge", "t": "Washable in some cases; high surface area."}, {"h": "Melt-blown / string-wound", "t": "Depth filtration; disposable."}, {"h": "Backwashing media filter", "t": "Tank system for heavy sediment."}]}, {"t": "h2", "text": "Sizing tips"}, {"t": "ul", "items": ["Match housing size and flow rating to your peak GPM.", "Fit pressure gauges before and after to know when to change.", "Use a coarser pre-filter ahead of a fine one."]}, {"t": "photo", "text": "Genuine photo needed · spin-down sediment filter with visible sand · /images/water-filtration/spin-down-sediment-filter.webp"}], "faq": [{"q": "What micron sediment filter do I need?", "a": "It depends on the particles and the equipment you are protecting. Check downstream equipment requirements, such as UV pre-filtration."}, {"q": "Why does my filter clog so fast?", "a": "See the clogging guide — iron or heavy sand often explain it."}], "sources": ["Manufacturer installation and service manuals for the equipment discussed", "NSF — Home water treatment standards and certified product listings"], "tools": [{"label": "Filter compatibility finder", "href": "FilterFinder.dc.html"}, {"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}, {"label": "Peak flow calculator", "href": "tool-peak-flow.dc.html"}], "guides": [{"label": "Water filter clogging", "href": "prob-water-filter-clogging.dc.html"}, {"label": "Water turbidity", "href": "wq-turbidity.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

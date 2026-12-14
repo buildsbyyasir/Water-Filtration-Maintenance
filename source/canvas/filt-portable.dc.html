@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Portable Water Filters &amp; Filter Bottles</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Portable Water Filters and Filter Bottles" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Portable Water Filters and Filter Bottles: What They Remove", "lead": "Portable filters range from bottle filters for tap-water taste to backcountry filters and purifiers designed for untreated sources.", "answer": "CDC notes that boiling — a rolling boil for 1 minute, 3 minutes above 6,500 feet — kills germs. Filters vary: many remove protozoa and bacteria but not viruses, and none remove chemicals unless designed and tested for them. Match the device to the water source.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Device", "Typical target", "Check"], "rows": [["Filter bottle (tap use)", "Taste, chlorine", "NSF/ANSI 42 listing"], ["Backcountry filter", "Protozoa, bacteria", "Manufacturer test data / pore size"], ["Purifier (filter + chemical/UV)", "Adds viruses", "Test standard claimed"]]}, {"t": "callout", "tone": "info", "title": "Boiling does not remove chemicals.", "text": "Use a source free of fuel or chemical contamination; CDC advises against using such water."}, {"t": "cta", "title": "More on safe water", "text": "Boil water advisories explained.", "links": [{"label": "Boil water advisories", "href": "wq-boil-water.dc.html"}, {"label": "Gravity filters", "href": "filt-gravity.dc.html"}]}], "faq": [{"q": "Do filter bottles remove bacteria?", "a": "Only those designed and tested for it — read the claims and test standard."}, {"q": "Is boiling enough?", "a": "It kills germs; it does not remove chemicals."}], "sources": ["CDC — Water treatment options when hiking, camping or traveling", "CDC — Boil water advisory and drinking water advisories", "NSF certified drinking water treatment unit listings (info.nsf.org)"], "tools": [{"label": "Filter comparison tool", "href": "tool-compare.dc.html"}], "guides": [{"label": "Water purification tablets & boiling", "href": "wq-boil-water.dc.html"}, {"label": "RV water filters", "href": "filt-rv.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

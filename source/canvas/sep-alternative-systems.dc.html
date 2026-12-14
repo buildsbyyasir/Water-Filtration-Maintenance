@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alternative Septic Systems: Mound, ATU &amp; Drip</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Alternative Septic Systems" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Alternative Septic Systems: Mounds, Aerobic Treatment Units and Drip", "lead": "Where soil, groundwater or lot size rule out a conventional drain field, alternative systems add treatment or move dispersal into engineered sand fill or shallow drip lines.", "answer": "Alternative systems can work well but usually have pumps, controls and alarms, and many require a maintenance contract or regular inspections under the permit.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["System", "How it works", "Typical upkeep"], "rows": [["Mound", "Pumped dosing into a raised sand mound", "Pump, floats, alarm checks"], ["Aerobic treatment unit (ATU)", "Air pumped into treatment chamber", "Aerator service; contract often required"], ["Drip dispersal", "Pressurized emitters in shallow soil", "Filters, flushing, controls"], ["Sand / media filter", "Extra treatment before dispersal", "Media and pump care"]]}, {"t": "h2", "text": "Living with an alternative system"}, {"t": "ul", "items": ["Never turn off the aerator or alarm.", "Keep maintenance records — many permits require them.", "Respond quickly to alarms."]}, {"t": "callout", "tone": "danger", "title": "Safety:", "text": "never open, enter or lean into a septic tank or pump chamber. Gases inside can kill within minutes, and lids can collapse. Inspections and pumping are professional work."}], "faq": [{"q": "Are aerobic systems better?", "a": "They provide more treatment but need power and more maintenance."}, {"q": "What does a septic alarm mean?", "a": "Usually high water in a pump chamber or an aerator fault. Reduce water use and call your service provider."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources", "State onsite rules for alternative systems"], "tools": [{"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}, {"label": "Drain field planning tool", "href": "tool-drain-field.dc.html"}], "guides": [{"label": "Perc tests", "href": "sep-perc-tests.dc.html"}, {"label": "Septic backup", "href": "prob-septic-backup.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

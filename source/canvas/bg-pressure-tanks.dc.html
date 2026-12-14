@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pressure Tank Buying Guide: Drawdown &amp; Run Time</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Pressure Tank Buying Guide" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Pressure Tank Buying Guide: Drawdown, Minimum Run Time and Pre-Charge", "lead": "The number on the tank is total volume; what protects your pump is drawdown — the usable water between cut-out and cut-in.", "answer": "Find your pump’s GPM and the manufacturer’s minimum run time, multiply to get the minimum drawdown, then choose a tank whose drawdown at your switch setting meets it. Set the pre-charge as the tank manual directs.", "chips": [["info", "Buying guide"], ["ok", "Spec-based · no rankings"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "How this guide works:", "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."}, {"t": "h2", "text": "Sizing"}, {"t": "ol", "items": ["Minimum drawdown = pump GPM × minimum run time (minutes) from the pump manufacturer.", "Look up drawdown at your switch setting (30/50, 40/60, 50/70) in the tank data sheet.", "Choose the tank (or tanks) meeting the minimum."]}, {"t": "cta", "title": "Calculate drawdown", "text": "Uses Boyle’s law with your pre-charge and switch settings.", "links": [{"label": "Drawdown calculator", "href": "TankDrawdown.dc.html"}, {"label": "Check pre-charge", "href": "well-precharge.dc.html"}]}, {"t": "diagram", "src": "/_blob/2142a591676e9858b1c32d4679876509", "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.", "caption": "Pressure tank cutaway."}, {"t": "table", "head": ["Compare", "Why"], "rows": [["Drawdown at your setting", "Determines pump cycles"], ["Max working pressure", "Must exceed cut-out pressure"], ["Bladder vs diaphragm", "Serviceability and failure modes"], ["Connection and footprint", "Fit with tank tee and space"]]}], "faq": [{"q": "Can I add a second tank?", "a": "Yes — tanks can be combined to add drawdown; follow manufacturer guidance."}, {"q": "Do VFD systems need a big tank?", "a": "Usually a small tank per the drive manufacturer."}], "sources": ["Water Systems Council — wellcare® well owner information", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Drawdown calculator", "href": "TankDrawdown.dc.html"}, {"label": "Well pump sizing", "href": "tool-well-pump.dc.html"}], "guides": [{"label": "Pressure tanks explained", "href": "well-pressure-tanks.dc.html"}, {"label": "Pressure tank problems", "href": "prob-pressure-tank-problems.dc.html"}], "proTitle": "Prefer professional installation?", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

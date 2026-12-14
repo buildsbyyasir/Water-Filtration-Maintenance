@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Samsung HAF-QIN/EXP Filter &amp; How to Reset the Light</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Samsung refrigerator filters" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Samsung Refrigerator Water Filters: HAF-QIN, HAF-CIN and Resetting the Light", "lead": "Samsung refrigerators use several water filter types — mainly HAF-QIN, HAF-CIN and HAF-CU1 — that look different and are not interchangeable.", "answer": "Samsung recommends replacing the water filter every six months. Samsung lists DA97-17376B among the part numbers for the HAF-QIN water filter, and parts retailers show DA97-17376B as replaced by HAF-QIN/EXP. To reset the indicator, Samsung says to press and hold the Filter Reset button for three seconds on standard models; some models use a Settings menu instead.", "chips": [["info", "Brand guide"], ["ok", "Specs from manufacturer documents"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "Independent page:", "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."}, {"t": "h2", "text": "Samsung refrigerator filters: documented facts"}, {"t": "table", "head": ["Item", "What the manufacturer documents", "Source"], "rows": [["Replacement interval", "Every 6 months", "Samsung US support"], ["Filter types", "HAF-QIN (long, squarish), HAF-CIN, HAF-CU1", "Samsung support (filter identification)"], ["HAF-QIN part numbers", "HAF-QIN/EXP; DA97-08006C; DA97-17376B", "Samsung HAF-QIN product page"], ["Reset (standard models)", "Hold Filter Reset 3 seconds", "Samsung US support"], ["Reset (RF4289, RSG309)", "Settings → Water Filter → hold Reset", "Samsung US support"]]}, {"t": "h2", "text": "Which Samsung filter do I have?"}, {"t": "ol", "items": ["Read the model number printed on your current cartridge.", "Or search your refrigerator model on Samsung’s support site.", "Match the shape — HAF-QIN is long and squarish."]}, {"t": "callout", "tone": "info", "title": "Other buttons:", "text": "some Samsung models reset with the Alarm, Water Filter or Ice/Water button held for 3 seconds — check your manual."}, {"t": "callout", "tone": "warn", "title": "Compatibility rule:", "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."}, {"t": "h2", "text": "Verify a certification claim"}, {"t": "ol", "items": ["Find the exact model number on the unit or manual.", "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).", "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.", "Compare the listed rated capacity, flow and daily production with the marketing figures."]}], "faq": [{"q": "How do I reset the filter light on my Samsung fridge?", "a": "On most models, hold Filter Reset for 3 seconds; some models use Settings."}, {"q": "Is DA97-17376B the same as HAF-QIN/EXP?", "a": "Samsung lists DA97-17376B among HAF-QIN part numbers."}], "sources": ["Samsung US — How to replace the water filter in a Samsung refrigerator", "Samsung — HAF-QIN water filter product page (part numbers)", "Samsung Canada — filter identification and reset guide", "NSF — Home water treatment standards and certified product listings", "WQA and IAPMO R&T product certification listings"], "tools": [{"label": "Filter compatibility finder", "href": "FilterFinder.dc.html"}, {"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}], "guides": [{"label": "Refrigerator water filters", "href": "filt-refrigerator-filters.dc.html"}, {"label": "Fridge filters by brand", "href": "filt-fridge-brands.dc.html"}], "proTitle": "Find a water treatment professional", "proCta": "Search by ZIP code"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Septic Components Guide: Tanks, Risers, Filters, Alarms</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Septic System Components Guide" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Septic System Components Guide: Tanks, Risers, Effluent Filters, Pumps and Alarms", "lead": "Septic components are regulated: tanks and many parts must be approved in your state, and replacement usually needs a permit and a licensed installer.", "answer": "Homeowners rarely buy septic parts directly. Your septic professional specifies state-approved components under a permit. What you can do is understand the options, ask for documentation and keep records.", "chips": [["info", "Buying guide"], ["ok", "Spec-based · no rankings"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "How this guide works:", "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."}, {"t": "diagram", "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce", "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.", "caption": "Main components of a conventional system."}, {"t": "table", "head": ["Component", "What to ask for"], "rows": [["Septic tank", "State approval, size from code, watertightness"], ["Risers and lids", "Secure, child-resistant, to grade where allowed"], ["Effluent filter", "Make/model and cleaning interval"], ["Pump (dosing/mound/ATU)", "Rated for effluent; floats; alarm"], ["High-water alarm", "Audible + visual; separate circuit where required"], ["Drain field", "Gravel or chamber per design"]]}, {"t": "cta", "title": "Plan care", "text": "Track pumping and inspection dates.", "links": [{"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}, {"label": "Pumping planner", "href": "tool-septic-pumping.dc.html"}]}, {"t": "callout", "tone": "danger", "title": "Safety:", "text": "never open or enter a septic tank. Gases can kill quickly and lids can collapse."}], "faq": [{"q": "Can I install my own septic tank?", "a": "Most jurisdictions require permits and licensed installers — check with your county health department."}, {"q": "Do I need an effluent filter?", "a": "Many newer systems have one; ask your professional about a retrofit."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources", "State onsite wastewater rules"], "tools": [{"label": "Septic tank size planner", "href": "tool-septic-size.dc.html"}, {"label": "Drain field planning tool", "href": "tool-drain-field.dc.html"}], "guides": [{"label": "Tank materials", "href": "sep-tank-materials.dc.html"}, {"label": "Effluent filters", "href": "sep-effluent-filter.dc.html"}, {"label": "Risers & lids", "href": "sep-risers-lids.dc.html"}], "proTitle": "Prefer professional installation?", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

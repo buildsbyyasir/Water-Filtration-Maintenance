@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Low-Yield Well Solutions: Cisterns &amp; Booster Pumps</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|Low-Yield Well Solutions" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Low-Yield Well Solutions: Storage Cisterns and Booster Pumps", "lead": "A low-yield well recovers more slowly than the household uses water at peak times.", "answer": "Atmospheric storage — a tank filled slowly by the well pump and delivered by a booster pump — is a common fix. Pump protection controls, conservation, and in some cases deepening or hydrofracturing are other options a well professional may suggest.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Options"}, {"t": "cards", "items": [{"h": "Atmospheric storage tank", "t": "Well fills a tank slowly; a booster pump supplies the house."}, {"h": "Pump protection", "t": "Controls that stop the pump before it runs dry."}, {"h": "Conservation", "t": "Spread laundry and irrigation through the day."}, {"h": "Well improvement", "t": "Deepening or hydrofracturing, by licensed contractors."}]}, {"t": "h2", "text": "Storage sanitation"}, {"t": "ul", "items": ["Sealed, screened tanks approved for potable water.", "Periodic inspection and disinfection.", "Water testing after installation."]}, {"t": "cta", "title": "Size the storage", "text": "Use your well test numbers to estimate storage.", "links": [{"label": "Storage calculator", "href": "tool-storage.dc.html"}, {"label": "Well yield calculator", "href": "tool-well-yield.dc.html"}]}], "faq": [{"q": "Is a low-yield well a problem when selling?", "a": "Lenders and buyers may ask for a yield test; storage can address peak demand."}, {"q": "Does storage need treatment?", "a": "Stored water can need disinfection; follow professional advice."}], "sources": ["National Ground Water Association — well owner resources", "Water Systems Council — wellcare® well owner information"], "tools": [{"label": "Well storage & cistern", "href": "tool-storage.dc.html"}, {"label": "Well yield calculator", "href": "tool-well-yield.dc.html"}, {"label": "Booster pump calculator", "href": "tool-booster-pump.dc.html"}], "guides": [{"label": "Well pump problems", "href": "prob-well-pump-problems.dc.html"}, {"label": "VFD constant pressure", "href": "well-vfd.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

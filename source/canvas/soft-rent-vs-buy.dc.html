@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rent vs Buy a Water Softener: Cost Comparison</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Renting vs Buying a Water Softener" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Renting vs Buying a Water Softener: Monthly Costs and Break-Even", "lead": "Renting avoids the upfront cost and usually includes service; buying costs more on day one but less over time.", "answer": "Angi reports water softener rentals of about $20–$50 a month, or $240–$600 a year. Divide your installed purchase price by the monthly rental fee to see how many months until buying would have been cheaper — then add salt and service for both options.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Rent", "Buy"], "rows": [["Upfront", "Low (install fee may apply)", "Equipment + installation"], ["Monthly", "About $20–$50 (Angi)", "Salt and occasional service"], ["Service", "Often included", "You arrange it"], ["Flexibility", "Easy to cancel or move", "You own it"]]}, {"t": "h2", "text": "Break-even, worked through"}, {"t": "p", "text": "Example: a system that costs $1,500 installed versus a $35-a-month rental reaches break-even after about 43 months (1,500 ÷ 35). Use your own quotes — this is arithmetic, not a price claim."}, {"t": "h2", "text": "Read the contract for"}, {"t": "ul", "items": ["Minimum term and cancellation fees", "Installation and removal charges", "Salt delivery costs", "Price increases", "Who owns upgrades"]}, {"t": "cta", "title": "Size it first", "text": "Know your hardness and the capacity you need before comparing offers.", "links": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Hardness by ZIP code", "href": "tool-zip-hardness.dc.html"}]}], "faq": [{"q": "Is renting a softener worth it?", "a": "It can be for short stays or renters; long-term owners usually pay less by buying."}, {"q": "Can I rent-to-own?", "a": "Some dealers offer it; compare the total payments with buying outright."}], "sources": ["Angi — Renting vs buying a water softener (monthly rental range)", "Water Quality Association — hardness and treatment technical resources"], "tools": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}], "guides": [{"label": "Water softener cost", "href": "CostGuide.dc.html"}, {"label": "Water softener buying guide", "href": "bg-water-softeners.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

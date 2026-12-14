@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Perc Tests &amp; Soil Loading Rates Explained</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Soil Percolation (Perc) Tests and Loading Rates Explained" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Soil Percolation (Perc) Tests and Loading Rates Explained", "lead": "A percolation test measures how fast water soaks into soil at the depth of a proposed drain field, usually in minutes per inch.", "answer": "Codes use the perc rate — often alongside a soil profile evaluation — to set the application (loading) rate in gallons per day per square foot, which decides drain field size. Tests are done by licensed evaluators under state and local rules.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "What a site evaluation covers"}, {"t": "ul", "items": ["Percolation rate", "Soil texture and structure", "Depth to seasonal high groundwater and bedrock", "Slopes and setbacks"]}, {"t": "h2", "text": "From perc rate to field size"}, {"t": "p", "text": "Your local code’s table converts the perc result into a loading rate. The drain field tool then estimates area = daily flow ÷ loading rate — for education only."}, {"t": "callout", "tone": "info", "title": "Note:", "text": "very fast or very slow soils may need alternative systems such as mounds."}], "faq": [{"q": "Can I do my own perc test?", "a": "Official tests for permits must be done by approved evaluators."}, {"q": "Why did my lot fail a perc test?", "a": "Slow soil, high groundwater or shallow bedrock are common reasons; alternative designs may be allowed."}], "sources": ["State onsite wastewater site evaluation rules", "US EPA Onsite Wastewater Treatment Systems Manual"], "tools": [{"label": "Drain field planning tool", "href": "tool-drain-field.dc.html"}, {"label": "Septic tank size planner", "href": "tool-septic-size.dc.html"}], "guides": [{"label": "Alternative septic systems", "href": "sep-alternative-systems.dc.html"}, {"label": "Drain field anatomy", "href": "sep-drain-field-anatomy.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design system — tokens, components and states</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 1440px; min-height: 3000px; box-sizing: border-box; padding: 64px; background: #F8FAFC; font-family: Inter, system-ui, sans-serif; color: #1E293B; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">Shared design system · extracted from your 75 reference mockups</p>
+<h1 style="margin: 0; font-size: 44px; font-weight: 800; color: #0F172A">WaterFiltrationMaintenance.com — Tokens, Components &amp; States</h1>
+<p style="margin: 0; max-width: 1040px; font-size: 17px; line-height: 1.6; color: #475569">Dark slate-teal header with white logotype, white breadcrumb bar with search and an amber “Analyze Water Test” action, centered H1 with a gray pill, white bordered cards on an off-white canvas, two-column input / result tool layout, diagram card, reference table and a teal footer.</p>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 800">Color tokens</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #1F4E5F"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>brand.primary</b><br><span style="font-family: 'JetBrains Mono', monospace">#1F4E5F</span><br>Header, footer, primary dark button · white text 9.1:1</div></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #E8A33D"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>action.amber</b><br><span style="font-family: 'JetBrains Mono', monospace">#E8A33D</span><br>Main CTA · use #1E293B text (6.8:1)</div></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #0EA5E9"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>diagram.cyan</b><br><span style="font-family: 'JetBrains Mono', monospace">#0EA5E9</span><br>Flow lines only · text use #0369A1</div></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #334155"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>text.technical</b><br><span style="font-family: 'JetBrains Mono', monospace">#334155 / #1E293B</span><br>Body and headings (#0F172A)</div></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #F8FAFC; border-bottom: 1px solid #E2E8F0"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>surface.canvas</b><br><span style="font-family: 'JetBrains Mono', monospace">#F8FAFC</span><br>Page background</div></div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden"><div style="height: 80px; background: #FFFFFF; border-bottom: 1px solid #E2E8F0; box-shadow: inset 0 0 0 1px #E2E8F0"></div><div style="padding: 12px; font-size: 13px; line-height: 1.5"><b>surface.card / border</b><br><span style="font-family: 'JetBrains Mono', monospace">#FFFFFF / #E2E8F0</span><br>Cards, tables, inputs (#CBD5E1)</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px">
+<div style="padding: 14px; border-radius: 10px; background: #ECFDF5; color: #065F46; font-size: 14px"><b>status.ok</b> · emerald<br><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px">bg #ECFDF5 · text #065F46</span><br>Within reference / verified</div>
+<div style="padding: 14px; border-radius: 10px; background: #FFFBEB; color: #92400E; font-size: 14px"><b>status.advisory</b> · amber<br><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px">bg #FFFBEB · text #92400E</span><br>Maintenance / not comparable</div>
+<div style="padding: 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B; font-size: 14px"><b>status.urgent</b> · crimson<br><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px">bg #FEF2F2 · text #991B1B · solid #B91C1C</span><br>Safety / above reference</div>
+<div style="padding: 14px; border-radius: 10px; background: #F1F5F9; color: #334155; font-size: 14px"><b>status.neutral</b><br><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px">bg #F1F5F9 · text #334155</span><br>Missing / pending</div>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Type scale · Inter + JetBrains Mono</h2>
+<span style="font-size: 42px; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">H1 42 / 800</span>
+<span style="font-size: 28px; font-weight: 800; color: #0F172A">H2 section 26–30 / 800</span>
+<span style="font-size: 20px; font-weight: 700; color: #0F172A">H2 card 20 / 700</span>
+<span style="font-size: 18px; color: #475569">Lead 18 / 400 · #475569</span>
+<span style="font-size: 16px; color: #334155">Body 15–16.5 / 1.6–1.7 line height</span>
+<span style="font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">Eyebrow 13 / 700 caps</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: #0F172A">48,000 gr · 11.4 gal · 40/60 psi</span>
+</div>
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Spacing, radius, layout</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #334155">Container 1200 px max · 20 px gutters · section rhythm 56–64 px · card padding 20–28 px · grid gaps 10–24 px<br>Radius: chips 6 · inputs/buttons 8 · cards 12–14 · pills 999<br>Shadow: cards flat 1 px border; hero panel 0 12 32 rgba(15,23,42,.18)<br>Breakpoints: fluid grids (auto-fit, minmax) · side columns wrap under 900 px · wide tables scroll inside their card</p>
+<div style="display: flex; gap: 10px; align-items: flex-end"><div style="width: 8px; height: 8px; background: #0EA5E9"></div><div style="width: 16px; height: 16px; background: #0EA5E9"></div><div style="width: 24px; height: 24px; background: #0EA5E9"></div><div style="width: 32px; height: 32px; background: #0EA5E9"></div><div style="width: 48px; height: 48px; background: #0EA5E9"></div><div style="width: 64px; height: 64px; background: #0EA5E9"></div></div>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Buttons (min 44 px)</h2>
+<button type="button" style="min-height: 46px; padding: 0 20px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font: inherit; font-weight: 700; cursor: pointer">Primary · Calculate</button>
+<button type="button" style="min-height: 46px; padding: 0 20px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer">Secondary · Build my plan</button>
+<button type="button" style="min-height: 46px; padding: 0 20px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font: inherit; font-weight: 600; cursor: pointer">Tertiary · View guide</button>
+<button type="button" disabled style="min-height: 46px; padding: 0 20px; border: 0; border-radius: 8px; background: #E2E8F0; color: #64748B; font: inherit; font-weight: 600">Disabled</button>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Focus: 3 px #0EA5E9 outline, 2 px offset.</p>
+</div>
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Inputs</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Default<input value="15" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Focused<input value="40" style="height: 46px; padding: 0 12px; border: 2px solid #0EA5E9; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px; box-shadow: 0 0 0 3px #BAE6FD"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Error<input value="0" aria-invalid="true" style="height: 46px; padding: 0 12px; border: 2px solid #B91C1C; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"><span style="font-weight: 500; font-size: 13px; color: #B91C1C">Enter a hardness value greater than 0.</span></label>
+</div>
+<div style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Chips &amp; labels</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 4px 10px; border-radius: 6px; background: #FEF2F2; color: #991B1B; font-size: 12.5px; font-weight: 700">URGENT · WELL</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 700">ADVISORY</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12.5px; font-weight: 700">Verified · OEM manual</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #EEF2FF; color: #3730A3; font-size: 12.5px; font-weight: 700">Advanced tool</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #F0F9FF; color: #0369A1; font-size: 12.5px; font-weight: 700">Calculator</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #FEF2F2; color: #991B1B; font-size: 12.5px; font-weight: 700">MANDATORY RULE</span>
+<span style="padding: 4px 10px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12.5px; font-weight: 700">RECOMMENDATION</span>
+<span style="padding: 6px 14px; border-radius: 999px; background: #EEF2F6; color: #334155; font-size: 13px">Formula v1.0 · Last verified [date] · Not yet reviewed</span>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Status is never shown by color alone: every chip carries a text label.</p>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+<div style="border: 2px solid #B91C1C; border-radius: 14px; background: #FFFFFF; overflow: hidden">
+<div style="background: #B91C1C; color: #FFFFFF; padding: 12px 18px; font-size: 18px; font-weight: 800">&lt;EmergencyChecklist /&gt; · What to Do in the First 15 Minutes</div>
+<ol style="margin: 0; padding: 16px 18px 16px 38px; font-size: 14.5px; line-height: 1.6"><li>Numbered, short, safe actions in order</li><li>One “Do not” panel for electrical, chemical, confined-space and septic hazards</li><li>DIY vs Call-a-Pro table follows</li></ol>
+<p style="margin: 0; padding: 0 18px 16px; font-size: 13px; color: #475569">Props: situation, steps[], doNot, sourceRefs[], reviewedBy, lastVerified. Boil-water text only with public-health citation and the chemical-contaminant caveat.</p>
+</div>
+<div style="padding: 20px; border-radius: 14px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 16px; font-weight: 800">&lt;ConversionActionBox /&gt;</span>
+<span style="font-size: 14.5px; color: #334155">Next steps for a 48,000-grain class softener</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; min-height: 42px; padding: 0 14px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px">Compare systems</span><span style="display: inline-flex; align-items: center; min-height: 42px; padding: 0 14px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px">Get local quotes</span></div>
+<span style="font-size: 12.5px; color: #64748B">Disclosure line always rendered beside it. Reads partners from config/affiliates.ts; falls back to internal links when a partner is disabled. Placed only after the answer or result.</span>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 800">Required states for every tool</h2>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px">
+<div style="padding: 16px; background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 12px; display: flex; flex-direction: column; gap: 6px; text-align: center"><b style="font-size: 14px">Empty</b><span style="font-size: 13px; color: #475569">Explains what to enter and offers an illustrative example</span></div>
+<div style="padding: 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px"><b style="font-size: 14px">Loading</b><div style="height: 10px; width: 80%; border-radius: 5px; background: #E2E8F0"></div><div style="height: 10px; width: 60%; border-radius: 5px; background: #EEF2F6"></div><span style="font-size: 12.5px; color: #475569">role=status text</span></div>
+<div style="padding: 16px; background: #FEF2F2; border: 1px solid #FECACA; border-radius: 12px; display: flex; flex-direction: column; gap: 6px; color: #991B1B"><b style="font-size: 14px">Validation</b><span style="font-size: 13px">Field-level message + summary alert; nothing calculated</span></div>
+<div style="padding: 16px; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px; display: flex; flex-direction: column; gap: 6px; color: #92400E"><b style="font-size: 14px">Insufficient data</b><span style="font-size: 13px">“Consult a qualified professional” instead of a false precise answer</span></div>
+<div style="padding: 16px; background: #1F4E5F; border-radius: 12px; display: flex; flex-direction: column; gap: 6px; color: #FFFFFF"><b style="font-size: 14px">Result</b><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700">35,700 gr</span><span style="font-size: 12.5px; color: #BAE6FD">+ steps, assumptions, limits</span></div>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 16px; font-weight: 800">&lt;EditorialStatus /&gt;</span>
+<p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F1F5F9; font-size: 14px; line-height: 1.55; color: #334155"><b>Editorial status:</b> Written by [Author name, role]. Not yet reviewed by a named, qualified specialist. Sources checked [date]. <span style="text-decoration: underline">Report a correction</span></p>
+<span style="font-size: 12.5px; color: #64748B">Reviewer byline appears only with a real reviewer record (name, credential, verification link, review date).</span>
+</div>
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 16px; font-weight: 800">&lt;ImageEvidence /&gt; · photo slot</span>
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 6; border-radius: 10px; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px">Genuine photo · /images/&lt;section&gt;/&lt;descriptive-name&gt;.webp</div>
+<span style="font-size: 12.5px; color: #64748B">Required: alt text, technical caption, provenance (photographer / licence / date). AI-generated images must be labeled “Illustration” and never presented as field evidence.</span>
+</div>
+</section>
+
+<section style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">Reference images vs. this system — deliberate differences</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.7; color: #334155">
+<li><b>Amber button text</b> is #1E293B instead of white — white on #E8A33D is about 2.1:1 and fails WCAG AA.</li>
+<li><b>Header</b> follows the teal header used in 75 of your mockups. Your second screenshot shows a white header with royal-blue accents; from it I adopted the 8-item dropdown nav and the account/records entry, not its colours.</li>
+<li><b>Removed from mockups:</b> “Peer-Reviewed / Verified 2026” badges, named PE reviewers, star ratings, “450,000+ homeowners”, unsourced state hardness averages and cost benchmarks. They are replaced by honest status labels and source slots.</li>
+<li><b>Hardness legend</b> in the map mockup mixes WQA and USGS ranges; the tools use the WQA scale and note the USGS one separately.</li>
+</ul>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

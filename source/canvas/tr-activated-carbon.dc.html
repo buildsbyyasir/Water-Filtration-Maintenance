@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Activated Carbon Filters: What They Remove &amp; Limits</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|Activated and Catalytic Carbon Filtration" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Activated and Catalytic Carbon Filtration: How It Works and What It Removes", "lead": "Activated carbon has an enormous internal surface that traps (adsorbs) chlorine, many taste and odor compounds and some organic chemicals. Catalytic carbon is processed to break down chloramine and hydrogen sulfide.", "answer": "Carbon is the standard choice for chlorine taste and odor. Some carbon block filters are also certified for lead or specific chemicals. Carbon does not remove hardness, nitrate, most dissolved minerals or bacteria, and its capacity runs out — replace it on schedule.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "image", "src": "/_blob/9f2edb3c6612aa619178aa1096782e69", "alt": "Labeled illustration: close macro of granular activated carbon media in a clear container. Labels: Granular activated carbon.", "caption": "Labeled illustration: close macro of granular activated carbon media in a clear container. Original drawing for this site — not a photograph of a real installation, inspection or test.", "w": 1536, "h": 864}, {"t": "h2", "text": "Types"}, {"t": "table", "head": ["Type", "Typical use"], "rows": [["Granular activated carbon (GAC)", "Whole-house tanks and cartridges; chlorine, taste, odor"], ["Carbon block", "Finer filtration; some certified for lead, cysts, chemicals"], ["Catalytic carbon", "Chloramine and hydrogen sulfide"]]}, {"t": "h2", "text": "Certifications"}, {"t": "ul", "items": ["NSF/ANSI 42 — aesthetic effects such as chlorine taste and odor.", "NSF/ANSI 53 — specific health-related contaminants such as lead.", "NSF/ANSI 401 — specific emerging contaminants listed."]}, {"t": "h2", "text": "Limits"}, {"t": "ul", "items": ["Does not soften water or remove nitrate.", "Not a disinfection method.", "Exhausted carbon stops working without obvious signs — follow rated gallons."]}], "faq": [{"q": "How long does a carbon filter last?", "a": "By rated gallons or the manufacturer’s time limit, whichever comes first."}, {"q": "Can carbon grow bacteria?", "a": "Carbon removes chlorine, so bacteria can grow on media; replace on schedule."}], "sources": ["NSF — Home water treatment standards and certified product listings", "Manufacturer installation and service manuals for the equipment discussed", "US EPA — Private Drinking Water Wells"], "tools": [{"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}, {"label": "Filter compatibility finder", "href": "FilterFinder.dc.html"}, {"label": "Lifecycle cost calculator", "href": "tool-lifecycle.dc.html"}], "guides": [{"label": "Chlorine and chloramine", "href": "wq-chlorine.dc.html"}, {"label": "Lead in drinking water", "href": "wq-lead.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

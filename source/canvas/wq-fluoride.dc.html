@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fluoride in Water: Levels, Limits &amp; Removal Options</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=hub-water-quality.dc.html|Fluoride in City and Well Water" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Fluoride in City and Well Water: Levels, Limits and Removal", "lead": "Fluoride occurs naturally in some groundwater and is added to some public water supplies.", "answer": "EPA’s enforceable limit is 4.0 mg/L and its secondary (cosmetic) guideline is 2.0 mg/L. Private wells with high natural fluoride should be tested; reverse osmosis, activated alumina and distillation can reduce fluoride.", "chips": [["info", "Water quality guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["Reference", "Level"], "rows": [["EPA MCL", "4.0 mg/L"], ["EPA SMCL", "2.0 mg/L (dental fluorosis)"]]}, {"t": "h2", "text": "Reduction options"}, {"t": "cards", "items": [{"h": "Reverse osmosis", "t": "Check the NSF/ANSI 58 listing for fluoride."}, {"h": "Activated alumina", "t": "Specialty media; pH sensitive."}, {"h": "Distillation", "t": "Point-of-use."}]}, {"t": "callout", "tone": "info", "title": "Community water fluoridation:", "text": "practices and policies are set by states and utilities; check your utility’s CCR for your level."}], "faq": [{"q": "Do carbon filters remove fluoride?", "a": "Standard carbon generally does not."}, {"q": "Should I test my well?", "a": "If your area has naturally occurring fluoride, yes."}], "sources": ["US EPA — National Primary Drinking Water Regulations", "US EPA — Secondary Drinking Water Standards", "NSF — Home water treatment standards and certified product listings"], "tools": [{"label": "Report analyzer", "href": "ReportAnalyzer.dc.html"}, {"label": "Find a certified lab", "href": "LocalLookup.dc.html"}], "guides": [{"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}, {"label": "Water distillation", "href": "tr-distillation.dc.html"}], "proTitle": "Find a state-certified laboratory", "proCta": "Find a certified lab"} }; }
+}
+</script>
+</body>
+</html>

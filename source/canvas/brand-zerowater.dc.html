@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ZeroWater Filters: When to Change &amp; What They Reduce</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=hub-products.dc.html|Culligan ZeroWater" active="products" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Culligan ZeroWater Filters: 5-Stage Filter, TDS Meter and Certifications", "lead": "ZeroWater pitchers and dispensers — now sold as Culligan with ZeroWater Technology — use a 5-stage filter that removes most dissolved solids, and come with a TDS meter.", "answer": "The maker says to change the filter when the included TDS meter reads 006 or higher, so filter life depends on how many dissolved solids your tap water has. Culligan states its filters are certified (by IAPMO) to reduce lead, PFOA/PFOS and other PFAS, chromium and mercury, and are compatible with all ZeroWater devices.", "chips": [["info", "Brand guide"], ["ok", "Specs from manufacturer documents"]], "emergency": null, "blocks": [{"t": "callout", "tone": "info", "title": "Independent page:", "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."}, {"t": "h2", "text": "Culligan ZeroWater: documented facts"}, {"t": "table", "head": ["Item", "What the manufacturer documents", "Source"], "rows": [["Filter type", "5-stage filter with ion exchange", "Culligan ZeroWater"], ["When to change", "When the TDS meter reads 006 or higher", "Culligan ZeroWater blog and packaging"], ["Filter life", "Varies with your water’s TDS; package lists an estimated capacity", "Culligan ZeroWater packaging"], ["Certified claims", "Lead, PFOA/PFOS (Total PFAS on newer packs), chromium, mercury — IAPMO", "Culligan ZeroWater packaging"], ["Compatibility", "Filters fit all Culligan ZeroWater devices", "Culligan ZeroWater packaging"]]}, {"t": "h2", "text": "Why ZeroWater filters can run out fast"}, {"t": "p", "text": "Because the filter removes dissolved solids, high-TDS tap water uses it up sooner. Check your tap water with the meter to estimate how long a filter will last."}, {"t": "callout", "tone": "info", "title": "Fishy or sour taste:", "text": "Culligan lists an acidic or lemony taste as a sign the filter is exhausted."}, {"t": "callout", "tone": "warn", "title": "Compatibility rule:", "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."}, {"t": "h2", "text": "Verify a certification claim"}, {"t": "ol", "items": ["Find the exact model number on the unit or manual.", "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).", "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.", "Compare the listed rated capacity, flow and daily production with the marketing figures."]}], "faq": [{"q": "How long does a ZeroWater filter last?", "a": "It depends on your tap water’s TDS; change at a reading of 006."}, {"q": "Is ZeroWater owned by Culligan?", "a": "Products are now sold as Culligan with ZeroWater Technology."}], "sources": ["Culligan — Why change your ZeroWater filter at 006; when to change ZeroWater filters", "Culligan ZeroWater — filter packaging and certification statements (IAPMO)", "NSF — Home water treatment standards and certified product listings", "WQA and IAPMO R&T product certification listings"], "tools": [{"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}, {"label": "Compare products", "href": "tool-compare.dc.html"}], "guides": [{"label": "Water filter pitchers", "href": "filt-pitcher-filters.dc.html"}, {"label": "Total dissolved solids", "href": "wq-tds.dc.html"}, {"label": "PFAS filters", "href": "filt-pfas.dc.html"}], "proTitle": "Find a water treatment professional", "proCta": "Search by ZIP code"} }; }
+}
+</script>
+</body>
+</html>

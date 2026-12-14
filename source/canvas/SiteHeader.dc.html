@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<header style="font-family: Inter, system-ui, sans-serif; color: #1E293B; width: 100%">
+<a href="#main" style="position: absolute; left: -9999px; top: 0; background: #E8A33D; color: #1E293B; padding: 10px 14px; font-weight: 700">Skip to content</a>
+<div style="background: #1F4E5F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; min-height: 68px">
+<a href="Main.dc.html" aria-label="WaterFiltrationMaintenance.com home" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
+<svg aria-hidden="true" width="34" height="40" viewBox="0 0 34 40"><path d="M14 2 C14 2 3 15 3 23 a11 11 0 0 0 22 0 C25 15 14 2 14 2z" fill="#7DD3FC"/><path d="M27 18 C27 18 21 25 21 29 a6 6 0 0 0 12 0 C33 25 27 18 27 18z" fill="#E8A33D"/><path d="M9 24 a5 5 0 0 0 5 5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.05"><span style="font-size: 16px; font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">WATER FILTRATION</span><span style="font-size: 16px; font-weight: 800; letter-spacing: 0.02em; color: #FFFFFF">&amp; MAINTENANCE</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: 0 1 auto; min-width: 0">
+<form role="search" onSubmit="{{ noSubmit }}" style="display: flex; align-items: center; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; height: 42px; padding: 0 10px; width: 280px; max-width: 100%">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#64748B" stroke-width="1.6" fill="none"/><path d="M11 11 L14 14" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/></svg>
+<label for="hdr-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</label>
+<input id="hdr-q" type="search" placeholder="Search guides, tools, models…" style="border: 0; flex: 1; min-width: 0; height: 38px; padding: 0 8px; font: inherit; font-size: 14px; color: #1E293B; background: transparent">
+</form>
+<a href="Dashboard.dc.html" style="display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 12px; border: 1px solid rgba(255,255,255,0.45); border-radius: 8px; color: #FFFFFF; font-size: 14px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><path d="M5 6 H11 M5 9 H11 M5 12 H8" stroke="#FFFFFF" stroke-width="1.5"/></svg>My Water Records</a>
+<a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-size: 14px; font-weight: 700; text-decoration: none">Analyze Water Test</a>
+</div>
+</div>
+<nav aria-label="Primary" style="border-top: 1px solid rgba(255,255,255,0.16)">
+<ul style="list-style: none; margin: 0 auto; max-width: 1200px; padding: 0 12px; display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 2px">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8">
+<li style="flex: 0 0 auto"><a href="{{ n.href }}" aria-current="{{ n.current }}" style="display: inline-flex; align-items: center; gap: 5px; min-height: 46px; padding: 0 10px; font-size: 14.5px; font-weight: 600; color: #FFFFFF; text-decoration: none; white-space: nowrap; border-bottom: 3px solid {{ n.line }}">{{ n.label }}<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 L5 6.5 L8 3.5" stroke="#BAE6FD" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></a></li>
+</sc-for>
+</ul>
+</nav>
+</div>
+<div style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0">
+<nav aria-label="Breadcrumb" style="max-width: 1200px; margin: 0 auto; padding: 0 20px; min-height: 44px; display: flex; align-items: center">
+<ol style="list-style: none; margin: 0; padding: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px">
+<sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="3">
+<li style="display: flex; align-items: center; gap: 6px">
+<sc-if value="{{ c.link }}" hint-placeholder-val="{{ true }}"><a href="{{ c.href }}" style="color: #1F4E5F; font-weight: 500">{{ c.label }}</a><span aria-hidden="true" style="color: #94A3B8">›</span></sc-if>
+<sc-if value="{{ c.last }}" hint-placeholder-val="{{ false }}"><span aria-current="page" style="color: #334155; font-weight: 600">{{ c.label }}</span></sc-if>
+</li>
+</sc-for>
+</ol>
+</nav>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"crumbs":{"editor":"text","default":"Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator"},"active":{"editor":"enum","options":["home","filtration","well","septic","quality","maintenance","tools","products","resources"],"default":"tools"},"$preview":{"width":1440,"height":160}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const active = this.props.active ?? 'tools';
+    const items = [
+      ['filtration','Water Filtration','BuyingGuide.dc.html'],
+      ['well','Well Water','HubWell.dc.html'],
+      ['septic','Septic Systems','Main.dc.html#septic'],
+      ['quality','Water Quality','Guide.dc.html'],
+      ['maintenance','Maintenance','Dashboard.dc.html'],
+      ['tools','Tools & Calculators','ToolsHub.dc.html'],
+      ['products','Products','FilterFinder.dc.html'],
+      ['resources','Resources','StatePage.dc.html']
+    ];
+    const nav = items.map(([k,label,href]) => ({ label, href, current: k === active ? 'page' : 'false', line: k === active ? '#E8A33D' : 'transparent' }));
+    const raw = this.props.crumbs ?? 'Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator';
+    const parts = raw ? raw.split('|') : [];
+    const crumbs = parts.map((p, i) => {
+      const [label, href] = p.split('=');
+      const last = i === parts.length - 1;
+      return { label, href: href || '#', link: !last, last };
+    });
+    return { nav, crumbs, noSubmit: (e) => e.preventDefault() };
+  }
+}
+</script>
+</body>
+</html>

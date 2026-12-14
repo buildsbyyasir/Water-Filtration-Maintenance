@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Heater Maintenance for Hard Water</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Water Heater Maintenance in Hard Water" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Water Heater Maintenance in Hard Water: Flushing, Anode Rods and Descaling", "lead": "Hard water leaves scale on tank bottoms, heating elements and tankless heat exchangers, which cuts efficiency and shortens equipment life.", "answer": "Manufacturers recommend regular maintenance: tank heaters need sediment flushing, anode rod inspection and relief-valve testing; tankless units need periodic descaling — Rheem suggests about every six months in hard-water areas. Follow your heater’s manual first.", "chips": [["info", "Home water systems guide"]], "emergency": null, "blocks": [{"t": "image", "src": "/_blob/9d5a591419a95fc772344061a053794e", "alt": "Labeled illustration: wall-mounted tankless water heater with isolation valves in a garage. Labels: Tankless water heater, Service valves, Vent.", "caption": "Labeled illustration: wall-mounted tankless water heater with isolation valves in a garage. Original drawing for this site — not a photograph of a real installation, inspection or test.", "w": 1536, "h": 864}, {"t": "table", "head": ["Heater", "Hard-water task", "Who"], "rows": [["Tank", "Flush sediment; inspect anode", "Homeowner (flush) / pro (anode, valve)"], ["Tankless", "Descale heat exchanger; clean inlet screen", "Per manual — often a pro"], ["Both", "Consider softening or scale control", "Water treatment pro"]]}, {"t": "h2", "text": "Flushing a tank (overview)"}, {"t": "ol", "items": ["Turn off power or set gas to “vacation”/pilot per the manual.", "Close the cold inlet; connect a hose to the drain valve.", "Open a hot tap, drain until clear, close and refill.", "Restore power or gas only after the tank is full."]}, {"t": "callout", "tone": "danger", "title": "Scald and fire risk:", "text": "drained water is hot; never energize an empty electric tank; leave gas controls and relief valves to professionals."}, {"t": "cta", "title": "Plan it", "text": "Anode and maintenance reminders.", "links": [{"label": "Anode rod advisor", "href": "tool-anode-rod.dc.html"}, {"label": "Maintenance planner", "href": "tool-maint-planner.dc.html"}]}], "faq": [{"q": "Does a softener protect a tankless heater?", "a": "Softening reduces scale; some makers recommend treatment above a stated hardness — see your manual."}, {"q": "Do softeners eat anode rods?", "a": "Softened water can speed anode wear; inspect more often."}], "sources": ["Rheem and A. O. Smith water heater maintenance guidance; your heater’s owner’s manual", "USGS — Hardness of Water"], "tools": [{"label": "Anode rod advisor", "href": "tool-anode-rod.dc.html"}, {"label": "Hardness converter", "href": "tool-hardness-converter.dc.html"}], "guides": [{"label": "Water heater size guide", "href": "home-wh-sizes.dc.html"}, {"label": "Hard water deposits", "href": "prob-hard-water-deposits.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Treatment Technologies: RO, Softening, UV &amp; Carbon</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Treatment Technologies" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplHub" hub="{{ hub }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { hub: {"eyebrow": "Category hub · Treatment", "h1": "Water Treatment Technologies", "lead": "The operating principle, applications, limitations, maintenance and certifications for each technology — so you choose by what your water actually needs.", "ctas": [{"label": "Build my treatment plan", "href": "SystemBuilder.dc.html"}, {"label": "Analyze my test first", "href": "ReportAnalyzer.dc.html"}], "emergency": null, "tools": [], "diagram": {"title": "Ion exchange: the softener regeneration cycle", "src": "/_blob/5b0d75bada4664799919a23586db11ee", "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.", "caption": "Original schematic of a downflow-brine softener."}, "clusters": [{"h": "Membrane & distillation", "note": "", "links": [{"label": "Reverse osmosis", "href": "tr-reverse-osmosis.dc.html"}, {"label": "Water distillation", "href": "tr-distillation.dc.html"}]}, {"h": "Ion exchange", "note": "", "links": [{"label": "Water softening and ion exchange", "href": "tr-ion-exchange-softening.dc.html"}, {"label": "Specialty contaminant media", "href": "tr-specialty-media.dc.html"}, {"label": "Salt-free conditioners vs softeners", "href": "filt-salt-free-vs-softener.dc.html"}, {"label": "Softener resin care", "href": "filt-resin.dc.html"}, {"label": "Brine tank maintenance", "href": "filt-brine-tank.dc.html"}]}, {"h": "Filtration & adsorption", "note": "", "links": [{"label": "Sediment filtration", "href": "tr-sediment-filtration.dc.html"}, {"label": "Activated carbon filtration", "href": "tr-activated-carbon.dc.html"}, {"label": "Catalytic carbon", "href": "tr-activated-carbon.dc.html"}]}, {"h": "Oxidation & disinfection", "note": "", "links": [{"label": "Air-injection oxidation", "href": "tr-iron-sulfur-removal.dc.html"}, {"label": "Iron and sulfur removal systems", "href": "tr-iron-sulfur-removal.dc.html"}, {"label": "Greensand filters", "href": "filt-greensand.dc.html"}, {"label": "Acid neutralizers", "href": "filt-acid-neutralizer.dc.html"}, {"label": "UV disinfection", "href": "tr-uv-disinfection.dc.html"}]}], "photo": "Genuine photo · water softener with brine tank · /images/treatment-technologies/softener-brine-tank.webp", "proTitle": "Talk to a water treatment professional", "proText": "Combined problems — iron, sulfur, hardness and bacteria — usually need a designed treatment train.", "sourcesLine": "NSF/ANSI standards, US EPA, Water Quality Association technical resources and manufacturer data."} }; }
+}
+</script>
+</body>
+</html>

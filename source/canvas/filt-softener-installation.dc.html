@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Installing a Water Softener: Steps &amp; Requirements</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Installing a Water Softener" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Installing a Water Softener: Steps, Requirements and Code Considerations", "lead": "A softener install connects to the main line after the pressure tank (well) or meter (city), with a drain and usually power.", "answer": "Plan the location, add a bypass, run the drain line to an approved air gap, decide which taps stay unsoftened, then program hardness and capacity and run a manual regeneration. Local plumbing codes may require a licensed plumber or permit.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "ol", "items": ["Choose a level spot near the main line, drain and outlet, protected from freezing.", "Install the bypass and connect inlet and outlet in the flow direction.", "Run the drain line to an air gap per code; connect the brine overflow.", "Program time, hardness and capacity; fill the brine tank.", "Start a manual regeneration and check for leaks."]}, {"t": "callout", "tone": "warn", "title": "Code check:", "text": "drain air gaps, backflow protection and permits vary by locality."}, {"t": "cta", "title": "Get the settings right", "text": "Size capacity and the salt setting first.", "links": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Bypass valve", "href": "filt-softener-bypass.dc.html"}]}], "faq": [{"q": "Can I install a softener myself?", "a": "Many homeowners do; check local code and the manual, or hire a licensed plumber."}, {"q": "Where should the softener go on a well?", "a": "After the pressure tank and any iron filter, before the water heater."}], "sources": ["Manufacturer installation and service manuals for the equipment discussed", "Water Quality Association — hardness and treatment technical resources", "Local plumbing code"], "tools": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}], "guides": [{"label": "Softener buying guide", "href": "bg-water-softeners.dc.html"}, {"label": "Treatment train order", "href": "filt-treatment-train.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

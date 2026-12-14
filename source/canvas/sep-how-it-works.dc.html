@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How a Septic System Works: Tank, D-Box &amp; Drain Field</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|How a Conventional Septic System Works" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "How a Conventional Septic System Works: Tank, D-Box and Drain Field", "lead": "A conventional septic system has two main parts: a watertight tank where solids settle and break down, and a drain field where the liquid effluent soaks into the soil and is treated as it percolates.", "answer": "Wastewater flows by gravity into the tank. Heavy solids sink as sludge, fats and light material float as scum, and the clearer middle layer flows out past a baffle and effluent filter to a distribution box, which splits it among perforated pipes in the drain field. Soil microbes do most of the final treatment.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "diagram", "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce", "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.", "caption": "Original cross-section of a conventional gravity system, not to scale."}, {"t": "h2", "text": "The parts and their jobs"}, {"t": "table", "head": ["Part", "What it does"], "rows": [["House sewer", "Carries all household wastewater to the tank"], ["Inlet baffle", "Slows incoming flow and directs it down"], ["Tank", "Settles solids; bacteria partly digest them"], ["Outlet baffle + effluent filter", "Keeps scum and solids in the tank"], ["Distribution box", "Splits effluent evenly among lines"], ["Drain field", "Soil filters and treats effluent"]]}, {"t": "h2", "text": "What keeps it working"}, {"t": "ul", "items": ["Regular inspection and pumping before solids reach the outlet.", "Spreading water use through the week.", "Keeping vehicles, structures and roof water off the drain field.", "Only toilet paper and human waste in toilets."]}, {"t": "callout", "tone": "danger", "title": "Safety:", "text": "never open, enter or lean into a septic tank or pump chamber. Gases inside can kill within minutes, and lids can collapse. Inspections and pumping are professional work."}], "faq": [{"q": "How long does a septic system last?", "a": "It varies with design, soil, use and maintenance; good care is the biggest factor you control."}, {"q": "Do septic tanks need additives?", "a": "EPA does not recommend relying on additives; regular pumping and inspection are what matter."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources", "US EPA Onsite Wastewater Treatment Systems Manual"], "tools": [{"label": "Septic pumping planner", "href": "tool-septic-pumping.dc.html"}, {"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}, {"label": "Septic tank size planner", "href": "tool-septic-size.dc.html"}], "guides": [{"label": "Septic warning signs", "href": "prob-septic-warning-signs.dc.html"}, {"label": "Drain field anatomy", "href": "sep-drain-field-anatomy.dc.html"}, {"label": "Two-compartment tanks & effluent filters", "href": "sep-effluent-filter.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

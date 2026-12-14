@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sewage Backup: What to Do First</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Sewer Backup in the House" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Sewer Backup in the House: Safe First Steps and Cleanup", "lead": "A sewage backup is a health hazard. Stop using water, keep people and pets away, and call a professional.", "answer": "CDC advises wearing rubber boots, rubber gloves and goggles when sewage is involved, drying affected areas quickly, and discarding porous items that cannot be disinfected. On septic, the cause may be a full tank, failed pump or field; on city sewer, a blocked lateral or main.", "chips": [["danger", "Emergency guide"], ["info", "CDC sourced"]], "emergency": {"steps": ["Stop all water use — no flushing, laundry or showers.", "Keep children and pets away.", "If water reaches outlets or appliances, do not enter; shut off power only if you can do so safely from a dry location.", "Call a plumber/sewer pro (city sewer) or septic pro (septic).", "Wear boots, gloves and goggles for any cleanup."], "doNot": "Do not use chemical drain openers, and do not enter flooded areas with electrical hazards."}, "blocks": [{"t": "h2", "text": "Cleanup basics (from CDC and state guidance)"}, {"t": "ul", "items": ["Wear rubber boots, gloves and eye protection; cover cuts.", "Keep children and pets out until cleanup is done.", "Remove and discard porous items that cannot be disinfected (carpet, drywall, upholstery).", "Clean hard surfaces, then disinfect per product label.", "Dry within 24–48 hours to limit mold.", "Wash clothes worn during cleanup in hot water."]}, {"t": "h2", "text": "Prevent repeats"}, {"t": "ul", "items": ["Keep grease, wipes and debris out of drains", "Pump septic tanks on schedule", "Ask about a backwater valve (city sewer)", "Have the line inspected by camera"]}, {"t": "cta", "title": "Find the cause", "text": "Septic and sewer line guides.", "links": [{"label": "Septic backup", "href": "prob-septic-backup.dc.html"}, {"label": "Sewer line cleaning", "href": "home-sewer-cleaning.dc.html"}]}], "faq": [{"q": "Can I clean up a sewage backup myself?", "a": "Small, contained spills can be cleaned with protection; large backups warrant a professional restoration company."}, {"q": "Does homeowners insurance cover sewer backups?", "a": "Often only with a specific endorsement — check your policy."}], "sources": ["CDC — Cleaning up safely after a disaster (sewage)", "MassDEP — Flooding and sewage back-ups: home care guide", "US EPA — SepticSmart: homeowner septic system care"], "tools": [{"label": "Troubleshooting assistant", "href": "TroubleAssistant.dc.html"}], "guides": [{"label": "Emergency septic pumping", "href": "sep-emergency-pumping.dc.html"}, {"label": "Septic backup", "href": "prob-septic-backup.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

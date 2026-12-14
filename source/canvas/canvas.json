@@ -1,0 +1,4345 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-13T20:40:00Z"
+ },
+ "title": "WaterFiltrationMaintenance.com — Website Design System & Screens",
+ "launch": {
+  "view": "canvas",
+  "page": "core"
+ },
+ "pages": [
+  {
+   "id": "core",
+   "name": "Core pages"
+  },
+  {
+   "id": "tools",
+   "name": "Tools & calculators"
+  },
+  {
+   "id": "diagrams",
+   "name": "Technical diagrams"
+  },
+  {
+   "id": "foundation",
+   "name": "Design system, IA & keywords"
+  },
+  {
+   "id": "mobile",
+   "name": "Mobile & tablet"
+  },
+  {
+   "id": "hubs",
+   "name": "Category hubs"
+  },
+  {
+   "id": "problems",
+   "name": "Problems & troubleshooting"
+  },
+  {
+   "id": "tools2",
+   "name": "More calculators & tools"
+  },
+  {
+   "id": "guides",
+   "name": "Water quality & treatment guides"
+  },
+  {
+   "id": "tools3",
+   "name": "Specialty calculators"
+  },
+  {
+   "id": "septic",
+   "name": "Septic guides"
+  },
+  {
+   "id": "wellg",
+   "name": "Well guides"
+  },
+  {
+   "id": "filtg",
+   "name": "Filtration guides"
+  },
+  {
+   "id": "wq2",
+   "name": "More water quality guides"
+  },
+  {
+   "id": "states",
+   "name": "State directory pages"
+  },
+  {
+   "id": "brands",
+   "name": "Brand guides"
+  },
+  {
+   "id": "trust",
+   "name": "Trust & legal pages"
+  },
+  {
+   "id": "buying",
+   "name": "Buying & cost guides"
+  },
+  {
+   "id": "remaining",
+   "name": "Keyword-gap pages"
+  },
+  {
+   "id": "zipdata",
+   "name": "ZIP hardness lookup"
+  },
+  {
+   "id": "finalkw",
+   "name": "Final keyword pages"
+  },
+  {
+   "id": "b2home",
+   "name": "Batch 2 — Home plumbing, sewer & water heaters"
+  },
+  {
+   "id": "b2septicwell",
+   "name": "Batch 2 — Septic & well"
+  },
+  {
+   "id": "b2filtwq",
+   "name": "Batch 2 — Filtration & water quality"
+  },
+  {
+   "id": "b2brands",
+   "name": "Batch 2 — Brand guides"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Home",
+   "page": "core",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SiteHeader.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 160,
+   "title": "Component · Site header",
+   "page": "foundation"
+  },
+  "SiteFooter.dc.html": {
+   "x": 1520,
+   "y": 280,
+   "w": 1440,
+   "h": 440,
+   "title": "Component · Site footer",
+   "page": "foundation"
+  },
+  "SoftenerCalc.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2900,
+   "title": "Tool · Water Softener Sizing Calculator (working)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Troubleshoot.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Template A · Troubleshooting — No water from well",
+   "page": "core",
+   "expand": "fill"
+  },
+  "ReportAnalyzer.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2700,
+   "title": "Tool · Water Quality Report Analyzer (working)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "ToolsHub.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Calculator hub · all 28 tools (filterable)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "TankDrawdown.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Tool · Pressure Tank Drawdown Calculator (working)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "ROAnalyzer.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Tool · RO Performance & Wastewater Analyzer (working)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SystemBuilder.dc.html": {
+   "x": 0,
+   "y": 3020,
+   "w": 1440,
+   "h": 2300,
+   "title": "Tool · Smart Water Treatment System Builder (working, 5 steps)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "FilterFinder.dc.html": {
+   "x": 1520,
+   "y": 3020,
+   "w": 1440,
+   "h": 2300,
+   "title": "Tool · Filter Compatibility Finder + Brand database",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "TroubleAssistant.dc.html": {
+   "x": 3040,
+   "y": 3020,
+   "w": 1440,
+   "h": 1900,
+   "title": "Tool · Troubleshooting Assistant (working decision tree)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Dashboard.dc.html": {
+   "x": 4560,
+   "y": 3020,
+   "w": 1440,
+   "h": 2200,
+   "title": "Tool · Home Water Management Dashboard + .ics reminder (working)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "LocalLookup.dc.html": {
+   "x": 6080,
+   "y": 3020,
+   "w": 1440,
+   "h": 2100,
+   "title": "Tool · ZIP lookup + Professional directory (states: invalid / loading / result / empty)",
+   "page": "tools",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HubWell.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2700,
+   "title": "Category hub · Private Well Systems",
+   "page": "core",
+   "expand": "fill"
+  },
+  "Guide.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Article template · Contaminant guide (Iron & manganese)",
+   "page": "core",
+   "expand": "fill"
+  },
+  "BuyingGuide.dc.html": {
+   "x": 0,
+   "y": 5720,
+   "w": 1440,
+   "h": 2600,
+   "title": "Template B · Buying guide (Whole-house filters)",
+   "page": "core",
+   "expand": "fill"
+  },
+  "CostGuide.dc.html": {
+   "x": 1520,
+   "y": 5720,
+   "w": 1440,
+   "h": 2200,
+   "title": "Template C · Cost guide + itemized estimator (working)",
+   "page": "core",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "StatePage.dc.html": {
+   "x": 3040,
+   "y": 5720,
+   "w": 1440,
+   "h": 2500,
+   "title": "Template D · State resource page + indexing quality gate (working)",
+   "page": "core",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Methodology.dc.html": {
+   "x": 4560,
+   "y": 5720,
+   "w": 1440,
+   "h": 1800,
+   "title": "Trust & legal pages 20–29 (switchable) · Methodology shown",
+   "page": "core",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "DiagramTrain.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1382,
+   "title": "Diagram 1 · Whole-house well treatment train",
+   "page": "diagrams"
+  },
+  "DiagramRO.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1391,
+   "title": "Diagram 2 · Five-stage RO flow",
+   "page": "diagrams"
+  },
+  "DiagramTank.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1569,
+   "title": "Diagram 3 · Pressure tank cutaway",
+   "page": "diagrams"
+  },
+  "DiagramSeptic.dc.html": {
+   "x": 0,
+   "y": 1720,
+   "w": 1440,
+   "h": 1438,
+   "title": "Diagram 4 · Septic cross-section",
+   "page": "diagrams"
+  },
+  "DiagramSoftener.dc.html": {
+   "x": 1520,
+   "y": 1720,
+   "w": 1440,
+   "h": 1429,
+   "title": "Diagram 5 · Softener regeneration cycle",
+   "page": "diagrams"
+  },
+  "KeywordMap.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2700,
+   "title": "SEO · Keyword-to-page map (from your files)",
+   "page": "foundation"
+  },
+  "DesignSystem.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3000,
+   "title": "Design system · tokens, components, states",
+   "page": "foundation"
+  },
+  "SiteMap.dc.html": {
+   "x": 1520,
+   "y": 840,
+   "w": 1440,
+   "h": 1700,
+   "title": "IA · 29 areas, navigation, routes, templates, indexing",
+   "page": "foundation"
+  },
+  "HomeMobile.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Home",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "CalcMobile.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Softener calculator",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "TroubleMobile.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Troubleshooting (first 15 minutes)",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "AnalyzerMobile.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Report analyzer",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "TabletHome.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 834,
+   "h": 1112,
+   "title": "Tablet · Home",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "TabletBuilder.dc.html": {
+   "x": 2794,
+   "y": 0,
+   "w": 834,
+   "h": 1112,
+   "title": "Tablet · System builder",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "hub-water-filtration.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Home Water Filtration Systems: Types, Sizing & Care",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-septic.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Systems: How They Work, Pumping, Inspection & Repair",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-water-quality.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Quality & Testing: Contaminants, Units, Lab Reports",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-treatment.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Treatment Technologies: RO, Softening, UV & Carbon",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-maintenance.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water System Maintenance: Schedules & Checklists",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-problems.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water, Well & Septic Problems: Symptom-First Troubleshooting",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-products.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Filter & Softener Buying Guides (Spec-Based)",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-research.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Data & Research Center: Standards, Datasets and CCRs",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-learn.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Home Water Knowledge Center: Guides, Glossaries and Checklists",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "hub-states.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water, Well & Septic Resources by State",
+   "page": "hubs",
+   "expand": "fill"
+  },
+  "prob-low-water-pressure.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3700,
+   "title": "Low Water Pressure: Causes, Checks & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-cloudy-water.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3700,
+   "title": "Cloudy or Milky Water: What It Means & What to Do",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-brown-water.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3700,
+   "title": "Brown or Rusty Water: Causes, Tests & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-yellow-water.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3700,
+   "title": "Yellow Water: Tannins, Iron & What to Do",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-bad-water-taste.dc.html": {
+   "x": 0,
+   "y": 3900,
+   "w": 1440,
+   "h": 3700,
+   "title": "Bad Water Taste: Causes by Taste & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-water-odor.dc.html": {
+   "x": 1520,
+   "y": 3900,
+   "w": 1440,
+   "h": 3700,
+   "title": "Smelly Water: Identify the Odor & Source",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-rotten-egg-odor.dc.html": {
+   "x": 3040,
+   "y": 3900,
+   "w": 1440,
+   "h": 3700,
+   "title": "Rotten Egg Smell in Water: Causes & Treatment",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-hard-water-deposits.dc.html": {
+   "x": 4560,
+   "y": 3900,
+   "w": 1440,
+   "h": 3700,
+   "title": "Hard Water Deposits: Causes, Tests & Treatment",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-water-filter-leak.dc.html": {
+   "x": 0,
+   "y": 7800,
+   "w": 1440,
+   "h": 3700,
+   "title": "Water Filter Leaking? Stop It Safely & Fix It",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-water-filter-clogging.dc.html": {
+   "x": 1520,
+   "y": 7800,
+   "w": 1440,
+   "h": 3700,
+   "title": "Water Filter Clogging Fast? Causes & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-slow-ro-output.dc.html": {
+   "x": 3040,
+   "y": 7800,
+   "w": 1440,
+   "h": 3700,
+   "title": "Slow RO Water Output: Causes & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-ro-system-problems.dc.html": {
+   "x": 4560,
+   "y": 7800,
+   "w": 1440,
+   "h": 3700,
+   "title": "Reverse Osmosis Problems: Symptoms & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-water-softener-problems.dc.html": {
+   "x": 0,
+   "y": 11700,
+   "w": 1440,
+   "h": 3700,
+   "title": "Water Softener Not Working? Common Problems & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-well-pump-problems.dc.html": {
+   "x": 1520,
+   "y": 11700,
+   "w": 1440,
+   "h": 3700,
+   "title": "Well Pump Problems: Symptoms, Safe Checks & When to Call",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-pressure-tank-problems.dc.html": {
+   "x": 3040,
+   "y": 11700,
+   "w": 1440,
+   "h": 3700,
+   "title": "Well Pressure Tank Problems: Signs & Fixes",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-septic-drainage-problems.dc.html": {
+   "x": 4560,
+   "y": 11700,
+   "w": 1440,
+   "h": 3700,
+   "title": "Septic Drainage Problems: Slow Drains & Gurgling",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-septic-warning-signs.dc.html": {
+   "x": 0,
+   "y": 15600,
+   "w": 1440,
+   "h": 3700,
+   "title": "Septic System Warning Signs: When to Call a Pro",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-septic-backup.dc.html": {
+   "x": 1520,
+   "y": 15600,
+   "w": 1440,
+   "h": 3700,
+   "title": "Septic Backup Into the House: What to Do Now",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "prob-bacteria-positive.dc.html": {
+   "x": 3040,
+   "y": 15600,
+   "w": 1440,
+   "h": 3700,
+   "title": "Positive Coliform or E. coli Test: What to Do Now",
+   "page": "problems",
+   "expand": "fill"
+  },
+  "TplTopic.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Template · Topic / troubleshooting (component)",
+   "page": "foundation",
+   "expand": "fill"
+  },
+  "TplHub.dc.html": {
+   "x": 4560,
+   "y": 2520,
+   "w": 1440,
+   "h": 2200,
+   "title": "Template · Category hub (component)",
+   "page": "foundation",
+   "expand": "fill"
+  },
+  "TplCalc.dc.html": {
+   "x": 4560,
+   "y": 4840,
+   "w": 1440,
+   "h": 2200,
+   "title": "Template · Calculator page (component)",
+   "page": "foundation",
+   "expand": "fill"
+  },
+  "tool-salt.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Softener Salt Calculator: Monthly Salt & Cost",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-hardness-converter.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Hardness Converter: gpg ↔ mg/L ↔ ppm",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-water-usage.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Household Water Usage Calculator: Daily & Monthly Gallons",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-peak-flow.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Peak Flow Rate (GPM) Calculator for Home Water Equipment",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-head-loss.dc.html": {
+   "x": 0,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Pressure & Head Loss Calculator (Static + Friction)",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-well-pump.dc.html": {
+   "x": 1520,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Well Pump Sizing Calculator: Total Dynamic Head & GPM",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-storage.dc.html": {
+   "x": 3040,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Well Storage & Cistern Calculator for Low-Yield Wells",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-well-cost.dc.html": {
+   "x": 4560,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Well Drilling & Installation Cost Estimator (Itemized)",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-septic-size.dc.html": {
+   "x": 0,
+   "y": 5600,
+   "w": 1440,
+   "h": 2600,
+   "title": "Septic Tank Size Calculator (Preliminary, Not a Permit Design)",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-septic-pumping.dc.html": {
+   "x": 1520,
+   "y": 5600,
+   "w": 1440,
+   "h": 2600,
+   "title": "Septic Pumping Frequency Calculator: When to Pump Next",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-drain-field.dc.html": {
+   "x": 3040,
+   "y": 5600,
+   "w": 1440,
+   "h": 2600,
+   "title": "Septic Drain Field Size Calculator (Educational Estimate)",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-filter-interval.dc.html": {
+   "x": 4560,
+   "y": 5600,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Filter Replacement Calculator + Free Calendar Reminder",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-lifecycle.dc.html": {
+   "x": 0,
+   "y": 8400,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Filter Lifecycle Cost Calculator: 1, 5 & 10-Year TCO",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-well-testing.dc.html": {
+   "x": 1520,
+   "y": 8400,
+   "w": 1440,
+   "h": 2600,
+   "title": "Private Well Water Testing Planner: What to Test For",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-septic-planner.dc.html": {
+   "x": 3040,
+   "y": 8400,
+   "w": 1440,
+   "h": 2600,
+   "title": "Septic System Maintenance Planner + Calendar Reminders",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-compare.dc.html": {
+   "x": 4560,
+   "y": 8400,
+   "w": 1440,
+   "h": 2600,
+   "title": "Side-by-Side Water Filter Comparison Tool (Up to 4)",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-risk.dc.html": {
+   "x": 0,
+   "y": 11200,
+   "w": 1440,
+   "h": 2600,
+   "title": "Home Water Quality Risk Assessment: Your Testing Priorities",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-tco.dc.html": {
+   "x": 1520,
+   "y": 11200,
+   "w": 1440,
+   "h": 2600,
+   "title": "Bottled Water vs Pitcher vs RO vs Whole-House: Cost Comparison",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-maint-planner.dc.html": {
+   "x": 3040,
+   "y": 11200,
+   "w": 1440,
+   "h": 2600,
+   "title": "Home Water Maintenance Planner: One Calendar for Everything",
+   "page": "tools2",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "wq-hardness.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Hardness Explained: Units, Levels & Testing",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-ph.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water pH: Low & High pH Effects, Testing, Treatment",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-tds.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "TDS in Water: Meaning, Meter Readings & Limits",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-turbidity.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Turbidity: Causes, NTU Levels & Treatment",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-arsenic.dc.html": {
+   "x": 0,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Arsenic in Well Water: Limit, Testing & Treatment",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-nitrate.dc.html": {
+   "x": 1520,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Nitrate in Well Water: Limit, Risks & Treatment",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-lead.dc.html": {
+   "x": 3040,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Lead in Drinking Water: Testing, Limits & Filters",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-chlorine.dc.html": {
+   "x": 4560,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Chlorine & Chloramine in Tap Water: Limits & Filters",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-test-kits-vs-labs.dc.html": {
+   "x": 0,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Test Kits vs Lab Testing: Which Do You Need?",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-sample-collection.dc.html": {
+   "x": 1520,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "How to Collect a Water Sample Correctly",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "wq-ccr.dc.html": {
+   "x": 3040,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Consumer Confidence Report (CCR): How to Read It",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-reverse-osmosis.dc.html": {
+   "x": 4560,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Reverse Osmosis: How It Works, What It Removes",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-activated-carbon.dc.html": {
+   "x": 0,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Activated Carbon Filters: What They Remove & Limits",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-ion-exchange-softening.dc.html": {
+   "x": 1520,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "How Water Softeners Work: Ion Exchange Explained",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-uv-disinfection.dc.html": {
+   "x": 3040,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "UV Water Disinfection: How It Works & Requirements",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-sediment-filtration.dc.html": {
+   "x": 4560,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Sediment Filters: Micron Ratings & Choosing One",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-iron-sulfur-removal.dc.html": {
+   "x": 0,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Iron & Sulfur Removal Systems: How They Work",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-distillation.dc.html": {
+   "x": 1520,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Distillers: How They Work, Pros & Cons",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-whole-house-vs-pou.dc.html": {
+   "x": 3040,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Whole-House vs Point-of-Use Water Treatment",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tr-specialty-media.dc.html": {
+   "x": 4560,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Specialty Water Treatment Media Explained",
+   "page": "guides",
+   "expand": "fill"
+  },
+  "tool-hardness-map.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "U.S. Water Hardness by State: Directory & Lookup",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-well-yield.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Well Yield & Drawdown Recovery Calculator",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-uv-sizing.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "UV Water Sterilizer Sizing Calculator (Flow & Pretreatment)",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-iron-filter.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Iron, Manganese & Sulfur Filter Sizing Calculator",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-booster-pump.dc.html": {
+   "x": 0,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Water Pressure Booster Pump Calculator: Boost PSI & Flow",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "tool-anode-rod.dc.html": {
+   "x": 1520,
+   "y": 2800,
+   "w": 1440,
+   "h": 2600,
+   "title": "Anode Rod Advisor: Odor, Softened Water & Inspection",
+   "page": "tools3",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "sep-how-it-works.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "How a Septic System Works: Tank, D-Box & Drain Field",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-tank-materials.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Concrete vs Plastic vs Fiberglass Septic Tanks Compared",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-effluent-filter.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Two-Compartment Septic Tanks & Effluent Filters",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-risers-lids.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Septic Tank Risers & Lids: Retrofit & Safety",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-pumping.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Septic Tank Pumping: How Often & Measurement Rules",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-drain-field-anatomy.dc.html": {
+   "x": 1520,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Septic Drain Field Anatomy: Gravel vs Chamber Systems",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-perc-tests.dc.html": {
+   "x": 3040,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Perc Tests & Soil Loading Rates Explained",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-alternative-systems.dc.html": {
+   "x": 4560,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Alternative Septic Systems: Mound, ATU & Drip",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-drain-field-failure.dc.html": {
+   "x": 0,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Drain Field Failure: Signs, Biomat & Repair Options",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-safe-products.dc.html": {
+   "x": 1520,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Septic-Safe Products & What Not to Flush",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-disposal-softener.dc.html": {
+   "x": 3040,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Garbage Disposal & Softener Backwash on Septic Systems",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-landscaping.dc.html": {
+   "x": 4560,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Landscaping Over a Drain Field: Safe Plants & Roots",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-home-buying.dc.html": {
+   "x": 0,
+   "y": 10800,
+   "w": 1440,
+   "h": 3400,
+   "title": "Septic Inspection When Buying or Selling a Home",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "sep-winterizing.dc.html": {
+   "x": 1520,
+   "y": 10800,
+   "w": 1440,
+   "h": 3400,
+   "title": "Winter Septic Care: Preventing Frozen Lines",
+   "page": "septic",
+   "expand": "fill"
+  },
+  "well-anatomy.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Private Well Anatomy: Casing, Screen, Pitless & Cap",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-submersible-vs-jet.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Submersible vs Jet Well Pumps: Which Do You Have?",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-2wire-3wire.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "2-Wire vs 3-Wire Well Pumps & Control Boxes",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-pressure-tanks.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Well Pressure Tanks: Bladder vs Diaphragm & Sizing",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-precharge.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "How to Check Pressure Tank Air Pre-Charge",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-pressure-switch.dc.html": {
+   "x": 1520,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Well Pressure Switch Settings: 30/50 vs 40/60",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-low-yield-cistern.dc.html": {
+   "x": 3040,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Low-Yield Well Solutions: Cisterns & Booster Pumps",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-vfd.dc.html": {
+   "x": 4560,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Constant Pressure VFD Well Systems: Pros & Cons",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-shock-chlorination.dc.html": {
+   "x": 0,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Well Shock Chlorination: When & Who Should Do It",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-cap-wellhead.dc.html": {
+   "x": 1520,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Well Cap & Wellhead Protection: Keep Contamination Out",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-air-in-lines.dc.html": {
+   "x": 3040,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Air in Well Water Lines: Why Faucets Sputter",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-sand-silt.dc.html": {
+   "x": 4560,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Sand in Well Water: Causes & Fixes",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-annual-inspection.dc.html": {
+   "x": 0,
+   "y": 10800,
+   "w": 1440,
+   "h": 3400,
+   "title": "Annual Private Well Inspection & Testing Checklist",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "well-decommissioning.dc.html": {
+   "x": 1520,
+   "y": 10800,
+   "w": 1440,
+   "h": 3400,
+   "title": "Abandoned Well Decommissioning: Why & How",
+   "page": "wellg",
+   "expand": "fill"
+  },
+  "filt-treatment-train.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Whole-House Treatment Train: Order of Stages Explained",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-salt-free-vs-softener.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Salt-Free Conditioner vs Water Softener: Differences",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-greensand.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Greensand Filters for Iron & Manganese Explained",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-under-sink-ro.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Under-Sink RO: 4 vs 5 Stages & Remineralization",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-whole-house-ro.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Whole-House Reverse Osmosis: When It Makes Sense",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-pfas.dc.html": {
+   "x": 1520,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "PFAS in Drinking Water: EPA Limits & Certified Filters",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-acid-neutralizer.dc.html": {
+   "x": 3040,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Acid Neutralizer Filters (Calcite) for Low-pH Water",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-housing-sizes.dc.html": {
+   "x": 4560,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "Filter Housing Sizes: 10\" vs 20\" & Big Blue Explained",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-cartridge-replacement.dc.html": {
+   "x": 0,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "How to Replace a Whole-House Filter Cartridge",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-brine-tank.dc.html": {
+   "x": 1520,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Brine Tank Maintenance: Fixing Salt Bridges & Mush",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-resin.dc.html": {
+   "x": 3040,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Water Softener Resin: Cleaning & Replacement Guide",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "filt-freeze-protection.dc.html": {
+   "x": 4560,
+   "y": 7200,
+   "w": 1440,
+   "h": 3400,
+   "title": "Freeze Protection for Water Filters & Softeners",
+   "page": "filtg",
+   "expand": "fill"
+  },
+  "wq-manganese.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Manganese in Water: Black Stains, Limits & Treatment",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-tannins.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Tannins in Water: Tea-Colored Water & Treatment",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-radon-voc.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Radon & VOCs in Well Water: Testing & Treatment",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-fluoride.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Fluoride in Water: Levels, Limits & Removal Options",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-alkalinity-lsi.dc.html": {
+   "x": 0,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "pH, Alkalinity & LSI: Corrosive vs Scaling Water",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-mcl-vs-smcl.dc.html": {
+   "x": 1520,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "MCL vs SMCL vs Action Level: EPA Standards Explained",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "wq-read-lab-report.dc.html": {
+   "x": 3040,
+   "y": 3600,
+   "w": 1440,
+   "h": 3400,
+   "title": "How to Read a Water Test Lab Report (Units & Flags)",
+   "page": "wq2",
+   "expand": "fill"
+  },
+  "state-alabama.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Alabama Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-alaska.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Alaska Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-arizona.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Arizona Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-arkansas.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Arkansas Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-california.dc.html": {
+   "x": 0,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "California Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-colorado.dc.html": {
+   "x": 1520,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Colorado Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-connecticut.dc.html": {
+   "x": 3040,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Connecticut Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-delaware.dc.html": {
+   "x": 4560,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Delaware Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-florida.dc.html": {
+   "x": 0,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Florida Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-georgia.dc.html": {
+   "x": 1520,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Georgia Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-hawaii.dc.html": {
+   "x": 3040,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Hawaii Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-idaho.dc.html": {
+   "x": 4560,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Idaho Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-illinois.dc.html": {
+   "x": 0,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Illinois Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-indiana.dc.html": {
+   "x": 1520,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Indiana Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-iowa.dc.html": {
+   "x": 3040,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Iowa Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-kansas.dc.html": {
+   "x": 4560,
+   "y": 10200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Kansas Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-kentucky.dc.html": {
+   "x": 0,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Kentucky Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-louisiana.dc.html": {
+   "x": 1520,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Louisiana Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-maine.dc.html": {
+   "x": 3040,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Maine Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-maryland.dc.html": {
+   "x": 4560,
+   "y": 13600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Maryland Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-massachusetts.dc.html": {
+   "x": 0,
+   "y": 17000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Massachusetts Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-michigan.dc.html": {
+   "x": 1520,
+   "y": 17000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Michigan Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-minnesota.dc.html": {
+   "x": 3040,
+   "y": 17000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Minnesota Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-mississippi.dc.html": {
+   "x": 4560,
+   "y": 17000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Mississippi Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-missouri.dc.html": {
+   "x": 0,
+   "y": 20400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Missouri Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-montana.dc.html": {
+   "x": 1520,
+   "y": 20400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Montana Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-nebraska.dc.html": {
+   "x": 3040,
+   "y": 20400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Nebraska Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-nevada.dc.html": {
+   "x": 4560,
+   "y": 20400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Nevada Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-new-hampshire.dc.html": {
+   "x": 0,
+   "y": 23800,
+   "w": 1440,
+   "h": 3200,
+   "title": "New Hampshire Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-new-jersey.dc.html": {
+   "x": 1520,
+   "y": 23800,
+   "w": 1440,
+   "h": 3200,
+   "title": "New Jersey Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-new-mexico.dc.html": {
+   "x": 3040,
+   "y": 23800,
+   "w": 1440,
+   "h": 3200,
+   "title": "New Mexico Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-new-york.dc.html": {
+   "x": 4560,
+   "y": 23800,
+   "w": 1440,
+   "h": 3200,
+   "title": "New York Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-north-carolina.dc.html": {
+   "x": 0,
+   "y": 27200,
+   "w": 1440,
+   "h": 3200,
+   "title": "North Carolina Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-north-dakota.dc.html": {
+   "x": 1520,
+   "y": 27200,
+   "w": 1440,
+   "h": 3200,
+   "title": "North Dakota Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-ohio.dc.html": {
+   "x": 3040,
+   "y": 27200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Ohio Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-oklahoma.dc.html": {
+   "x": 4560,
+   "y": 27200,
+   "w": 1440,
+   "h": 3200,
+   "title": "Oklahoma Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-oregon.dc.html": {
+   "x": 0,
+   "y": 30600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Oregon Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-pennsylvania.dc.html": {
+   "x": 1520,
+   "y": 30600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Pennsylvania Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-rhode-island.dc.html": {
+   "x": 3040,
+   "y": 30600,
+   "w": 1440,
+   "h": 3200,
+   "title": "Rhode Island Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-south-carolina.dc.html": {
+   "x": 4560,
+   "y": 30600,
+   "w": 1440,
+   "h": 3200,
+   "title": "South Carolina Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-south-dakota.dc.html": {
+   "x": 0,
+   "y": 34000,
+   "w": 1440,
+   "h": 3200,
+   "title": "South Dakota Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-tennessee.dc.html": {
+   "x": 1520,
+   "y": 34000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Tennessee Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-texas.dc.html": {
+   "x": 3040,
+   "y": 34000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Texas Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-utah.dc.html": {
+   "x": 4560,
+   "y": 34000,
+   "w": 1440,
+   "h": 3200,
+   "title": "Utah Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-vermont.dc.html": {
+   "x": 0,
+   "y": 37400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Vermont Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-virginia.dc.html": {
+   "x": 1520,
+   "y": 37400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Virginia Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-washington.dc.html": {
+   "x": 3040,
+   "y": 37400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Washington Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-west-virginia.dc.html": {
+   "x": 4560,
+   "y": 37400,
+   "w": 1440,
+   "h": 3200,
+   "title": "West Virginia Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-wisconsin.dc.html": {
+   "x": 0,
+   "y": 40800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Wisconsin Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-wyoming.dc.html": {
+   "x": 1520,
+   "y": 40800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Wyoming Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "state-district-of-columbia.dc.html": {
+   "x": 3040,
+   "y": 40800,
+   "w": 1440,
+   "h": 3200,
+   "title": "District of Columbia Well Water, Testing & Septic Resources",
+   "page": "states",
+   "expand": "fill"
+  },
+  "brand-fleck.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Fleck 5600SXT Valve Guide: Specs, Modes & Service",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-clack-ws1.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Clack WS1 Softener Valve: Specs, Certs & Service Notes",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-pentair-big-blue.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Pentair Big Blue Housings: Sizes, Pressure & Temp Limits",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-viqua.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "VIQUA UV Systems: Class A Models, Lamps & Pretreatment",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-kinetico.dc.html": {
+   "x": 0,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Kinetico Softeners: Non-Electric Twin-Tank Design Explained",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-culligan.dc.html": {
+   "x": 1520,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Culligan Softeners: Aquasential Models, Certs & Service",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-springwell.dc.html": {
+   "x": 3040,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "SpringWell Systems: FutureSoft, Softeners & Filters",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-pelican.dc.html": {
+   "x": 4560,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Pentair Pelican Systems: Carbon Filters & NaturSoft",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-ispring.dc.html": {
+   "x": 0,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "iSpring RO Systems: RCC7 Certification & Filter Care",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-apec.dc.html": {
+   "x": 1520,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "APEC RO Systems: ROES-50 & What the Certification Covers",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-aquasana.dc.html": {
+   "x": 3040,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Aquasana Filters: Claryum & Rhino Specs and Certifications",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "brand-ao-smith.dc.html": {
+   "x": 4560,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "A. O. Smith Water Treatment: RO, Softeners & Certifications",
+   "page": "brands",
+   "expand": "fill"
+  },
+  "trust-about.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "About us | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-contact.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Contact us | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-editorial-policy.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Editorial policy | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-corrections.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "Corrections policy | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-privacy.dc.html": {
+   "x": 0,
+   "y": 2600,
+   "w": 1440,
+   "h": 2400,
+   "title": "Privacy policy | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-terms.dc.html": {
+   "x": 1520,
+   "y": 2600,
+   "w": 1440,
+   "h": 2400,
+   "title": "Terms of use | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-affiliate-disclosure.dc.html": {
+   "x": 3040,
+   "y": 2600,
+   "w": 1440,
+   "h": 2400,
+   "title": "Affiliate & advertising disclosure | WaterFiltrationMaintenanc",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-disclaimer.dc.html": {
+   "x": 4560,
+   "y": 2600,
+   "w": 1440,
+   "h": 2400,
+   "title": "Engineering & safety disclaimer | WaterFiltrationMaintenance.c",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "trust-accessibility.dc.html": {
+   "x": 0,
+   "y": 5200,
+   "w": 1440,
+   "h": 2400,
+   "title": "Accessibility statement | WaterFiltrationMaintenance.com",
+   "page": "trust",
+   "expand": "fill"
+  },
+  "DiagramWell.dc.html": {
+   "x": 3040,
+   "y": 1720,
+   "w": 1440,
+   "h": 1657,
+   "title": "Diagram 6 · Private well anatomy",
+   "page": "diagrams"
+  },
+  "DiagramDrainField.dc.html": {
+   "x": 0,
+   "y": 3560,
+   "w": 1440,
+   "h": 1449,
+   "title": "Diagram 7 · Drain field trench",
+   "page": "diagrams"
+  },
+  "DiagramUV.dc.html": {
+   "x": 1520,
+   "y": 3560,
+   "w": 1440,
+   "h": 1416,
+   "title": "Diagram 8 · UV system",
+   "page": "diagrams"
+  },
+  "bg-whole-house-filters.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Whole-House Water Filter Buying Guide (Spec-Based)",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-reverse-osmosis.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Reverse Osmosis System Buying Guide (Spec-Based)",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-water-softeners.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Softener Buying Guide: Sizing, Valves & Certs",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-uv-systems.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "UV Water System Buying Guide: Class A, Flow & Pretreatment",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-well-pumps.dc.html": {
+   "x": 0,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Well Pump Buying Guide: Type, TDH, Flow & Controls",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-pressure-tanks.dc.html": {
+   "x": 1520,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Pressure Tank Buying Guide: Drawdown & Run Time",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "bg-septic-components.dc.html": {
+   "x": 3040,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Septic Components Guide: Tanks, Risers, Filters, Alarms",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "cost-septic.dc.html": {
+   "x": 4560,
+   "y": 3400,
+   "w": 1440,
+   "h": 3200,
+   "title": "Septic System Cost: Maintenance vs Replacement",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "cost-well-drilling.dc.html": {
+   "x": 0,
+   "y": 6800,
+   "w": 1440,
+   "h": 3200,
+   "title": "Well Drilling Cost: Per-Foot Ranges & Quote Checklist",
+   "page": "buying",
+   "expand": "fill"
+  },
+  "MobGuide.dc.html": {
+   "x": 0,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Guide (septic pumping)",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobEmergency.dc.html": {
+   "x": 470,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Problem page with emergency module",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobHub.dc.html": {
+   "x": 940,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Category hub",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobWellHub.dc.html": {
+   "x": 1410,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Well hub",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobCalc.dc.html": {
+   "x": 1880,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Calculator (UV sizing)",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobState.dc.html": {
+   "x": 2350,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · State page (Texas)",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobBrand.dc.html": {
+   "x": 2820,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Brand guide (VIQUA)",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobBuying.dc.html": {
+   "x": 3290,
+   "y": 1300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Buying guide",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobCost.dc.html": {
+   "x": 0,
+   "y": 2300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Cost guide",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobTrust.dc.html": {
+   "x": 470,
+   "y": 2300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · Trust page",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "MobTools.dc.html": {
+   "x": 940,
+   "y": 2300,
+   "w": 390,
+   "h": 844,
+   "title": "Mobile · All tools",
+   "page": "mobile",
+   "is_interactive": true
+  },
+  "sep-cleaning-service.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Tank Cleaning Service: What’s Included & How to Hire",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "sep-emergency-pumping.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Emergency Septic Pumping: When to Call & What to Do",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "cost-septic-installation.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic System Installation Cost: Sourced Price Ranges",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "sep-cesspools.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Cesspool vs Septic System: What Is the Difference?",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "sep-additives.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Tank Treatments & Additives: Do They Help?",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "well-pump-repair.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Pump Repair vs Replacement: Safe Checks First",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "well-pressure-gauge.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Pressure Gauge: How to Read & Replace It",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "well-storage-tanks.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Storage Tanks for Wells: Materials & Sizing",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "wq-aquifers.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is an Aquifer? Groundwater Basics for Well Owners",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "wq-hard-vs-soft.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Hard Water vs Soft Water: Signs, Effects & Options",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "wq-hardness-test-kits.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Hardness Test Kits: Strips, Drop Kits & Labs",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "wq-tap-water-safety.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Is Tap Water Safe to Drink? How to Check Your Water",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-point-of-use-types.dc.html": {
+   "x": 0,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Best Water Filtration System for Home: How to Choose",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-pitcher-filters.dc.html": {
+   "x": 1520,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Filter Pitchers: What They Reduce & How to Check",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-refrigerator-filters.dc.html": {
+   "x": 3040,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Refrigerator Water Filters: Fit, Certs & Counterfeits",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-shower-filters.dc.html": {
+   "x": 4560,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Shower Filters: What They Do & NSF/ANSI 177 Claims",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-under-sink-carbon.dc.html": {
+   "x": 0,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Under-Sink Water Filters: Carbon Block Systems Explained",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "bg-well-water-filtration.dc.html": {
+   "x": 1520,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Water Filtration Systems: Match Treatment to Test",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "tr-deionization.dc.html": {
+   "x": 3040,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Deionized (DI) Water: How Deionization Works",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-softener-salt.dc.html": {
+   "x": 4560,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Salt: Pellets, Crystals or Potassium?",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-softener-bypass.dc.html": {
+   "x": 0,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Bypass Valve: How & When to Use It",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "filt-softener-installation.dc.html": {
+   "x": 1520,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Installing a Water Softener: Steps & Requirements",
+   "page": "remaining",
+   "expand": "fill"
+  },
+  "tool-zip-hardness.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3200,
+   "title": "Water Hardness by ZIP Code: Measured Results Near You",
+   "page": "zipdata",
+   "expand": "fill"
+  },
+  "sep-tank-sizes.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Tank Sizes: 1,000 vs 1,500 Gallon & Code Minimums",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-find-tank.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Find Your Septic Tank (Safe Steps)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-system-diagram.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic System Diagram & Parts Explained",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-maintenance-guide.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic System Maintenance & Care Checklist",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-distribution-box.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Distribution Box: Function & Problems",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-lifespan.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "How Long Do Septic Systems Last? EPA Lifespan Guide",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-holding-tanks.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Holding Tank vs Septic Tank (and RV Septic)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-choosing-company.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Choose a Septic Service Company",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "sep-permits-diy.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "DIY Septic System? Permits, Rules & Risks",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "cost-well-pump.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Pump Replacement Cost (Sourced 2025 Data)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "well-pump-restart.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Pump Not Working After a Power Outage?",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "well-contractor.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Choosing a Well Driller or Pump Contractor",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-rent-vs-buy.dc.html": {
+   "x": 0,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Rent vs Buy a Water Softener: Cost Comparison",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-shower.dc.html": {
+   "x": 1520,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Do Shower Water Softeners Work?",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-portable.dc.html": {
+   "x": 3040,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Portable Water Softeners: How They Work",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "wq-signs-hard-water.dc.html": {
+   "x": 4560,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Tell If You Have Hard Water",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-regeneration.dc.html": {
+   "x": 0,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Regeneration & Settings Guide",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-lifespan.dc.html": {
+   "x": 1520,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How Long Do Water Softeners Last?",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "soft-parts.dc.html": {
+   "x": 3040,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Parts Explained (With Diagram)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-choose-company.dc.html": {
+   "x": 4560,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Choosing a Water Treatment Company: Checklist",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-countertop.dc.html": {
+   "x": 0,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Countertop Water Filters: What to Know",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-gravity.dc.html": {
+   "x": 1520,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Gravity Water Filters: Certifications & Limits",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-faucet-mount.dc.html": {
+   "x": 3040,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Faucet-Mount Water Filters Explained",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-inline.dc.html": {
+   "x": 4560,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Inline Water Filters: Where They Fit",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-rv.dc.html": {
+   "x": 0,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "RV Water Filter Guide: Hookups & Tanks",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-portable.dc.html": {
+   "x": 1520,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Portable Water Filters & Filter Bottles",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-rainwater.dc.html": {
+   "x": 3040,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Rainwater Collection & Filtration Guide",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "filt-fridge-brands.dc.html": {
+   "x": 4560,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Fridge Water Filter by Brand: GE, Samsung, Frigidaire",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "wq-alkaline.dc.html": {
+   "x": 0,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Alkaline Water & Ionizers: Evidence Review",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "wq-distilled-di-ro.dc.html": {
+   "x": 1520,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Distilled vs Deionized vs RO Water Compared",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "wq-boil-water.dc.html": {
+   "x": 3040,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Boil Water Advisory: How Long to Boil Water",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sewer-line-cost.dc.html": {
+   "x": 4560,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sewer Line Repair & Replacement Cost (Sourced)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sewer-cleaning.dc.html": {
+   "x": 0,
+   "y": 28000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Main Sewer Line Cleaning: Signs & Methods",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sewer-backup.dc.html": {
+   "x": 1520,
+   "y": 28000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sewage Backup: What to Do First",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-french-drain.dc.html": {
+   "x": 3040,
+   "y": 28000,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is a French Drain? How It Works",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-unclog-sink.dc.html": {
+   "x": 4560,
+   "y": 28000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Unclog a Kitchen Sink (Septic-Safe)",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-wh-sizes.dc.html": {
+   "x": 0,
+   "y": 31500,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Size Water Heater Do I Need?",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-wh-expansion.dc.html": {
+   "x": 1520,
+   "y": 31500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Heater Expansion Tank: Do You Need One?",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-wh-maintenance.dc.html": {
+   "x": 3040,
+   "y": 31500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Heater Maintenance for Hard Water",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sump-pumps.dc.html": {
+   "x": 4560,
+   "y": 31500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sump Pump Guide: Types & Backup Options",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sewage-pumps.dc.html": {
+   "x": 0,
+   "y": 35000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sewage Ejector vs Grinder vs Effluent Pumps",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-utility-pumps.dc.html": {
+   "x": 1520,
+   "y": 35000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Utility vs Transfer vs Trash Pumps Explained",
+   "page": "finalkw",
+   "expand": "fill"
+  },
+  "home-sewer-line-replacement.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Replace Sewer Line: Signs, Methods & Cost",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-trenchless-sewer-repair.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Trenchless Pipe Repair & Pipe Lining Explained",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-drain-sewer-pipe-types.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sewer Pipes & Drain Pipe Types Explained",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-pvc-drain-pipe-sizes.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "PVC Drain Pipe Sizes for Home Drains (1-1/2\" to 4\")",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-cleanouts.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sewer & Drain Cleanout: What It Is & Where to Find It",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-plumbing-vents.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Plumbing Vent Pipe: How Drain Vents Work",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-plumbing-diagrams.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "House Plumbing Diagram & Bathroom Rough-In Basics",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-drain-cleaners.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Natural vs Chemical Drain Cleaner: What’s Safe?",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-tub-bathroom-drains.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Snake a Tub Drain & Remove a Sink Stopper",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-main-sewer-clog.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Clogged Main Sewer Line: Signs & Next Steps",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-dry-wells.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is a Dry Well? Drywell Design & Rules",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-yard-storm-drains.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Storm Drain & Yard Drain Cleaning Guide",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-retention-detention-ponds.dc.html": {
+   "x": 0,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Retention vs Detention Pond: Stormwater Basics",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-drain-cleaning-service.dc.html": {
+   "x": 1520,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Drain Cleaning Service Near Me: How to Choose",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-sewer-bills.dc.html": {
+   "x": 3040,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is the Sewer Charge on My Water Bill?",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-toilet-flange.dc.html": {
+   "x": 4560,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Toilet Flange Height: On Top of or Flush With the Floor?",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-pressure-reducing-valves.dc.html": {
+   "x": 0,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Pressure Reducing Valve (PRV) Guide",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-outdoor-faucets.dc.html": {
+   "x": 1520,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Outdoor Faucet Repair & Frost-Free Hose Bibbs",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-leaking-pipes.dc.html": {
+   "x": 3040,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Leaking Pipes: Find Leaks & Emergency Steps",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-water-main-line.dc.html": {
+   "x": 4560,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Main Water Line Repair & Replacing a Water Main",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-float-valves.dc.html": {
+   "x": 0,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Float Valve Guide: Tanks, Cisterns & Troughs",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-gas-water-heaters.dc.html": {
+   "x": 1520,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "50 Gallon Gas Water Heater: Sizes, Venting & UEF",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-high-efficiency-water-heaters.dc.html": {
+   "x": 3040,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "High Efficiency Water Heater Options Compared",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-small-water-heaters.dc.html": {
+   "x": 4560,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Small Water Heater Options (Lowboy, Point-of-Use, Mobile Home)",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-tankless-water-heaters.dc.html": {
+   "x": 0,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Tankless Water Heater Sizing: Gas vs Electric",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-water-heater-brands.dc.html": {
+   "x": 1520,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Heater Brands & Who Makes Them",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-recirculation-pumps.dc.html": {
+   "x": 3040,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Hot Water Recirculation Pump Guide (Demand vs Timer)",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-booster-pumps.dc.html": {
+   "x": 4560,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Booster Pumps for Home Water Pressure",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-portable-water-pumps.dc.html": {
+   "x": 0,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Portable Water Pump & Small Water Pump Guide",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-sump-pump-sizing.dc.html": {
+   "x": 1520,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sump Pump Submersible vs Pedestal & HP Sizing",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "home-basement-toilet-pumps.dc.html": {
+   "x": 3040,
+   "y": 24500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Basement Toilet Pump & Utility Sink Pump Options",
+   "page": "b2home",
+   "expand": "fill"
+  },
+  "sep-repair-replacement.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Fixing a Septic Tank: Repairs vs Replacement Cost",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "sep-types-of-systems.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Types of Septic Systems & Septic Tanks Explained",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "sep-is-tank-full.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Tell if Your Septic Tank Is Full",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "sep-buying-a-tank.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Tanks for Sale: What to Check Before Buying",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "sep-rv-septic.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "RV Septic System: Can You Dump at Home?",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "sep-aerators.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Septic Aerator & Aerobic Septic Tank Guide",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-artesian.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is an Artesian Well? (USGS Explained)",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-sand-point-shallow.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sand Point Well & Shallow Well Pump Guide",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-tank-replacement.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Tank Replacement: Signs & Steps",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-drop-pipe.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Well Pipe & Submersible Pump Components",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-records-lookup.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Find Your Well Records (State Well Log Search)",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "well-poly-tanks.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Plastic & Poly Water Tanks: Sizes and Choices",
+   "page": "b2septicwell",
+   "expand": "fill"
+  },
+  "filt-emergency-purification.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Emergency Water Purification & Hiking Tablets (CDC)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-emergency-storage.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Emergency Water Storage Containers (CDC Guide)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-tankless-ro.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Tankless RO System: Pros, Cons & What to Check",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-ro-membranes-tanks.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "RO Membrane & RO Tank Replacement Guide",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-ro-installation.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Reverse Osmosis Installation Guide (Air Gap & Drain)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-countertop-ro.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Countertop Reverse Osmosis: Pros, Cons & Checks",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-ro-aquarium.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "RO Water for Aquariums & RODI Systems",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "soft-high-efficiency.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "High Efficiency Water Softener: NSF 44 Explained",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "soft-benefits.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Benefits & Drinking Softened Water",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "soft-iron-manganese.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener for Iron & Manganese: What Works",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "soft-service.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Softener Service & Maintenance Checklist",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-hard-water-treatment.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Treat Hard Water (What Actually Works)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-kdf.dc.html": {
+   "x": 0,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "KDF 55 Shower Filter Media & Copper-Zinc Filters",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-birm.dc.html": {
+   "x": 1520,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Birm Iron Filter Media: When It Works",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-sand-filters.dc.html": {
+   "x": 3040,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Sand Filtration Explained for Home Water",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-microplastics.dc.html": {
+   "x": 4560,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Filter for Microplastics: NSF 401 Explained",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-bath-filters.dc.html": {
+   "x": 0,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Bathtub Water Filter Guide (Chlorine & Claims)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-apartment.dc.html": {
+   "x": 1520,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Filter for Apartment Renters: Options",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-commercial.dc.html": {
+   "x": 3040,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Commercial Water Filtration & Softeners: Basics",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "filt-rainwater-harvesting.dc.html": {
+   "x": 4560,
+   "y": 14000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Rainwater Collection System Basics & Laws",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-watershed.dc.html": {
+   "x": 0,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "What Is a Watershed? Definition & Diagram",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-surface-water.dc.html": {
+   "x": 1520,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Surface Water vs Groundwater (and What Runoff Is)",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-purified-vs-tap.dc.html": {
+   "x": 3040,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Purified Water vs Tap Water: FDA & EPA Rules",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-home-testers.dc.html": {
+   "x": 4560,
+   "y": 17500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Tester Guide: TDS Meters & Test Strips",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-test-chlorine.dc.html": {
+   "x": 0,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Test Chlorine in Water at Home",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-test-iron.dc.html": {
+   "x": 1520,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "How to Check Iron Levels in Water at Home",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-find-lab.dc.html": {
+   "x": 3040,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Testing Company Near Me: Certified Labs",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "wq-microbiology.dc.html": {
+   "x": 4560,
+   "y": 21000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Water Microbiology Basics for Well Owners",
+   "page": "b2filtwq",
+   "expand": "fill"
+  },
+  "brand-brita.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Brita Filter Replacement: Elite vs Standard & Lead",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-pur.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "PUR Water Filter Change: Pitcher & Faucet Facts",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-brita-vs-pur.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "Brita vs PUR: Documented Specs Side by Side",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-zerowater.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3300,
+   "title": "ZeroWater Filters: When to Change & What They Reduce",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-clearly-filtered.dc.html": {
+   "x": 0,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Clearly Filtered Water Pitcher: Certified vs Tested",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-everydrop.dc.html": {
+   "x": 1520,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "everydrop Filter 1, 2, 4: Whirlpool Fridge Filters",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-samsung-filter.dc.html": {
+   "x": 3040,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Samsung HAF-QIN/EXP Filter & How to Reset the Light",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-frigidaire-puresource.dc.html": {
+   "x": 4560,
+   "y": 3500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Frigidaire PureSource 3 WF3CB & PurePour Filters",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-lg-filter.dc.html": {
+   "x": 0,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Change Water Filter in an LG Fridge (LT1000P & More)",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-bosch-filter.dc.html": {
+   "x": 1520,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Bosch Fridge Water Filter (UltraClarity) Guide",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-canopy.dc.html": {
+   "x": 3040,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Canopy Shower Head Filter: Media & Replacement",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-3m-aqua-pure.dc.html": {
+   "x": 4560,
+   "y": 7000,
+   "w": 1440,
+   "h": 3300,
+   "title": "Aqua-Pure (3M) Water Filter Systems Explained",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-multipure.dc.html": {
+   "x": 0,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Multipure Water Filter Systems & NSF Certifications",
+   "page": "b2brands",
+   "expand": "fill"
+  },
+  "brand-puronics.dc.html": {
+   "x": 1520,
+   "y": 10500,
+   "w": 1440,
+   "h": 3300,
+   "title": "Puronics Water Softener: Company Facts & Checks",
+   "page": "b2brands",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "SiteHeader.dc.html",
+  "SiteFooter.dc.html",
+  "SoftenerCalc.dc.html",
+  "Troubleshoot.dc.html",
+  "ReportAnalyzer.dc.html",
+  "ToolsHub.dc.html",
+  "TankDrawdown.dc.html",
+  "ROAnalyzer.dc.html",
+  "SystemBuilder.dc.html",
+  "FilterFinder.dc.html",
+  "TroubleAssistant.dc.html",
+  "Dashboard.dc.html",
+  "LocalLookup.dc.html",
+  "HubWell.dc.html",
+  "Guide.dc.html",
+  "BuyingGuide.dc.html",
+  "CostGuide.dc.html",
+  "StatePage.dc.html",
+  "Methodology.dc.html",
+  "DiagramTrain.dc.html",
+  "DiagramRO.dc.html",
+  "DiagramTank.dc.html",
+  "DiagramSeptic.dc.html",
+  "DiagramSoftener.dc.html",
+  "KeywordMap.dc.html",
+  "DesignSystem.dc.html",
+  "SiteMap.dc.html",
+  "HomeMobile.dc.html",
+  "CalcMobile.dc.html",
+  "TroubleMobile.dc.html",
+  "AnalyzerMobile.dc.html",
+  "TabletHome.dc.html",
+  "TabletBuilder.dc.html",
+  "hub-water-filtration.dc.html",
+  "hub-septic.dc.html",
+  "hub-water-quality.dc.html",
+  "hub-treatment.dc.html",
+  "hub-maintenance.dc.html",
+  "hub-problems.dc.html",
+  "hub-products.dc.html",
+  "hub-research.dc.html",
+  "hub-learn.dc.html",
+  "hub-states.dc.html",
+  "prob-low-water-pressure.dc.html",
+  "prob-cloudy-water.dc.html",
+  "prob-brown-water.dc.html",
+  "prob-yellow-water.dc.html",
+  "prob-bad-water-taste.dc.html",
+  "prob-water-odor.dc.html",
+  "prob-rotten-egg-odor.dc.html",
+  "prob-hard-water-deposits.dc.html",
+  "prob-water-filter-leak.dc.html",
+  "prob-water-filter-clogging.dc.html",
+  "prob-slow-ro-output.dc.html",
+  "prob-ro-system-problems.dc.html",
+  "prob-water-softener-problems.dc.html",
+  "prob-well-pump-problems.dc.html",
+  "prob-pressure-tank-problems.dc.html",
+  "prob-septic-drainage-problems.dc.html",
+  "prob-septic-warning-signs.dc.html",
+  "prob-septic-backup.dc.html",
+  "prob-bacteria-positive.dc.html",
+  "TplTopic.dc.html",
+  "TplHub.dc.html",
+  "TplCalc.dc.html",
+  "tool-salt.dc.html",
+  "tool-hardness-converter.dc.html",
+  "tool-water-usage.dc.html",
+  "tool-peak-flow.dc.html",
+  "tool-head-loss.dc.html",
+  "tool-well-pump.dc.html",
+  "tool-storage.dc.html",
+  "tool-well-cost.dc.html",
+  "tool-septic-size.dc.html",
+  "tool-septic-pumping.dc.html",
+  "tool-drain-field.dc.html",
+  "tool-filter-interval.dc.html",
+  "tool-lifecycle.dc.html",
+  "tool-well-testing.dc.html",
+  "tool-septic-planner.dc.html",
+  "tool-compare.dc.html",
+  "tool-risk.dc.html",
+  "tool-tco.dc.html",
+  "tool-maint-planner.dc.html",
+  "wq-hardness.dc.html",
+  "wq-ph.dc.html",
+  "wq-tds.dc.html",
+  "wq-turbidity.dc.html",
+  "wq-arsenic.dc.html",
+  "wq-nitrate.dc.html",
+  "wq-lead.dc.html",
+  "wq-chlorine.dc.html",
+  "wq-test-kits-vs-labs.dc.html",
+  "wq-sample-collection.dc.html",
+  "wq-ccr.dc.html",
+  "tr-reverse-osmosis.dc.html",
+  "tr-activated-carbon.dc.html",
+  "tr-ion-exchange-softening.dc.html",
+  "tr-uv-disinfection.dc.html",
+  "tr-sediment-filtration.dc.html",
+  "tr-iron-sulfur-removal.dc.html",
+  "tr-distillation.dc.html",
+  "tr-whole-house-vs-pou.dc.html",
+  "tr-specialty-media.dc.html",
+  "tool-hardness-map.dc.html",
+  "tool-well-yield.dc.html",
+  "tool-uv-sizing.dc.html",
+  "tool-iron-filter.dc.html",
+  "tool-booster-pump.dc.html",
+  "tool-anode-rod.dc.html",
+  "sep-how-it-works.dc.html",
+  "sep-tank-materials.dc.html",
+  "sep-effluent-filter.dc.html",
+  "sep-risers-lids.dc.html",
+  "sep-pumping.dc.html",
+  "sep-drain-field-anatomy.dc.html",
+  "sep-perc-tests.dc.html",
+  "sep-alternative-systems.dc.html",
+  "sep-drain-field-failure.dc.html",
+  "sep-safe-products.dc.html",
+  "sep-disposal-softener.dc.html",
+  "sep-landscaping.dc.html",
+  "sep-home-buying.dc.html",
+  "sep-winterizing.dc.html",
+  "well-anatomy.dc.html",
+  "well-submersible-vs-jet.dc.html",
+  "well-2wire-3wire.dc.html",
+  "well-pressure-tanks.dc.html",
+  "well-precharge.dc.html",
+  "well-pressure-switch.dc.html",
+  "well-low-yield-cistern.dc.html",
+  "well-vfd.dc.html",
+  "well-shock-chlorination.dc.html",
+  "well-cap-wellhead.dc.html",
+  "well-air-in-lines.dc.html",
+  "well-sand-silt.dc.html",
+  "well-annual-inspection.dc.html",
+  "well-decommissioning.dc.html",
+  "filt-treatment-train.dc.html",
+  "filt-salt-free-vs-softener.dc.html",
+  "filt-greensand.dc.html",
+  "filt-under-sink-ro.dc.html",
+  "filt-whole-house-ro.dc.html",
+  "filt-pfas.dc.html",
+  "filt-acid-neutralizer.dc.html",
+  "filt-housing-sizes.dc.html",
+  "filt-cartridge-replacement.dc.html",
+  "filt-brine-tank.dc.html",
+  "filt-resin.dc.html",
+  "filt-freeze-protection.dc.html",
+  "wq-manganese.dc.html",
+  "wq-tannins.dc.html",
+  "wq-radon-voc.dc.html",
+  "wq-fluoride.dc.html",
+  "wq-alkalinity-lsi.dc.html",
+  "wq-mcl-vs-smcl.dc.html",
+  "wq-read-lab-report.dc.html",
+  "state-alabama.dc.html",
+  "state-alaska.dc.html",
+  "state-arizona.dc.html",
+  "state-arkansas.dc.html",
+  "state-california.dc.html",
+  "state-colorado.dc.html",
+  "state-connecticut.dc.html",
+  "state-delaware.dc.html",
+  "state-florida.dc.html",
+  "state-georgia.dc.html",
+  "state-hawaii.dc.html",
+  "state-idaho.dc.html",
+  "state-illinois.dc.html",
+  "state-indiana.dc.html",
+  "state-iowa.dc.html",
+  "state-kansas.dc.html",
+  "state-kentucky.dc.html",
+  "state-louisiana.dc.html",
+  "state-maine.dc.html",
+  "state-maryland.dc.html",
+  "state-massachusetts.dc.html",
+  "state-michigan.dc.html",
+  "state-minnesota.dc.html",
+  "state-mississippi.dc.html",
+  "state-missouri.dc.html",
+  "state-montana.dc.html",
+  "state-nebraska.dc.html",
+  "state-nevada.dc.html",
+  "state-new-hampshire.dc.html",
+  "state-new-jersey.dc.html",
+  "state-new-mexico.dc.html",
+  "state-new-york.dc.html",
+  "state-north-carolina.dc.html",
+  "state-north-dakota.dc.html",
+  "state-ohio.dc.html",
+  "state-oklahoma.dc.html",
+  "state-oregon.dc.html",
+  "state-pennsylvania.dc.html",
+  "state-rhode-island.dc.html",
+  "state-south-carolina.dc.html",
+  "state-south-dakota.dc.html",
+  "state-tennessee.dc.html",
+  "state-texas.dc.html",
+  "state-utah.dc.html",
+  "state-vermont.dc.html",
+  "state-virginia.dc.html",
+  "state-washington.dc.html",
+  "state-west-virginia.dc.html",
+  "state-wisconsin.dc.html",
+  "state-wyoming.dc.html",
+  "state-district-of-columbia.dc.html",
+  "brand-fleck.dc.html",
+  "brand-clack-ws1.dc.html",
+  "brand-pentair-big-blue.dc.html",
+  "brand-viqua.dc.html",
+  "brand-kinetico.dc.html",
+  "brand-culligan.dc.html",
+  "brand-springwell.dc.html",
+  "brand-pelican.dc.html",
+  "brand-ispring.dc.html",
+  "brand-apec.dc.html",
+  "brand-aquasana.dc.html",
+  "brand-ao-smith.dc.html",
+  "trust-about.dc.html",
+  "trust-contact.dc.html",
+  "trust-editorial-policy.dc.html",
+  "trust-corrections.dc.html",
+  "trust-privacy.dc.html",
+  "trust-terms.dc.html",
+  "trust-affiliate-disclosure.dc.html",
+  "trust-disclaimer.dc.html",
+  "trust-accessibility.dc.html",
+  "DiagramWell.dc.html",
+  "DiagramDrainField.dc.html",
+  "DiagramUV.dc.html",
+  "bg-whole-house-filters.dc.html",
+  "bg-reverse-osmosis.dc.html",
+  "bg-water-softeners.dc.html",
+  "bg-uv-systems.dc.html",
+  "bg-well-pumps.dc.html",
+  "bg-pressure-tanks.dc.html",
+  "bg-septic-components.dc.html",
+  "cost-septic.dc.html",
+  "cost-well-drilling.dc.html",
+  "MobGuide.dc.html",
+  "MobEmergency.dc.html",
+  "MobHub.dc.html",
+  "MobWellHub.dc.html",
+  "MobCalc.dc.html",
+  "MobState.dc.html",
+  "MobBrand.dc.html",
+  "MobBuying.dc.html",
+  "MobCost.dc.html",
+  "MobTrust.dc.html",
+  "MobTools.dc.html",
+  "sep-cleaning-service.dc.html",
+  "sep-emergency-pumping.dc.html",
+  "cost-septic-installation.dc.html",
+  "sep-cesspools.dc.html",
+  "sep-additives.dc.html",
+  "well-pump-repair.dc.html",
+  "well-pressure-gauge.dc.html",
+  "well-storage-tanks.dc.html",
+  "wq-aquifers.dc.html",
+  "wq-hard-vs-soft.dc.html",
+  "wq-hardness-test-kits.dc.html",
+  "wq-tap-water-safety.dc.html",
+  "filt-point-of-use-types.dc.html",
+  "filt-pitcher-filters.dc.html",
+  "filt-refrigerator-filters.dc.html",
+  "filt-shower-filters.dc.html",
+  "filt-under-sink-carbon.dc.html",
+  "bg-well-water-filtration.dc.html",
+  "tr-deionization.dc.html",
+  "filt-softener-salt.dc.html",
+  "filt-softener-bypass.dc.html",
+  "filt-softener-installation.dc.html",
+  "tool-zip-hardness.dc.html",
+  "sep-tank-sizes.dc.html",
+  "sep-find-tank.dc.html",
+  "sep-system-diagram.dc.html",
+  "sep-maintenance-guide.dc.html",
+  "sep-distribution-box.dc.html",
+  "sep-lifespan.dc.html",
+  "sep-holding-tanks.dc.html",
+  "sep-choosing-company.dc.html",
+  "sep-permits-diy.dc.html",
+  "cost-well-pump.dc.html",
+  "well-pump-restart.dc.html",
+  "well-contractor.dc.html",
+  "soft-rent-vs-buy.dc.html",
+  "soft-shower.dc.html",
+  "soft-portable.dc.html",
+  "wq-signs-hard-water.dc.html",
+  "soft-regeneration.dc.html",
+  "soft-lifespan.dc.html",
+  "soft-parts.dc.html",
+  "filt-choose-company.dc.html",
+  "filt-countertop.dc.html",
+  "filt-gravity.dc.html",
+  "filt-faucet-mount.dc.html",
+  "filt-inline.dc.html",
+  "filt-rv.dc.html",
+  "filt-portable.dc.html",
+  "filt-rainwater.dc.html",
+  "filt-fridge-brands.dc.html",
+  "wq-alkaline.dc.html",
+  "wq-distilled-di-ro.dc.html",
+  "wq-boil-water.dc.html",
+  "home-sewer-line-cost.dc.html",
+  "home-sewer-cleaning.dc.html",
+  "home-sewer-backup.dc.html",
+  "home-french-drain.dc.html",
+  "home-unclog-sink.dc.html",
+  "home-wh-sizes.dc.html",
+  "home-wh-expansion.dc.html",
+  "home-wh-maintenance.dc.html",
+  "home-sump-pumps.dc.html",
+  "home-sewage-pumps.dc.html",
+  "home-utility-pumps.dc.html",
+  "home-sewer-line-replacement.dc.html",
+  "home-trenchless-sewer-repair.dc.html",
+  "home-drain-sewer-pipe-types.dc.html",
+  "home-pvc-drain-pipe-sizes.dc.html",
+  "home-cleanouts.dc.html",
+  "home-plumbing-vents.dc.html",
+  "home-plumbing-diagrams.dc.html",
+  "home-drain-cleaners.dc.html",
+  "home-tub-bathroom-drains.dc.html",
+  "home-main-sewer-clog.dc.html",
+  "home-dry-wells.dc.html",
+  "home-yard-storm-drains.dc.html",
+  "home-retention-detention-ponds.dc.html",
+  "home-drain-cleaning-service.dc.html",
+  "home-sewer-bills.dc.html",
+  "home-toilet-flange.dc.html",
+  "home-pressure-reducing-valves.dc.html",
+  "home-outdoor-faucets.dc.html",
+  "home-leaking-pipes.dc.html",
+  "home-water-main-line.dc.html",
+  "home-float-valves.dc.html",
+  "home-gas-water-heaters.dc.html",
+  "home-high-efficiency-water-heaters.dc.html",
+  "home-small-water-heaters.dc.html",
+  "home-tankless-water-heaters.dc.html",
+  "home-water-heater-brands.dc.html",
+  "home-recirculation-pumps.dc.html",
+  "home-booster-pumps.dc.html",
+  "home-portable-water-pumps.dc.html",
+  "home-sump-pump-sizing.dc.html",
+  "home-basement-toilet-pumps.dc.html",
+  "sep-repair-replacement.dc.html",
+  "sep-types-of-systems.dc.html",
+  "sep-is-tank-full.dc.html",
+  "sep-buying-a-tank.dc.html",
+  "sep-rv-septic.dc.html",
+  "sep-aerators.dc.html",
+  "well-artesian.dc.html",
+  "well-sand-point-shallow.dc.html",
+  "well-tank-replacement.dc.html",
+  "well-drop-pipe.dc.html",
+  "well-records-lookup.dc.html",
+  "well-poly-tanks.dc.html",
+  "filt-emergency-purification.dc.html",
+  "filt-emergency-storage.dc.html",
+  "filt-tankless-ro.dc.html",
+  "filt-ro-membranes-tanks.dc.html",
+  "filt-ro-installation.dc.html",
+  "filt-countertop-ro.dc.html",
+  "filt-ro-aquarium.dc.html",
+  "soft-high-efficiency.dc.html",
+  "soft-benefits.dc.html",
+  "soft-iron-manganese.dc.html",
+  "soft-service.dc.html",
+  "filt-hard-water-treatment.dc.html",
+  "filt-kdf.dc.html",
+  "filt-birm.dc.html",
+  "filt-sand-filters.dc.html",
+  "filt-microplastics.dc.html",
+  "filt-bath-filters.dc.html",
+  "filt-apartment.dc.html",
+  "filt-commercial.dc.html",
+  "filt-rainwater-harvesting.dc.html",
+  "wq-watershed.dc.html",
+  "wq-surface-water.dc.html",
+  "wq-purified-vs-tap.dc.html",
+  "wq-home-testers.dc.html",
+  "wq-test-chlorine.dc.html",
+  "wq-test-iron.dc.html",
+  "wq-find-lab.dc.html",
+  "wq-microbiology.dc.html",
+  "brand-brita.dc.html",
+  "brand-pur.dc.html",
+  "brand-brita-vs-pur.dc.html",
+  "brand-zerowater.dc.html",
+  "brand-clearly-filtered.dc.html",
+  "brand-everydrop.dc.html",
+  "brand-samsung-filter.dc.html",
+  "brand-frigidaire-puresource.dc.html",
+  "brand-lg-filter.dc.html",
+  "brand-bosch-filter.dc.html",
+  "brand-canopy.dc.html",
+  "brand-3m-aqua-pure.dc.html",
+  "brand-multipure.dc.html",
+  "brand-puronics.dc.html"
+ ],
+ "notes": {
+  "t_core": {
+   "x": 0,
+   "y": -320,
+   "text": "Core pages & templates — Home, hubs, troubleshooting, guides, buying, cost, state, trust",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "core"
+  },
+  "t_tools": {
+   "x": 0,
+   "y": -320,
+   "text": "Tools & calculators — all working in Play mode",
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "tools"
+  },
+  "t_diag": {
+   "x": 0,
+   "y": -320,
+   "text": "Five required technical diagrams — original SVG files",
+   "kind": "title1",
+   "maxW": 4480,
+   "page": "diagrams"
+  },
+  "t_found": {
+   "x": 0,
+   "y": -320,
+   "text": "Design system, components, IA and keyword map",
+   "kind": "title1",
+   "maxW": 4480,
+   "page": "foundation"
+  },
+  "t_mobile": {
+   "x": 0,
+   "y": -320,
+   "text": "Mobile 390 px and tablet 834 px — scroll inside each frame",
+   "kind": "title1",
+   "maxW": 3628,
+   "page": "mobile"
+  },
+  "s_photos": {
+   "x": 6080,
+   "y": 0,
+   "w": 420,
+   "text": "Photos: no image generator was available in this session, so every photo position is a labeled picture slot with its intended /public/images/... path. Drop a genuine photo on a slot (or select it and paste) to fill it. Diagrams are real SVG files.",
+   "page": "core",
+   "fill": "orange"
+  },
+  "t_hubs": {
+   "x": 0,
+   "y": -320,
+   "text": "Category hubs — built from the shared hub template",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "hubs"
+  },
+  "t_probs": {
+   "x": 0,
+   "y": -320,
+   "text": "Problems & troubleshooting (Template A) — 6 with the First 15 Minutes module",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "problems"
+  },
+  "t_tools2": {
+   "x": 0,
+   "y": -320,
+   "text": "Calculators #2–#27 — all working in Play mode",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "tools2"
+  },
+  "t_guides": {
+   "x": 0,
+   "y": -320,
+   "text": "Water quality & treatment technology guides",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "guides"
+  },
+  "t_tools3": {
+   "x": 0,
+   "y": -320,
+   "text": "Specialty calculators #29–34 — hardness by state, well yield, UV sizing, iron filter, booster pump, anode rod",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "tools3"
+  },
+  "t_septic": {
+   "x": 0,
+   "y": -320,
+   "text": "Septic system guides (14) — how it works, tanks, filters, pumping, drain fields, perc tests, alternatives, care",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "septic"
+  },
+  "t_wellg": {
+   "x": 0,
+   "y": -320,
+   "text": "Private well guides (14) — anatomy, pumps, tanks, switches, low yield, VFD, disinfection, wellhead, inspection",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "wellg"
+  },
+  "t_filtg": {
+   "x": 0,
+   "y": -320,
+   "text": "Filtration guides (12) — treatment train, RO, PFAS, salt-free, greensand, neutralizers, housings, softener care",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "filtg"
+  },
+  "t_wq2": {
+   "x": 0,
+   "y": -320,
+   "text": "More water quality guides (7) — manganese, tannins, radon & VOCs, fluoride, LSI, MCL vs SMCL, reading lab reports",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "wq2"
+  },
+  "t_states": {
+   "x": 0,
+   "y": -320,
+   "text": "State directory pages (50 states + DC) — noindex, follow until each official source is verified and dated",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "states"
+  },
+  "t_brands": {
+   "x": 0,
+   "y": -320,
+   "text": "Brand guides (12) — specs only from manufacturer documents and certifier listings; no rankings",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "brands"
+  },
+  "t_trust": {
+   "x": 0,
+   "y": -320,
+   "text": "Trust & legal pages (10) — owner details in [brackets] keep a page noindex until completed",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "trust"
+  },
+  "t_buying": {
+   "x": 0,
+   "y": -320,
+   "text": "Buying guides (7) and sourced cost guides (2) — specs and certifications only; no rankings; every price has a source and date",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "buying"
+  },
+  "t_remaining": {
+   "x": 0,
+   "y": -320,
+   "text": "Keyword-gap pages (22) from the final keyword sheet — septic service & costs, well, groundwater, point-of-use filters, softener care",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "remaining"
+  },
+  "t_zip": {
+   "x": 0,
+   "y": -320,
+   "text": "ZIP water hardness & groundwater lookup — landing page (live service code delivered separately)",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "zipdata"
+  }
+ },
+ "designSystems": []
+}

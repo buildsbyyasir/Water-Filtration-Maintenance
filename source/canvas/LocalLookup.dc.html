@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Local Water Lookup &amp; Professional Directory</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Resources=StatePage.dc.html|Local water lookup" active="resources" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 44px 20px 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Local Water Lookup &amp; Professional Directory</h1>
+<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.6; color: #475569">Enter a ZIP code for verified regional water data, state and county rules, certified laboratories and licensed professionals. Each value says what area it describes.</p>
+</div>
+<form onSubmit="{{ submit }}" style="align-self: center; width: 100%; max-width: 620px; display: flex; flex-wrap: wrap; gap: 10px">
+<label for="z" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">ZIP code</label>
+<input id="z" inputmode="numeric" maxlength="5" value="{{ zip }}" onChange="{{ setZip }}" aria-invalid="{{ invalidAttr }}" aria-describedby="zmsg" placeholder="5-digit ZIP code" style="flex: 1 1 220px; min-width: 0; height: 52px; padding: 0 16px; border: 2px solid {{ zBorder }}; border-radius: 10px; font-family: 'JetBrains Mono', monospace; font-size: 18px">
+<button type="submit" style="min-height: 52px; padding: 0 22px; border: 0; border-radius: 10px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 16px; cursor: pointer">Look up</button>
+<p id="zmsg" style="flex-basis: 100%; margin: 0; font-size: 13.5px; color: {{ msgColor }}">{{ msg }}</p>
+</form>
+<sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #334155">Finding verified data for {{ zip }}…</span>
+<div style="height: 14px; width: 60%; border-radius: 6px; background: #E2E8F0"></div><div style="height: 14px; width: 80%; border-radius: 6px; background: #EEF2F6"></div><div style="height: 14px; width: 45%; border-radius: 6px; background: #E2E8F0"></div>
+</div>
+</sc-if>
+<sc-if value="{{ result }}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="d-h" style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center">
+<h2 id="d-h" style="margin: 0; font-size: 20px; font-weight: 800">Water data near {{ zip }}</h2>
+<span style="padding: 4px 10px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 700">Page status: noindex, follow — 2 of 3 required verified data points</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px">
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Water hardness</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 700">[mg/L] · [gpg]</span><span style="align-self: flex-start; padding: 2px 8px; border-radius: 6px; background: #EEF2F6; font-size: 12px; font-weight: 700; color: #334155">Scope: utility service area</span><span style="font-size: 12.5px; color: #64748B">Source: [utility CCR, year] · checked [date]</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Groundwater context</span><span style="font-size: 15px">[Aquifer name]; [typical well depth range]</span><span style="align-self: flex-start; padding: 2px 8px; border-radius: 6px; background: #EEF2F6; font-size: 12px; font-weight: 700; color: #334155">Scope: aquifer / county</span><span style="font-size: 12.5px; color: #64748B">Source: USGS [dataset] · checked [date]</span></div>
+<div style="padding: 16px; border: 1px dashed #CBD5E1; border-radius: 10px; display: flex; flex-direction: column; gap: 6px; background: #F8FAFC"><span style="font-size: 13px; font-weight: 700; color: #475569">County septic requirements</span><span style="font-size: 15px; color: #475569">Not yet verified</span><span style="font-size: 12.5px; color: #64748B">We link to the county health department instead of guessing.</span></div>
+</div>
+<p style="margin: 0; font-size: 13.5px; line-height: 1.55; color: #475569">Regional values describe an area, not your tap. Only a test of your own water tells you what is in it. <a href="ReportAnalyzer.dc.html" style="font-weight: 600">Understand a test</a></p>
+</section>
+<section aria-labelledby="p-h" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="p-h" style="margin: 0; font-size: 17px; font-weight: 700">Filter professionals</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Service<select value="{{ cat }}" onChange="{{ setCat }}" style="height: 44px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF"><option value="lab">Water testing laboratories</option><option value="well">Well drilling &amp; pump specialists</option><option value="septic">Septic pumping &amp; inspection</option><option value="treat">Water treatment installers</option></select></label>
+<label style="display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; font-weight: 600"><input type="checkbox" checked="{{ verifiedOnly }}" onChange="{{ toggleVerified }}" style="width: 20px; height: 20px; accent-color: #1F4E5F">Verified credentials only</label>
+<p style="margin: 0; font-size: 12.5px; line-height: 1.5; color: #64748B">Verification = license or certification checked against the official state database, with date.</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<sc-if value="{{ isLab }}" hint-placeholder-val="{{ true }}">
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><span style="font-size: 17px; font-weight: 800">[Laboratory name]</span><span style="font-size: 14px; color: #475569">[City, state] · Drinking water: [analytes certified]</span><span style="display: flex; flex-wrap: wrap; gap: 6px"><span style="padding: 3px 8px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12.5px; font-weight: 700">State-certified · checked [date]</span><span style="padding: 3px 8px; border-radius: 6px; background: #EEF2F6; color: #334155; font-size: 12.5px; font-weight: 600">Cert. no. [from state list]</span></span></div>
+<a href="#" style="align-self: center; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Website &amp; contact</a>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Listing structure shown with placeholders. Lab data comes only from the state's certified-laboratory list.</p>
+</sc-if>
+<sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+<div style="padding: 32px 20px; background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 12px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
+<span style="font-size: 17px; font-weight: 800">No verified providers listed for this area yet</span>
+<span style="max-width: 480px; font-size: 14.5px; line-height: 1.55; color: #475569">We don't publish unverified businesses. Search your state's official contractor licensing database, or request quotes through our referral partner.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><a href="StatePage.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">State licensing lookup</a><a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Get local service quotes</a></span>
+<span style="font-size: 12px; color: #64748B">Referral disclosure: we may be paid for quote requests. Your details are shared only after you confirm.</span>
+</div>
+</sc-if>
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 6; border-radius: 12px; background: #E0F2FE; color: #0369A1; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">Map · Leaflet + OpenStreetMap · plots verified listings only</div>
+</div>
+</section>
+</sc-if>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2100}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { zip: '17101', phase: 'result', cat: 'lab', verifiedOnly: true }; }
+  renderVals() {
+    const s = this.state;
+    const ok = /^\d{5}$/.test(s.zip);
+    const msgs = { idle: ['Data is shown only where an official or verified source exists.', '#64748B'], invalid: ['Enter a 5-digit US ZIP code, for example 17101.', '#B91C1C'], loading: ['Looking up…', '#64748B'], result: ['Showing verified sources only. Missing data is labeled, never estimated.', '#475569'] };
+    const m = msgs[s.phase];
+    return {
+      zip: s.zip, msg: m[0], msgColor: m[1], zBorder: s.phase === 'invalid' ? '#B91C1C' : '#CBD5E1', invalidAttr: s.phase === 'invalid' ? 'true' : 'false',
+      loading: s.phase === 'loading', result: s.phase === 'result', cat: s.cat, verifiedOnly: s.verifiedOnly,
+      isLab: s.cat === 'lab', isEmpty: s.cat !== 'lab',
+      setZip: (e) => this.setState({ zip: e.target.value.replace(/\D/g, '').slice(0, 5) }),
+      submit: (e) => { e.preventDefault(); if (!ok) { this.setState({ phase: 'invalid' }); return; } this.setState({ phase: 'loading' }); setTimeout(() => this.setState({ phase: 'result' }), 900); },
+      setCat: (e) => this.setState({ cat: e.target.value }), toggleVerified: () => this.setState({ verifiedOnly: !this.state.verifiedOnly })
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Smart Water Treatment System Builder</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Treatment System Builder" active="filtration" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1100px; margin: 0 auto; padding: 44px 20px 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Smart Water Treatment System Builder</h1>
+<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.6; color: #475569">Answer four short steps. You get an explained treatment sequence based on your water source and measured results — never a one-size-fits-all package.</p>
+</div>
+<nav aria-label="Builder steps">
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ steps }}" as="st" hint-placeholder-count="5">
+<li><button type="button" onClick="{{ st.go }}" aria-current="{{ st.current }}" style="width: 100%; min-height: 56px; padding: 8px; border-radius: 10px; border: 2px solid {{ st.border }}; background: {{ st.bg }}; color: {{ st.fg }}; font-size: 13px; font-weight: 700; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'JetBrains Mono', monospace">{{ st.n }}</span>{{ st.label }}</button></li>
+</sc-for>
+</ol>
+</nav>
+<section style="padding: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 18px">
+<sc-if value="{{ is1 }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700">Where does your water come from?</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<sc-for list="{{ sources }}" as="o" hint-placeholder-count="2">
+<button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="min-height: 90px; padding: 16px; border-radius: 12px; border: 2px solid {{ o.border }}; background: {{ o.bg }}; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 17px; font-weight: 700; color: #0F172A">{{ o.label }}</span><span style="font-size: 14px; color: #475569; line-height: 1.45">{{ o.sub }}</span></button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700">Do you have recent laboratory test results?</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<sc-for list="{{ tested }}" as="o" hint-placeholder-count="2">
+<button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="min-height: 72px; padding: 16px; border-radius: 12px; border: 2px solid {{ o.border }}; background: {{ o.bg }}; text-align: left; cursor: pointer; font-size: 16px; font-weight: 700; color: #0F172A">{{ o.label }}</button>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 14px; color: #475569">Treatment chosen without test data is often the wrong treatment. If you have no results, the builder will show you which tests to order first.</p>
+</sc-if>
+<sc-if value="{{ is3 }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700">Which problems did your test (or you) confirm?</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
+<sc-for list="{{ concerns }}" as="c" hint-placeholder-count="8">
+<label style="min-height: 56px; padding: 12px 14px; border-radius: 10px; border: 1px solid {{ c.border }}; background: {{ c.bg }}; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; cursor: pointer"><input type="checkbox" checked="{{ c.on }}" onChange="{{ c.toggle }}" style="width: 20px; height: 20px; accent-color: #1F4E5F">{{ c.label }}</label>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ is4 }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700">Household, space and preferences</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">People<input type="number" min="1" max="20" value="{{ s.people }}" onChange="{{ setPeople }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Bathrooms<input type="number" min="1" max="8" value="{{ s.baths }}" onChange="{{ setBaths }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: 'JetBrains Mono', monospace; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Maintenance preference<select value="{{ s.maint }}" onChange="{{ setMaint }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF"><option value="low">As little as possible</option><option value="normal">Routine changes are fine</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Equipment space<select value="{{ s.space }}" onChange="{{ setSpace }}" style="height: 46px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF"><option value="room">Utility room / basement</option><option value="tight">Tight — closet or garage wall</option></select></label>
+</div>
+</sc-if>
+<sc-if value="{{ is5 }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ needTest }}" hint-placeholder-val="{{ false }}">
+<div style="padding: 20px; border-radius: 12px; background: #FFFBEB; border: 1px solid #FDE68A; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; color: #78350F">Start with a water test</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #78350F">{{ testAdvice }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Find a state-certified lab</a><a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D97706; color: #78350F; font-weight: 600; text-decoration: none">Already have results? Analyze them</a></div>
+</div>
+</sc-if>
+<sc-if value="{{ hasTrain }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800">Your explained treatment sequence (preliminary)</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<sc-for list="{{ train }}" as="t" hint-placeholder-count="3">
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="padding: 10px 14px; border-radius: 10px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; font-size: 14px"><span style="font-family: 'JetBrains Mono', monospace; color: #BAE6FD">{{ t.i }}</span> {{ t.name }}</span><span aria-hidden="true" style="color: #0EA5E9; font-weight: 800">→</span></span>
+</sc-for>
+<span style="padding: 10px 14px; border-radius: 10px; border: 1px dashed #94A3B8; font-size: 14px; color: #475569">Household taps</span>
+</div>
+<p style="margin: 0; font-size: 14px; color: #475569">Estimated peak demand used for sizing: <b style="font-family: 'JetBrains Mono', monospace">{{ gpm }} GPM</b> (rule-of-thumb from bathrooms; confirm with the peak flow calculator).</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px">
+<sc-for list="{{ train }}" as="t" hint-placeholder-count="3">
+<div style="padding: 18px; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 17px; font-weight: 800; color: #0F172A">{{ t.i }}. {{ t.name }}</span>
+<span style="font-size: 14px; line-height: 1.5"><b>Why included:</b> {{ t.why }}</span>
+<span style="font-size: 14px; line-height: 1.5; color: #065F46"><b>Treats:</b> {{ t.treats }}</span>
+<span style="font-size: 14px; line-height: 1.5; color: #991B1B"><b>Does not treat:</b> {{ t.not }}</span>
+<span style="font-size: 14px; line-height: 1.5; color: #334155"><b>Maintenance:</b> {{ t.maint }}</span>
+<span style="font-size: 14px; line-height: 1.5; color: #334155"><b>Certification to check:</b> {{ t.cert }}</span>
+<span style="font-size: 13px; line-height: 1.5; color: #64748B"><b>Ownership cost:</b> dated, sourced range shown at launch</span>
+</div>
+</sc-for>
+</div>
+<div style="padding: 16px; border-radius: 12px; border: 1px solid #E2E8F0; background: #F8FAFC; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: space-between">
+<span style="font-size: 14px; color: #334155">Next: compare certified products for each stage, or get an installer to confirm the design.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 10px"><a href="BuyingGuide.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Compare equipment</a><a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Get installer quotes</a></span>
+</div>
+</sc-if>
+</sc-if>
+<div style="display: flex; justify-content: space-between; gap: 10px; padding-top: 6px; border-top: 1px solid #E2E8F0">
+<button type="button" onClick="{{ back }}" disabled="{{ atStart }}" style="min-height: 46px; padding: 0 18px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Back</button>
+<button type="button" onClick="{{ next }}" disabled="{{ atEnd }}" style="min-height: 46px; padding: 0 22px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; cursor: pointer">{{ nextLabel }}</button>
+</div>
+</section>
+<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155">Preliminary, educational output. Equipment order, sizing and certification must be confirmed against your laboratory report, peak flow, local plumbing code and the manufacturer's instructions. Affiliate links may appear on comparison pages; they do not change this logic. <a href="Methodology.dc.html">Builder rules and sources</a></p>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { step: 5, src: 'well', tested: 'yes', c: { hard: true, iron: true, sulfur: false, bact: false, sed: true, chlor: false, ars: false, lead: false }, people: '4', baths: '2', maint: 'normal', space: 'room' }; }
+  renderVals() {
+    const s = this.state;
+    const sel = (on) => ({ border: on ? '#1F4E5F' : '#E2E8F0', bg: on ? '#F0F9FF' : '#FFFFFF', pressed: on ? 'true' : 'false' });
+    const names = ['Source','Testing','Problems','Household','Result'];
+    const steps = names.map((label, i) => { const n = i + 1, cur = n === s.step, done = n < s.step; return { n, label, current: cur ? 'step' : 'false', border: cur ? '#1F4E5F' : '#E2E8F0', bg: cur ? '#1F4E5F' : done ? '#F0F9FF' : '#FFFFFF', fg: cur ? '#FFFFFF' : '#1E293B', go: () => this.setState({ step: n }) }; });
+    const sources = [['well','Private well','You are responsible for testing and treatment.'],['city','Public / city water','Your utility treats and tests; check its Consumer Confidence Report.']].map(([k,label,sub]) => Object.assign({ label, sub, pick: () => this.setState({ src: k }) }, sel(s.src === k)));
+    const tested = [['yes','Yes — certified lab results within the last year'],['no','No, or only a home test strip']].map(([k,label]) => Object.assign({ label, pick: () => this.setState({ tested: k }) }, sel(s.tested === k)));
+    const C = [['hard','Hardness / scale'],['iron','Iron or manganese staining'],['sulfur','Rotten-egg (sulfur) odor'],['bact','Coliform bacteria detected'],['sed','Sediment / sand'],['chlor','Chlorine taste or odor'],['ars','Arsenic or nitrate above reference'],['lead','Lead detected at the tap']];
+    const concerns = C.map(([k,label]) => { const on = !!s.c[k]; return { label, on, border: on ? '#1F4E5F' : '#E2E8F0', bg: on ? '#F0F9FF' : '#FFFFFF', toggle: () => this.setState({ c: Object.assign({}, this.state.c, { [k]: !on }) }) }; });
+    const c = s.c, well = s.src === 'well';
+    const T = [];
+    const add = (name, why, treats, not, maint, cert) => T.push({ i: T.length + 1, name, why, treats, not, maint, cert });
+    if (c.sed || well) add('Sediment pre-filter', well ? 'Protects downstream equipment from sand and grit common in well water.' : 'You reported sediment.', 'Sand, silt, scale particles', 'Dissolved minerals, bacteria, chemicals', 'Rinse spin-down screen or replace cartridge as pressure drop rises', 'Check micron rating and housing pressure rating');
+    if (c.iron || c.sulfur) add('Iron / sulfur oxidation filter', 'Removes dissolved iron, manganese or hydrogen sulfide before they foul a softener or UV lamp.', 'Iron, manganese, hydrogen sulfide (within rated limits)', 'Bacteria, hardness, nitrate, arsenic', 'Backwash cycle; media replacement on the maker’s schedule', 'Manufacturer performance data for your iron/H₂S levels');
+    if (c.hard) add('Ion-exchange softener', 'Your test shows hardness causing scale.', 'Calcium and magnesium hardness', 'Bacteria, most chemicals; adds sodium', 'Salt top-ups; brine-tank cleaning; resin life varies', 'NSF/ANSI 44 for softeners');
+    if (c.chlor && !well) add('Whole-house carbon filter', 'Reduces chlorine taste and odor from utility disinfection.', 'Chlorine taste and odor', 'Hardness, nitrate, most dissolved minerals', 'Media or cartridge replacement by gallons treated', 'NSF/ANSI 42 for chlorine, taste and odor');
+    if (c.bact) add('UV disinfection', 'Bacteria were detected. Find and fix the source with your health department first; UV is a barrier, not a fix for a damaged well.', 'Bacteria, viruses, protozoa (with clear pre-treated water)', 'Chemicals, iron, hardness; needs low turbidity', 'Annual lamp replacement; sleeve cleaning; power required', 'NSF/ANSI 55 Class A for disinfection claims');
+    if (c.ars || c.lead) add('Point-of-use reverse osmosis', 'Your health-based results need a drinking-water barrier at the kitchen tap.', 'Many dissolved contaminants incl. arsenic (form-dependent), nitrate, lead — as certified', 'Whole-house water; bacteria unless certified', 'Pre/post filters 6–12 months; membrane per manual', 'NSF/ANSI 58, with the specific contaminant listed');
+    const needTest = s.tested === 'no';
+    const gpm = Math.max(6, 4 + 3 * (parseInt(s.baths) || 1));
+    const next = () => this.setState({ step: Math.min(5, s.step + 1) }), back = () => this.setState({ step: Math.max(1, s.step - 1) });
+    return { steps, sources, tested, concerns, s, train: T, hasTrain: !needTest && T.length > 0, needTest,
+      testAdvice: well ? 'For a private well, CDC recommends testing at least every year for total coliform bacteria, nitrates, total dissolved solids and pH, plus local risks such as arsenic. Use a state-certified laboratory.' : 'Read your utility’s Consumer Confidence Report first. For lead, test at your own tap — it usually comes from household plumbing.',
+      gpm, is1: s.step === 1, is2: s.step === 2, is3: s.step === 3, is4: s.step === 4, is5: s.step === 5,
+      atStart: s.step === 1, atEnd: s.step === 5, nextLabel: s.step === 4 ? 'See my result' : 'Continue', next, back,
+      setPeople: (e) => this.setState({ people: e.target.value }), setBaths: (e) => this.setState({ baths: e.target.value }), setMaint: (e) => this.setState({ maint: e.target.value }), setSpace: (e) => this.setState({ space: e.target.value }) };
+  }
+}
+</script>
+</body>
+</html>

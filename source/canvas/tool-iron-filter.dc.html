@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iron, Manganese &amp; Sulfur Filter Sizing Calculator</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Tools=ToolsHub.dc.html|Iron &amp; sulfur filter sizing" active="tools" hint-size="100%,160px"></dc-import>
+<dc-import name="TplCalc" calc="{{ calc }}" hint-size="100%,2000px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+const DEF = {"gpm": "5", "svc": "5", "bw": "12", "well": "10", "fe": "3", "h2s": "1", "ph": "7.2"};
+const META = {"h1": "Well Water Iron, Manganese & Sulfur Filter Sizing Calculator", "lead": "Pick a tank diameter for an oxidizing iron/sulfur filter and confirm your well can backwash it.", "assume": "Service and backwash rates are example inputs — replace them with the values on your chosen media’s data sheet. Tank sizes are common nominal diameters.", "limit": "Preliminary sizing. Media choice depends on iron, manganese, H₂S, pH, oxygen and iron bacteria — have a professional confirm.", "method": ["Bed area = π (d/12)² ÷ 4", "Service capacity = area × service rate ≥ peak flow", "Backwash flow = area × backwash rate ≤ well output"], "sources": ["Media manufacturer data sheets", "State cooperative extension iron removal guides"], "related": [{"label": "Iron & sulfur removal systems", "href": "tr-iron-sulfur-removal.dc.html"}, {"label": "Peak flow calculator", "href": "tool-peak-flow.dc.html"}], "next": [{"label": "Build a treatment plan", "href": "SystemBuilder.dc.html"}, {"label": "Get installer quotes", "href": "LocalLookup.dc.html"}]};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('gpm', 'Peak flow', 'GPM'), F('svc', 'Media service rate (data sheet)', 'GPM/ft²'), F('bw', 'Media backwash rate (data sheet)', 'GPM/ft²'), F('well', 'Well pump output', 'GPM'), F('fe', 'Iron', 'mg/L'), F('h2s', 'Hydrogen sulfide', 'mg/L'), F('ph', 'pH', '')];
+    const q = n('gpm'), sv = n('svc'), bw = n('bw'), w = n('well');
+    if (!(q > 0 && sv > 0 && bw > 0)) r = { bad: true, error: 'Enter peak flow and the service and backwash rates from your media’s data sheet.', fields };
+    else {
+      const sizes = [8, 9, 10, 12, 13, 14, 16];
+      const area = (d) => Math.PI * Math.pow(d / 12, 2) / 4;
+      const d = sizes.find(x => area(x) * sv >= q);
+      if (!d) r = { bad: true, error: 'Peak flow is beyond a 16-inch tank at this service rate — a twin-tank or commercial design is needed.', fields };
+      else {
+        const A = area(d), bwq = A * bw;
+        const notes = [];
+        if (isFinite(w) && w < bwq) notes.push({ tone: 'danger', title: 'Backwash flow too high for your well.', text: 'The tank needs ' + bwq.toFixed(1) + ' GPM to backwash but the pump supplies ' + w + ' GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.' });
+        notes.push({ tone: 'info', title: 'Check pH:', text: 'each media has a working pH range. Your pH is ' + s.ph + '; confirm it is inside the media’s range.' });
+        r = { ok: true, fields, headLabel: 'Minimum tank diameter', headValue: d + '-inch tank', headSub: 'Bed area ' + A.toFixed(2) + ' ft² · service capacity ' + (A * sv).toFixed(1) + ' GPM · backwash ' + bwq.toFixed(1) + ' GPM',
+          tiles: [{ label: 'Bed area', value: A.toFixed(2) + ' ft²' }, { label: 'Service capacity', value: (A * sv).toFixed(1) + ' GPM' }, { label: 'Backwash flow needed', value: bwq.toFixed(1) + ' GPM' }], notes,
+          steps: ['Area = π × (d ÷ 12)² ÷ 4', 'Smallest tank where area × service rate ≥ peak flow', 'Backwash flow = area × backwash rate; compare with well output'] };
+      }
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+</script>
+</body>
+</html>

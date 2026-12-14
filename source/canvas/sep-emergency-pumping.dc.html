@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emergency Septic Pumping: When to Call &amp; What to Do</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Emergency Septic Pumping" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Emergency Septic Pumping: When It Is Urgent and What to Do First", "lead": "A septic emergency is when wastewater is backing up into the home, a pump-chamber alarm is sounding, or sewage is surfacing in the yard.", "answer": "Stop using water, keep people and pets away from sewage, and call a septic professional. Pumping relieves a full tank quickly, but if the drain field has failed or a pump has stopped, the problem returns until that is repaired.", "chips": [["danger", "Emergency guide"], ["info", "Septic guide"]], "emergency": {"steps": ["Stop running water: no laundry, showers or flushing.", "Keep children and pets away from sewage; wear gloves if you must clean.", "If an alarm sounds, silence it but leave the pump circuit on unless the panel says otherwise.", "Call a septic professional; describe backups, alarms or surfacing sewage.", "Do not open the tank or enter a pit or chamber."], "doNot": "Do not pour chemicals or drain cleaners into a septic system, and never enter a septic tank or pump chamber."}, "blocks": [{"t": "h2", "text": "Signs it cannot wait"}, {"t": "ul", "items": ["Sewage in tubs, showers or floor drains", "High-water alarm on a pump chamber", "Sewage pooling or strong odor over the tank or field", "Every drain in the house slow at once"]}], "faq": [{"q": "Will pumping fix a backup?", "a": "It relieves a full tank. If the cause is a failed field, broken pipe or failed pump, that still needs repair."}, {"q": "Can I use the toilet after pumping?", "a": "Use water lightly until the professional confirms what caused the problem."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources"], "tools": [{"label": "Septic pumping planner", "href": "tool-septic-pumping.dc.html"}, {"label": "Troubleshooting assistant", "href": "TroubleAssistant.dc.html"}], "guides": [{"label": "Septic backup", "href": "prob-septic-backup.dc.html"}, {"label": "Drain field failure", "href": "sep-drain-field-failure.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

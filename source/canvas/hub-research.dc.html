@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Data &amp; Research Center: Standards, Datasets and CCRs</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Data &amp; Research Center" active="quality" hint-size="100%,160px"></dc-import>
+<dc-import name="TplHub" hub="{{ hub }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { hub: {"eyebrow": "Research & reference", "h1": "Water Data & Research Center", "lead": "Where official water information comes from and how to read it: Consumer Confidence Reports, EPA standards, NSF/ANSI certification scopes, USGS groundwater data and testing laboratory resources.", "ctas": [{"label": "How we research", "href": "Methodology.dc.html"}], "emergency": null, "tools": [], "diagram": null, "clusters": [{"h": "Public water data", "note": "", "links": [{"label": "Consumer Confidence Reports explained", "href": "wq-ccr.dc.html"}, {"label": "Finding your utility’s water data", "href": "Guide.dc.html"}, {"label": "EPA drinking water resources", "href": "Guide.dc.html"}]}, {"h": "Standards", "note": "", "links": [{"label": "MCLs, SMCLs and action levels", "href": "ReportAnalyzer.dc.html"}, {"label": "Whole-house vs point-of-use treatment", "href": "tr-whole-house-vs-pou.dc.html"}, {"label": "NSF/ANSI standards: 42, 53, 55, 58, 44, 401", "href": "Guide.dc.html"}, {"label": "What a certification does and does not cover", "href": "Guide.dc.html"}]}, {"h": "Groundwater & wells", "note": "", "links": [{"label": "USGS groundwater context", "href": "Guide.dc.html"}, {"label": "Private well resources", "href": "HubWell.dc.html"}, {"label": "CDC water safety resources", "href": "Guide.dc.html"}]}, {"h": "Laboratories & manufacturers", "note": "", "links": [{"label": "Certified laboratory directories", "href": "LocalLookup.dc.html"}, {"label": "Manufacturer technical documentation", "href": "FilterFinder.dc.html"}]}], "photo": "Chart or dataset preview from an official source, credited and dated.", "proTitle": "Need a lab test?", "proText": "State-certified laboratories are listed only from official state sources.", "sourcesLine": "Only official datasets and publications, each linked with its publication date and our last-checked date."} }; }
+}
+</script>
+</body>
+</html>

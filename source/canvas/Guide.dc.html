@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iron and Manganese in Well Water — Guide</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #E2E8F0}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Quality=Guide.dc.html|Contaminants|Iron &amp; manganese" active="quality" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; gap: 36px; align-items: flex-start">
+<nav aria-label="On this page" style="flex: 1 1 240px; min-width: 0; padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<span style="font-size: 12.5px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">On this page</span>
+<a href="#what">What they are</a><a href="#signs">Signs and units</a><a href="#test">Testing</a><a href="#treat">Treatment options</a><a href="#pro">When to call a pro</a><a href="#src">Sources</a>
+</nav>
+<article style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px; font-size: 16.5px; line-height: 1.7; color: #334155">
+<header style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">Water quality · Contaminant guide</p>
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Iron and Manganese in Well Water: Stains, Testing and Treatment</h1>
+<p style="margin: 0; font-size: 13.5px; color: #64748B">By [Author name, role] · Updated [date] · Sources checked [date] · Technical review: not yet reviewed</p>
+</header>
+<div style="padding: 18px 20px; border-radius: 12px; background: #F0F9FF; border: 1px solid #BAE6FD; color: #0C4A6E">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em">Short answer</p>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.65">Iron causes orange-brown stains and a metallic taste; manganese causes black or brown stains. EPA's secondary (aesthetic) guidelines are 0.3 mg/L for iron and 0.05 mg/L for manganese. Test first, then choose treatment based on the levels and form found — a softener alone is rarely the full answer.</p>
+</div>
+<section id="what" aria-labelledby="w-h"><h2 id="w-h" style="margin: 0 0 8px; font-size: 24px; font-weight: 800; color: #0F172A">What they are and where they come from</h2><p style="margin: 0">Both metals dissolve naturally from soil and rock into groundwater, especially where water is low in oxygen. When the water meets air at the tap, dissolved (“clear-water”) iron oxidizes into visible rust-colored particles. Plumbing corrosion can add iron too.</p></section>
+<section id="signs" aria-labelledby="s-h" style="display: flex; flex-direction: column; gap: 10px"><h2 id="s-h" style="margin: 0; font-size: 24px; font-weight: 800; color: #0F172A">Reference levels and units</h2>
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px">
+<table class="t" style="width: 100%; min-width: 560px; font-size: 14.5px">
+<thead><tr><th scope="col" style="width: 22%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Parameter</th><th scope="col" style="width: 26%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">EPA reference</th><th scope="col" style="width: 22%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Type</th><th scope="col" style="width: 30%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Typical sign</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Iron</th><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">0.3 mg/L</td><td style="padding: 12px 14px">Secondary (SMCL)</td><td style="padding: 12px 14px">Orange-brown stains, metallic taste</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">Manganese</th><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">0.05 mg/L</td><td style="padding: 12px 14px">Secondary (SMCL)*</td><td style="padding: 12px 14px">Black-brown stains, bitter taste</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 14px; color: #475569">mg/L equals ppm in drinking water; 1 mg/L = 1,000 µg/L (ppb). *EPA also publishes a separate, higher health advisory level for manganese — see sources.</p>
+</section>
+<section id="test" aria-labelledby="te-h"><h2 id="te-h" style="margin: 0 0 8px; font-size: 24px; font-weight: 800; color: #0F172A">How to test</h2><p style="margin: 0 0 10px">Ask a state-certified laboratory for iron, manganese, pH, hardness and, if you smell rotten eggs, hydrogen sulfide — all affect which treatment works. Iron bacteria (slimy red-brown deposits) need a separate request.</p><a href="ReportAnalyzer.dc.html" style="font-weight: 700">Enter your results in the report analyzer →</a></section>
+<section id="treat" aria-labelledby="tr-h" style="display: flex; flex-direction: column; gap: 10px"><h2 id="tr-h" style="margin: 0; font-size: 24px; font-weight: 800; color: #0F172A">Treatment options and their limits</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="padding: 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 14.5px; line-height: 1.55"><b style="display: block; font-size: 16px; color: #0F172A; margin-bottom: 4px">Oxidation filtration</b>Air-injection, catalytic media or chemical feed converts iron and manganese to particles that are filtered and backwashed. Needs a drain and correct pH.</div>
+<div style="padding: 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 14.5px; line-height: 1.55"><b style="display: block; font-size: 16px; color: #0F172A; margin-bottom: 4px">Water softener</b>Can remove low levels of dissolved iron within the model's rating; oxidized iron fouls resin. Check the manufacturer's iron limit.</div>
+<div style="padding: 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; font-size: 14.5px; line-height: 1.55"><b style="display: block; font-size: 16px; color: #0F172A; margin-bottom: 4px">Sediment filter</b>Catches already-oxidized particles only. Does not remove dissolved iron.</div>
+</div>
+<a href="SystemBuilder.dc.html" style="font-weight: 700">Build a treatment plan from your results →</a>
+</section>
+<section id="pro" aria-labelledby="p-h" style="padding: 18px 20px; border-radius: 12px; background: #FFFBEB; border: 1px solid #FDE68A; color: #78350F"><h2 id="p-h" style="margin: 0 0 6px; font-size: 19px; font-weight: 800">When to involve a professional</h2><p style="margin: 0; font-size: 15px">High or combined iron, manganese and sulfur levels, iron bacteria, or low pH usually need a water treatment professional to design and set up equipment — and a retest after installation.</p></section>
+<section id="src" aria-labelledby="sr-h" style="padding: 18px 20px; background: #F1F5F9; border-radius: 12px"><h2 id="sr-h" style="margin: 0 0 6px; font-size: 17px; font-weight: 700; color: #0F172A">Sources &amp; editorial status</h2><ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7"><li>US EPA — Secondary Drinking Water Standards [link · dates]</li><li>US EPA — Drinking Water Health Advisory for Manganese [link · dates]</li><li>CDC — Private well water and health [link · dates]</li><li>State extension service guidance on iron in wells [link · dates]</li></ul><p style="margin: 8px 0 0; font-size: 13.5px">Educational only. <a href="Methodology.dc.html">Report a correction</a></p></section>
+</article>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

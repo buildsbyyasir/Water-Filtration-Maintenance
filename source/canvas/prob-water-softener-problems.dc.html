@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Softener Not Working? Common Problems &amp; Fixes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Problems=hub-problems.dc.html|Problems" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,3100px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3700}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Water Softener Problems: Hard Water Returns, Salt Bridges and More", "lead": "Softener problems usually show up as hard water returning, salt not going down, a brine tank full of water, salty water or resin beads in the plumbing.", "answer": "Check the simple things first: salt level and salt bridges, the bypass valve position, power and the controller clock and settings. Problems inside the control valve — injectors, seals, motors — are best handled with the manual or a service technician.", "chips": [["info", "Troubleshooting guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Symptom guide"}, {"t": "table", "head": ["Symptom", "Likely cause", "First step"], "rows": [["Hard water returns", "Out of salt, salt bridge, bypass open, settings", "Check salt and bypass; reset clock"], ["Salt level never drops", "Salt bridge or blocked brine draw", "Gently break the bridge; check the injector"], ["Brine tank full of water", "Clogged injector, drain restriction, float fault", "Check drain line; service the valve"], ["Salty water", "Incomplete rinse, wrong settings", "Check rinse settings; call service"], ["Resin beads in faucets", "Broken distributor or underdrain", "Professional repair"], ["Not regenerating", "Power, clock, motor or settings", "Check power and settings"]]}, {"t": "h2", "text": "Safe homeowner checks"}, {"t": "ol", "items": ["Look into the brine tank — is there salt, and is there a hard crust over empty space?", "Confirm the bypass valve is in the service position.", "Check the controller time and hardness setting after any power cut.", "Test the softened water with a hardness strip."]}, {"t": "h2", "text": "DIY or professional?"}, {"t": "diy", "rows": [["Salt top-up, break a salt bridge, reset clock", "Homeowner", "Low risk"], ["Clean injector, brine tank", "Manual-guided", "Valve-specific steps"], ["Resin replacement, valve rebuild", "Licensed pro", "Specialist parts and tools"]]}, {"t": "diagram", "src": "/_blob/5b0d75bada4664799919a23586db11ee", "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.", "caption": "The regeneration cycle that a failing injector or controller interrupts."}], "faq": [{"q": "How long does a water softener last?", "a": "Life varies with hardness, iron and maintenance; resin and valve seals wear over time. Follow the manufacturer’s guidance."}, {"q": "How do I break a salt bridge?", "a": "Gently push a broom handle down through the crust, taking care not to damage the brine tank or float."}], "sources": ["Water Quality Association — hardness and treatment technical resources", "Manufacturer installation and service manuals for the equipment discussed", "NSF — Home water treatment standards and certified product listings"], "tools": [{"label": "Water softener sizing calculator", "href": "SoftenerCalc.dc.html"}, {"label": "Salt consumption calculator", "href": "tool-salt.dc.html"}, {"label": "Troubleshooting assistant", "href": "TroubleAssistant.dc.html"}], "guides": [{"label": "Hard water deposits", "href": "prob-hard-water-deposits.dc.html"}, {"label": "Bad water taste", "href": "prob-bad-water-taste.dc.html"}], "proTitle": "Find a water softener service pro", "proCta": "Get softener service quotes"} }; }
+}
+</script>
+</body>
+</html>

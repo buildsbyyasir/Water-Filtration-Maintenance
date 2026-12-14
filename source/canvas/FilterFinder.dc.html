@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Filter Compatibility Finder &amp; Brand Database</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #E2E8F0}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Products=FilterFinder.dc.html|Filter Compatibility Finder" active="products" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 44px 20px 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Filter Compatibility &amp; Cross-Reference Finder</h1>
+<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">Find replacement cartridges by brand, system model, OEM part number or housing size. A replacement is listed as compatible only when manufacturer documentation or reliable technical data supports it.</p>
+</div>
+<section aria-labelledby="s-h" style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s-h" style="margin: 0; font-size: 20px; font-weight: 700">Search by</h2>
+<div role="tablist" aria-label="Search type" style="display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid #E2E8F0">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<button type="button" role="tab" aria-selected="{{ t.sel }}" onClick="{{ t.pick }}" style="min-height: 44px; padding: 0 16px; border: 0; border-bottom: 3px solid {{ t.line }}; background: transparent; color: {{ t.fg }}; font-weight: 700; font-size: 14.5px; cursor: pointer">{{ t.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ isHousing }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
+<sc-for list="{{ housings }}" as="h" hint-placeholder-count="4">
+<button type="button" onClick="{{ h.pick }}" aria-pressed="{{ h.pressed }}" style="min-height: 76px; padding: 12px 14px; border-radius: 10px; border: 2px solid {{ h.border }}; background: {{ h.bg }}; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 16px; font-weight: 700; color: #0F172A">{{ h.size }}</span><span style="font-size: 13px; color: #475569">{{ h.name }}</span></button>
+</sc-for>
+</div>
+<p role="note" style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #FFFBEB; border: 1px solid #FDE68A; color: #92400E; font-size: 14px; line-height: 1.55"><b>Dimensions alone do not prove compatibility.</b> End caps, O-ring design, center-hole size, pressure rating and flow rating differ. Cartridges matching {{ housingSize }} appear as “dimensional match — not verified” unless a manufacturer cross-reference exists.</p>
+</sc-if>
+<sc-if value="{{ isText }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ noSubmit }}" style="display: flex; flex-wrap: wrap; gap: 10px">
+<label for="fq" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">{{ placeholder }}</label>
+<input id="fq" placeholder="{{ placeholder }}" style="flex: 1 1 320px; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 16px">
+<button type="submit" style="min-height: 48px; padding: 0 20px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; cursor: pointer">Find replacements</button>
+</form>
+</sc-if>
+</section>
+
+<section aria-labelledby="r-h" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 id="r-h" style="margin: 0; font-size: 22px; font-weight: 800">Results — record structure</h2>
+<span style="font-size: 13px; color: #64748B">Bracketed fields are filled only from manufacturer documentation, with source and date.</span>
+</div>
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px">
+<table class="t" style="width: 100%; min-width: 980px; font-size: 14px">
+<thead><tr>
+<th scope="col" style="width: 20%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Replacement</th>
+<th scope="col" style="width: 13%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Fits (original part)</th>
+<th scope="col" style="width: 10%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Micron</th>
+<th scope="col" style="width: 10%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Flow</th>
+<th scope="col" style="width: 12%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Dimensions</th>
+<th scope="col" style="width: 13%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Certification</th>
+<th scope="col" style="width: 22%; text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px">Compatibility status</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">[Brand] [Model] — OEM</th><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[OEM part no.]</td><td style="padding: 12px 14px">[µm, nominal/absolute]</td><td style="padding: 12px 14px">[GPM]</td><td style="padding: 12px 14px">{{ housingSize }}</td><td style="padding: 12px 14px">[NSF/ANSI std + listing link]</td><td style="padding: 12px 14px"><span style="padding: 4px 8px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12.5px; font-weight: 700">Verified · OEM manual</span><span style="display: block; margin-top: 4px; font-size: 12px; color: #64748B">[Manual title, rev., checked date]</span></td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">[Brand] [Model] — aftermarket</th><td style="padding: 12px 14px; font-family: 'JetBrains Mono', monospace">[OEM part no.]</td><td style="padding: 12px 14px">[µm]</td><td style="padding: 12px 14px">[GPM]</td><td style="padding: 12px 14px">{{ housingSize }}</td><td style="padding: 12px 14px">[Std or “not certified”]</td><td style="padding: 12px 14px"><span style="padding: 4px 8px; border-radius: 6px; background: #ECFDF5; color: #065F46; font-size: 12.5px; font-weight: 700">Verified · maker cross-ref</span><span style="display: block; margin-top: 4px; font-size: 12px; color: #64748B">[Cross-reference doc, checked date]</span></td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600">[Brand] [Model]</th><td style="padding: 12px 14px; color: #64748B">—</td><td style="padding: 12px 14px">[µm]</td><td style="padding: 12px 14px">[GPM]</td><td style="padding: 12px 14px">{{ housingSize }}</td><td style="padding: 12px 14px">[Std]</td><td style="padding: 12px 14px"><span style="padding: 4px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 700">Dimensional match — not verified</span><span style="display: block; margin-top: 4px; font-size: 12px; color: #64748B">Confirm with the housing maker before buying</span></td></tr>
+</tbody>
+</table>
+</div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between">
+<span style="font-size: 14px; color: #334155">Check compatibility first, then compare prices on verified matches only.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 10px"><a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Check current price</a><a href="Dashboard.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Set a replacement reminder</a></span>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Affiliate disclosure: “Check current price” may be an affiliate link. Compatibility status is never affected by partnerships.</p>
+</section>
+
+<section aria-labelledby="b-h" style="padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<h2 id="b-h" style="margin: 0; font-size: 22px; font-weight: 800">Brand &amp; product database — record template</h2>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #475569">Each manufacturer record is a database entry first. It becomes an indexable page only when it holds substantial verified, original information — otherwise it stays <span style="font-family: 'JetBrains Mono', monospace">noindex, follow</span>.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Manufacturer</span><span style="font-size: 15px">[Legal name] · [Brands] · [Official site]</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">System models</span><span style="font-size: 15px">[Model] · type · GPM · capacity · warranty</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Cartridges &amp; parts</span><span style="font-size: 15px">[OEM no.] · dimensions · connection · interval</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Manuals</span><span style="font-size: 15px">[Title] · revision · PDF link · checked date</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Certifications</span><span style="font-size: 15px">[Standard] · certifier listing link · scope (which contaminants)</span></div>
+<div style="padding: 16px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #475569">Provenance</span><span style="font-size: 15px">Source per field · last verified · editor</span></div>
+</div>
+</section>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 'housing', h: '10x4.5' }; }
+  renderVals() {
+    const tabs = [['brand','Brand / model','Brand and system model, e.g. [brand] [model]'],['oem','OEM cartridge no.','OEM cartridge or replacement part number'],['housing','Housing size',''],['sku','Replacement SKU','Replacement filter number or SKU']];
+    const cur = tabs.find(t => t[0] === this.state.tab);
+    const H = [['10x2.5','10" × 2.5"','Standard slim'],['10x4.5','10" × 4.5"','Big Blue'],['20x2.5','20" × 2.5"','Standard slim, long'],['20x4.5','20" × 4.5"','Big Blue, long']];
+    const hh = H.find(x => x[0] === this.state.h);
+    return {
+      tabs: tabs.map(([k,label]) => { const on = k === this.state.tab; return { label, sel: on ? 'true' : 'false', line: on ? '#1F4E5F' : 'transparent', fg: on ? '#1F4E5F' : '#475569', pick: () => this.setState({ tab: k }) }; }),
+      isHousing: this.state.tab === 'housing', isText: this.state.tab !== 'housing', placeholder: cur[2] || '',
+      housings: H.map(([k,size,name]) => { const on = k === this.state.h; return { size, name, pressed: on ? 'true' : 'false', border: on ? '#1F4E5F' : '#E2E8F0', bg: on ? '#F0F9FF' : '#FFFFFF', pick: () => this.setState({ h: k }) }; }),
+      housingSize: hh[1], noSubmit: (e) => e.preventDefault()
+    };
+  }
+}
+</script>
+</body>
+</html>

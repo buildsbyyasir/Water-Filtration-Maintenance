@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UV Water Disinfection: How It Works &amp; Requirements</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|UV Water Disinfection" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "UV Water Disinfection: How It Works and What It Needs", "lead": "Ultraviolet light damages microbes’ genetic material so they cannot reproduce. Water flows past a UV lamp inside a quartz sleeve.", "answer": "UV is an effective barrier against bacteria, viruses and protozoa when water is clear and the unit is sized for your flow. It adds no chemicals, leaves no residual, removes nothing else, and needs pre-filtration, an annual lamp change and power at all times.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "image", "src": "/_blob/a320b5283115961527ccd9dc69298fc7", "alt": "Labeled illustration: stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Labels: Sediment pre-filter, UV chamber, Controller.", "caption": "Labeled illustration: stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Original drawing for this site — not a photograph of a real installation, inspection or test.", "w": 1536, "h": 864}, {"t": "diagram", "src": "/_blob/14d2583f94dc101f66258806ca577bf8", "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.", "caption": "Inside a whole-house UV system — original schematic, not to scale."}, {"t": "diagram", "src": "/_blob/16ccb283883583915a1876058a857d2c", "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.", "caption": "UV is usually the last stage of a whole-house train, after particles, iron and hardness are removed."}, {"t": "h2", "text": "Requirements"}, {"t": "ul", "items": ["Clear water: low turbidity, iron, manganese and hardness, as the manufacturer specifies.", "Pre-filtration (often around 5 microns) ahead of the chamber.", "A unit rated for your peak flow (GPM).", "Annual lamp replacement and sleeve cleaning."]}, {"t": "h2", "text": "Certifications"}, {"t": "ul", "items": ["NSF/ANSI 55 Class A — designed to disinfect water against microbes.", "Class B — supplemental treatment of already-safe water; not for contaminated water."]}, {"t": "callout", "tone": "warn", "title": "Fix the source first:", "text": "if a well tests positive for bacteria, find and correct the cause with your health department — UV is a barrier, not a repair."}], "faq": [{"q": "Does UV remove chemicals?", "a": "No. It only inactivates microbes."}, {"q": "What happens in a power cut?", "a": "Untreated water flows through. Some units include alarms or solenoid shut-offs."}], "sources": ["NSF — Home water treatment standards and certified product listings", "CDC — Private Ground Water Wells: testing and treatment", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Peak flow calculator", "href": "tool-peak-flow.dc.html"}, {"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}, {"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}], "guides": [{"label": "Coliform or E. coli positive", "href": "prob-bacteria-positive.dc.html"}, {"label": "Water turbidity", "href": "wq-turbidity.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

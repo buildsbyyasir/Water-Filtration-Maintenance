@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Salt-Free Conditioner vs Water Softener: Differences</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Salt-Free Water Conditioners vs Traditional Water Softeners" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Salt-Free Water Conditioners vs Traditional Water Softeners", "lead": "Ion-exchange softeners remove calcium and magnesium. Salt-free conditioners, such as template-assisted crystallization (TAC), aim to change how hardness behaves so it forms less scale — without removing it.", "answer": "If you want truly soft water (better lather, no spotting), choose an ion-exchange softener. If your goal is reducing scale in pipes and heaters without salt or a drain, a conditioner may help — judge it on independent test data, not marketing.", "chips": [["info", "Filtration guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Ion-exchange softener", "Salt-free conditioner"], "rows": [["Removes hardness", "Yes", "No — hardness test unchanged"], ["Salt and drain", "Needed", "Not needed"], ["Spotting and soap", "Improves", "Limited change"], ["Certification / testing", "NSF/ANSI 44 for softeners", "Look for independent scale-reduction testing"], ["Pretreatment", "Iron limits apply", "Often sensitive to iron, manganese, chlorine"]]}, {"t": "callout", "tone": "info", "title": "Testing a conditioner:", "text": "a hardness test strip will show the same hardness after a conditioner. That is expected — it does not prove it works or fails."}], "faq": [{"q": "Do salt-free systems work?", "a": "Evidence varies by technology and product; look for independent test results."}, {"q": "Which is better for a septic system?", "a": "Ask your septic professional; see our septic and softener guide."}], "sources": ["Water Quality Association — hardness and treatment technical resources", "NSF — Home water treatment standards and certified product listings", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Softener sizing", "href": "SoftenerCalc.dc.html"}, {"label": "Salt calculator", "href": "tool-salt.dc.html"}], "guides": [{"label": "Ion exchange & softening", "href": "tr-ion-exchange-softening.dc.html"}, {"label": "Hard water deposits", "href": "prob-hard-water-deposits.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

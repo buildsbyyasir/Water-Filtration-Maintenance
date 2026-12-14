@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Septic Drainage Problems: Slow Drains &amp; Gurgling</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Problems=hub-problems.dc.html|Problems" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,3100px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3700}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Slow Drains and Gurgling on a Septic System: What It Means", "lead": "If one fixture is slow, the clog is probably in the house plumbing. If several fixtures are slow or gurgle, the septic tank, effluent filter, outlet line or drain field may be involved.", "answer": "Cut water use, avoid running several appliances at once, and schedule an inspection with a licensed septic professional. Never open or lean into a septic tank yourself.", "chips": [["info", "Troubleshooting guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "One drain or many?"}, {"t": "table", "head": ["What you notice", "Likely area"], "rows": [["One sink or toilet slow", "Clog in that fixture’s drain"], ["Several fixtures slow, gurgling", "Main line, tank outlet or effluent filter"], ["Slow drains plus wet or lush ground over the drain field", "Drain field stress or failure"]]}, {"t": "h2", "text": "What to do now"}, {"t": "ol", "items": ["Reduce water use: spread out laundry, showers and dishwasher runs.", "Fix running toilets and leaks.", "Check pumping records — when was the tank last pumped?", "Keep vehicles and heavy equipment off the tank and drain field.", "Schedule a professional inspection."]}, {"t": "diagram", "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce", "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.", "caption": "Inlet baffle, layers in the tank, outlet baffle with effluent filter, distribution box and drain field."}, {"t": "h2", "text": "DIY or professional?"}, {"t": "diy", "rows": [["Reduce water use, fix leaks", "Homeowner", "No risk"], ["Clear a single fixture clog", "Manual-guided", "Use mechanical methods"], ["Tank, effluent filter, drain field", "Licensed pro", "Pathogens, toxic gases, confined spaces"]]}], "faq": [{"q": "Do additives fix slow septic drains?", "a": "EPA and most extension services do not recommend relying on additives; regular inspection and pumping are the proven care."}, {"q": "How often should a septic tank be pumped?", "a": "EPA guidance: inspect at least every three years and pump typically every three to five years, depending on use and inspection results."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "NOWRA — onsite wastewater homeowner resources", "State cooperative extension water quality fact sheets"], "tools": [{"label": "Septic pumping frequency planner", "href": "tool-septic-pumping.dc.html"}, {"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}, {"label": "Household water usage calculator", "href": "tool-water-usage.dc.html"}], "guides": [{"label": "Septic warning signs", "href": "prob-septic-warning-signs.dc.html"}, {"label": "Septic backup", "href": "prob-septic-backup.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic inspection quotes"} }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Septic Tanks for Sale: What to Check Before Buying</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Buying a Septic Tank" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Buying a Septic Tank: Sizes, Materials and Approval Rules", "lead": "A septic tank must be a model approved in your state and sized for your permit — buying one is the last step after the design, not the first.", "answer": "States size tanks by bedrooms and approve specific tank models and materials. Precast concrete, polyethylene and fiberglass tanks are sold by manufacturers and supply yards; chambers (such as Infiltrator products) are used in drain fields. Small tanks are usually for cabins or specific permits, not whole houses.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Before you buy"}, {"t": "ol", "items": ["Get the approved design or permit, which lists tank size and type.", "Confirm the tank model is on your state’s approved list.", "Check compartments, effluent filter and riser requirements.", "Plan delivery access and lifting (concrete tanks need heavy equipment).", "Confirm who installs — many states require a licensed installer."]}, {"t": "table", "head": ["Material", "Pros", "Cons"], "rows": [["Precast concrete", "Heavy, does not float", "Needs a crane or boom truck"], ["Polyethylene", "Light, corrosion-resistant", "Must be anchored where groundwater is high"], ["Fiberglass", "Light, strong", "Anchoring; cost"]]}, {"t": "h2", "text": "Septic parts commonly replaced"}, {"t": "ul", "items": ["Risers and lids", "Effluent filters and baffles", "Pumps, floats and alarms", "Distribution boxes"]}, {"t": "callout", "tone": "warn", "title": "Avoid:", "text": "unapproved tanks bought online, or installing before inspection — it can mean digging it up again."}, {"t": "callout", "tone": "danger", "title": "Safety:", "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."}], "faq": [{"q": "What size septic tank do I need?", "a": "The size in your permit, based on bedrooms and state rules."}, {"q": "Can I buy a septic tank at a home center?", "a": "Some sell approved models; confirm approval for your state."}], "sources": ["Manufacturer literature for approved septic tanks and chambers (for example Infiltrator Water Technologies) and state tank approval lists", "State and county onsite wastewater (septic) program rules", "US EPA — Types of Septic Systems (conventional, chamber, drip, ATU, mound, sand filter, ET, wetland, cluster)"], "tools": [{"label": "Septic tank size planner", "href": "tool-septic-size.dc.html"}], "guides": [{"label": "Septic tank sizes", "href": "sep-tank-sizes.dc.html"}, {"label": "Concrete vs plastic tanks", "href": "sep-tank-materials.dc.html"}, {"label": "Septic permits & DIY", "href": "sep-permits-diy.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

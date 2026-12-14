@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retention vs Detention Pond: Stormwater Basics</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Maintenance=hub-maintenance.dc.html|Retention Pond vs Detention Pond" active="maintenance" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2700px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Retention Pond vs Detention Pond: What’s the Difference?", "lead": "A retention pond holds a permanent pool of water; a detention pond (or basin) is usually dry and fills only during and after storms.", "answer": "EPA describes both as basins that collect runoff and release it slowly to reduce flooding and erosion; the difference is whether a permanent pool is present. Wet retention ponds generally remove more pollutants, while dry detention basins mainly slow the flow.", "chips": [["info", "Home water systems guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Retention (wet) pond", "Detention (dry) pond/basin"], "rows": [["Water most of the time", "Permanent pool", "Dry between storms"], ["Main job", "Flood control and settling pollutants", "Flood control (slows peak flow)"], ["Pollutant removal", "Higher", "Lower"], ["Looks like", "A pond", "A grassy depression with an outlet"], ["Typical cost", "Higher (larger)", "Lower"]]}, {"t": "h2", "text": "If one is near your home"}, {"t": "ul", "items": ["It is often owned by an HOA, the city or a business; find out who maintains it.", "Do not swim — inflow is untreated runoff.", "Report blocked outlets, erosion or algae blooms to the owner.", "Never dump yard waste or chemicals into it."]}, {"t": "callout", "tone": "info", "title": "Not drinking water:", "text": "stormwater ponds are not a water source; keep private wells and septic fields at the distances your local code sets."}], "faq": [{"q": "Is a retention pond the same as a detention basin?", "a": "No — a retention pond keeps water; a detention basin drains between storms."}, {"q": "Why do subdivisions have retention ponds?", "a": "Local stormwater rules require new development to control runoff."}], "sources": ["US EPA Emergency Response Research — detention and retention basins", "US EPA — Stormwater BMP fact sheets: dry detention ponds and wet ponds (EPA-832-F-21-031)", "Texas A&M Transportation Institute — Detention and retention ponds"], "tools": [], "guides": [{"label": "Yard & storm drains", "href": "home-yard-storm-drains.dc.html"}, {"label": "Dry wells", "href": "home-dry-wells.dc.html"}, {"label": "What is a watershed", "href": "wq-watershed.dc.html"}], "proTitle": "Find a licensed plumber", "proCta": "Get plumbing quotes"} }; }
+}
+</script>
+</body>
+</html>

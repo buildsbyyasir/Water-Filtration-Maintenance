@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iron &amp; Sulfur Removal Systems: How They Work</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|Iron and Sulfur Removal Systems" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Iron and Sulfur Removal Systems: Air Injection, Catalytic Media and Chlorination", "lead": "Iron, manganese and hydrogen sulfide are removed by oxidizing them into particles (or a less offensive form) and filtering them out, then backwashing the filter.", "answer": "Air-injection oxidation suits many moderate iron and sulfur levels; catalytic media need the right pH and oxygen; chlorination with retention and carbon handles higher levels and iron bacteria. Design from a full lab report, including pH.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "diagram", "src": "/_blob/16ccb283883583915a1876058a857d2c", "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.", "caption": "Oxidation filtration usually sits after sediment filtration and before a softener and UV."}, {"t": "h2", "text": "Options"}, {"t": "table", "head": ["Method", "Best for", "Needs"], "rows": [["Air-injection oxidation", "Moderate iron, manganese, H₂S", "Drain for backwash; correct sizing"], ["Catalytic media", "Iron and H₂S at suitable pH", "pH and oxygen within the media’s range"], ["Chlorine injection + retention + carbon", "High levels, iron bacteria", "Chemical handling; carbon to remove residual"]]}, {"t": "h2", "text": "Before you buy"}, {"t": "ul", "items": ["Lab test: iron, manganese, hydrogen sulfide, pH, hardness, tannins.", "Peak flow and backwash flow your well can supply.", "Drain location and local discharge rules."]}], "faq": [{"q": "Can one system remove iron and sulfur?", "a": "Often yes; many oxidation systems handle both within rated limits."}, {"q": "Do I still need a softener?", "a": "If hardness is high, usually yes — after the iron filter."}], "sources": ["State cooperative extension water quality fact sheets", "Water Quality Association — hardness and treatment technical resources", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}, {"label": "Water quality report analyzer", "href": "ReportAnalyzer.dc.html"}, {"label": "Peak flow calculator", "href": "tool-peak-flow.dc.html"}], "guides": [{"label": "Brown water", "href": "prob-brown-water.dc.html"}, {"label": "Rotten egg smell", "href": "prob-rotten-egg-odor.dc.html"}, {"label": "Iron & manganese guide", "href": "Guide.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

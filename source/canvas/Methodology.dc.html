@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About, Editorial &amp; Policy Pages</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|About &amp; policies" active="resources" hint-size="100%,160px"></dc-import>
+<main id="main" style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<nav aria-label="About and policies" style="flex: 1 1 260px; min-width: 0; padding: 12px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 2px">
+<sc-for list="{{ pages }}" as="p" hint-placeholder-count="10">
+<button type="button" onClick="{{ p.pick }}" aria-current="{{ p.current }}" style="min-height: 44px; padding: 0 12px; border: 0; border-radius: 8px; background: {{ p.bg }}; color: {{ p.fg }}; font-size: 14.5px; font-weight: 600; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.75">{{ p.n }}</span>{{ p.title }}</button>
+</sc-for>
+</nav>
+<article style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em">Site area {{ cur.n }} · Trust &amp; legal</p>
+<h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">{{ cur.title }}</h1>
+<p style="margin: 0; font-size: 17.5px; line-height: 1.6; color: #475569">{{ cur.lead }}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
+<sc-for list="{{ cur.blocks }}" as="b" hint-placeholder-count="4">
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700; color: #0F172A">{{ b.h }}</span><span style="font-size: 14.5px; line-height: 1.6; color: #475569">{{ b.t }}</span></div>
+</sc-for>
+</div>
+<sc-if value="{{ isCorr }}" hint-placeholder-val="{{ false }}">
+<div style="padding: 28px; background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 12px; text-align: center; color: #475569; font-size: 15px">Corrections log — no material corrections published yet. Each future entry lists the page, what changed, why and the date.</div>
+</sc-if>
+<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.55; color: #334155">Last updated [date]. Legal pages (privacy, terms, disclosures) are drafted for counsel review before publication.</p>
+</article>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 3 }; }
+  renderVals() {
+    const P = [
+      ['20','About us','An independent, free reference for US homeowners on household water, private wells and septic systems.', [['What we cover','Filtration, wells, septic, water quality, treatment and maintenance — nothing outside that scope.'],['Who runs the site','[Owner / company name, location]. Real names and roles only; no invented experts.'],['How we are funded','Advertising, affiliate links and referral partners — disclosed next to every link.'],['What we are not','Not a laboratory, engineer, regulator or health authority.']]],
+      ['21','Contact us','Corrections, questions and partner enquiries. Please do not send medical details or full lab reports by email.', [['Corrections','Use the form on any page; it records the page and section automatically.'],['General questions','[Contact form] · typical reply time [x business days].'],['Partners & advertising','Partnerships never change technical content.'],['Emergencies','We cannot help in an emergency — contact your utility, health department or 911.']]],
+      ['22','Editorial policy','How pages are written, sourced, reviewed, updated and kept free from commercial influence.', [['Authorship','Every page names its author and role. AI-assisted drafts are reviewed and fact-checked by a person.'],['Technical review','Shown only when a real, named, qualified reviewer has checked the page; otherwise the page says “not yet reviewed”.'],['Independence','Affiliate status never decides what we recommend or how products rank.'],['Updates','Pages show a last-verified date; stale data is flagged.']]],
+      ['23','Research & calculation methodology','How we research, which sources come first, and how every formula and figure is checked.', [['Source hierarchy','1 · Federal agencies (EPA, CDC, USGS). 2 · NSF/ANSI standards and certifier listings. 3 · State and county agencies. 4 · Industry bodies (WSC, NGWA, NOWRA, WQA). 5 · Manufacturer documentation.'],['Formula validation','Each calculator has a documented formula, version number and at least one independently checked worked example.'],['Costs','Ranges need a date, source, assumptions and geographic scope — or we show cost drivers instead.'],['Rules vs guidance','Mandatory regulations, recommendations and educational guidance are labeled separately; federal, state and local layers are never mixed.']]],
+      ['24','Corrections policy','How to report an error, how we prioritize it and where corrections are shown.', [['Report','Any page → “Report a correction”.'],['Severity','Safety or health-related errors are reviewed first.'],['Transparency','Material corrections are noted on the page and in the public log.'],['Timing','[Target review times by severity].']]],
+      ['25','Privacy policy','What we collect, why, for how long and how to delete it.', [['Tools','Calculators run in your browser; inputs are not stored unless you choose to save them.'],['My Water Records','Stored on your device by default; optional account sync; export or delete any time.'],['Uploads','Lab reports are processed for your session and not used for advertising or training without explicit consent.'],['Quote requests','Shared with a named partner only after you confirm.']]],
+      ['26','Terms of use','Acceptable use, the nature of estimates, external links and limitations.', [['Estimates','Tool results are planning estimates, not designs, permits or professional advice.'],['External links','We are not responsible for third-party sites.'],['Content use','[Licensing terms for text, diagrams and data].'],['Jurisdiction','[To be drafted with counsel].']]],
+      ['27','Affiliate & advertising disclosure','How we earn money and how it is kept separate from technical content.', [['Affiliate links','We may earn a commission on purchases at no extra cost to you.'],['Referral partners','We may be paid when you request a service quote.'],['Advertising','Ads are labeled and never block a tool result or safety guidance.'],['Sponsored content','Always labeled “Sponsored” with the sponsor named.']]],
+      ['28','Engineering & safety disclaimer','What our information can and cannot replace.', [['Not a substitute for','Certified laboratory results, licensed design, local permits, manufacturer instructions or emergency services.'],['Electrical & septic hazards','We never instruct homeowners to work on energized equipment or open or enter septic tanks.'],['Water safety','We never declare water safe; boiling does not remove chemical contaminants.'],['Local rules','State and county requirements control.']]],
+      ['29','Accessibility statement','Our commitment to WCAG 2.2 AA and how to report a barrier.', [['Standard','Target: WCAG 2.2 Level AA across pages, tools and diagrams.'],['Diagrams','Every diagram has a text description and readable labels on mobile.'],['Tools','Labeled inputs, keyboard support, clear error messages, 44 px touch targets.'],['Report a barrier','[Contact form] — we respond within [x] business days.']]]
+    ];
+    const i = this.state.i, c = P[i];
+    return {
+      pages: P.map((p, k) => ({ n: p[0], title: p[1], current: k === i ? 'page' : 'false', bg: k === i ? '#1F4E5F' : 'transparent', fg: k === i ? '#FFFFFF' : '#1E293B', pick: () => this.setState({ i: k }) })),
+      cur: { n: c[0], title: c[1], lead: c[2], blocks: c[3].map(([h,t]) => ({ h, t })) }, isCorr: c[0] === '24'
+    };
+  }
+}
+</script>
+</body>
+</html>

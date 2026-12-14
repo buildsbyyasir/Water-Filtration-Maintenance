@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Submersible vs Jet Well Pumps: Which Do You Have?</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Well Water=HubWell.dc.html|Submersible Well Pumps vs Shallow and Deep Well Jet Pumps" active="well" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Submersible Well Pumps vs Shallow and Deep Well Jet Pumps", "lead": "Submersible pumps sit down in the well and push water up; jet pumps sit above ground and pull water up by suction, assisted by a jet (ejector).", "answer": "Shallow-well jet pumps are generally limited to about 25 feet of lift; deep-well jet pumps reach further using two pipes; submersible pumps are the usual choice for deeper wells and higher flows. Pump choice should follow a pump curve and a professional’s assessment.", "chips": [["info", "Private well guide"]], "emergency": null, "blocks": [{"t": "table", "head": ["", "Submersible", "Shallow-well jet", "Deep-well jet"], "rows": [["Location", "In the well", "Above ground", "Above ground"], ["Typical depth range", "Shallow to very deep", "About 25 ft lift or less", "Deeper, with two pipes"], ["Noise", "Quiet (underground)", "Audible", "Audible"], ["Priming", "No", "Yes", "Yes"]]}, {"t": "h2", "text": "How to tell"}, {"t": "ul", "items": ["A pump motor you can see near the tank, with one or two pipes into the well = jet pump.", "No pump visible, only wires and a pipe at the wellhead or pitless = submersible.", "A control box on the wall often accompanies 3-wire submersibles."]}, {"t": "callout", "tone": "danger", "title": "Electrical safety:", "text": "pumps run on 115 or 230 volts. Leave wiring and controls to licensed professionals."}], "faq": [{"q": "Which lasts longer?", "a": "Both can last many years; short-cycling, sand and dry running shorten life."}, {"q": "Can I switch from jet to submersible?", "a": "Often, depending on the well diameter and depth — ask a well professional."}], "sources": ["Water Systems Council — wellcare® well owner information", "National Ground Water Association — well owner resources", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Well pump sizing", "href": "tool-well-pump.dc.html"}, {"label": "Pressure tank drawdown", "href": "TankDrawdown.dc.html"}], "guides": [{"label": "2-wire vs 3-wire motors", "href": "well-2wire-3wire.dc.html"}, {"label": "Well pump problems", "href": "prob-well-pump-problems.dc.html"}], "proTitle": "Find a licensed well professional", "proCta": "Get well service quotes"} }; }
+}
+</script>
+</body>
+</html>

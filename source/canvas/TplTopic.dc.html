@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Template · Topic / troubleshooting page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<main id="main" style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; box-sizing: border-box">
+<article style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<header style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ p.chips }}" as="c" hint-placeholder-count="2"><span style="padding: 4px 10px; border-radius: 6px; background: {{ c.bg }}; color: {{ c.fg }}; font-size: 12.5px; font-weight: 700">{{ c.text }}</span></sc-for>
+</p>
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">{{ p.h1 }}</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #475569">{{ p.lead }}</p>
+<p style="margin: 0; font-size: 13.5px; color: #64748B">By [Author name] · Last verified [date] · Technical review: not yet reviewed by a qualified specialist</p>
+</header>
+<sc-if value="{{ p.hasAnswer }}" hint-placeholder-val="{{ true }}">
+<div style="padding: 18px 20px; border-radius: 12px; background: #F0F9FF; border: 1px solid #BAE6FD; color: #0C4A6E">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em">Short answer</p>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.65">{{ p.answer }}</p>
+</div>
+</sc-if>
+<sc-if value="{{ p.hasEmergency }}" hint-placeholder-val="{{ false }}">
+<section aria-label="What to do in the first 15 minutes" style="border: 2px solid #B91C1C; border-radius: 14px; background: #FFFFFF; overflow: hidden">
+<div style="background: #B91C1C; color: #FFFFFF; padding: 14px 20px; display: flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M11 2 L21 19 H1 Z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M11 8 V13" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="16" r="1.2" fill="#FFFFFF"/></svg>
+<h2 style="margin: 0; font-size: 20px; font-weight: 800">What to Do in the First 15 Minutes</h2>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px; line-height: 1.55">
+<sc-for list="{{ p.em.steps }}" as="s" hint-placeholder-count="4"><li>{{ s }}</li></sc-for>
+</ol>
+<div style="padding: 14px 16px; border-radius: 10px; background: #FEF2F2; color: #7F1D1D; font-size: 14.5px; line-height: 1.55"><b>Do not:</b> {{ p.em.doNot }}</div>
+</div>
+</section>
+</sc-if>
+<sc-for list="{{ p.blocks }}" as="b" hint-placeholder-count="6">
+<sc-if value="{{ b.isH2 }}" hint-placeholder-val="{{ true }}"><h2 id="{{ b.id }}" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">{{ b.text }}</h2></sc-if>
+<sc-if value="{{ b.isP }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">{{ b.text }}</p></sc-if>
+<sc-if value="{{ b.isUl }}" hint-placeholder-val="{{ false }}"><ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7; color: #334155"><sc-for list="{{ b.items }}" as="i" hint-placeholder-count="3"><li>{{ i }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ b.isOl }}" hint-placeholder-val="{{ false }}"><ol style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7; color: #334155"><sc-for list="{{ b.items }}" as="i" hint-placeholder-count="3"><li>{{ i }}</li></sc-for></ol></sc-if>
+<sc-if value="{{ b.isCards }}" hint-placeholder-val="{{ false }}"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px"><sc-for list="{{ b.items }}" as="c" hint-placeholder-count="3"><div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700; color: #0F172A">{{ c.h }}</span><span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ c.t }}</span></div></sc-for></div></sc-if>
+<sc-if value="{{ b.isTable }}" hint-placeholder-val="{{ false }}"><div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><table style="width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; font-size: 14.5px"><thead><tr><sc-for list="{{ b.head }}" as="h" hint-placeholder-count="3"><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">{{ h }}</th></sc-for></tr></thead><tbody><sc-for list="{{ b.rows }}" as="r" hint-placeholder-count="3"><tr><sc-for list="{{ r.cells }}" as="c" hint-placeholder-count="3"><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: {{ c.w }}; font-family: {{ c.f }}">{{ c.v }}</td></sc-for></tr></sc-for></tbody></table></div></sc-if>
+<sc-if value="{{ b.isDiy }}" hint-placeholder-val="{{ false }}"><div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><table style="width: 100%; min-width: 600px; border-collapse: separate; border-spacing: 0; font-size: 14.5px"><thead><tr><th scope="col" style="width: 44%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Task</th><th scope="col" style="width: 22%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Who</th><th scope="col" style="width: 34%; text-align: left; padding: 12px 16px; background: #F8FAFC; color: #475569; font-size: 13px; border-bottom: 1px solid #E2E8F0">Why</th></tr></thead><tbody><sc-for list="{{ b.rows }}" as="r" hint-placeholder-count="3"><tr><th scope="row" style="text-align: left; padding: 12px 16px; font-weight: 600; border-bottom: 1px solid #E2E8F0">{{ r.task }}</th><td style="padding: 12px 16px; border-bottom: 1px solid #E2E8F0"><span style="padding: 3px 8px; border-radius: 6px; background: {{ r.bg }}; color: {{ r.fg }}; font-size: 12.5px; font-weight: 700">{{ r.who }}</span></td><td style="padding: 12px 16px; border-bottom: 1px solid #E2E8F0; color: #475569">{{ r.why }}</td></tr></sc-for></tbody></table></div></sc-if>
+<sc-if value="{{ b.isCallout }}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 18px; border-radius: 12px; background: {{ b.bg }}; border: 1px solid {{ b.border }}; color: {{ b.fg }}; font-size: 15px; line-height: 1.6"><b>{{ b.title }}</b> {{ b.text }}</div></sc-if>
+<sc-if value="{{ b.isDiagram }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px"><div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px"><img src="{{ b.src }}" alt="{{ b.alt }}" style="display: block; width: 100%; min-width: 640px; height: auto"></div><figcaption style="font-size: 14px; line-height: 1.55; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
+<sc-if value="{{ b.isPhoto }}" hint-placeholder-val="{{ false }}"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 7; border-radius: 12px; background: #F1F5F9; color: #475569; font-size: 13px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px">{{ b.text }}</div></sc-if>
+<sc-if value="{{ b.isForm }}" hint-placeholder-val="{{ false }}"><form onsubmit="return false" style="padding: 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 18px; font-weight: 800; color: #0F172A">{{ b.title }}</span><sc-for list="{{ b.fields }}" as="f" hint-placeholder-count="3"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">{{ f.label }}<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ true }}"><input type="{{ f.type }}" name="{{ f.name }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></sc-if><sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea name="{{ f.name }}" rows="5" style="padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400"></textarea></sc-if><sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select name="{{ f.name }}" style="min-height: 44px; padding: 0 10px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="3"><option>{{ o.v }}</option></sc-for></select></sc-if><span style="font-size: 12.5px; font-weight: 400; color: #64748B">{{ f.hint }}</span></label></sc-for><button type="submit" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font: inherit; font-weight: 700; cursor: pointer">{{ b.submit }}</button><span style="font-size: 13px; color: #475569; line-height: 1.55">{{ b.note }}</span></form></sc-if>
+<sc-if value="{{ b.isImage }}" hint-placeholder-val="{{ false }}"><figure style="margin: 0; display: flex; flex-direction: column; gap: 8px"><img src="{{ b.src }}" alt="{{ b.alt }}" width="{{ b.w }}" height="{{ b.h }}" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: {{ b.w }} / {{ b.h }}; object-fit: cover; border-radius: 12px; border: 1px solid #E2E8F0"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">{{ b.caption }}</figcaption></figure></sc-if>
+<sc-if value="{{ b.isCta }}" hint-placeholder-val="{{ false }}"><div style="padding: 20px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; flex-direction: column; gap: 4px; max-width: 560px"><span style="font-size: 17px; font-weight: 800; color: #0F172A">{{ b.title }}</span><span style="font-size: 14.5px; line-height: 1.55; color: #475569">{{ b.text }}</span></div><div style="display: flex; flex-wrap: wrap; gap: 10px"><sc-for list="{{ b.links }}" as="l" hint-placeholder-count="2"><a href="{{ l.href }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: {{ l.bg }}; color: {{ l.fg }}; border: 1px solid {{ l.border }}; font-weight: 700; font-size: 14px; text-decoration: none">{{ l.label }}</a></sc-for></div></div></sc-if>
+</sc-for>
+<sc-if value="{{ p.hasFaq }}" hint-placeholder-val="{{ true }}">
+<section aria-label="Questions homeowners ask" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="faq" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">Questions homeowners ask</h2>
+<sc-for list="{{ p.faq }}" as="f" hint-placeholder-count="2"><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">{{ f.q }}</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">{{ f.a }}</p></details></sc-for>
+</section>
+</sc-if>
+<section aria-label="Sources and methodology" style="padding: 20px; background: #F1F5F9; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<h2 id="sources" style="margin: 0; font-size: 17px; font-weight: 700; color: #0F172A">Sources &amp; methodology</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #334155"><sc-for list="{{ p.sources }}" as="s" hint-placeholder-count="3"><li>{{ s }} [link · published date · checked date]</li></sc-for></ul>
+<p style="margin: 0; font-size: 13.5px; color: #475569">Federal guidance is general; state and county rules may be stricter. Educational information only — not a laboratory interpretation, licensed design or emergency advice. <a href="StatePage.dc.html" style="color: #1F4E5F">Rules in your state</a> · <a href="Methodology.dc.html" style="color: #1F4E5F">Report a correction</a></p>
+</section>
+</article>
+<aside aria-label="Related" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<nav aria-label="On this page" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<span style="font-size: 12.5px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">On this page</span>
+<sc-for list="{{ p.toc }}" as="t" hint-placeholder-count="4"><a href="#{{ t.id }}" style="color: #1F4E5F">{{ t.text }}</a></sc-for>
+</nav>
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 700">Related tools</h2>
+<sc-for list="{{ p.tools }}" as="l" hint-placeholder-count="3"><a href="{{ l.href }}" style="font-size: 14.5px; font-weight: 600; color: #1F4E5F">{{ l.label }}</a></sc-for>
+</div>
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 700">Related guides</h2>
+<sc-for list="{{ p.guides }}" as="l" hint-placeholder-count="3"><a href="{{ l.href }}" style="font-size: 14.5px; color: #1F4E5F">{{ l.label }}</a></sc-for>
+</div>
+<div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 700">{{ p.proTitle }}</h2>
+<a href="LocalLookup.dc.html" style="display: inline-flex; justify-content: center; align-items: center; min-height: 44px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">{{ p.proCta }}</a>
+<p style="margin: 0; font-size: 12.5px; line-height: 1.5; color: #64748B">Referral disclosure: we may be paid when you request a quote. Details are shared only after you confirm.</p>
+</div>
+</aside>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"page":{"editor":null},"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const src = this.props.page || { h1: 'Template preview', lead: 'Pages pass their content into this template.', blocks: [{ t: 'h2', text: 'Section heading' }, { t: 'p', text: 'Body text goes here.' }], sources: ['Source name'], tools: [], guides: [], faq: [] };
+    const chipStyle = { urgent: ['#FEF2F2','#991B1B'], advisory: ['#FFFBEB','#92400E'], info: ['#EEF2F6','#334155'], ok: ['#ECFDF5','#065F46'] };
+    const tone = { info: ['#F0F9FF','#BAE6FD','#0C4A6E'], warn: ['#FFFBEB','#FDE68A','#78350F'], danger: ['#FEF2F2','#FECACA','#7F1D1D'], ok: ['#ECFDF5','#A7F3D0','#065F46'] };
+    const who = { 'Homeowner': ['#ECFDF5','#065F46'], 'Manual-guided': ['#FFFBEB','#92400E'], 'Licensed pro': ['#FEF2F2','#991B1B'] };
+    const toc = [];
+    let n = 0;
+    const blocks = (src.blocks || []).map(b => {
+      const o = { isH2: b.t === 'h2', isP: b.t === 'p', isUl: b.t === 'ul', isOl: b.t === 'ol', isCards: b.t === 'cards', isTable: b.t === 'table', isDiy: b.t === 'diy', isCallout: b.t === 'callout', isDiagram: b.t === 'diagram', isPhoto: b.t === 'photo', isCta: b.t === 'cta', isForm: b.t === 'form', isImage: b.t === 'image' };
+      if (o.isForm) return Object.assign(o, { title: b.title, note: b.note || '', submit: b.submit || 'Send', fields: b.fields.map((f, i) => ({ id: 'f' + i, label: f.label + (f.required ? ' *' : ''), name: f.name, isText: f.type === 'text' || f.type === 'email', isArea: f.type === 'textarea', isSelect: f.type === 'select', type: f.type, options: (f.options || []).map(v => ({ v })), required: !!f.required, hint: f.hint || '' })) });
+      if (o.isH2) { const id = 's' + (++n); toc.push({ id, text: b.text }); return Object.assign(o, { id, text: b.text }); }
+      if (o.isTable) return Object.assign(o, { head: b.head, rows: b.rows.map(r => ({ cells: r.map((v, i) => ({ v, w: i === 0 ? 600 : 400, f: (typeof v === 'string' && /^[<>≤≥~]?[\d.,]+(\s|$)/.test(v)) ? "'JetBrains Mono', monospace" : 'inherit' })) })) });
+      if (o.isDiy) return Object.assign(o, { rows: b.rows.map(([task, w, why]) => ({ task, who: w, why, bg: (who[w] || who['Manual-guided'])[0], fg: (who[w] || who['Manual-guided'])[1] })) });
+      if (o.isCallout) { const t = tone[b.tone] || tone.info; return Object.assign(o, { title: b.title || '', text: b.text, bg: t[0], border: t[1], fg: t[2] }); }
+      if (o.isCta) return Object.assign(o, { title: b.title, text: b.text, links: b.links.map((l, i) => ({ label: l.label, href: l.href, bg: i === 0 ? '#E8A33D' : '#FFFFFF', fg: i === 0 ? '#1E293B' : '#1F4E5F', border: i === 0 ? '#E8A33D' : '#CBD5E1' })) });
+      return Object.assign(o, b);
+    });
+    const faq = src.faq || [];
+    if (faq.length) toc.push({ id: 'faq', text: 'Questions homeowners ask' });
+    toc.push({ id: 'sources', text: 'Sources & methodology' });
+    const chips = (src.chips || [['info', 'Guide']]).map(([k, text]) => ({ text, bg: (chipStyle[k] || chipStyle.info)[0], fg: (chipStyle[k] || chipStyle.info)[1] }));
+    return { p: {
+      h1: src.h1, lead: src.lead, chips, answer: src.answer || '', hasAnswer: !!src.answer,
+      hasEmergency: !!src.emergency, em: src.emergency || { steps: [], doNot: '' },
+      blocks, toc, faq, hasFaq: faq.length > 0, sources: src.sources || [],
+      tools: src.tools || [], guides: src.guides || [],
+      proTitle: src.proTitle || 'Find a qualified local professional', proCta: src.proCta || 'Get local service quotes'
+    } };
+  }
+}
+</script>
+</body>
+</html>

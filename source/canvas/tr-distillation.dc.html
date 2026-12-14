@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Distillers: How They Work, Pros &amp; Cons</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Treatment=hub-treatment.dc.html|Water Distillation at Home" active="filtration" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2600px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Water Distillation at Home: How It Works and Its Trade-offs", "lead": "A distiller boils water and condenses the steam, leaving most dissolved minerals, metals and microbes behind.", "answer": "Distillation is effective for many inorganic contaminants and microbes but is slow, uses electricity, and some volatile chemicals can carry over unless the unit has venting and a carbon post-filter. Look for NSF/ANSI 62.", "chips": [["info", "Treatment technology"]], "emergency": null, "blocks": [{"t": "h2", "text": "Pros and cons"}, {"t": "table", "head": ["Pros", "Cons"], "rows": [["Removes most dissolved solids and microbes", "Slow — batches of a few gallons"], ["No wastewater stream", "Energy use and heat"], ["Simple countertop units", "Some volatile organics may carry over"]]}, {"t": "h2", "text": "Maintenance"}, {"t": "ul", "items": ["Descale the boiling chamber regularly.", "Replace the carbon post-filter on schedule."]}], "faq": [{"q": "Is distilled water safe to drink every day?", "a": "It is low in minerals; most people get minerals mainly from food. Ask your doctor about specific dietary needs."}, {"q": "Distiller or RO?", "a": "RO is faster with lower energy use; distillers produce no wastewater."}], "sources": ["NSF — Home water treatment standards and certified product listings", "Manufacturer installation and service manuals for the equipment discussed"], "tools": [{"label": "Lifecycle cost calculator", "href": "tool-lifecycle.dc.html"}, {"label": "Treatment system builder", "href": "SystemBuilder.dc.html"}], "guides": [{"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}], "proTitle": "Find a water treatment installer", "proCta": "Get local quotes"} }; }
+}
+</script>
+</body>
+</html>

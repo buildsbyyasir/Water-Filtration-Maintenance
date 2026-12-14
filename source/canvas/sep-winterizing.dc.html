@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Winter Septic Care: Preventing Frozen Lines</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|Septic=hub-septic.dc.html|Preventing Frozen Septic Lines and Winter Septic Problems" active="septic" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,2800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Preventing Frozen Septic Lines and Winter Septic Problems", "lead": "Frozen septic systems are uncommon when they are well installed and used regularly, but shallow lines, compacted snow and low use can let frost in.", "answer": "Keep a natural insulating cover over the tank and field, avoid compacting snow there, use water regularly, fix dripping fixtures, and call a septic professional if the system freezes — do not use antifreeze or fire to thaw it.", "chips": [["info", "Septic guide"]], "emergency": null, "blocks": [{"t": "h2", "text": "Prevention"}, {"t": "ul", "items": ["Leave grass longer in autumn and add mulch if advised.", "Keep vehicles and snowmobiles off the area.", "Fix leaky fixtures that trickle cold water.", "Arrange regular use if the home is vacant."]}, {"t": "h2", "text": "If it freezes"}, {"t": "ul", "items": ["Limit water use.", "Call a septic professional.", "Do not add antifreeze, salt or chemicals.", "Do not light fires or use open flames to thaw."]}], "faq": [{"q": "Should I pump my tank before winter?", "a": "Only if it is due; a full tank is less prone to freezing than an empty one in many cases. Ask your professional."}, {"q": "Can heat tape help?", "a": "Only where a professional recommends and installs it."}], "sources": ["US EPA — SepticSmart: homeowner septic system care", "State cooperative extension water quality fact sheets"], "tools": [{"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}], "guides": [{"label": "Septic backup", "href": "prob-septic-backup.dc.html"}, {"label": "Drain field anatomy", "href": "sep-drain-field-anatomy.dc.html"}], "proTitle": "Find a licensed septic professional", "proCta": "Get septic service quotes"} }; }
+}
+</script>
+</body>
+</html>

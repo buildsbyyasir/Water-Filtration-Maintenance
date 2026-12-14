@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About us | WaterFiltrationMaintenance.com</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+*{box-sizing:border-box}
+a{color:#1F4E5F}a:hover{color:#0F2F3A}
+input,select,button{font:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh">
+<dc-import name="SiteHeader" crumbs="Home=Main.dc.html|About us" active="resources" hint-size="100%,160px"></dc-import>
+<dc-import name="TplTopic" page="{{ page }}" hint-size="100%,1800px"></dc-import>
+<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "About us", "lead": "An independent, free reference for US homeowners on household water, private wells and septic systems.", "answer": "An independent, free reference for US homeowners on household water, private wells and septic systems.", "chips": [["info", "Trust & legal"], ["ok", "Policy page"]], "emergency": null, "blocks": [{"t": "h2", "text": "What we cover"}, {"t": "p", "text": "Household water filtration and softening, private wells, septic systems, water quality testing, treatment technologies and maintenance for US homeowners — nothing outside that scope."}, {"t": "h2", "text": "Who publishes the site"}, {"t": "p", "text": "WaterFiltrationMaintenance.com is an independent online publication. We do not name authors, engineers or reviewers we cannot verify: no page on this site claims a credential, a field inspection, a product test or a homeowner experience that did not happen. When named editors or technical reviewers join, their real names and verifiable qualifications will be shown on the pages they worked on."}, {"t": "h2", "text": "How we research"}, {"t": "p", "text": "Facts come from primary sources — US EPA, CDC, USGS, US DOE, state agencies and codes, NSF/WQA certification listings and manufacturer documentation. Every page lists its sources, and dated figures (costs, rules) show when we checked them."}, {"t": "h2", "text": "How we are funded"}, {"t": "p", "text": "The site may earn money from advertising and affiliate or referral links. Those links are disclosed where they appear and never change technical content, rankings or safety advice. See our affiliate disclosure."}, {"t": "h2", "text": "What we are not"}, {"t": "p", "text": "We are not a laboratory, engineering firm, regulator, health authority or contractor. Our tools give planning estimates; follow your local codes and licensed professionals for design, permits and repairs."}, {"t": "h2", "text": "Contact"}, {"t": "p", "text": "Use the contact page or the “Report a correction” link on any page."}], "faq": [], "sources": ["WaterFiltrationMaintenance.com site policies"], "tools": [], "guides": [{"label": "Contact us", "href": "trust-contact.dc.html"}, {"label": "Editorial policy", "href": "trust-editorial-policy.dc.html"}, {"label": "Research & calculation methodology", "href": "Methodology.dc.html"}, {"label": "Corrections policy", "href": "trust-corrections.dc.html"}, {"label": "Privacy policy", "href": "trust-privacy.dc.html"}, {"label": "Terms of use", "href": "trust-terms.dc.html"}], "proTitle": "Questions about this policy?", "proCta": "Contact us"} }; }
+}
+</script>
+</body>
+</html>
