@@ -1,0 +1,157 @@
+{
+ "bg-water-softeners.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/0be2474cc112342aad2cea39c4e796dc",
+   "alt": "Residential water softener resin tank with control valve next to a brine tank, plumbed with a bypass valve. Labels: Resin tank, Control valve, Brine tank, Softener salt, Drain line.",
+   "caption": "Residential water softener resin tank with control valve next to a brine tank, plumbed with a bypass valve. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "How regeneration works."
+  }
+ ],
+ "tr-whole-house-vs-pou.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "A whole-house train with a point-of-use RO for drinking water."
+  }
+ ],
+ "home-sewer-line-cost.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "Where the lateral runs and the common failure points."
+  }
+ ],
+ "brand-culligan.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-treatment-company-free-water-test-quote.webp",
+   "alt": "Water treatment service visit: free water test with a test kit, softener service and a written quote",
+   "caption": "What to expect from a water treatment dealer visit: a water test, a service check and a written quote.",
+   "w": 1116,
+   "h": 627
+  }
+ ],
+ "filt-whole-house-ro.dc.html": [],
+ "filt-salt-free-vs-softener.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-softener-vs-salt-free-conditioner-diagram.webp",
+   "alt": "Ion exchange water softener vs salt-free conditioner: hardness removed vs minerals staying in the water with less scale",
+   "caption": "A softener removes hardness minerals; a salt-free conditioner leaves them in the water but reduces scale.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "tr-reverse-osmosis.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Original schematic of a five-stage under-sink RO system."
+  }
+ ],
+ "sep-pumping.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-tank-pumping-cutaway.webp",
+   "alt": "Septic tank pumping cutaway showing scum, liquid and sludge layers",
+   "caption": "Septic tank pumping cutaway showing scum, liquid and sludge layers.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-french-drain.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/bdb7da99998a9858e87e9f155f082939",
+   "alt": "Open French drain trench lined with fabric, gravel and perforated pipe in a backyard. Labels: Washed gravel, Perforated drain pipe, Filter fabric.",
+   "caption": "Open French drain trench lined with fabric, gravel and perforated pipe in a backyard. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/504fa957f5a40e07a4eb47f3c07c41a2",
+   "alt": "French drain cross-section: a sloped trench lined with filter fabric, filled with washed gravel around a perforated pipe that carries water to a safe outlet.",
+   "caption": "Gravel, filter fabric and a perforated pipe sloped to an outlet."
+  }
+ ],
+ "sep-cleaning-service.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "What the crew measures: scum on top, sludge on the bottom, clear effluent between."
+  }
+ ],
+ "filt-point-of-use-types.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Common point-of-use types."
+  }
+ ],
+ "bg-septic-components.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Main components of a conventional system."
+  }
+ ],
+ "home-sewer-cleaning.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/65a38d32df23a9682023bfd48c9e8608",
+   "alt": "Exterior sewer cleanout cap in a lawn beside a house foundation. Labels: Sewer cleanout cap.",
+   "caption": "Exterior sewer cleanout cap in a lawn beside a house foundation. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "image",
+   "src": "/images/sewer-cleanout-auger.webp",
+   "alt": "Drain auger fed through an outdoor cleanout to clear a main sewer line blockage",
+   "caption": "Drain auger fed through an outdoor cleanout to clear a main sewer line blockage.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "The cleanout gives access to the building sewer."
+  }
+ ],
+ "filt-choose-company.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-treatment-company-free-water-test-quote.webp",
+   "alt": "Water treatment service visit: free water test with a test kit, softener service and a written quote",
+   "caption": "What to expect from a water treatment dealer visit: a water test, a service check and a written quote.",
+   "w": 1116,
+   "h": 627
+  }
+ ],
+ "sep-emergency-pumping.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-pump-chamber-cutaway.webp",
+   "alt": "Septic pump chamber with effluent pump, floats and alarm",
+   "caption": "Septic pump chamber with effluent pump, floats and alarm.",
+   "w": 1536,
+   "h": 864
+  }
+ ]
+}

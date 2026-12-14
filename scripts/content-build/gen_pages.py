@@ -82,10 +82,57 @@ def add_image(target, img):
     print('image', target)
 
 
+SNAP = os.path.join(ROOT, 'source', 'new-pages', '_media_snapshot.json')
+SLOTS_OUT = os.path.join(ROOT, 'source', 'new-pages', '_slots.json')
+
+
+def rewrite(target, rw, man, slots):
+    """Replace a topic page's content with a deeper version (source/new-pages/deep_*.py REWRITE).
+    {"t": "media", "i": n} re-uses the page's original image/diagram n (snapshotted on first run).
+    {"t": "slot", ...} marks where a new image or diagram will go; slots are never rendered,
+    they are exported to _slots.json for the image brief."""
+    import re
+    path = os.path.join(ROOT, 'source', 'canvas', target)
+    s = open(path, encoding='utf-8').read()
+    m = re.search(r'renderVals\(\) \{ return \{ page: (\{[\s\S]*\}) \}; \}', s)
+    page = json.loads(m.group(1))
+    snap = json.load(open(SNAP)) if os.path.exists(SNAP) else {}
+    if target not in snap:
+        snap[target] = [b for b in page['blocks'] if b['t'] in ('image', 'diagram', 'photo')]
+        json.dump(snap, open(SNAP, 'w'), ensure_ascii=False, indent=1)
+    blocks, last_h2 = [], ''
+    for b in rw['blocks']:
+        if b['t'] == 'media':
+            if b['i'] < len(snap[target]):
+                blocks.append(snap[target][b['i']])
+            continue
+        if b['t'] == 'slot':
+            slots.append(dict(page=target, url=man[target]['url'], after=last_h2, **{k: v for k, v in b.items() if k != 't'}))
+            continue
+        if b['t'] == 'h2':
+            last_h2 = b['text']
+        blocks.append(b)
+    for k in ('h1', 'lead', 'answer', 'faq', 'sources', 'tools', 'guides', 'chips', 'proTitle', 'proCta'):
+        if k in rw:
+            page[k] = rw[k]
+    page['blocks'] = blocks
+    js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+    s = s[:m.start(1)] + js + s[m.end(1):]
+    if rw.get('title'):
+        s = re.sub(r'<title>[^<]*</title>', '<title>' + html.escape(rw['title']) + '</title>', s, 1)
+    open(path, 'w', encoding='utf-8').write(s)
+    e = man[target]
+    if rw.get('title'): e['meta_title'] = rw['title']
+    if rw.get('desc'): e['meta_description'] = rw['desc']
+    if rw.get('h1'): e['h1'] = rw['h1']
+    if page.get('faq'): e['schema'] = 'Article, BreadcrumbList, FAQPage'
+
+
 def main():
     man_path = os.path.join(ROOT, 'source', 'seo-manifest.json')
     man = json.load(open(man_path))
     n = 0
+    slots = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'source', 'new-pages', '*.py'))):
         spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
         mod = importlib.util.module_from_spec(spec)
@@ -94,6 +141,8 @@ def main():
             add_image(target, img)
         for target, ex in getattr(mod, 'EXPAND', {}).items():
             expand(target, ex)
+        for target, rw in getattr(mod, 'REWRITE', {}).items():
+            rewrite(target, rw, man, slots)
         for p in getattr(mod, 'PAGES', []):
             page = {
                 'h1': p['h1'], 'lead': p['lead'], 'answer': p['answer'],
@@ -116,7 +165,8 @@ def main():
             }
             n += 1
     json.dump(man, open(man_path, 'w'), ensure_ascii=False, indent=1)
-    print('generated', n)
+    json.dump(slots, open(SLOTS_OUT, 'w'), ensure_ascii=False, indent=1)
+    print('generated', n, 'slots', len(slots))
     import subprocess
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'brief50.py'), '--place'], check=True)
 

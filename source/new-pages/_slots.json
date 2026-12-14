@@ -1,0 +1,290 @@
+[
+ {
+  "page": "bg-water-softeners.dc.html",
+  "url": "/products/water-softeners",
+  "after": "How a water softener works",
+  "kind": "diagram",
+  "name": "water-softener-ion-exchange-how-it-works",
+  "alt": "How an ion-exchange water softener works: hard water in, resin beads swap calcium and magnesium for sodium, soft water out, brine regeneration to drain",
+  "brief": "Simple 4-step diagram: hard water enters resin tank → resin beads hold Ca/Mg, release Na → soft water to house → regeneration: brine tank rinses resin, hardness to drain. Mobile-friendly vertical layout."
+ },
+ {
+  "page": "bg-water-softeners.dc.html",
+  "url": "/products/water-softeners",
+  "after": "Step 2: Size the grain capacity",
+  "kind": "diagram",
+  "name": "water-softener-sizing-formula",
+  "alt": "Water softener sizing formula: hardness in grains per gallon times daily gallons equals daily grains, times days between regenerations equals capacity needed",
+  "brief": "Formula diagram with worked example placeholders replaced by variables (H gpg × G gal/day = daily grains; × D days = capacity). Show where to get each number (water test, water bill, calculator)."
+ },
+ {
+  "page": "bg-water-softeners.dc.html",
+  "url": "/products/water-softeners",
+  "after": "Salt, potassium and sodium",
+  "kind": "image",
+  "name": "water-softener-salt-pellets-potassium-brine-tank",
+  "alt": "Open brine tank with salt pellets beside a bag of potassium chloride",
+  "brief": "Real-looking photo: open softener brine tank filled with white salt pellets, a bag of potassium chloride beside it, basement utility room. No brand logos."
+ },
+ {
+  "page": "tr-whole-house-vs-pou.dc.html",
+  "url": "/treatment/whole-house-vs-point-of-use",
+  "after": "Match the treatment to the problem",
+  "kind": "diagram",
+  "name": "whole-house-vs-point-of-use-water-treatment-diagram",
+  "alt": "House cutaway showing a whole-house filter at the main line treating every tap and a point-of-use filter under the kitchen sink",
+  "brief": "House cutaway: main line → whole-house system (sediment, carbon, softener) → all fixtures; separate under-sink RO at kitchen. Label \"every tap\" vs \"drinking tap only\". Mobile-friendly."
+ },
+ {
+  "page": "tr-whole-house-vs-pou.dc.html",
+  "url": "/treatment/whole-house-vs-point-of-use",
+  "after": "Sizing a whole-house system",
+  "kind": "diagram",
+  "name": "whole-house-filter-sizing-peak-flow",
+  "alt": "Peak flow sizing: adding fixture flow rates that run at the same time and comparing with the filter’s service flow",
+  "brief": "Simple bar/stack diagram: shower 2.0 + kitchen 1.5 + washer 2.0 … = peak GPM; arrow to \"choose service flow ≥ peak\". Use variables, no invented numbers beyond typical fixture labels."
+ },
+ {
+  "page": "home-sewer-line-cost.dc.html",
+  "url": "/maintenance/sewer-line-repair-and-replacement-cost",
+  "after": "Repair methods compared",
+  "kind": "diagram",
+  "name": "sewer-line-repair-methods-spot-lining-bursting-trench",
+  "alt": "Four sewer line repair methods compared: spot repair, cured-in-place lining, pipe bursting and open trench",
+  "brief": "Four stacked mini cross-sections of a sewer lateral: (1) small dig at one break, (2) liner inside old pipe, (3) bursting head pulling new pipe, (4) full trench. Mobile vertical layout."
+ },
+ {
+  "page": "home-sewer-line-cost.dc.html",
+  "url": "/maintenance/sewer-line-repair-and-replacement-cost",
+  "after": "Check before you pay for a repair",
+  "kind": "image",
+  "name": "sewer-camera-inspection-monitor-root-intrusion",
+  "alt": "Plumber viewing a sewer camera monitor showing tree roots inside a clay sewer pipe",
+  "brief": "Real-looking photo: plumber kneeling at an outdoor cleanout with a sewer camera reel; monitor shows roots at a pipe joint. No brand logos, no faces in focus."
+ },
+ {
+  "page": "brand-culligan.dc.html",
+  "url": "/products/brands/culligan",
+  "after": "How buying from a dealer works",
+  "kind": "diagram",
+  "name": "culligan-dealer-quote-process",
+  "alt": "Steps of a water softener dealer quote: in-home test, recommendation, written quote, installation, service",
+  "brief": "Simple 5-step horizontal-to-vertical flow: Water test → Model & capacity recommendation → Written quote (buy/finance/rent) → Install → Service & salt. Generic, no logos."
+ },
+ {
+  "page": "brand-culligan.dc.html",
+  "url": "/products/brands/culligan",
+  "after": "Other Culligan products",
+  "kind": "image",
+  "name": "water-softener-dealer-in-home-water-test",
+  "alt": "Water treatment technician testing a kitchen tap water sample with a homeowner",
+  "brief": "Real-looking photo: technician with a test kit and sample vials at a kitchen counter, homeowner watching. Generic uniform, no logos or brand names."
+ },
+ {
+  "page": "filt-whole-house-ro.dc.html",
+  "url": "/water-filtration/whole-house-reverse-osmosis",
+  "after": "What a whole-house RO system includes",
+  "kind": "diagram",
+  "name": "whole-house-reverse-osmosis-system-diagram",
+  "alt": "Whole-house reverse osmosis layout: pretreatment, RO membranes, storage tank, repressurization pump, post-treatment, house, reject water to drain",
+  "brief": "Flow diagram: well/city → sediment+carbon → softener/antiscalant → RO skid → atmospheric tank → booster pump → remineralizer/UV → house; side arrow \"reject water to drain\". Mobile vertical."
+ },
+ {
+  "page": "filt-whole-house-ro.dc.html",
+  "url": "/water-filtration/whole-house-reverse-osmosis",
+  "after": "Downsides to plan for",
+  "kind": "image",
+  "name": "whole-house-reverse-osmosis-system-basement",
+  "alt": "Whole-house reverse osmosis equipment in a basement: membrane housings, storage tank and booster pump",
+  "brief": "Real-looking photo: basement equipment room with horizontal RO membrane housings on a rack, a tall white storage tank and a small booster pump. No logos."
+ },
+ {
+  "page": "filt-salt-free-vs-softener.dc.html",
+  "url": "/water-filtration/salt-free-conditioner-vs-softener",
+  "after": "How the main salt-free technologies work",
+  "kind": "diagram",
+  "name": "template-assisted-crystallization-tac-how-it-works",
+  "alt": "Template-assisted crystallization: hardness ions in, TAC media forms microscopic crystals, crystals pass through without sticking to pipes",
+  "brief": "Side-by-side mini diagrams: left = softener (ions swapped, removed); right = TAC (ions → crystals, stay in water, less scale on pipe wall). Clear labels, mobile layout."
+ },
+ {
+  "page": "filt-salt-free-vs-softener.dc.html",
+  "url": "/water-filtration/salt-free-conditioner-vs-softener",
+  "after": "Who should choose which",
+  "kind": "diagram",
+  "name": "salt-free-vs-softener-decision-chart",
+  "alt": "Decision chart: do you want soft water or only less scale, is iron present, are salt softeners restricted — leading to softener or conditioner",
+  "brief": "Yes/no decision tree: Q1 Want soap lather & no spots? → Softener. Q2 Iron/manganese above limits? → pretreat first. Q3 Softener discharge restricted or salt not wanted? → TAC conditioner with Z601/DVGW evidence."
+ },
+ {
+  "page": "filt-salt-free-vs-softener.dc.html",
+  "url": "/water-filtration/salt-free-conditioner-vs-softener",
+  "after": "How to judge a salt-free product",
+  "kind": "image",
+  "name": "salt-free-water-conditioner-tank-installation",
+  "alt": "Salt-free water conditioner tank with a pre-filter installed on the main water line, no brine tank or drain",
+  "brief": "Real-looking photo: single slim conditioner tank plus a sediment pre-filter on a basement main line, with bypass valves. No brine tank, no logos."
+ },
+ {
+  "page": "tr-reverse-osmosis.dc.html",
+  "url": "/treatment/reverse-osmosis",
+  "after": "How reverse osmosis works",
+  "kind": "diagram",
+  "name": "reverse-osmosis-membrane-how-it-works",
+  "alt": "Reverse osmosis membrane: pressurized feed water, clean permeate passing through the membrane, concentrate with rejected minerals to drain",
+  "brief": "Close-up membrane diagram: feed arrow under pressure → membrane layer → permeate (pure) one side, concentrate (salts, contaminants) exits to drain. Simple icons for ions/molecules."
+ },
+ {
+  "page": "tr-reverse-osmosis.dc.html",
+  "url": "/treatment/reverse-osmosis",
+  "after": "Wastewater, efficiency and minerals",
+  "kind": "image",
+  "name": "under-sink-reverse-osmosis-system-installed",
+  "alt": "Under-sink reverse osmosis system with filter housings, membrane, storage tank and dedicated faucet",
+  "brief": "Real-looking photo: open kitchen sink cabinet with a 4–5 stage RO unit, small pressure tank and drain saddle; dedicated faucet visible above. No logos."
+ },
+ {
+  "page": "sep-pumping.dc.html",
+  "url": "/septic/septic-tank-pumping",
+  "after": "The measurement that decides it",
+  "kind": "diagram",
+  "name": "septic-tank-scum-sludge-measurement-rule",
+  "alt": "Septic tank cross-section showing scum layer, liquid layer and sludge layer with the 6-inch and 12-inch pumping thresholds at the outlet baffle",
+  "brief": "Tank cutaway with three layers; dimension arrows: \"scum bottom within 6 in of outlet\" and \"sludge top within 12 in of outlet\" → pump. Mobile-friendly, large labels."
+ },
+ {
+  "page": "sep-pumping.dc.html",
+  "url": "/septic/septic-tank-pumping",
+  "after": "What happens at a pump-out",
+  "kind": "image",
+  "name": "septic-pumping-truck-hose-riser",
+  "alt": "Septic pumping truck with vacuum hose connected to a septic tank riser in a backyard",
+  "brief": "Real-looking photo: vacuum truck at the curb, large hose across the lawn to an open green riser, technician in gloves. No company name or logos."
+ },
+ {
+  "page": "home-french-drain.dc.html",
+  "url": "/maintenance/french-drains",
+  "after": "Where French drains help — and where they do not",
+  "kind": "diagram",
+  "name": "french-drain-cross-section-gravel-pipe-fabric",
+  "alt": "French drain cross-section: topsoil, filter fabric wrapped around washed gravel, perforated pipe at the bottom, continuous slope to an outlet",
+  "brief": "Clear trench cross-section with labels: sod/topsoil, filter fabric, washed gravel, perforated pipe (holes down), slope arrow, outlet. Mobile vertical layout."
+ },
+ {
+  "page": "home-french-drain.dc.html",
+  "url": "/maintenance/french-drains",
+  "after": "Before you dig",
+  "kind": "image",
+  "name": "french-drain-installation-trench-gravel-pipe",
+  "alt": "Open French drain trench lined with filter fabric, washed gravel and a perforated pipe along a house foundation",
+  "brief": "Real-looking photo: narrow trench in a yard beside a foundation, black fabric lining, gravel and perforated pipe, shovel nearby. No faces, no logos."
+ },
+ {
+  "page": "sep-cleaning-service.dc.html",
+  "url": "/septic/septic-tank-cleaning",
+  "after": "A complete service visit",
+  "kind": "diagram",
+  "name": "septic-tank-cleaning-checklist-diagram",
+  "alt": "Septic tank cleaning checklist on a tank cutaway: lids and risers, scum and sludge measurement, baffles, effluent filter, drain field backflow",
+  "brief": "Tank cutaway with numbered callouts 1–6 matching the checklist (lid/riser, measure, pump, baffles, filter, backflow). Mobile vertical."
+ },
+ {
+  "page": "sep-cleaning-service.dc.html",
+  "url": "/septic/septic-tank-cleaning",
+  "after": "Red flags",
+  "kind": "image",
+  "name": "septic-technician-checking-effluent-filter",
+  "alt": "Septic technician holding a cleaned effluent filter above an open septic tank riser",
+  "brief": "Real-looking photo: gloved technician lifting a cylindrical effluent filter from a riser, hose nearby. No logos, no face in focus."
+ },
+ {
+  "page": "filt-point-of-use-types.dc.html",
+  "url": "/water-filtration/best-water-filtration-system-for-home",
+  "after": "Step 2: Match the technology to the problem",
+  "kind": "diagram",
+  "name": "water-filter-type-chooser-by-contaminant",
+  "alt": "Chart matching common contaminants to the filter type that reduces them: carbon, reverse osmosis, UV, softener, sediment",
+  "brief": "Matrix/flow chooser: left column contaminants, right column filter type with icons; color-coded. Mobile stacked cards."
+ },
+ {
+  "page": "filt-point-of-use-types.dc.html",
+  "url": "/water-filtration/best-water-filtration-system-for-home",
+  "after": "Step 5: Compare five-year cost",
+  "kind": "image",
+  "name": "home-water-filter-types-lineup",
+  "alt": "Home water filter types side by side: pitcher, faucet-mount filter, under-sink carbon filter, under-sink RO and whole-house filter housings",
+  "brief": "Real-looking photo lineup on a neutral background: pitcher, faucet filter, under-sink canister, RO unit, big blue whole-house housing. No brand names or logos."
+ },
+ {
+  "page": "bg-septic-components.dc.html",
+  "url": "/products/septic-components",
+  "after": "The parts and what they do",
+  "kind": "diagram",
+  "name": "septic-system-components-labeled-diagram",
+  "alt": "Labeled septic system: house sewer, tank with inlet and outlet baffles, effluent filter, risers, distribution box, pump chamber with float and alarm, drain field trenches",
+  "brief": "Full-system cutaway with numbered labels matching the table rows. Mobile: stacked sections (house → tank → d-box → field)."
+ },
+ {
+  "page": "bg-septic-components.dc.html",
+  "url": "/products/septic-components",
+  "after": "Tank materials",
+  "kind": "image",
+  "name": "septic-tank-riser-lid-effluent-filter",
+  "alt": "Green septic tank riser and lid at ground level with an effluent filter handle visible inside",
+  "brief": "Real-looking photo: lawn with a round green riser and lid opened, filter handle visible in the outlet. No logos."
+ },
+ {
+  "page": "home-sewer-cleaning.dc.html",
+  "url": "/maintenance/sewer-line-and-main-drain-cleaning",
+  "after": "Cleaning methods compared",
+  "kind": "diagram",
+  "name": "snaking-vs-hydro-jetting-sewer-line",
+  "alt": "Snaking vs hydro jetting: a cable auger boring through a clog versus high-pressure water jets scouring the pipe wall",
+  "brief": "Two pipe cross-sections side by side: (1) auger head punching a hole through a clog, residue on walls; (2) jetting nozzle with rear jets scouring walls clean. Mobile stacked."
+ },
+ {
+  "page": "home-sewer-cleaning.dc.html",
+  "url": "/maintenance/sewer-line-and-main-drain-cleaning",
+  "after": "Prevention",
+  "kind": "image",
+  "name": "outdoor-sewer-cleanout-cap-yard",
+  "alt": "Outdoor sewer cleanout pipe with a screw cap near a house foundation",
+  "brief": "Real-looking photo: white PVC cleanout stub with cap in a mulch bed beside a foundation; a hand removing the cap. No logos."
+ },
+ {
+  "page": "filt-choose-company.dc.html",
+  "url": "/water-filtration/choosing-a-water-treatment-company",
+  "after": "In-home test vs certified lab",
+  "kind": "diagram",
+  "name": "choosing-water-treatment-company-steps",
+  "alt": "Steps to choose a water treatment company: test water, get two quotes, compare specifications, check certification, review contract",
+  "brief": "Simple 5-step flow with icons: Test → Two written quotes → Compare same specs → Verify NSF/WQA listing → Read contract (3-day cancel). Mobile vertical."
+ },
+ {
+  "page": "filt-choose-company.dc.html",
+  "url": "/water-filtration/choosing-a-water-treatment-company",
+  "after": "Your cancellation right",
+  "kind": "image",
+  "name": "homeowner-comparing-water-softener-quotes",
+  "alt": "Homeowner at a kitchen table comparing two printed water softener quotes with a test report",
+  "brief": "Real-looking photo: two printed quotes and a lab report on a table, a hand with a pen highlighting lines. No company names or logos."
+ },
+ {
+  "page": "sep-emergency-pumping.dc.html",
+  "url": "/septic/emergency-septic-pumping",
+  "after": "What usually causes it",
+  "kind": "diagram",
+  "name": "septic-backup-cause-finder",
+  "alt": "Septic backup cause finder: tank full, clogged effluent filter, failed pump, blocked house sewer or failing drain field",
+  "brief": "Decision flow: Is there an alarm? → pump/float. Is tank level high? → filter/outlet or full tank. Tank normal? → house sewer clog. Field soggy? → drain field. Mobile vertical."
+ },
+ {
+  "page": "sep-emergency-pumping.dc.html",
+  "url": "/septic/emergency-septic-pumping",
+  "after": "After the emergency",
+  "kind": "image",
+  "name": "septic-high-water-alarm-panel",
+  "alt": "Septic high-water alarm panel with a red light mounted on a post outside a house",
+  "brief": "Real-looking photo: weatherproof alarm box with red beacon on a post near a septic area, snow-free lawn. No brand names."
+ }
+]
