@@ -121,7 +121,7 @@
  },
  "hub-learn.dc.html": {
   "url": "/learn",
-  "meta_title": "Home Water Knowledge Center: Guides, Glossaries and Checklists",
+  "meta_title": "Home Water Knowledge Center: Guides, Glossaries & Checklists",
   "meta_description": "Beginner guides, tutorials, water system diagrams, glossaries for treatment, wells and septic, and printable safety and maintenance checklists.",
   "h1": "Educational Knowledge Center",
   "primary_keyword": "water system basics",
@@ -582,7 +582,7 @@
  },
  "tool-septic-size.dc.html": {
   "url": "/tools/septic-tank-size-calculator",
-  "meta_title": "Septic Tank Size Calculator (Preliminary, Not a Permit Design)",
+  "meta_title": "Septic Tank Size Calculator (Preliminary Estimate)",
   "meta_description": "Preliminary septic tank capacity from bedrooms, your code’s design flow and detention time. Final size is set by your state and local permit.",
   "h1": "Septic Tank Size Calculator",
   "primary_keyword": "septic tank size",
@@ -726,7 +726,7 @@
  },
  "tool-tco.dc.html": {
   "url": "/tools/bottled-water-vs-filter-cost",
-  "meta_title": "Bottled Water vs Pitcher vs RO vs Whole-House: Cost Comparison",
+  "meta_title": "Bottled Water vs Filters vs RO: 10-Year Cost Calculator",
   "meta_description": "Compare 5- and 10-year costs of bottled water delivery, filter pitchers, under-sink RO and whole-house filtration with your own prices.",
   "h1": "Total Cost of Ownership Comparison Tool",
   "primary_keyword": "bottled water vs filter cost",
@@ -1282,8 +1282,8 @@
  },
  "FilterFinder.dc.html": {
   "url": "/tools/filter-compatibility-finder",
-  "meta_title": "Replacement Water Filter Cartridge Guide: Sizes & Compatibility",
-  "meta_description": "Find the right replacement filter cartridge: standard housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and when to change it.",
+  "meta_title": "Replacement Filter Cartridges: Sizes & Compatibility",
+  "meta_description": "Find the right replacement cartridge: housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and change intervals.",
   "h1": "Replacement Water Filter Cartridges: Sizes, Part Numbers and Compatibility",
   "primary_keyword": "replacement water filter cartridge",
   "template": "Article",
@@ -3205,8 +3205,8 @@
  },
  "trust-privacy.dc.html": {
   "url": "/privacy",
-  "meta_title": "Privacy policy | WaterFiltrationMaintenance.com",
-  "meta_description": "What we collect, why, for how long and how to delete it.",
+  "meta_title": "Privacy Policy | WaterFiltrationMaintenance.com",
+  "meta_description": "What WaterFiltrationMaintenance.com collects, why we collect it, how long we keep it and how to ask us to delete it.",
   "h1": "Privacy policy",
   "primary_keyword": "waterfiltrationmaintenance privacy",
   "volume": null,
@@ -3235,8 +3235,8 @@
  },
  "trust-affiliate-disclosure.dc.html": {
   "url": "/affiliate-disclosure",
-  "meta_title": "Affiliate & advertising disclosure | WaterFiltrationMaintenanc",
-  "meta_description": "How we earn money and how it is kept separate from technical content.",
+  "meta_title": "Affiliate & Advertising Disclosure",
+  "meta_description": "How WaterFiltrationMaintenance.com earns money from ads and affiliate links, and how that is kept separate from technical content.",
   "h1": "Affiliate & advertising disclosure",
   "primary_keyword": "waterfiltrationmaintenance affiliate disclosure",
   "volume": null,
@@ -3250,8 +3250,8 @@
  },
  "trust-disclaimer.dc.html": {
   "url": "/disclaimer",
-  "meta_title": "Engineering & safety disclaimer | WaterFiltrationMaintenance.c",
-  "meta_description": "What our information can and cannot replace.",
+  "meta_title": "Engineering & Safety Disclaimer",
+  "meta_description": "What our water, well and septic information can and cannot replace, and when to use a licensed professional or your health department.",
   "h1": "Engineering & safety disclaimer",
   "primary_keyword": "waterfiltrationmaintenance disclaimer",
   "volume": null,
@@ -3265,8 +3265,8 @@
  },
  "trust-accessibility.dc.html": {
   "url": "/accessibility",
-  "meta_title": "Accessibility statement | WaterFiltrationMaintenance.com",
-  "meta_description": "Our commitment to WCAG 2.2 AA and how to report a barrier.",
+  "meta_title": "Accessibility Statement | WaterFiltrationMaintenance.com",
+  "meta_description": "Our commitment to WCAG 2.2 AA accessibility, what we have tested, known limits and how to report a barrier on any page.",
   "h1": "Accessibility statement",
   "primary_keyword": "waterfiltrationmaintenance accessibility",
   "volume": null,
@@ -4767,7 +4767,7 @@
  },
  "home-small-water-heaters.dc.html": {
   "url": "/maintenance/small-and-mobile-home-water-heaters",
-  "meta_title": "Small Water Heater Options (Lowboy, Point-of-Use, Mobile Home)",
+  "meta_title": "Small Water Heaters: Lowboy, Point-of-Use & Mobile Home",
   "meta_description": "Point-of-use, 20-gallon and lowboy water heaters, the HUD rule for mobile home water heaters, and RV water heater bypass valves.",
   "h1": "Small, Lowboy and Mobile Home Water Heaters",
   "primary_keyword": "small water heater",
@@ -5733,7 +5733,7 @@
  },
  "wq-copper.dc.html": {
   "url": "/water-quality/copper-in-drinking-water",
-  "meta_title": "Copper in Drinking Water: 1.3 mg/L Action Level, Blue-Green Stains",
+  "meta_title": "Copper in Drinking Water: Limits, Stains & Fixes",
   "meta_description": "Copper enters tap water from corroding pipes. EPA’s 1.3 mg/L action level, the 1.0 mg/L secondary standard, blue-green stains, first-draw testing and fixes.",
   "h1": "Copper in Drinking Water: Sources, Limits and How to Fix It",
   "primary_keyword": "copper in drinking water",
@@ -5745,8 +5745,8 @@
  },
  "wq-legionella.dc.html": {
   "url": "/water-quality/legionella-in-home-water",
-  "meta_title": "Legionella in Home Water Systems: Where It Grows & Prevention",
-  "meta_description": "Legionella bacteria grow in warm, stagnant water and spread through inhaled mist. Where it grows in homes, water-heater temperature, flushing and when to call a pro.",
+  "meta_title": "Legionella in Home Water: Where It Grows & Prevention",
+  "meta_description": "Legionella grows in warm, stagnant water and spreads through inhaled mist. Where it grows in homes, water-heater settings, flushing and when to call a pro.",
   "h1": "Legionella in Home Water Systems: Where It Grows and How to Prevent It",
   "primary_keyword": "legionella in home water",
   "template": "Article",
@@ -5758,7 +5758,7 @@
  "wq-chromium.dc.html": {
   "url": "/water-quality/chromium-6-in-drinking-water",
   "meta_title": "Chromium-6 (Hexavalent Chromium) in Drinking Water: Limits",
-  "meta_description": "EPA limits total chromium to 0.1 mg/L; California’s hexavalent chromium limit is 10 µg/L. Sources, testing chromium-6 vs total, and RO and anion exchange treatment.",
+  "meta_description": "EPA limits total chromium to 0.1 mg/L; California limits chromium-6 to 10 µg/L. Sources, testing chromium-6 vs total, and RO or anion exchange treatment.",
   "h1": "Chromium-6 (Hexavalent Chromium) in Drinking Water",
   "primary_keyword": "chromium 6 in drinking water",
   "template": "Article",
@@ -5769,8 +5769,8 @@
  },
  "wq-heavy-metals.dc.html": {
   "url": "/water-quality/heavy-metals-in-drinking-water",
-  "meta_title": "Heavy Metals in Drinking Water: Mercury, Cadmium, Barium, Selenium",
-  "meta_description": "EPA limits for mercury, cadmium, barium, selenium, antimony, beryllium and thallium in drinking water, their sources and the home filters certified to reduce them.",
+  "meta_title": "Heavy Metals in Drinking Water: EPA Limits & Filters",
+  "meta_description": "EPA limits for mercury, cadmium, barium, selenium, antimony, beryllium and thallium in drinking water, their sources and certified home filters.",
   "h1": "Heavy Metals in Drinking Water: Mercury, Cadmium, Barium, Selenium and More",
   "primary_keyword": "heavy metals in drinking water",
   "template": "Article",
@@ -5782,7 +5782,7 @@
  "wq-pesticides.dc.html": {
   "url": "/water-quality/atrazine-and-pesticides-in-well-water",
   "meta_title": "Atrazine & Pesticides in Well Water: EPA Limits and Filters",
-  "meta_description": "Atrazine, simazine, 2,4-D, glyphosate and alachlor limits in drinking water, which farm-area wells should test, and carbon filters certified for herbicide reduction.",
+  "meta_description": "Atrazine, simazine, 2,4-D, glyphosate and alachlor limits, which farm-area wells should test, and carbon filters certified to reduce herbicides.",
   "h1": "Atrazine and Other Pesticides in Well Water",
   "primary_keyword": "atrazine in well water",
   "template": "Article",
@@ -5806,7 +5806,7 @@
  "wq-cryptosporidium.dc.html": {
   "url": "/water-quality/cryptosporidium-and-giardia",
   "meta_title": "Cryptosporidium & Giardia in Water: Filters, Boiling & Wells",
-  "meta_description": "Cryptosporidium and Giardia are chlorine-resistant parasites. EPA treatment rules, who is at risk, boiling, and filters rated absolute 1 micron or NSF 53/58 cyst reduction.",
+  "meta_description": "Cryptosporidium and Giardia resist chlorine. EPA rules, who is at risk, boiling, and filters rated absolute 1 micron or certified for cyst reduction.",
   "h1": "Cryptosporidium and Giardia in Drinking Water",
   "primary_keyword": "cryptosporidium in water",
   "template": "Article",
@@ -5817,8 +5817,8 @@
  },
  "wq-pfas-limits.dc.html": {
   "url": "/water-quality/pfas-drinking-water-limits",
-  "meta_title": "PFAS in Drinking Water: EPA Limits for PFOA & PFOS (2026 Status)",
-  "meta_description": "EPA’s 4.0 ppt limits for PFOA and PFOS, the 2029 deadline and May 2026 proposal to extend to 2031, the proposed rescission for four other PFAS, and home filters.",
+  "meta_title": "PFAS in Drinking Water: PFOA & PFOS Limits (2026)",
+  "meta_description": "EPA’s 4.0 ppt limits for PFOA and PFOS, the 2029 deadline, the May 2026 proposals for 2031 and four other PFAS, and certified home filters.",
   "h1": "PFAS in Drinking Water: EPA Limits for PFOA and PFOS and What Changed in 2026",
   "primary_keyword": "pfas drinking water standards",
   "template": "Article",
@@ -5829,7 +5829,7 @@
  },
  "wq-sodium.dc.html": {
   "url": "/water-quality/sodium-and-chloride-in-water",
-  "meta_title": "Sodium & Chloride in Drinking Water: Softener Salt and Limits",
+  "meta_title": "Sodium & Chloride in Water: Limits and Softener Salt",
   "meta_description": "No federal MCL for sodium; EPA guidance of 20 mg/L for low-sodium diets and 30–60 mg/L taste range; chloride 250 mg/L. How much sodium a water softener adds.",
   "h1": "Sodium and Chloride in Drinking Water: Limits and Softener Salt",
   "primary_keyword": "sodium in drinking water",
@@ -5841,8 +5841,8 @@
  },
  "wq-sulfate.dc.html": {
   "url": "/water-quality/sulfate-in-well-water",
-  "meta_title": "Sulfate in Well Water: 250 mg/L Standard, Laxative Effect, Removal",
-  "meta_description": "Sulfate has a 250 mg/L secondary standard and a 500 mg/L EPA health advisory. Laxative effects, bitter taste, links to sulfur odor, and RO or anion exchange removal.",
+  "meta_title": "Sulfate in Well Water: Limits, Effects & Removal",
+  "meta_description": "Sulfate has a 250 mg/L taste standard and a 500 mg/L EPA advisory. Laxative effects, bitter taste, sulfur odor and RO or anion exchange removal.",
   "h1": "Sulfate in Well Water: Taste, Laxative Effect and Treatment",
   "primary_keyword": "sulfate in well water",
   "template": "Article",
@@ -5854,7 +5854,7 @@
  "wq-asbestos.dc.html": {
   "url": "/water-quality/asbestos-in-drinking-water",
   "meta_title": "Asbestos in Drinking Water: AC Pipe, 7 MFL Limit and Filters",
-  "meta_description": "EPA limits asbestos fibers longer than 10 µm to 7 million fibers per liter. Asbestos-cement water mains, what the health risk is, and NSF/ANSI 53 asbestos reduction.",
+  "meta_description": "EPA limits asbestos fibers longer than 10 µm to 7 million per liter. Asbestos-cement water mains, the health risk and certified filters.",
   "h1": "Asbestos in Drinking Water and Asbestos-Cement Pipe",
   "primary_keyword": "asbestos in drinking water",
   "template": "Article",
@@ -5866,7 +5866,7 @@
  "wq-epa-standards.dc.html": {
   "url": "/water-quality/epa-drinking-water-standards",
   "meta_title": "EPA Drinking Water Standards: Full List of MCLs (2026)",
-  "meta_description": "Every EPA primary drinking water standard in one table — microbes, byproducts, metals, organics, PFAS and radionuclides — plus secondary standards and what MCL and MCLG mean.",
+  "meta_description": "Every EPA primary drinking water standard in one table — microbes, byproducts, metals, organics, PFAS, radionuclides — plus secondary standards.",
   "h1": "EPA Drinking Water Standards: Every Primary and Secondary Limit in One Place",
   "primary_keyword": "epa drinking water standards",
   "template": "Article",
@@ -5877,8 +5877,8 @@
  },
  "soft-best-water-softener.dc.html": {
   "url": "/water-filtration/best-water-softener",
-  "meta_title": "Best Water Softener for Your Home: How to Choose (2026 Guide)",
-  "meta_description": "How to choose the best water softener for your home: size by grains, NSF/ANSI 44 certification, salt efficiency, valve type, twin-tank vs single, iron, cost and local rules.",
+  "meta_title": "Best Water Softener: How to Choose the Right One (2026)",
+  "meta_description": "How to choose the best water softener: sizing by grains, NSF/ANSI 44 certification, salt efficiency, valve type, twin tanks, iron, cost and local rules.",
   "h1": "Best Water Softener for Your Home: How to Choose the Right One",
   "primary_keyword": "best water softener",
   "template": "Article",

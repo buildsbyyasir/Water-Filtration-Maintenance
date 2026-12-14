@@ -1,0 +1,36 @@
+// @generated from source/canvas/tool-anode-rod.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"age": "6", "smell": true, "soft": true, "last": "never", "war": "6"};
+const META = {"h1": "Water Heater Anode Rod Advisor", "lead": "A quick guide to when the anode rod matters — sulfur odor, softened water and tank life.", "assume": "Inspection intervals and approved anode types come from your water heater manual.", "limit": "Advice only; gas and electrical work must follow the manufacturer and local code.", "method": ["Answers map to inspection and replacement guidance", "Warranty compared with age for the cost decision"], "sources": ["Water heater manufacturer manuals", "State extension guidance on hydrogen sulfide in hot water"], "related": [{"label": "Rotten egg smell", "href": "prob-rotten-egg-odor.dc.html"}, {"label": "Water odor", "href": "prob-water-odor.dc.html"}], "next": [{"label": "Find a licensed plumber", "href": "LocalLookup.dc.html"}, {"label": "Diagnose the smell", "href": "prob-rotten-egg-odor.dc.html"}], "inTitle": "1. Your water heater", "outTitle": "2. What to do"};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('age', 'Water heater age', 'years'), F('war', 'Tank warranty', 'years'), Sel('last', 'Anode last inspected', [['never', 'Never / not sure'], ['recent', 'Within the manual’s interval'], ['old', 'Longer ago than the manual suggests']]), C('smell', 'Rotten-egg smell in hot water only'), C('soft', 'Water is softened')];
+    const age = n('age');
+    if (!(age >= 0)) r = { bad: true, error: 'Enter the water heater’s age.', fields };
+    else {
+      const notes = [];
+      if (s.smell) notes.push({ tone: 'warn', title: 'Hot-only sulfur odor:', text: 'often a reaction between a magnesium anode and sulfate. Manufacturers may approve an aluminum/zinc or powered anode — check before changing, as it can affect the warranty.' });
+      if (s.soft) notes.push({ tone: 'info', title: 'Softened water:', text: 'can consume anodes faster. Follow the manufacturer’s inspection interval for softened water if one is given.' });
+      if (s.last !== 'recent') notes.push({ tone: 'warn', title: 'Inspection due:', text: 'a depleted anode leaves the steel tank unprotected.' });
+      notes.push({ tone: 'info', title: 'Safety:', text: 'turn off power or gas and cold supply, relieve pressure and let water cool before any anode work; anodes are often seized — a plumber may be best.' });
+      r = { ok: true, fields, headLabel: 'Recommendation', headValue: s.smell ? 'Inspect anode — odor fix possible' : (s.last !== 'recent' ? 'Inspect the anode' : 'Keep to the manual’s schedule'), headSub: age > n('war') ? 'Beyond warranty: weigh anode replacement against the heater’s remaining life.' : 'Within warranty: confirm any anode change is permitted.',
+        tiles: [{ label: 'Heater age', value: age + ' yrs' }, { label: 'Warranty', value: s.war + ' yrs' }], notes };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;

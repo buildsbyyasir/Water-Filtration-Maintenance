@@ -130,7 +130,7 @@ PAGES = [
          guides=[{"label": "Uranium in well water", "href": "wq-uranium.dc.html"}, {"label": "Radon and VOCs in well water", "href": "wq-radon-voc.dc.html"}, {"label": "How ion-exchange softening works", "href": "tr-ion-exchange-softening.dc.html"}]),
 
     page(file='wq-copper.dc.html', url='/water-quality/copper-in-drinking-water',
-         title='Copper in Drinking Water: 1.3 mg/L Action Level, Blue-Green Stains',
+         title='Copper in Drinking Water: Limits, Stains & Fixes',
          desc='Copper enters tap water from corroding pipes. EPA’s 1.3 mg/L action level, the 1.0 mg/L secondary standard, blue-green stains, first-draw testing and fixes.',
          keyword='copper in drinking water', crumb='Copper in drinking water',
          h1='Copper in Drinking Water: Sources, Limits and How to Fix It',
@@ -155,8 +155,8 @@ PAGES = [
          guides=[{"label": "Water pH", "href": "wq-ph.dc.html"}, {"label": "Acid neutralizer filters", "href": "filt-acid-neutralizer.dc.html"}, {"label": "Lead in drinking water", "href": "wq-lead.dc.html"}]),
 
     page(file='wq-legionella.dc.html', url='/water-quality/legionella-in-home-water',
-         title='Legionella in Home Water Systems: Where It Grows & Prevention',
-         desc='Legionella bacteria grow in warm, stagnant water and spread through inhaled mist. Where it grows in homes, water-heater temperature, flushing and when to call a pro.',
+         title='Legionella in Home Water: Where It Grows & Prevention',
+         desc='Legionella grows in warm, stagnant water and spreads through inhaled mist. Where it grows in homes, water-heater settings, flushing and when to call a pro.',
          keyword='legionella in home water', crumb='Legionella in home water',
          h1='Legionella in Home Water Systems: Where It Grows and How to Prevent It',
          lead='Legionella is a bacterium that lives naturally in fresh water. It becomes a problem when it multiplies in building plumbing and people breathe in small droplets — from showers, hot tubs or humidifiers — that contain it.',
@@ -186,7 +186,7 @@ PAGES = [
 
     page(file='wq-chromium.dc.html', url='/water-quality/chromium-6-in-drinking-water',
          title='Chromium-6 (Hexavalent Chromium) in Drinking Water: Limits',
-         desc='EPA limits total chromium to 0.1 mg/L; California’s hexavalent chromium limit is 10 µg/L. Sources, testing chromium-6 vs total, and RO and anion exchange treatment.',
+         desc='EPA limits total chromium to 0.1 mg/L; California limits chromium-6 to 10 µg/L. Sources, testing chromium-6 vs total, and RO or anion exchange treatment.',
          keyword='chromium 6 in drinking water', crumb='Chromium-6 in drinking water',
          h1='Chromium-6 (Hexavalent Chromium) in Drinking Water',
          lead='Chromium exists in water mainly in two forms. Trivalent chromium (chromium-3) is a nutrient in small amounts; hexavalent chromium (chromium-6) is the more toxic form and the one people usually mean when they worry about chromium in tap water.',
@@ -209,8 +209,8 @@ PAGES = [
          guides=[{"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}, {"label": "MCL vs SMCL explained", "href": "wq-mcl-vs-smcl.dc.html"}]),
 
     page(file='wq-heavy-metals.dc.html', url='/water-quality/heavy-metals-in-drinking-water',
-         title='Heavy Metals in Drinking Water: Mercury, Cadmium, Barium, Selenium',
-         desc='EPA limits for mercury, cadmium, barium, selenium, antimony, beryllium and thallium in drinking water, their sources and the home filters certified to reduce them.',
+         title='Heavy Metals in Drinking Water: EPA Limits & Filters',
+         desc='EPA limits for mercury, cadmium, barium, selenium, antimony, beryllium and thallium in drinking water, their sources and certified home filters.',
          keyword='heavy metals in drinking water', crumb='Heavy metals in drinking water',
          h1='Heavy Metals in Drinking Water: Mercury, Cadmium, Barium, Selenium and More',
          lead='Lead, arsenic and copper get the most attention, but EPA also regulates several other metals. Most come from natural rock, mining, industry or corroding galvanized pipe, and most are uncommon in household water — which is why a lab test, not a guess, should decide whether you need treatment.',
@@ -242,7 +242,7 @@ PAGES = [
 
     page(file='wq-pesticides.dc.html', url='/water-quality/atrazine-and-pesticides-in-well-water',
          title='Atrazine & Pesticides in Well Water: EPA Limits and Filters',
-         desc='Atrazine, simazine, 2,4-D, glyphosate and alachlor limits in drinking water, which farm-area wells should test, and carbon filters certified for herbicide reduction.',
+         desc='Atrazine, simazine, 2,4-D, glyphosate and alachlor limits, which farm-area wells should test, and carbon filters certified to reduce herbicides.',
          keyword='atrazine in well water', crumb='Atrazine and pesticides',
          h1='Atrazine and Other Pesticides in Well Water',
          lead='Wells in farm country can pick up herbicides and insecticides that are applied to nearby fields, especially shallow wells, wells with damaged casings and wells close to mixing and loading areas.',
@@ -300,7 +300,7 @@ PAGES = [
 
     page(file='wq-cryptosporidium.dc.html', url='/water-quality/cryptosporidium-and-giardia',
          title='Cryptosporidium & Giardia in Water: Filters, Boiling & Wells',
-         desc='Cryptosporidium and Giardia are chlorine-resistant parasites. EPA treatment rules, who is at risk, boiling, and filters rated absolute 1 micron or NSF 53/58 cyst reduction.',
+         desc='Cryptosporidium and Giardia resist chlorine. EPA rules, who is at risk, boiling, and filters rated absolute 1 micron or certified for cyst reduction.',
          keyword='cryptosporidium in water', crumb='Cryptosporidium and Giardia',
          h1='Cryptosporidium and Giardia in Drinking Water',
          lead='Cryptosporidium and Giardia are microscopic parasites that come from human and animal waste. Their tough outer shells (cysts and oocysts) let them survive normal chlorine levels, so treatment depends on filtration or other barriers.',
@@ -325,8 +325,8 @@ PAGES = [
          guides=[{"label": "Boil water advisories", "href": "wq-boil-water.dc.html"}, {"label": "UV disinfection", "href": "tr-uv-disinfection.dc.html"}, {"label": "Coliform or E. coli positive", "href": "prob-bacteria-positive.dc.html"}]),
 
     page(file='wq-pfas-limits.dc.html', url='/water-quality/pfas-drinking-water-limits',
-         title='PFAS in Drinking Water: EPA Limits for PFOA & PFOS (2026 Status)',
-         desc='EPA’s 4.0 ppt limits for PFOA and PFOS, the 2029 deadline and May 2026 proposal to extend to 2031, the proposed rescission for four other PFAS, and home filters.',
+         title='PFAS in Drinking Water: PFOA & PFOS Limits (2026)',
+         desc='EPA’s 4.0 ppt limits for PFOA and PFOS, the 2029 deadline, the May 2026 proposals for 2031 and four other PFAS, and certified home filters.',
          keyword='pfas drinking water standards', crumb='PFAS drinking water limits',
          h1='PFAS in Drinking Water: EPA Limits for PFOA and PFOS and What Changed in 2026',
          lead='PFAS are a large family of long-lasting industrial chemicals. In 2024 EPA set the first enforceable federal limits for six of them in drinking water. In May 2026 EPA proposed changes, so it helps to know which parts are in force and which are only proposed.',
@@ -355,7 +355,7 @@ PAGES = [
          guides=[{"label": "PFAS water filters", "href": "filt-pfas.dc.html"}, {"label": "Reverse osmosis explained", "href": "tr-reverse-osmosis.dc.html"}, {"label": "How to read a Consumer Confidence Report", "href": "wq-ccr.dc.html"}]),
 
     page(file='wq-sodium.dc.html', url='/water-quality/sodium-and-chloride-in-water',
-         title='Sodium & Chloride in Drinking Water: Softener Salt and Limits',
+         title='Sodium & Chloride in Water: Limits and Softener Salt',
          desc='No federal MCL for sodium; EPA guidance of 20 mg/L for low-sodium diets and 30–60 mg/L taste range; chloride 250 mg/L. How much sodium a water softener adds.',
          keyword='sodium in drinking water', crumb='Sodium and chloride',
          h1='Sodium and Chloride in Drinking Water: Limits and Softener Salt',
@@ -380,8 +380,8 @@ PAGES = [
          guides=[{"label": "Hard water explained", "href": "wq-hardness.dc.html"}, {"label": "Salt-free conditioner vs softener", "href": "filt-salt-free-vs-softener.dc.html"}]),
 
     page(file='wq-sulfate.dc.html', url='/water-quality/sulfate-in-well-water',
-         title='Sulfate in Well Water: 250 mg/L Standard, Laxative Effect, Removal',
-         desc='Sulfate has a 250 mg/L secondary standard and a 500 mg/L EPA health advisory. Laxative effects, bitter taste, links to sulfur odor, and RO or anion exchange removal.',
+         title='Sulfate in Well Water: Limits, Effects & Removal',
+         desc='Sulfate has a 250 mg/L taste standard and a 500 mg/L EPA advisory. Laxative effects, bitter taste, sulfur odor and RO or anion exchange removal.',
          keyword='sulfate in well water', crumb='Sulfate in well water',
          h1='Sulfate in Well Water: Taste, Laxative Effect and Treatment',
          lead='Sulfate dissolves from gypsum and other minerals and is common in wells across the Great Plains and Midwest. At high levels it gives water a bitter taste and can have a laxative effect on people and animals who are not used to it.',
@@ -403,7 +403,7 @@ PAGES = [
 
     page(file='wq-asbestos.dc.html', url='/water-quality/asbestos-in-drinking-water',
          title='Asbestos in Drinking Water: AC Pipe, 7 MFL Limit and Filters',
-         desc='EPA limits asbestos fibers longer than 10 µm to 7 million fibers per liter. Asbestos-cement water mains, what the health risk is, and NSF/ANSI 53 asbestos reduction.',
+         desc='EPA limits asbestos fibers longer than 10 µm to 7 million per liter. Asbestos-cement water mains, the health risk and certified filters.',
          keyword='asbestos in drinking water', crumb='Asbestos in drinking water',
          h1='Asbestos in Drinking Water and Asbestos-Cement Pipe',
          lead='Many US water systems still have asbestos-cement (AC) mains installed between the 1940s and 1970s. As these pipes age, fibers can be released into the water, especially where water is aggressive to cement.',
@@ -446,7 +446,7 @@ _ROWS = [
 PAGES.append(page(
     file='wq-epa-standards.dc.html', url='/water-quality/epa-drinking-water-standards',
     title='EPA Drinking Water Standards: Full List of MCLs (2026)',
-    desc='Every EPA primary drinking water standard in one table — microbes, byproducts, metals, organics, PFAS and radionuclides — plus secondary standards and what MCL and MCLG mean.',
+    desc='Every EPA primary drinking water standard in one table — microbes, byproducts, metals, organics, PFAS, radionuclides — plus secondary standards.',
     keyword='epa drinking water standards', crumb='EPA drinking water standards',
     h1='EPA Drinking Water Standards: Every Primary and Secondary Limit in One Place',
     lead='Use this table to check any lab result or Consumer Confidence Report line against the federal limit. Limits are in milligrams per liter (mg/L) unless another unit is shown.',

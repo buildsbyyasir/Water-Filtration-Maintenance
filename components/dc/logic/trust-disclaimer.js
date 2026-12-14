@@ -1,0 +1,8 @@
+// @generated from source/canvas/trust-disclaimer.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Engineering & safety disclaimer", "lead": "What our information can and cannot replace.", "answer": "What our information can and cannot replace.", "chips": [["info", "Trust & legal"], ["ok", "Policy page"]], "emergency": null, "blocks": [{"t": "h2", "text": "Not a substitute for"}, {"t": "p", "text": "Certified laboratory results, licensed design, local permits, manufacturer instructions or emergency services."}, {"t": "h2", "text": "Electrical & septic hazards"}, {"t": "p", "text": "We never instruct homeowners to work on energized equipment or open or enter septic tanks."}, {"t": "h2", "text": "Water safety"}, {"t": "p", "text": "We never declare water safe; boiling does not remove chemical contaminants."}, {"t": "h2", "text": "Local rules"}, {"t": "p", "text": "State and county requirements control."}], "faq": [], "sources": ["WaterFiltrationMaintenance.com site policies"], "tools": [], "guides": [{"label": "About us", "href": "trust-about.dc.html"}, {"label": "Contact us", "href": "trust-contact.dc.html"}, {"label": "Editorial policy", "href": "trust-editorial-policy.dc.html"}, {"label": "Research & calculation methodology", "href": "Methodology.dc.html"}, {"label": "Corrections policy", "href": "trust-corrections.dc.html"}, {"label": "Privacy policy", "href": "trust-privacy.dc.html"}], "proTitle": "Questions about this policy?", "proCta": "Contact us"} }; }
+}
+
+export default Component;

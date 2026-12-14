@@ -7,8 +7,8 @@ WQA = 'Water Quality Association — Gold Seal product certification listings'
 
 PAGES = [
     dict(file='soft-best-water-softener.dc.html', url='/water-filtration/best-water-softener',
-         title='Best Water Softener for Your Home: How to Choose (2026 Guide)',
-         desc='How to choose the best water softener for your home: size by grains, NSF/ANSI 44 certification, salt efficiency, valve type, twin-tank vs single, iron, cost and local rules.',
+         title='Best Water Softener: How to Choose the Right One (2026)',
+         desc='How to choose the best water softener: sizing by grains, NSF/ANSI 44 certification, salt efficiency, valve type, twin tanks, iron, cost and local rules.',
          keyword='best water softener', crumb='Best water softener: how to choose',
          parent_label='Water Filtration', parent_file='hub-water-filtration.dc.html', parent_url='/water-filtration', active='filtration',
          chips=[["info", "Buying guide"], ["ok", "Uses our sizing calculator"]],
@@ -54,8 +54,8 @@ PAGES = [
          proTitle='Get softener installation quotes', proCta='Get local quotes'),
 
     dict(file='FilterFinder.dc.html', url='/tools/filter-compatibility-finder',
-         title='Replacement Water Filter Cartridge Guide: Sizes & Compatibility',
-         desc='Find the right replacement filter cartridge: standard housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and when to change it.',
+         title='Replacement Filter Cartridges: Sizes & Compatibility',
+         desc='Find the right replacement cartridge: housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and change intervals.',
          keyword='replacement water filter cartridge', crumb='Replacement filter cartridge guide',
          parent_label='Tools & Calculators', parent_file='ToolsHub.dc.html', parent_url='/tools', active='tools',
          chips=[["info", "Compatibility guide"]],

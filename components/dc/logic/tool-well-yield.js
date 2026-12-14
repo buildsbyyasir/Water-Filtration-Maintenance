@@ -1,0 +1,36 @@
+// @generated from source/canvas/tool-well-yield.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"swl": "40", "pwl": "95", "q": "6", "hrs": "2", "rec": "55", "mins": "60"};
+const META = {"h1": "Well Water Yield & Drawdown Recovery Calculator", "lead": "Turn the numbers from a well pumping test into drawdown, specific capacity and recovery — and understand what they say about your well.", "assume": "Levels are depths below a fixed reference point (usually the top of casing). Use measurements from the same test.", "limit": "Educational calculation; it does not certify a well’s yield.", "method": ["Drawdown = pumping water level − static water level", "Specific capacity = pumping rate ÷ drawdown", "Recovery % = water level regained ÷ drawdown × 100"], "sources": ["National Ground Water Association — well yield testing", "State well construction and yield-test procedures"], "related": [{"label": "Well storage & cistern calculator", "href": "tool-storage.dc.html"}, {"label": "Well pump sizing", "href": "tool-well-pump.dc.html"}, {"label": "Low-yield well solutions", "href": "well-low-yield-cistern.dc.html"}], "next": [{"label": "Size storage for a low-yield well", "href": "tool-storage.dc.html"}, {"label": "Find a licensed well professional", "href": "LocalLookup.dc.html"}]};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('swl', 'Static water level (before pumping)', 'ft'), F('pwl', 'Pumping water level (end of test)', 'ft'), F('q', 'Pumping rate during test', 'GPM'), F('hrs', 'Test length', 'hours'), F('rec', 'Water level after recovery period', 'ft'), F('mins', 'Recovery period', 'minutes')];
+    const a = n('swl'), b = n('pwl'), q = n('q'), h = n('hrs'), c = n('rec'), m = n('mins');
+    if (!(a >= 0 && b > a && q > 0 && h > 0)) r = { bad: true, error: 'Pumping level must be deeper than the static level, with a pumping rate and test length above 0.', fields };
+    else {
+      const dd = b - a, sc = q / dd, vol = q * 60 * h;
+      const recOk = isFinite(c) && c >= a && c <= b && m > 0;
+      const pct = recOk ? (b - c) / dd * 100 : null;
+      r = { ok: true, fields, headLabel: 'Specific capacity', headValue: sc.toFixed(2) + ' GPM per ft of drawdown', headSub: 'Drawdown ' + fmt(dd) + ' ft after pumping ' + fmt(vol) + ' gal' + (recOk ? ' · ' + fmt(pct) + '% recovered in ' + m + ' min' : ''),
+        tiles: [{ label: 'Drawdown', value: fmt(dd) + ' ft' }, { label: 'Water pumped', value: fmt(vol) + ' gal' }, { label: 'Recovery', value: recOk ? fmt(pct) + '%' : 'enter level' }],
+        steps: ['Drawdown = pumping level − static level = ' + fmt(dd) + ' ft', 'Specific capacity = ' + q + ' ÷ ' + fmt(dd) + ' = ' + sc.toFixed(2) + ' GPM/ft', 'Recovery % = (pumping level − level after recovery) ÷ drawdown'],
+        notes: [{ tone: 'warn', title: 'Not a certified yield test.', text: 'Sustainable yield needs a longer, properly measured pumping test by a licensed well professional, following your state’s procedure — often required for home sales or permits.' }] };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;

@@ -222,5 +222,8 @@ for (const f of fs.readdirSync(path.join(SRCDIR, 'diagrams'))) fs.copyFileSync(p
 fs.mkdirSync(path.join(OUT, 'public', 'images', 'states'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRCDIR, 'images', 'states'))) fs.copyFileSync(path.join(SRCDIR, 'images', 'states', f), path.join(OUT, 'public', 'images', 'states', f));
 
+// Registry for the React component compiler (scripts/content-build/compile-react.js)
+fs.writeFileSync(path.join(OUT, 'content', 'dc-registry.json'), JSON.stringify(Object.fromEntries(Object.entries(REG).map(([n, d]) => [n, { ast: d.ast, defaults: d.defaults, code: SOURCES[n] || null }]))));
+fs.writeFileSync(path.join(OUT, 'content', 'dc-maps.json'), JSON.stringify({ link: LINK, src: SRC }));
 console.log(JSON.stringify({ pages: out.length, interactive: out.filter(p => p.bundle).length, faqPages: out.filter(p => p.faq.length).length,
   unmapped: [...unmapped], problems }, null, 1));

@@ -22,7 +22,7 @@
       if (sel && sel.value) window.location.href = sel.value;
       return;
     }
-    if (f.getAttribute('onsubmit') === 'return false') {
+    if (f.getAttribute('onsubmit') === 'return false' || f.getAttribute('data-dc-inline-submit') === 'return false') {
       e.preventDefault();
       var note = f.querySelector('[data-form-note]');
       if (!note) {
