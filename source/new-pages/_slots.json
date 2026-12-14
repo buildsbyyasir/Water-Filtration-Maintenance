@@ -286,5 +286,275 @@
   "name": "septic-high-water-alarm-panel",
   "alt": "Septic high-water alarm panel with a red light mounted on a post outside a house",
   "brief": "Real-looking photo: weatherproof alarm box with red beacon on a post near a septic area, snow-free lawn. No brand names."
+ },
+ {
+  "page": "prob-water-softener-problems.dc.html",
+  "url": "/problems/water-softener-problems",
+  "after": "Symptom, cause and fix",
+  "kind": "diagram",
+  "name": "water-softener-troubleshooting-flowchart",
+  "alt": "Water softener troubleshooting flowchart: hard water, salt not dropping, brine tank full, salty taste and leaks with first checks for each",
+  "brief": "Flowchart: start at symptom → first check (salt/bypass/bridge/drain line/setting) → if not fixed → call pro. Mobile vertical, color by symptom."
+ },
+ {
+  "page": "prob-water-softener-problems.dc.html",
+  "url": "/problems/water-softener-problems",
+  "after": "Salt bridges and salt mushing",
+  "kind": "image",
+  "name": "water-softener-salt-bridge-brine-tank",
+  "alt": "Salt bridge in a water softener brine tank: hard salt crust with an empty gap above the brine",
+  "brief": "Cutaway-style real photo or illustration of an open brine tank showing a crusted salt layer and hollow gap beneath; broom handle nearby. No logos."
+ },
+ {
+  "page": "home-sewer-line-replacement.dc.html",
+  "url": "/maintenance/sewer-line-replacement",
+  "after": "Reading the camera results",
+  "kind": "diagram",
+  "name": "sewer-line-repair-or-replace-decision",
+  "alt": "Decision chart from camera findings to sewer repair method: spot repair, lining, bursting or replacement",
+  "brief": "Decision tree using camera findings: single defect → spot repair; continuous cracks → CIPP; collapse → bursting; belly/slope → trench. Mobile vertical."
+ },
+ {
+  "page": "home-sewer-line-replacement.dc.html",
+  "url": "/maintenance/sewer-line-replacement",
+  "after": "Costs to expect",
+  "kind": "image",
+  "name": "sewer-line-replacement-excavation-pvc-pipe",
+  "alt": "Open trench in a front yard with a new PVC sewer line being laid toward the street",
+  "brief": "Real-looking photo: narrow excavated trench, new white PVC sewer pipe with fittings, mini excavator in background, cones. No company logos."
+ },
+ {
+  "page": "well-pump-repair.dc.html",
+  "url": "/well-water/well-pump-repair-or-replace",
+  "after": "Symptom finder",
+  "kind": "diagram",
+  "name": "well-pump-symptom-cause-chart",
+  "alt": "Well pump symptom chart: no water, low pressure, short cycling, constant running, air in water, sandy water with likely causes",
+  "brief": "Grid/cards of 6 symptoms with icon + top 2 causes + who to call. Mobile stacked."
+ },
+ {
+  "page": "well-pump-repair.dc.html",
+  "url": "/well-water/well-pump-repair-or-replace",
+  "after": "Repair or replace the pump?",
+  "kind": "image",
+  "name": "well-pump-pressure-switch-control-box-technician",
+  "alt": "Well technician testing a pressure switch and control box beside a pressure tank with a multimeter",
+  "brief": "Real-looking photo: gloved technician with multimeter at a wall-mounted control box and pressure switch near a blue pressure tank. No logos, face not in focus."
+ },
+ {
+  "page": "well-low-yield-cistern.dc.html",
+  "url": "/well-water/low-yield-well-solutions",
+  "after": "How a cistern system works",
+  "kind": "diagram",
+  "name": "low-yield-well-cistern-booster-pump-system",
+  "alt": "Low-yield well storage system: well pump fills a cistern slowly, level switch, booster pump and pressure tank supply the house",
+  "brief": "Flow diagram: well → slow fill line → cistern (high/low float) → booster pump → pressure tank → house; note \"pump-saver / low-water cutoff\". Mobile vertical."
+ },
+ {
+  "page": "well-low-yield-cistern.dc.html",
+  "url": "/well-water/low-yield-well-solutions",
+  "after": "Other ways to deal with a low-yield well",
+  "kind": "image",
+  "name": "water-storage-cistern-booster-pump-basement",
+  "alt": "Polyethylene water storage tank with a booster pump and pressure tank in a basement",
+  "brief": "Real-looking photo: large white poly storage tank, small booster pump and blue pressure tank on a concrete floor, plumbing visible. No logos."
+ },
+ {
+  "page": "filt-fridge-brands.dc.html",
+  "url": "/water-filtration/refrigerator-water-filter-by-brand",
+  "after": "Where to find your refrigerator model number",
+  "kind": "diagram",
+  "name": "refrigerator-model-number-and-filter-locations",
+  "alt": "Where refrigerator water filters and model number labels are usually located: inside top, back corner, base grille and door",
+  "brief": "Fridge outline with 4 common filter locations (inside upper right, back-left corner, base grille, door) and model label spots. Mobile-friendly."
+ },
+ {
+  "page": "filt-fridge-brands.dc.html",
+  "url": "/water-filtration/refrigerator-water-filter-by-brand",
+  "after": "Spotting counterfeit filters",
+  "kind": "image",
+  "name": "replacing-refrigerator-water-filter-inside-fridge",
+  "alt": "Hand replacing a twist-in refrigerator water filter inside the fresh-food compartment",
+  "brief": "Real-looking photo: hand twisting a cylindrical filter into an internal housing at the top of a fridge interior; no brand marks visible."
+ },
+ {
+  "page": "well-pressure-gauge.dc.html",
+  "url": "/well-water/water-pressure-gauge",
+  "after": "Reading a normal pump cycle",
+  "kind": "diagram",
+  "name": "well-pressure-gauge-cut-in-cut-out-cycle",
+  "alt": "Pressure gauge readings over a well pump cycle: falling to cut-in, pump on, rising to cut-out, pump off",
+  "brief": "Line graph of pressure vs time with labeled cut-in, cut-out and drawdown; gauge dial inset showing e.g. 40/60 marks. Mobile layout."
+ },
+ {
+  "page": "well-pressure-gauge.dc.html",
+  "url": "/well-water/water-pressure-gauge",
+  "after": "Gauge replacement cost",
+  "kind": "image",
+  "name": "well-pressure-gauge-tank-tee-closeup",
+  "alt": "Close-up of a well pressure gauge on a tank tee reading about 50 psi next to the pressure switch",
+  "brief": "Real-looking macro photo: brass tank tee with round 0–100 psi gauge, pressure switch cover beside it, blue tank edge. No logos."
+ },
+ {
+  "page": "bg-well-pumps.dc.html",
+  "url": "/products/well-pumps",
+  "after": "Pump types at a glance",
+  "kind": "diagram",
+  "name": "well-pump-types-submersible-jet-constant-pressure",
+  "alt": "Comparison of well pump types: submersible in a deep well, shallow-well jet pump, deep-well jet pump and constant-pressure VFD system",
+  "brief": "Four mini cross-sections side by side (mobile stacked) with water table line and pump location. Labels only."
+ },
+ {
+  "page": "bg-well-pumps.dc.html",
+  "url": "/products/well-pumps",
+  "after": "What replacement costs",
+  "kind": "image",
+  "name": "submersible-well-pump-and-motor-on-workbench",
+  "alt": "Stainless submersible well pump and motor with drop pipe fitting laid on a workbench before installation",
+  "brief": "Real-looking photo: long stainless submersible pump/motor assembly, coiled wire, torque arrestor on a bench. No logos."
+ },
+ {
+  "page": "brand-aquasana.dc.html",
+  "url": "/products/brands/aquasana",
+  "after": "How to read an Aquasana data sheet",
+  "kind": "diagram",
+  "name": "how-to-read-water-filter-performance-data-sheet",
+  "alt": "Annotated water filter performance data sheet: model number, standards, contaminant reduction table, rated capacity, flow and pressure limits",
+  "brief": "Generic annotated data-sheet mockup (no brand) with callouts 1–5 on model, standards, reduction table, capacity, operating limits. Mobile."
+ },
+ {
+  "page": "brand-aquasana.dc.html",
+  "url": "/products/brands/aquasana",
+  "after": "Maintenance",
+  "kind": "image",
+  "name": "under-sink-filter-cartridge-change-kitchen",
+  "alt": "Hand changing an under-sink water filter cartridge in a kitchen cabinet",
+  "brief": "Real-looking photo: open sink cabinet, hand removing a slim cartridge from an under-sink manifold. No brand marks."
+ },
+ {
+  "page": "sep-maintenance-guide.dc.html",
+  "url": "/septic/septic-system-maintenance",
+  "after": "Maintenance calendar",
+  "kind": "diagram",
+  "name": "septic-maintenance-calendar-monthly-yearly",
+  "alt": "Septic maintenance calendar: monthly drain field walk, yearly filter check, inspection every 1–3 years, pumping every 3–5 years",
+  "brief": "Circular or timeline calendar graphic with 4 rings/tiers and icons. Mobile vertical timeline."
+ },
+ {
+  "page": "sep-maintenance-guide.dc.html",
+  "url": "/septic/septic-system-maintenance",
+  "after": "Protect the drain field",
+  "kind": "image",
+  "name": "septic-drain-field-lawn-grass-only",
+  "alt": "Healthy lawn over a septic drain field with marker flags and no vehicles or structures",
+  "brief": "Real-looking photo: green grass area with subtle trench lines and small marker flags, house in background, no cars. No logos."
+ },
+ {
+  "page": "filt-emergency-purification.dc.html",
+  "url": "/water-filtration/emergency-and-backcountry-water-purification",
+  "after": "Disinfecting with household bleach",
+  "kind": "diagram",
+  "name": "emergency-water-purification-methods-chart",
+  "alt": "Emergency water purification options compared: boiling, bleach, filters, tablets — what each kills or removes and how long it takes",
+  "brief": "Comparison matrix: rows boiling/bleach/filter ≤1 micron/chlorine dioxide tablets; columns bacteria, viruses, Giardia, Crypto, chemicals, time. Check/cross icons. Mobile stacked cards."
+ },
+ {
+  "page": "filt-emergency-purification.dc.html",
+  "url": "/water-filtration/emergency-and-backcountry-water-purification",
+  "after": "How much water to store",
+  "kind": "image",
+  "name": "emergency-water-kit-bleach-filter-containers",
+  "alt": "Emergency water kit: sealed water containers, unscented bleach, dropper, portable filter and a pot for boiling",
+  "brief": "Real-looking flat-lay photo on a table: 1-gallon jugs, unscented bleach bottle (no brand), eyedropper, portable filter, stainless pot. No logos."
+ },
+ {
+  "page": "home-drain-cleaning-service.dc.html",
+  "url": "/maintenance/drain-cleaning-services",
+  "after": "Try this first for a single slow drain",
+  "kind": "diagram",
+  "name": "which-drain-clog-is-it-branch-vs-main-line",
+  "alt": "Diagram showing a single-fixture branch clog versus a main sewer line clog affecting several drains",
+  "brief": "House plumbing cutaway: one sink clog (local) vs backup at lowest drain from main line clog; labels \"call a pro\". Mobile."
+ },
+ {
+  "page": "home-drain-cleaning-service.dc.html",
+  "url": "/maintenance/drain-cleaning-services",
+  "after": "Comparing providers",
+  "kind": "image",
+  "name": "plumber-drain-snake-cleanout",
+  "alt": "Plumber feeding a drain cleaning machine cable into a basement cleanout",
+  "brief": "Real-looking photo: drum drain machine, cable entering a floor cleanout, gloved hands. No company logos, no face."
+ },
+ {
+  "page": "tr-deionization.dc.html",
+  "url": "/treatment/deionized-water",
+  "after": "Two-bed vs mixed-bed",
+  "kind": "diagram",
+  "name": "deionization-cation-anion-resin-exchange",
+  "alt": "Deionization: cation resin swaps metals for hydrogen ions, anion resin swaps anions for hydroxide ions, which combine into pure water",
+  "brief": "Two-step resin diagram: H+ from cation bed + OH− from anion bed → H₂O; ions captured listed. Mobile vertical."
+ },
+ {
+  "page": "tr-deionization.dc.html",
+  "url": "/treatment/deionized-water",
+  "after": "Common uses",
+  "kind": "image",
+  "name": "portable-deionized-water-system-car-wash",
+  "alt": "Portable deionized water tank with a TDS meter used for a spot-free car rinse",
+  "brief": "Real-looking photo: blue DI resin tank on a cart with hose and inline TDS meter reading 000, car in background. No logos."
+ },
+ {
+  "page": "filt-refrigerator-filters.dc.html",
+  "url": "/water-filtration/refrigerator-water-filters",
+  "after": "What to verify before buying",
+  "kind": "diagram",
+  "name": "refrigerator-filter-certification-check-steps",
+  "alt": "Steps to verify a refrigerator water filter certification on the certifier’s listing",
+  "brief": "Four-step graphic: find model on box → open NSF/WQA/IAPMO listing → match model → check contaminants listed. Mobile."
+ },
+ {
+  "page": "filt-refrigerator-filters.dc.html",
+  "url": "/water-filtration/refrigerator-water-filters",
+  "after": "Genuine vs generic",
+  "kind": "image",
+  "name": "refrigerator-water-filter-box-certification-mark",
+  "alt": "Refrigerator water filter box held up to show the certification mark and model number",
+  "brief": "Real-looking photo: hand holding a plain unbranded filter box, visible generic certification seal area and model text (no real brand). "
+ },
+ {
+  "page": "sep-cesspools.dc.html",
+  "url": "/septic/cesspools",
+  "after": "Cesspool, septic tank and seepage pit",
+  "kind": "diagram",
+  "name": "cesspool-vs-septic-tank-vs-seepage-pit",
+  "alt": "Cross-sections comparing a cesspool, a septic tank with drain field and a septic tank with seepage pit",
+  "brief": "Three side-by-side (mobile stacked) cross-sections with labels showing where solids settle and how effluent reaches soil/groundwater."
+ },
+ {
+  "page": "sep-cesspools.dc.html",
+  "url": "/septic/cesspools",
+  "after": "Upgrading",
+  "kind": "image",
+  "name": "old-cesspool-concrete-ring-lid-yard",
+  "alt": "Old concrete cesspool lid in a backyard next to marked area for a new septic system",
+  "brief": "Real-looking photo: round concrete lid in grass, survey flags nearby suggesting a planned septic upgrade. No people, no logos."
+ },
+ {
+  "page": "home-utility-pumps.dc.html",
+  "url": "/maintenance/utility-transfer-and-trash-pumps",
+  "after": "Which pump for which job",
+  "kind": "diagram",
+  "name": "utility-vs-transfer-vs-trash-pump-comparison",
+  "alt": "Comparison of utility, transfer, trash and sump pumps by solids handling, power source and typical use",
+  "brief": "Four pump icons with bars for solids size, flow and portability; small use-case pictograms. Mobile stacked cards."
+ },
+ {
+  "page": "home-utility-pumps.dc.html",
+  "url": "/maintenance/utility-transfer-and-trash-pumps",
+  "after": "Safety",
+  "kind": "image",
+  "name": "portable-utility-pump-draining-water-heater",
+  "alt": "Portable electric utility pump with garden hose draining water from a water heater",
+  "brief": "Real-looking photo: small utility pump on floor, hoses connected to water heater drain valve and leading outside. No logos."
  }
 ]

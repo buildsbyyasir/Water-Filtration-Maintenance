@@ -100,8 +100,20 @@ def rewrite(target, rw, man, slots):
     if target not in snap:
         snap[target] = [b for b in page['blocks'] if b['t'] in ('image', 'diagram', 'photo')]
         json.dump(snap, open(SNAP, 'w'), ensure_ascii=False, indent=1)
+    origf = os.path.join(ROOT, 'source', 'new-pages', '_orig_snapshot.json')
+    orig = json.load(open(origf)) if os.path.exists(origf) else {}
+    if target not in orig:
+        orig[target] = page
+        json.dump(orig, open(origf, 'w'), ensure_ascii=False, indent=1)
+    o = orig[target]
     blocks, last_h2 = [], ''
     for b in rw['blocks']:
+        if b['t'] == 'orig_all':
+            for ob in o['blocks']:
+                if ob['t'] == 'h2':
+                    last_h2 = ob['text']
+                blocks.append(ob)
+            continue
         if b['t'] == 'media':
             if b['i'] < len(snap[target]):
                 blocks.append(snap[target][b['i']])
@@ -116,6 +128,9 @@ def rewrite(target, rw, man, slots):
         if k in rw:
             page[k] = rw[k]
     page['blocks'] = blocks
+    for k in ('faq', 'sources', 'guides', 'tools'):
+        if k + '_add' in rw:
+            page[k] = o.get(k, []) + [x for x in rw[k + '_add'] if x not in o.get(k, [])]
     js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
     s = s[:m.start(1)] + js + s[m.end(1):]
     if rw.get('title'):

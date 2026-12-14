@@ -24,3 +24,5 @@ CERT_STEPS = OL("Find the exact model number on the unit or in the manual.",
                 "Look it up on the certifier’s own listing — NSF, WQA or IAPMO R&T.",
                 "Check which contaminants are listed: “tested to” a standard is not the same as “certified to” it.",
                 "Compare the certified capacity and flow rate with the marketing claims.")
+
+def ORIG(): return {"t": "orig_all"}

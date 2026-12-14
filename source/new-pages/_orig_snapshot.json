@@ -1,0 +1,5255 @@
+{
+ "bg-water-softeners.dc.html": {
+  "h1": "Water Softener Buying Guide: How to Choose the Right Size and Type",
+  "lead": "A water softener is a long-term purchase that runs every few days for a decade or more. Getting four things right — your hardness and iron numbers, grain capacity, control valve and certification — matters more than the brand name on the tank.",
+  "answer": "Test your water for hardness and iron first, multiply hardness by daily water use to get the grains removed per day, and choose a capacity that regenerates every few days at an efficient salt setting. Prefer a metered (demand-initiated) valve and an NSF/ANSI 44 certification on the certifier’s listing. Angi’s 2026 data puts a typical installed softener at about $1,500.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify and tools to size your own system. Product claims appear only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "How a water softener works"
+   },
+   {
+    "t": "p",
+    "text": "An ion-exchange softener passes water through a tank of resin beads. Calcium and magnesium — the minerals that make water hard — stick to the beads and sodium (or potassium) is released in their place. When the beads are full, the softener regenerates: it rinses them with brine from the salt tank, flushes the hardness to the drain and starts again."
+   },
+   {
+    "t": "image",
+    "src": "/_blob/0be2474cc112342aad2cea39c4e796dc",
+    "alt": "Residential water softener resin tank with control valve next to a brine tank, plumbed with a bypass valve. Labels: Resin tank, Control valve, Brine tank, Softener salt, Drain line.",
+    "caption": "Residential water softener resin tank with control valve next to a brine tank, plumbed with a bypass valve. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "How regeneration works."
+   },
+   {
+    "t": "h2",
+    "text": "Step 1: Test your water"
+   },
+   {
+    "t": "p",
+    "text": "Sizing starts with numbers, not guesses. City water customers can find hardness in the utility’s annual water quality report or by asking the utility; well owners need a test that includes hardness, iron and manganese, and pH."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Hardness (mg/L as CaCO₃)",
+     "Grains per gallon",
+     "USGS class"
+    ],
+    "rows": [
+     [
+      "0 – 60",
+      "0 – 3.5",
+      "Soft"
+     ],
+     [
+      "61 – 120",
+      "3.6 – 7.0",
+      "Moderately hard"
+     ],
+     [
+      "121 – 180",
+      "7.1 – 10.5",
+      "Hard"
+     ],
+     [
+      "Over 180",
+      "Over 10.5",
+      "Very hard"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "To convert, divide mg/L by 17.1 to get grains per gallon. Iron matters too: most manufacturers add an allowance for iron when sizing, and above the valve’s stated iron limit you need an iron filter first."
+   },
+   {
+    "t": "h2",
+    "text": "Step 2: Size the grain capacity"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Compensated hardness = hardness in grains per gallon, plus the manufacturer’s allowance for iron.",
+     "Daily grains = compensated hardness × gallons of water your household uses per day.",
+     "Choose a softener whose capacity at an efficient salt setting covers several days of daily grains, so it regenerates every few days rather than daily."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Oversizing wastes money and lets resin sit unused; undersizing means daily regenerations and high salt use. Our softener sizing calculator does this arithmetic with your own numbers."
+   },
+   {
+    "t": "h2",
+    "text": "Step 3: Choose the control valve"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Valve type",
+     "How it decides to regenerate",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Metered (demand-initiated)",
+      "Counts gallons used, regenerates when capacity is nearly used",
+      "Most homes — uses less salt and water"
+     ],
+     [
+      "Timer (clock)",
+      "Regenerates on a fixed schedule",
+      "Very steady water use only"
+     ],
+     [
+      "Twin-tank",
+      "One tank regenerates while the other serves",
+      "Large families, continuous soft water, high hardness"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "EPA’s WaterSense guidance notes that demand-initiated units are more efficient than fixed-schedule softeners. The voluntary efficiency rating in NSF/ANSI 44 requires a softener to use 5.0 gallons of water or less per 1,000 grains of hardness removed."
+   },
+   {
+    "t": "h2",
+    "text": "Step 4: Verify certification"
+   },
+   {
+    "t": "p",
+    "text": "NSF/ANSI 44 is the standard for residential cation-exchange softeners (WQA S-100 is the equivalent). Some models are also certified for barium or radium reduction. Check the exact model on the certifier’s listing:"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or in the manual.",
+     "Look it up on the certifier’s own listing — NSF, WQA or IAPMO R&T.",
+     "Check which contaminants are listed: “tested to” a standard is not the same as “certified to” it.",
+     "Compare the certified capacity and flow rate with the marketing claims."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What it costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Typical installed softener",
+      "National average about $1,500",
+      "Angi (2026)"
+     ],
+     [
+      "Single-tank ion exchange",
+      "$500 – $1,700",
+      "Angi (2026)"
+     ],
+     [
+      "Twin-tank ion exchange",
+      "$1,000 – $5,000",
+      "Angi (2026)"
+     ],
+     [
+      "Repair if something fails",
+      "$150 – $600 typical",
+      "HomeGuide"
+     ],
+     [
+      "Renting instead of buying",
+      "$20 – $50 a month",
+      "Angi"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Salt, potassium and sodium"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Sodium chloride pellets are the most common and least expensive salt.",
+     "Potassium chloride works in most softeners and adds no sodium, but costs more and may need a higher salt setting.",
+     "If sodium intake is a concern, many homes leave the kitchen cold tap unsoftened or add an RO faucet.",
+     "Some communities restrict softeners that discharge brine — check local rules before you buy."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Installation checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "A drain within reach for regeneration water, with an air gap where code requires it.",
+     "A bypass valve so the house keeps water during service.",
+     "An outlet for the control valve (unless it is a non-electric model).",
+     "Space for the resin tank and brine tank, protected from freezing.",
+     "Outdoor hose bibs and the kitchen cold tap left unsoftened if you prefer."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Salt-free “softeners” are not softeners:",
+    "text": "conditioners do not remove hardness, so a hardness test will not change. Read our comparison before choosing one."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size water softener do I need?",
+    "a": "Multiply your hardness in grains per gallon (plus any iron allowance) by daily water use, then choose a capacity that covers several days between regenerations. Our sizing calculator does the math."
+   },
+   {
+    "q": "Is a metered water softener better?",
+    "a": "For most homes, yes. EPA’s WaterSense guidance says demand-initiated units are more efficient than fixed-schedule ones."
+   },
+   {
+    "q": "What certification should a water softener have?",
+    "a": "NSF/ANSI 44 (or WQA S-100) on the certifier’s own listing for the exact model."
+   },
+   {
+    "q": "How much does a water softener cost?",
+    "a": "Angi’s 2026 data puts a typical installation around $1,500; single-tank systems run $500–$1,700 and twin-tank $1,000–$5,000."
+   },
+   {
+    "q": "Can I use potassium instead of salt?",
+    "a": "Most softeners accept potassium chloride. It adds no sodium but costs more and may need a higher salt setting."
+   },
+   {
+    "q": "Do I need a softener if I have a well?",
+    "a": "Only if your test shows hardness high enough to cause scale or spotting. Test for iron and manganese too, since they change what you need."
+   }
+  ],
+  "sources": [
+   "USGS — Hardness of water",
+   "US EPA WaterSense — Water softeners technical sheet (NSF/ANSI 44 efficiency rating; IAPMO/ANSI Z601)",
+   "NSF — NSF/ANSI 44 residential cation exchange water softeners",
+   "Angi — water softener installation cost (2026 data), checked Dec 14, 2026",
+   "HomeGuide — water softener repair cost, checked Dec 14, 2026",
+   "Angi — water softener rental cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Softener salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Compare products side by side",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Salt-free conditioner vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   },
+   {
+    "label": "Water softener installation cost",
+    "href": "CostGuide.dc.html"
+   },
+   {
+    "label": "Water softener repair",
+    "href": "soft-repair-cost.dc.html"
+   },
+   {
+    "label": "Water softener salt",
+    "href": "filt-softener-salt.dc.html"
+   },
+   {
+    "label": "High-efficiency water softeners",
+    "href": "soft-high-efficiency.dc.html"
+   },
+   {
+    "label": "Best water softener guide",
+    "href": "soft-best-water-softener.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "tr-whole-house-vs-pou.dc.html": {
+  "h1": "Whole-House Water Filtration System vs Point-of-Use: Which Do You Need?",
+  "lead": "A whole-house (point-of-entry) system treats water where it enters the home, so every shower, appliance and tap gets the same water. A point-of-use filter treats water at one tap — usually the kitchen. The right choice depends on what is in your water, not on which sounds better.",
+  "answer": "Use whole-house treatment for problems that affect the whole house — chlorine taste, sediment, hardness, iron, sulfur odor or bacteria in a well. Use a certified point-of-use filter at the drinking tap for health contaminants you only need to remove from drinking and cooking water, such as lead, PFAS, nitrate or arsenic. Many homes do both.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "A whole-house train with a point-of-use RO for drinking water."
+   },
+   {
+    "t": "h2",
+    "text": "Match the treatment to the problem"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Problem",
+     "Best fit",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Chlorine or chloramine taste and odor",
+      "Whole-house carbon",
+      "Affects showers and every tap"
+     ],
+     [
+      "Sand, grit, sediment",
+      "Whole-house sediment filter",
+      "Protects fixtures and appliances"
+     ],
+     [
+      "Hardness and scale",
+      "Whole-house softener",
+      "Scale forms in heaters and pipes"
+     ],
+     [
+      "Iron, manganese, rotten-egg odor",
+      "Whole-house iron or sulfur filter",
+      "Staining and odor everywhere"
+     ],
+     [
+      "Bacteria in a private well",
+      "Whole-house UV (with pre-filtration)",
+      "Every tap must be safe"
+     ],
+     [
+      "Radon in well water",
+      "Whole-house aeration or carbon",
+      "Released into air from all water use"
+     ],
+     [
+      "Lead from home plumbing",
+      "Point-of-use filter certified for lead",
+      "Lead can enter after a whole-house system"
+     ],
+     [
+      "PFAS, nitrate, arsenic, fluoride",
+      "Point-of-use RO or certified filter",
+      "Drinking and cooking water is the exposure"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Pros and cons"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Whole-house (point-of-entry)",
+      "t": "Treats every tap, shower and appliance; protects water heaters and fixtures. Costs more, must be sized for peak flow and needs a bypass, space and sometimes a drain."
+     },
+     {
+      "h": "Point-of-use",
+      "t": "Lower cost, easy to certify for specific health contaminants, simple filter changes. Treats only the taps it serves."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What each costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Whole-house filtration system, installed",
+      "$1,129 – $3,540 (average $2,272)",
+      "HomeAdvisor (2026)"
+     ],
+     [
+      "Whole-house filtration, by type",
+      "$850 – $5,400",
+      "HomeGuide"
+     ],
+     [
+      "Under-sink filter, installed",
+      "$170 – $580",
+      "HomeGuide"
+     ],
+     [
+      "Under-sink reverse osmosis, installed",
+      "$300 – $950",
+      "HomeGuide"
+     ],
+     [
+      "Whole-house maintenance",
+      "$50 – $300 a year",
+      "HomeAdvisor"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Sizing a whole-house system"
+   },
+   {
+    "t": "p",
+    "text": "Whole-house equipment is sized by flow rate: the gallons per minute your home draws when several fixtures run at once. A system that is too small drops water pressure. Use our peak-flow calculator, then compare it with each system’s rated service flow — not its maximum flow."
+   },
+   {
+    "t": "h2",
+    "text": "When to combine both"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Well water with hardness and bacteria, plus nitrate: softener and UV for the house, RO at the kitchen tap.",
+     "City water with chloramine taste and old plumbing: whole-house catalytic carbon, plus a lead-certified filter at the tap.",
+     "PFAS detected in the utility’s report: a certified point-of-use filter is usually the most cost-effective first step."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Start with a test:",
+    "text": "city customers can read the utility’s annual Consumer Confidence Report; private well owners need a state-certified lab test. Buy treatment for what is actually in the water."
+   },
+   {
+    "t": "h2",
+    "text": "Certifications to look for"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Standard",
+     "Covers"
+    ],
+    "rows": [
+     [
+      "NSF/ANSI 42",
+      "Aesthetic effects such as chlorine taste and odor, particulates"
+     ],
+     [
+      "NSF/ANSI 53",
+      "Health effects such as lead, cysts and VOCs"
+     ],
+     [
+      "NSF/ANSI 58",
+      "Reverse osmosis systems"
+     ],
+     [
+      "NSF/ANSI 55",
+      "UV systems (Class A for disinfection)"
+     ],
+     [
+      "NSF/ANSI 44",
+      "Water softeners"
+     ],
+     [
+      "NSF/ANSI 401",
+      "Selected emerging contaminants"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a whole-house water filter worth it?",
+    "a": "It is worth it for problems that affect every tap — sediment, chlorine taste, hardness, iron or well bacteria. For drinking-water contaminants only, a certified point-of-use filter costs far less."
+   },
+   {
+    "q": "Does a whole-house filter remove lead?",
+    "a": "Lead usually comes from plumbing inside or near the home, after a whole-house system. A filter certified for lead at the drinking tap is the safer choice."
+   },
+   {
+    "q": "How much does a whole-house water filtration system cost?",
+    "a": "HomeAdvisor’s 2026 range is $1,129 to $3,540 installed; HomeGuide reports $850 to $5,400 depending on the type."
+   },
+   {
+    "q": "Will a whole-house filter lower my water pressure?",
+    "a": "Only if it is undersized or clogged. Size it for your peak flow and change filters on schedule."
+   },
+   {
+    "q": "Can I have both?",
+    "a": "Yes. Many homes use whole-house treatment for the house and a point-of-use filter for drinking water."
+   },
+   {
+    "q": "Which is better for a private well?",
+    "a": "Usually both: whole-house treatment for hardness, iron or bacteria, and point-of-use treatment for drinking-water contaminants such as nitrate or arsenic."
+   }
+  ],
+  "sources": [
+   "US EPA — Consumer Confidence Reports; Private drinking water wells",
+   "NSF International — home water treatment standards and certified product listings",
+   "HomeAdvisor — home water filtration system cost (2026), checked Dec 14, 2026",
+   "HomeGuide — water filtration system and reverse osmosis cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "System builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Bottled water vs filter cost",
+    "href": "tool-tco.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Whole-house water filters buying guide",
+    "href": "bg-whole-house-filters.dc.html"
+   },
+   {
+    "label": "Whole-house water filter cost",
+    "href": "cost-whole-house-water-filter.dc.html"
+   },
+   {
+    "label": "Under-sink reverse osmosis",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "Well water treatment train",
+    "href": "filt-treatment-train.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-sewer-line-cost.dc.html": {
+  "h1": "Sewer Line Repair and Replacement Cost: Methods, Prices and What to Check First",
+  "lead": "The building sewer — the pipe from your house to the city main or septic tank — is usually the homeowner’s responsibility. Roots, sags, cracks and offset joints are the common failures, and the repair method changes the price more than anything else.",
+  "answer": "HomeAdvisor and Angi put typical sewer line replacement at about $1,388 to $5,323, averaging about $3,319. Trenchless methods run roughly $60 to $250 per linear foot, and a cracked-pipe spot repair $600 to $1,050 (Angi). A camera inspection should come before any repair decision.",
+  "chips": [
+   [
+    "info",
+    "Cost guide · sourced"
+   ],
+   [
+    "ok",
+    "Every figure dated"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Job",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Sewer line replacement",
+      "$1,388 – $5,323 (average about $3,319)",
+      "HomeAdvisor / Angi"
+     ],
+     [
+      "Trenchless replacement or lining",
+      "$60 – $250 per linear foot",
+      "Angi"
+     ],
+     [
+      "Cured-in-place lining (CIPP)",
+      "$80 – $250 per linear foot",
+      "Angi"
+     ],
+     [
+      "Cracked pipe spot repair",
+      "$600 – $1,050",
+      "Angi (2026)"
+     ],
+     [
+      "Sewer trap replacement",
+      "$1,500 – $3,000",
+      "Angi (2026)"
+     ],
+     [
+      "Camera inspection",
+      "$267 – $1,624",
+      "Angi"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "Where the lateral runs and the common failure points."
+   },
+   {
+    "t": "h2",
+    "text": "Repair methods compared"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Method",
+     "How it works",
+     "Best for",
+     "Trade-offs"
+    ],
+    "rows": [
+     [
+      "Spot repair",
+      "Dig at one location and replace a short section",
+      "One break or root entry point",
+      "Cheapest when the rest of the pipe is sound"
+     ],
+     [
+      "Cured-in-place lining (CIPP)",
+      "A resin-soaked liner is inflated and cured inside the old pipe",
+      "Cracks and root entry along a pipe that still holds its shape",
+      "Slightly smaller diameter; needs a cleaned pipe"
+     ],
+     [
+      "Pipe bursting",
+      "A new pipe is pulled through, breaking the old one outward",
+      "Collapsed or undersized pipe",
+      "Needs access pits at each end"
+     ],
+     [
+      "Open trench",
+      "Excavate and replace the full run",
+      "Severe sags, wrong slope, many failures",
+      "Most disruption to lawn, driveway or landscaping"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What drives the price"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Length and depth of the line, and whether it runs under a driveway, slab, trees or landscaping.",
+     "Pipe material and condition: clay, cast iron, Orangeburg and PVC fail differently.",
+     "Access: an existing cleanout lowers the cost of cleaning, camera work and lining.",
+     "Permits, inspection and any city connection fee or street work.",
+     "Restoration: concrete, pavers and landscaping put back after digging."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Check before you pay for a repair"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Get a camera inspection with the recording, the distance to each defect and its depth.",
+     "Ask whether the defect is on your side of the property line or the city’s.",
+     "Get two written quotes that name the method, length repaired, pipe material, permit and restoration.",
+     "Ask whether cleaning or root cutting alone would restore flow while you plan the repair."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs the sewer line is failing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Several fixtures drain slowly or back up at the lowest drain.",
+     "Gurgling toilets when the washer drains.",
+     "Sewage odor outdoors, or soggy, lush patches over the line.",
+     "Repeated clogs that come back weeks after cleaning."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "On a septic system?"
+   },
+   {
+    "t": "p",
+    "text": "The same pipe ends at your septic tank instead of a city main. A backup can be a sewer-line problem, a full tank, a blocked outlet filter or a failing drain field — have the tank checked before paying for line work."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Insurance:",
+    "text": "standard homeowners policies often exclude sewer line repair and sewer backup damage unless you add coverage. Check your policy before you need it."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does sewer line replacement cost?",
+    "a": "HomeAdvisor and Angi put it at about $1,388 to $5,323, averaging about $3,319."
+   },
+   {
+    "q": "How much does trenchless sewer repair cost per foot?",
+    "a": "Angi lists trenchless replacement or lining at about $60 to $250 per linear foot."
+   },
+   {
+    "q": "Is trenchless better than digging?",
+    "a": "It disturbs less of the yard and driveway. It needs a pipe that can be cleaned and lined or burst; severe sags may still require digging."
+   },
+   {
+    "q": "Who pays to fix the sewer line?",
+    "a": "Usually the homeowner, from the house to the main or the property line. Check your city’s rules."
+   },
+   {
+    "q": "Do I need a camera inspection first?",
+    "a": "Yes. It shows the cause and location, so you pay for the right repair."
+   },
+   {
+    "q": "How long does a sewer line last?",
+    "a": "It depends on material, roots and soil. A camera inspection tells you the condition of yours."
+   }
+  ],
+  "sources": [
+   "HomeAdvisor / Angi — sewer line replacement cost",
+   "Angi — sewer line repair and replacement cost (2026 data), checked Dec 14, 2026",
+   "Angi — sewer line camera inspection cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Home maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sewer camera inspection cost",
+    "href": "cost-sewer-camera.dc.html"
+   },
+   {
+    "label": "Hydro jetting cost",
+    "href": "cost-hydro-jetting.dc.html"
+   },
+   {
+    "label": "Trenchless sewer repair",
+    "href": "home-trenchless-sewer-repair.dc.html"
+   },
+   {
+    "label": "Main sewer line clog",
+    "href": "home-main-sewer-clog.dc.html"
+   },
+   {
+    "label": "Sewer line replacement",
+    "href": "home-sewer-line-replacement.dc.html"
+   },
+   {
+    "label": "All cost guides",
+    "href": "hub-costs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-culligan.dc.html": {
+  "h1": "Culligan Water Softeners: Models, Certifications and How Dealer Pricing Works",
+  "lead": "Culligan sells through local dealers, so price, rental terms and service plans vary by area. What does not vary is the documented equipment: the model, its certifications and its specifications. This page sticks to what Culligan and certifiers publish.",
+  "answer": "Culligan’s current softener lineup includes the Aquasential Smart HE and Aquasential Advantage models; its HE softeners are documented as WQA-certified to NSF/ANSI 44, 372 and CSA B483.1 for hardness, barium and radium 226/228 reduction. Pricing comes from your local dealer, so get the model, capacity and warranty in writing and compare at least one other quote with the same specifications.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify and tools to size your own system. Product claims appear only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "Culligan: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What Culligan documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Softener lines",
+      "Aquasential Smart HE, Advantage, Select/Select Plus, Smart HE Twin, Softener-Cleer",
+      "Culligan water softener category page"
+     ],
+     [
+      "Certification (HE)",
+      "WQA to NSF/ANSI 44, 372 and CSA B483.1 — hardness, barium, radium 226/228",
+      "Culligan HE owner’s guide"
+     ],
+     [
+      "Smart features",
+      "Culligan Connect app, Aqua-Sensor, salt level monitor",
+      "Culligan Smart HE product pages"
+     ],
+     [
+      "Pricing",
+      "Set by the local Culligan dealer",
+      "Culligan water softener category page"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/water-treatment-company-free-water-test-quote.webp",
+    "alt": "Water treatment service visit: free water test with a test kit, softener service and a written quote",
+    "caption": "What to expect from a water treatment dealer visit: a water test, a service check and a written quote.",
+    "w": 1116,
+    "h": 627
+   },
+   {
+    "t": "h2",
+    "text": "How buying from a dealer works"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "A dealer visit usually starts with an in-home water test.",
+     "The dealer recommends a model and capacity and quotes purchase, financing or rental.",
+     "Installation, salt delivery and service plans are priced locally.",
+     "Warranty terms are in the owner’s guide; service is through the dealer network."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "An in-home test is useful for hardness and iron. For health contaminants — lead, arsenic, nitrate, PFAS — ask for, or order, a test from a state-certified laboratory."
+   },
+   {
+    "t": "h2",
+    "text": "Buy, finance or rent?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Option",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "Buy",
+      "Installed price, warranty length on tank and valve, who services it"
+     ],
+     [
+      "Finance",
+      "APR, total paid over the term, early payoff terms"
+     ],
+     [
+      "Rent",
+      "Monthly fee (Angi reports $20–$50 a month for softener rentals in general), what service and salt are included, minimum term, removal fee"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Compare the five-year total for each option. Renting can make sense for a short stay; buying usually costs less over the life of the equipment."
+   },
+   {
+    "t": "h2",
+    "text": "Before you sign"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Ask for the test results used for sizing, in writing.",
+     "Get the model number, grain capacity, salt setting and warranty in writing.",
+     "Clarify what the service plan and salt delivery include and cost.",
+     "Compare at least one other quote for equipment with the same specifications.",
+     "For sales made in your home, the FTC Cooling-Off Rule generally gives you three business days to cancel."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or in the manual.",
+     "Look it up on the certifier’s own listing — NSF, WQA or IAPMO R&T.",
+     "Check which contaminants are listed: “tested to” a standard is not the same as “certified to” it.",
+     "Compare the certified capacity and flow rate with the marketing claims."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Other Culligan products"
+   },
+   {
+    "t": "p",
+    "text": "Culligan dealers also sell reverse osmosis drinking water systems; HomeGuide lists a Culligan RO system at about $1,050 to $1,700 installed. Compare the NSF/ANSI 58 listing and the replacement filter prices before buying."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does a Culligan water softener cost?",
+    "a": "Culligan says pricing is set by local dealers. Get a written quote with model and capacity, and compare one other quote with the same specifications."
+   },
+   {
+    "q": "Are Culligan softeners certified?",
+    "a": "Culligan documents its HE softeners as WQA-certified to NSF/ANSI 44, 372 and CSA B483.1. Check the exact model on the WQA listing."
+   },
+   {
+    "q": "Should I rent or buy a Culligan softener?",
+    "a": "Compare five-year totals. Angi reports softener rentals in general at about $20–$50 a month; buying usually costs less over the life of the unit."
+   },
+   {
+    "q": "Is the free water test enough?",
+    "a": "It is useful for hardness and iron. For health contaminants, use a state-certified laboratory."
+   },
+   {
+    "q": "Can I cancel after an in-home sale?",
+    "a": "The FTC Cooling-Off Rule generally allows three business days to cancel sales made in your home."
+   },
+   {
+    "q": "Does Culligan sell salt-free systems?",
+    "a": "Culligan markets a salt-free conditioner. Conditioners reduce scale but do not remove hardness."
+   }
+  ],
+  "sources": [
+   "Culligan — water softeners product category; HE water softener owner’s guide; Aquasential Smart HE product page",
+   "WQA and NSF certified product listings",
+   "Angi — water softener rental cost, checked Dec 14, 2026",
+   "HomeGuide — reverse osmosis system cost, checked Dec 14, 2026",
+   "Federal Trade Commission — Cooling-Off Rule"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Softener salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Compare products side by side",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   },
+   {
+    "label": "Choosing a water treatment company",
+    "href": "filt-choose-company.dc.html"
+   },
+   {
+    "label": "Rent vs buy a water softener",
+    "href": "soft-rent-vs-buy.dc.html"
+   },
+   {
+    "label": "Water softener installation cost",
+    "href": "CostGuide.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "filt-whole-house-ro.dc.html": {
+  "h1": "Whole-House Reverse Osmosis: When It Makes Sense, What It Needs and What It Costs",
+  "lead": "Under-sink reverse osmosis treats a few gallons a day for drinking. Whole-house RO treats everything — showers, laundry and toilets — so it needs pretreatment, storage, a repressurization pump and a plan for a large volume of reject water.",
+  "answer": "Whole-house reverse osmosis is usually justified only when the whole water supply has a problem that targeted treatment cannot fix, such as very high dissolved solids or brackish well water. HomeGuide puts it at $4,800 to $8,000 installed. For most homes, targeted whole-house treatment plus an under-sink RO system costs far less.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "When whole-house RO makes sense"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Very high total dissolved solids (TDS) or salty, brackish well water that affects every use.",
+     "A contaminant across the whole supply that targeted media cannot handle, confirmed by a certified lab.",
+     "Special uses that need low-mineral water throughout, after checking the plumbing can handle it."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "If the concern is drinking water only — nitrate, arsenic, PFAS, fluoride, lead — an under-sink RO system certified to NSF/ANSI 58 does the job at a fraction of the cost and water use."
+   },
+   {
+    "t": "h2",
+    "text": "What a whole-house RO system includes"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Component",
+     "Why it is needed"
+    ],
+    "rows": [
+     [
+      "Pretreatment (sediment, carbon, often a softener or antiscalant)",
+      "Protects the membranes from scale, chlorine and fouling"
+     ],
+     [
+      "RO membrane skid",
+      "Removes dissolved solids at a commercial-style flow rate"
+     ],
+     [
+      "Atmospheric storage tank",
+      "RO produces water slowly; the tank buffers daily demand"
+     ],
+     [
+      "Repressurization pump",
+      "Restores household pressure from the storage tank"
+     ],
+     [
+      "Post-treatment (remineralization, UV)",
+      "Reduces corrosiveness of very pure water; protects stored water"
+     ],
+     [
+      "Drain capacity",
+      "Handles a large, continuous reject water flow"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Cost"
+   },
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Whole-house RO, installed",
+      "$4,800 – $8,000",
+      "HomeGuide"
+     ],
+     [
+      "Point-of-entry RO, installed",
+      "$1,000 – $4,800 (up to $10,000 with softening)",
+      "This Old House"
+     ],
+     [
+      "Under-sink RO, installed",
+      "$300 – $950",
+      "HomeGuide"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "The published ranges differ because some quote the membrane system alone and others include pretreatment, storage, pumps and post-treatment. Ask every installer to itemize those parts."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Downsides to plan for"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Reject water: RO sends part of the feed water to drain; check the efficiency rating and your septic or sewer capacity.",
+     "Corrosive product water: very low-mineral water can attack copper and metal fittings unless it is remineralized.",
+     "Electricity and noise from the repressurization pump.",
+     "Maintenance: pre-filters, membranes, pump and UV lamp all have replacement schedules.",
+     "On septic: large reject volumes can overload a drain field — ask a septic professional first."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Cheaper alternatives that often work"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Targeted whole-house treatment",
+      "t": "Softener for hardness, iron filter for iron, carbon for chlorine, UV for bacteria — sized to the actual problem."
+     },
+     {
+      "h": "Point-of-use RO",
+      "t": "An under-sink RO system for drinking and cooking water, certified to NSF/ANSI 58."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Test before you buy:",
+    "text": "a state-certified lab test of your water should drive the design. Ask the installer to show which result whole-house RO is solving that cheaper treatment cannot."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does a whole-house reverse osmosis system cost?",
+    "a": "HomeGuide puts it at $4,800 to $8,000 installed; This Old House lists $1,000 to $4,800 for point-of-entry systems, and up to $10,000 with softening."
+   },
+   {
+    "q": "Is whole-house RO worth it?",
+    "a": "Only when the whole supply has a problem targeted treatment cannot fix. For drinking water alone, under-sink RO is far cheaper."
+   },
+   {
+    "q": "Does whole-house RO waste water?",
+    "a": "Yes, part of the feed water goes to drain. Check the efficiency rating and make sure your drain or septic system can handle it."
+   },
+   {
+    "q": "Does whole-house RO water damage pipes?",
+    "a": "Very pure water can be corrosive; most systems add a remineralization stage to protect plumbing."
+   },
+   {
+    "q": "Do I need a storage tank and pump?",
+    "a": "Yes. RO produces water slowly, so whole-house systems store it and repressurize it for the house."
+   },
+   {
+    "q": "Can I use whole-house RO on a septic system?",
+    "a": "Ask a septic professional first; the extra reject water can overload a drain field."
+   }
+  ],
+  "sources": [
+   "HomeGuide — reverse osmosis system cost, checked Dec 14, 2026",
+   "This Old House — reverse osmosis system cost, checked Dec 14, 2026",
+   "NSF International — NSF/ANSI 58 reverse osmosis drinking water treatment systems"
+  ],
+  "tools": [
+   {
+    "label": "System builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Household water use",
+    "href": "tool-water-usage.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis system cost",
+    "href": "cost-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Under-sink reverse osmosis",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Whole-house vs point-of-use",
+    "href": "tr-whole-house-vs-pou.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-salt-free-vs-softener.dc.html": {
+  "h1": "Salt-Free Water Softener vs Traditional Softener: What Conditioners Can and Cannot Do",
+  "lead": "Products sold as “salt-free water softeners” are water conditioners. Instead of removing calcium and magnesium, they try to change how those minerals behave so less scale sticks to pipes and heaters. That difference decides which one fits your home.",
+  "answer": "Choose an ion-exchange softener if you want truly soft water — better lather, fewer spots, lower hardness on a test. Choose a salt-free conditioner only if your goal is less scale in pipes and water heaters without salt, a drain or electricity, and judge it on independent test results. University of Nebraska Extension notes that few conclusive studies confirm salt-free effectiveness in homes, and magnetic devices lack a strong scientific basis.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/water-softener-vs-salt-free-conditioner-diagram.webp",
+    "alt": "Ion exchange water softener vs salt-free conditioner: hardness removed vs minerals staying in the water with less scale",
+    "caption": "A softener removes hardness minerals; a salt-free conditioner leaves them in the water but reduces scale.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Ion-exchange softener",
+     "Salt-free conditioner"
+    ],
+    "rows": [
+     [
+      "Removes hardness",
+      "Yes — test shows lower hardness",
+      "No — hardness test unchanged"
+     ],
+     [
+      "Spotting, soap and lather",
+      "Improves noticeably",
+      "Little change"
+     ],
+     [
+      "Scale in pipes and heaters",
+      "Reduced",
+      "Can be reduced, depending on product and water"
+     ],
+     [
+      "Salt, drain, electricity",
+      "Needs salt and a drain; most need power",
+      "None needed"
+     ],
+     [
+      "Adds sodium",
+      "A small amount",
+      "No"
+     ],
+     [
+      "Iron and manganese",
+      "Handles low levels within the valve’s limit",
+      "Not removed; often needs pretreatment"
+     ],
+     [
+      "Certification",
+      "NSF/ANSI 44 for softeners",
+      "Scale-reduction standards such as IAPMO/ANSI Z601 or DVGW W512"
+     ],
+     [
+      "Typical installed cost",
+      "$500 – $1,700 single tank (Angi 2026)",
+      "$800 – $4,000 (Angi)"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How the main salt-free technologies work"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Technology",
+     "How it works",
+     "What the evidence says"
+    ],
+    "rows": [
+     [
+      "Template-assisted crystallization (TAC)",
+      "Media turns hardness ions into tiny crystals that stay suspended instead of sticking",
+      "Most studied salt-free type; needs fairly clean water — high iron, manganese or sediment needs pretreatment (UNL Extension)"
+     ],
+     [
+      "Electrochemical (capacitive deionization)",
+      "Electric charge pulls ions out of the water",
+      "Can lower hardness but has difficulty reaching very low levels (UNL Extension)"
+     ],
+     [
+      "Electrically induced precipitation",
+      "Hardness deposits on an electrode that must be cleaned",
+      "Limited residential data"
+     ],
+     [
+      "Magnetic and electronic “descalers”",
+      "Clamp-on magnets or wire coils",
+      "Described by UNL Extension as unproven, without a strong scientific basis"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What the research and standards say"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "University of Nebraska Extension: salt-free alternatives generally reduce problems hardness causes rather than removing it, and few conclusive studies confirm effectiveness in residential plumbing.",
+     "EPA’s WaterSense technical sheet notes evidence that some devices can provide anti-scaling treatment without salt, and points to IAPMO/ANSI Z601, a standard developed to evaluate whether devices effectively reduce scale.",
+     "DVGW W 512 is a German test protocol for limescale protection devices that some manufacturers cite; DVGW CERT certifies such devices under its programme ZP 9191.",
+     "A manufacturer’s percentage claim is not the same as a certification — check the certifier’s listing."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Who should choose which"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Choose a softener if…",
+      "t": "you want lower hardness on a test, better soap lather and fewer spots, you have iron within the valve’s limit, and a drain and salt are acceptable."
+     },
+     {
+      "h": "Choose a conditioner if…",
+      "t": "you mainly want less scale in pipes and a tankless or tank water heater, softener discharge is restricted where you live, or you cannot add salt or sodium — and you accept that water will still test hard."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to judge a salt-free product"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Ask which technology it uses; avoid magnets and coils sold as softeners.",
+     "Ask for independent scale-reduction test results (IAPMO/ANSI Z601 or DVGW) for that model.",
+     "Check the flow rate, maximum hardness, and iron, manganese and chlorine limits.",
+     "Ask how often the media must be replaced and what it costs.",
+     "Remember a hardness test will not change — that is expected and does not prove success or failure."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Tankless water heaters:",
+    "text": "manufacturers often recommend scale protection. A conditioner or softener can both help — check what your heater’s warranty requires."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do salt-free water softeners work?",
+    "a": "They do not soften water. Some, especially TAC systems, can reduce scale; University of Nebraska Extension notes residential evidence is limited, so look for independent test results."
+   },
+   {
+    "q": "Is a salt-free conditioner better than a softener?",
+    "a": "Not better — different. A softener removes hardness; a conditioner aims to reduce scale while leaving hardness in the water."
+   },
+   {
+    "q": "Will a salt-free system remove iron?",
+    "a": "No. Iron and manganese generally need pretreatment."
+   },
+   {
+    "q": "How much does a salt-free water conditioner cost?",
+    "a": "Angi lists salt-free conditioners at about $800 to $4,000, versus $500 to $1,700 for a typical single-tank softener."
+   },
+   {
+    "q": "Why does my water still test hard after a conditioner?",
+    "a": "Because conditioners do not remove hardness; the test result is expected."
+   },
+   {
+    "q": "Do magnetic water softeners work?",
+    "a": "University of Nebraska Extension describes magnetic treatment as unproven, without a strong scientific basis."
+   }
+  ],
+  "sources": [
+   "University of Nebraska–Lincoln Extension — Drinking Water Treatment: Salt-Free Water “Softener” Options (G2275)",
+   "US EPA WaterSense — Water softeners technical sheet (IAPMO/ANSI Z601)",
+   "DVGW CERT — Certification programme ZP 9191, limescale protection devices",
+   "Angi — pros and cons of salt-free water softeners; water softener installation cost (2026), checked Dec 14, 2026",
+   "NSF — NSF/ANSI 44 residential water softeners"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Softener salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   },
+   {
+    "label": "How ion-exchange softening works",
+    "href": "tr-ion-exchange-softening.dc.html"
+   },
+   {
+    "label": "Hard water deposits",
+    "href": "prob-hard-water-deposits.dc.html"
+   },
+   {
+    "label": "Tankless water heaters",
+    "href": "home-tankless-water-heaters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "tr-reverse-osmosis.dc.html": {
+  "h1": "Reverse Osmosis Water: How It Works, What It Removes and What It Doesn’t",
+  "lead": "Reverse osmosis pushes water through a membrane so fine that most dissolved minerals and many contaminants stay behind and are rinsed to the drain. Combined with carbon stages, it is one of the most effective drinking-water treatments a home can install.",
+  "answer": "A reverse osmosis system uses water pressure to force water through a semi-permeable membrane, leaving most dissolved solids behind. Systems certified to NSF/ANSI 58 can be listed for contaminants such as lead, arsenic (pentavalent), nitrate, fluoride, PFOA/PFOS and more — but each claim must appear on that model’s listing. RO is usually installed under the kitchen sink and costs about $300 to $950 installed (HomeGuide).",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Original schematic of a five-stage under-sink RO system."
+   },
+   {
+    "t": "h2",
+    "text": "How reverse osmosis works"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Sediment pre-filter removes particles that would clog the membrane.",
+     "Carbon pre-filter removes chlorine, which damages most RO membranes.",
+     "The RO membrane lets water molecules pass and rejects most dissolved ions; rejected water goes to the drain.",
+     "A storage tank (or a tankless high-flow design) holds treated water.",
+     "A carbon post-filter polishes taste before the dedicated faucet."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What RO can reduce — check the listing"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Contaminant",
+     "RO performance",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Total dissolved solids",
+      "Strong reduction",
+      "Track with a TDS meter before and after"
+     ],
+     [
+      "Lead",
+      "Can be certified",
+      "Confirm on the NSF/ANSI 58 listing"
+     ],
+     [
+      "Arsenic",
+      "Certified claims usually cover pentavalent arsenic (As V)",
+      "Arsenic III may need oxidation first"
+     ],
+     [
+      "Nitrate and nitrite",
+      "Can be certified",
+      "Common reason well owners buy RO"
+     ],
+     [
+      "Fluoride",
+      "Can be certified",
+      "—"
+     ],
+     [
+      "PFOA and PFOS",
+      "Can be certified",
+      "Listed under NSF/ANSI 58 for some models"
+     ],
+     [
+      "Cysts",
+      "Can be certified",
+      "—"
+     ],
+     [
+      "Radium",
+      "Can be certified",
+      "—"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What RO does not do well"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "It is not a disinfection system for unsafe well water — use UV or treat the source, then RO for chemistry.",
+     "Some volatile organic chemicals and dissolved gases pass the membrane; carbon stages handle many of them.",
+     "Hydrogen sulfide odor and high iron need pretreatment, not RO alone.",
+     "Low inlet pressure reduces output and rejection; check the minimum pressure on the spec sheet and add a booster pump if needed."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Wastewater, efficiency and minerals"
+   },
+   {
+    "t": "p",
+    "text": "Every RO system sends some water to the drain to carry away what the membrane rejects. Compare the efficiency rating on the NSF/ANSI 58 listing or spec sheet; a permeate pump or newer high-efficiency designs reduce waste. RO water is low in minerals — some people prefer the taste of a remineralization stage, which adds back calcium and magnesium."
+   },
+   {
+    "t": "h2",
+    "text": "Maintenance schedule"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "When to replace",
+     "How you know"
+    ],
+    "rows": [
+     [
+      "Sediment and carbon pre-filters",
+      "Per the manual, often more often with dirty water",
+      "Slower output, chlorine taste"
+     ],
+     [
+      "RO membrane",
+      "Less often than pre-filters",
+      "TDS of RO water creeping up"
+     ],
+     [
+      "Post-filter",
+      "Per the manual",
+      "Taste change"
+     ],
+     [
+      "Storage tank air charge",
+      "Check when output drops",
+      "Low flow with full tank"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Cost"
+   },
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Under-sink with tank, installed",
+      "$300 – $700",
+      "HomeGuide"
+     ],
+     [
+      "Under-sink tankless, installed",
+      "$450 – $950",
+      "HomeGuide"
+     ],
+     [
+      "Countertop",
+      "$200 – $450",
+      "HomeGuide"
+     ],
+     [
+      "Replacement filters",
+      "$20 – $100 each",
+      "HomeGuide"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is reverse osmosis water safe to drink?",
+    "a": "Yes. RO water is low in minerals; you get minerals mainly from food, and some systems add a remineralization stage for taste."
+   },
+   {
+    "q": "What does reverse osmosis remove?",
+    "a": "Most dissolved solids and, on certified models, contaminants such as lead, arsenic (V), nitrate, fluoride and PFOA/PFOS. Check the NSF/ANSI 58 listing for your model."
+   },
+   {
+    "q": "Does RO remove bacteria?",
+    "a": "Do not rely on RO for disinfection; treat unsafe well water with UV or another approved method."
+   },
+   {
+    "q": "How much water does RO waste?",
+    "a": "It varies by design; compare the efficiency rating on the NSF/ANSI 58 listing or spec sheet."
+   },
+   {
+    "q": "How often should RO filters be changed?",
+    "a": "Follow the manual; pre-filters most often, the membrane less often. A TDS meter helps you tell when the membrane is wearing out."
+   },
+   {
+    "q": "How much does an RO system cost?",
+    "a": "HomeGuide puts under-sink RO at $300 to $950 installed."
+   }
+  ],
+  "sources": [
+   "NSF International — NSF/ANSI 58 reverse osmosis drinking water treatment systems and certified listings",
+   "US EPA — arsenic, nitrate and lead drinking water guidance",
+   "HomeGuide — reverse osmosis system cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter replacement calculator",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "System builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Under-sink reverse osmosis",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "Reverse osmosis system cost",
+    "href": "cost-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "RO membrane and tank replacement",
+    "href": "filt-ro-membranes-tanks.dc.html"
+   },
+   {
+    "label": "Reverse osmosis problems",
+    "href": "prob-ro-system-problems.dc.html"
+   },
+   {
+    "label": "Whole-house reverse osmosis",
+    "href": "filt-whole-house-ro.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-pumping.dc.html": {
+  "h1": "Septic Tank Pumping: How Often, What It Costs and What Happens at a Pump-Out",
+  "lead": "Pumping removes the sludge and scum that build up in every septic tank. Skip it and solids flow into the drain field, which is the most expensive part of the system to replace.",
+  "answer": "US EPA says household septic tanks are typically pumped every three to five years and inspected at least every three years. The tank needs pumping when the bottom of the scum layer is within six inches of the outlet, or the top of the sludge is within 12 inches of it. Most pump-outs cost about $290 to $560 (HomeAdvisor, This Old House).",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/septic-tank-pumping-cutaway.webp",
+    "alt": "Septic tank pumping cutaway showing scum, liquid and sludge layers",
+    "caption": "Septic tank pumping cutaway showing scum, liquid and sludge layers.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "How often to pump"
+   },
+   {
+    "t": "p",
+    "text": "EPA’s SepticSmart guidance is a starting point: inspect at least every three years and pump typically every three to five. Your real interval depends on four things:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Tank size — a small tank fills faster.",
+     "Household size and water use.",
+     "A garbage disposal, which adds solids.",
+     "Measured scum and sludge depths at each visit."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Alternative systems with pumps, floats or aerators generally need inspection once a year. Our pumping frequency calculator gives an estimate from your tank size and household."
+   },
+   {
+    "t": "h2",
+    "text": "The measurement that decides it"
+   },
+   {
+    "t": "p",
+    "text": "A service provider measures the floating scum layer and the settled sludge layer. EPA’s rule: pump when the bottom of the scum is within six inches of the bottom of the outlet, or the top of the sludge is within 12 inches of the outlet. Ask for both numbers in writing at every visit — they tell you whether your interval is right."
+   },
+   {
+    "t": "h2",
+    "text": "What a pump-out costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Average or note"
+    ],
+    "rows": [
+     [
+      "HomeAdvisor",
+      "$291 – $561",
+      "Average $426"
+     ],
+     [
+      "This Old House",
+      "$290 – $560",
+      "About $0.23–$0.40 per gallon"
+     ],
+     [
+      "Angi",
+      "$200 – $1,240",
+      "Large tanks closer to $1,000"
+     ],
+     [
+      "US EPA",
+      "$250 – $500",
+      "Routine maintenance every 3–5 years"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "p",
+    "text": "Extras raise the bill: digging to uncover a buried lid ($50–$250), effluent filter replacement ($230–$280) and line jetting ($350–$600), all per Angi. A riser that brings the lid to ground level saves the digging fee every time."
+   },
+   {
+    "t": "h2",
+    "text": "What happens at a pump-out"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Locate and uncover the access lids (risers make this quick).",
+     "Measure scum and sludge.",
+     "Pump every compartment through the main access, breaking up the scum.",
+     "Inspect the inlet and outlet baffles and clean the effluent filter.",
+     "Record the date, gallons removed and condition."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What a good visit includes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pumping through the manhole or riser, not just a small inspection port.",
+     "Checking inlet and outlet baffles or tees.",
+     "Cleaning the effluent filter if one is installed.",
+     "Noting backflow from the drain field, leaks or roots.",
+     "A written receipt with gallons removed and observations — keep it for resale."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before and after the visit"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Have records and a sketch of the tank location ready.",
+     "Clear access for the truck and hose.",
+     "Spread out laundry and heavy water use for a few days after pumping.",
+     "Skip additives — EPA does not recommend specific additives, and pumping is what removes sludge."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Septic gases can kill within minutes and lids can collapse. Inspections, pumping and repairs are licensed-professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should a septic tank be pumped?",
+    "a": "US EPA says typically every three to five years, with inspections at least every three years; measured scum and sludge levels decide your actual interval."
+   },
+   {
+    "q": "How much does septic pumping cost?",
+    "a": "About $290 to $560 for most homes (HomeAdvisor, This Old House); large or hard-to-reach tanks can reach about $1,240 (Angi)."
+   },
+   {
+    "q": "How do I know my septic tank is full?",
+    "a": "Only a measurement tells you. Slow drains, odors or soggy ground can mean it is overdue — or that something else has failed."
+   },
+   {
+    "q": "Should I be home for the pump-out?",
+    "a": "It helps, so you can see the tank condition and get the measurements and receipt."
+   },
+   {
+    "q": "Do septic additives reduce pumping?",
+    "a": "No. EPA does not recommend specific additives; pumping is what removes accumulated sludge."
+   },
+   {
+    "q": "What is the difference between pumping and cleaning?",
+    "a": "They are usually the same service; ask whether baffle checks and filter cleaning are included."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: How to Care for Your Septic System; Why Maintain Your Septic System",
+   "HomeAdvisor — septic tank pumping cost, checked Dec 14, 2026",
+   "This Old House — cost to pump a septic tank, checked Dec 14, 2026",
+   "Angi — septic tank pumping and inspection add-on costs, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency calculator",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Household water use",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank pumping cost",
+    "href": "cost-septic-pumping.dc.html"
+   },
+   {
+    "label": "Is my septic tank full?",
+    "href": "sep-is-tank-full.dc.html"
+   },
+   {
+    "label": "Septic risers and lids",
+    "href": "sep-risers-lids.dc.html"
+   },
+   {
+    "label": "Emergency septic pumping",
+    "href": "sep-emergency-pumping.dc.html"
+   },
+   {
+    "label": "Septic inspection cost",
+    "href": "cost-septic-inspection.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "home-french-drain.dc.html": {
+  "h1": "French Drains: How They Work, When You Need One and What They Cost",
+  "lead": "A French drain is a gravel-filled trench with a perforated pipe that collects groundwater and surface water and carries it away to a safe outlet. It solves soggy yards and wet foundations when the water has somewhere lower to go.",
+  "answer": "A French drain intercepts water in a gravel trench and moves it through a perforated pipe to a lower outlet — a dry well, the street where allowed, or daylight downhill. It needs a continuous downhill slope and fabric to keep soil out of the gravel. Angi lists French drain installation at roughly $500 to $18,000 depending on length, depth and whether it is an exterior or interior system. Call 811 before you dig.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/bdb7da99998a9858e87e9f155f082939",
+    "alt": "Open French drain trench lined with fabric, gravel and perforated pipe in a backyard. Labels: Washed gravel, Perforated drain pipe, Filter fabric.",
+    "caption": "Open French drain trench lined with fabric, gravel and perforated pipe in a backyard. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "How a French drain works"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Water soaks down through the soil or flows across the surface into the gravel trench.",
+     "It enters the perforated pipe at the bottom.",
+     "Gravity carries it along a continuous downhill slope.",
+     "It leaves at an outlet lower than the trench — daylight, a dry well or an approved storm connection."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/504fa957f5a40e07a4eb47f3c07c41a2",
+    "alt": "French drain cross-section: a sloped trench lined with filter fabric, filled with washed gravel around a perforated pipe that carries water to a safe outlet.",
+    "caption": "Gravel, filter fabric and a perforated pipe sloped to an outlet."
+   },
+   {
+    "t": "h2",
+    "text": "Where French drains help — and where they do not"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Problem",
+     "Does a French drain help?",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Soggy lawn or low spot",
+      "Often",
+      "Needs a lower outlet"
+     ],
+     [
+      "Water against the foundation",
+      "Often, with grading and gutters",
+      "Fix gutters and grading first"
+     ],
+     [
+      "Basement seepage",
+      "Interior drain tile to a sump pump is common",
+      "Pairs with a sump pump"
+     ],
+     [
+      "Water from a neighbor’s yard",
+      "A curtain drain uphill can intercept it",
+      "Check local drainage rules"
+     ],
+     [
+      "Flat lot with no lower outlet",
+      "Limited",
+      "May need a dry well or sump"
+     ],
+     [
+      "Septic drain field area",
+      "Do not install without a septic professional",
+      "Can disrupt the field"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Parts of a French drain"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Trench along the path water needs to travel.",
+     "Non-woven filter fabric (geotextile) that keeps soil out of the gravel.",
+     "Washed gravel around the pipe.",
+     "Perforated pipe, usually installed with the holes facing down.",
+     "A solid pipe section to carry water past areas you do not want wet.",
+     "An outlet: daylight downhill, a dry well, or a connection your town allows."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Slope and outlet"
+   },
+   {
+    "t": "p",
+    "text": "A French drain only works if water can flow downhill the whole way. Many guides use about 1 inch of fall per 8 feet of pipe (roughly 1%) as a minimum; check the pipe maker’s guidance and local code. Never discharge onto a neighbor’s property, into a septic system or into the sanitary sewer."
+   },
+   {
+    "t": "h2",
+    "text": "What it costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Published range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "French drain installation",
+      "$500 – $18,000",
+      "Angi"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Length, depth, soil, rock, access, whether it is exterior or interior (with a sump pump), and restoring lawns, patios or basement floors move the price."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Before you dig"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Call 811 at least a few days ahead so underground utilities are marked — it is free and required.",
+     "Fix gutters, downspouts and grading first; they solve many wet-foundation problems for less.",
+     "Find a legal outlet that is lower than the trench.",
+     "Check permits and drainage rules with your town.",
+     "Keep the drain away from septic tanks and drain fields."
+    ]
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Clean gutters, extend downspouts, regrade soil away from the house",
+      "Homeowner",
+      "Low risk"
+     ],
+     [
+      "Dig a shallow yard French drain",
+      "Homeowner (after 811)",
+      "Utility strikes, trench collapse in deep cuts"
+     ],
+     [
+      "Interior drain tile, sump pump, foundation work",
+      "Licensed contractor",
+      "Structural, electrical and permit issues"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a French drain?",
+    "a": "A gravel-filled trench with a perforated pipe that collects water and carries it to a lower outlet."
+   },
+   {
+    "q": "How much does a French drain cost?",
+    "a": "Angi lists roughly $500 to $18,000, depending on length, depth and whether it is exterior or interior."
+   },
+   {
+    "q": "How deep should a French drain be?",
+    "a": "It depends on the problem: shallow for surface water, deeper to intercept groundwater near a foundation. Follow the design and local code."
+   },
+   {
+    "q": "Which way do the holes face?",
+    "a": "Most installers place perforations facing down so water enters as the level rises; follow the pipe maker’s guidance."
+   },
+   {
+    "q": "Do I need a permit?",
+    "a": "Some towns require one, especially for connecting to storm drains. Always call 811 before digging."
+   },
+   {
+    "q": "Can a French drain go near a septic system?",
+    "a": "Not without a septic professional; it can change how the drain field works."
+   }
+  ],
+  "sources": [
+   "Angi — cost to install a French drain (listed in its perc test cost guide), checked Dec 14, 2026",
+   "811 / Common Ground Alliance — Call before you dig",
+   "US EPA — Soak Up the Rain: managing stormwater at home"
+  ],
+  "tools": [
+   {
+    "label": "Home maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sump pumps",
+    "href": "home-sump-pumps.dc.html"
+   },
+   {
+    "label": "Sump pump installation cost",
+    "href": "cost-sump-pump.dc.html"
+   },
+   {
+    "label": "Battery backup sump pumps",
+    "href": "home-backup-sump-pumps.dc.html"
+   },
+   {
+    "label": "Landscaping over a drain field",
+    "href": "sep-landscaping.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "sep-cleaning-service.dc.html": {
+  "h1": "Septic Tank Cleaning Service: What’s Included, What It Costs and How to Hire",
+  "lead": "“Septic tank cleaning” and “pumping” usually mean the same service: removing the sludge and scum from the tank. What separates a good company from a quick one is what they check while the lid is open.",
+  "answer": "A complete septic cleaning removes all sludge and scum through the main access, checks both baffles, cleans the effluent filter and gives you a written record of the measurements and gallons removed. Most homeowners pay about $290 to $560 (HomeAdvisor, This Old House). Hire a company licensed or registered with your state or county.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "What the crew measures: scum on top, sludge on the bottom, clear effluent between."
+   },
+   {
+    "t": "h2",
+    "text": "A complete service visit"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Locate and expose the lids; install or use risers.",
+     "Measure scum and sludge before pumping.",
+     "Pump every compartment through the manhole or riser, breaking up the scum mat.",
+     "Inspect inlet and outlet baffles or tees for damage.",
+     "Clean or replace the effluent filter.",
+     "Look for backflow from the drain field, cracks, roots or groundwater leaking in.",
+     "Leave a written receipt with gallons removed, measurements and any problems found."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What it costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Average or note"
+    ],
+    "rows": [
+     [
+      "HomeAdvisor",
+      "$291 – $561",
+      "Average $426"
+     ],
+     [
+      "This Old House",
+      "$290 – $560",
+      "About $0.23–$0.40 per gallon"
+     ],
+     [
+      "Angi",
+      "$200 – $1,240",
+      "Large tanks closer to $1,000"
+     ],
+     [
+      "US EPA",
+      "$250 – $500",
+      "Routine maintenance every 3–5 years"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Questions to ask a septic company"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Are you licensed or registered for septic service in this county or state?",
+     "Will you pump through the main access and every compartment?",
+     "Do you check baffles and clean the effluent filter, and is that included?",
+     "Will I get the scum and sludge measurements and gallons removed in writing?",
+     "Where is the waste disposed of, and do you provide the disposal record if my county requires it?",
+     "What are the charges for digging, travel or after-hours service?"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Red flags"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pumping only through a small inspection port.",
+     "No measurements or written record.",
+     "Pressure to buy additives or “bacteria treatments” instead of pumping.",
+     "A same-day push to replace the drain field without an inspection or explanation."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How often to schedule cleaning"
+   },
+   {
+    "t": "p",
+    "text": "EPA says household tanks are typically pumped every three to five years and inspected at least every three years. Use your measured scum and sludge levels to fine-tune the interval, and schedule more often if you have a garbage disposal or a full house."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Septic gases can kill within minutes and lids can collapse. Inspections, pumping and repairs are licensed-professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is septic cleaning the same as pumping?",
+    "a": "Usually yes. Ask whether baffle checks and effluent filter cleaning are included."
+   },
+   {
+    "q": "How much does septic tank cleaning cost?",
+    "a": "About $290 to $560 for most homes (HomeAdvisor, This Old House)."
+   },
+   {
+    "q": "How long does septic cleaning take?",
+    "a": "Usually an hour or two for a typical tank with accessible lids; digging or large tanks take longer."
+   },
+   {
+    "q": "Do I need to be home?",
+    "a": "It helps, so you can see the tank and get the measurements and receipt."
+   },
+   {
+    "q": "How do I find a licensed septic company?",
+    "a": "Your county or state health department usually keeps a list of licensed or registered septic haulers."
+   },
+   {
+    "q": "Can cleaning fix a failing drain field?",
+    "a": "It can help if solids caused the problem, but a saturated or clogged field may need repair. Ask for an inspection."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: How to Care for Your Septic System; Why Maintain Your Septic System",
+   "HomeAdvisor — septic tank pumping cost, checked Dec 14, 2026",
+   "This Old House — cost to pump a septic tank, checked Dec 14, 2026",
+   "Angi — septic service add-on costs, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency calculator",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank pumping",
+    "href": "sep-pumping.dc.html"
+   },
+   {
+    "label": "Septic tank pumping cost",
+    "href": "cost-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic inspection cost",
+    "href": "cost-septic-inspection.dc.html"
+   },
+   {
+    "label": "Baffles and effluent filters",
+    "href": "sep-effluent-filter.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-point-of-use-types.dc.html": {
+  "h1": "Best Water Filtration System for Your Home: A Five-Step Way to Choose",
+  "lead": "There is no single best water filter — there is the best one for what is in your water. A pitcher that is perfect for chlorine taste does nothing for nitrate, and a whole-house system is wasted money if your only concern is lead at the kitchen tap.",
+  "answer": "Start with a water test, list the contaminants you need to reduce, and pick the technology that is certified for those contaminants — carbon for chlorine taste and many chemicals, reverse osmosis for dissolved solids, nitrate, arsenic and PFAS, UV for bacteria in wells, a softener for hardness. Then check the certification on NSF, WQA or IAPMO listings and compare five-year cost, not purchase price.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify and tools to size your own system. Product claims appear only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "Step 1: Find out what is in your water"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "City water: read the utility’s annual Consumer Confidence Report, or use our ZIP lookup.",
+     "Private well: test with a state-certified laboratory; test kits are for screening.",
+     "Old plumbing: test for lead at the tap, since it can come from your own pipes."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 2: Match the technology to the problem"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Concern",
+     "Technology that works",
+     "Certification to look for"
+    ],
+    "rows": [
+     [
+      "Chlorine taste and odor",
+      "Activated carbon",
+      "NSF/ANSI 42"
+     ],
+     [
+      "Lead",
+      "Carbon block or RO certified for lead",
+      "NSF/ANSI 53 or 58"
+     ],
+     [
+      "PFAS (PFOA/PFOS)",
+      "Certified carbon block or RO",
+      "NSF/ANSI 53 or 58 with PFOA/PFOS claim"
+     ],
+     [
+      "Nitrate, arsenic, fluoride",
+      "Reverse osmosis",
+      "NSF/ANSI 58"
+     ],
+     [
+      "Bacteria and viruses (wells)",
+      "UV disinfection",
+      "NSF/ANSI 55 Class A"
+     ],
+     [
+      "Hardness and scale",
+      "Ion-exchange softener",
+      "NSF/ANSI 44"
+     ],
+     [
+      "Sediment",
+      "Sediment filter",
+      "NSF/ANSI 42 (particulate class)"
+     ],
+     [
+      "Iron, manganese, sulfur",
+      "Oxidizing iron filter",
+      "Manufacturer and WQA data"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Common point-of-use types."
+   },
+   {
+    "t": "h2",
+    "text": "Step 3: Choose where it goes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Point-of-use (one tap)",
+      "t": "Pitchers, faucet filters, under-sink carbon and RO. Best for drinking and cooking water and most health contaminants."
+     },
+     {
+      "h": "Whole-house (every tap)",
+      "t": "Sediment, carbon, softeners, iron filters, UV. Best for problems that affect showers, appliances and plumbing."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 4: Verify the certification"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or in the manual.",
+     "Look it up on the certifier’s own listing — NSF, WQA or IAPMO R&T.",
+     "Check which contaminants are listed: “tested to” a standard is not the same as “certified to” it.",
+     "Compare the certified capacity and flow rate with the marketing claims."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 5: Compare five-year cost"
+   },
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "Published installed range",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Under-sink filter",
+      "$170 – $580",
+      "HomeGuide"
+     ],
+     [
+      "Under-sink reverse osmosis",
+      "$300 – $950",
+      "HomeGuide"
+     ],
+     [
+      "Whole-house filtration system",
+      "$1,129 – $3,540",
+      "HomeAdvisor (2026)"
+     ],
+     [
+      "Whole-house maintenance",
+      "$50 – $300 a year",
+      "HomeAdvisor"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Add the replacement-filter cost and interval to the purchase price. Our lifecycle calculator compares five-year totals, including bottled water."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Common mistakes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Buying for a contaminant you do not have — or missing one you do.",
+     "Trusting “removes 99%” without a certified listing.",
+     "Ignoring replacement filter cost and availability.",
+     "Undersizing a whole-house system for peak flow.",
+     "Forgetting maintenance: an overdue filter can perform worse than none."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the best water filtration system for a home?",
+    "a": "The one certified to reduce the contaminants your water test shows, sized for where you need it."
+   },
+   {
+    "q": "Is reverse osmosis the best filter?",
+    "a": "For dissolved solids, nitrate, arsenic and PFAS at the drinking tap, RO is among the most effective. For chlorine taste alone, carbon is cheaper."
+   },
+   {
+    "q": "Do I need a whole-house filter?",
+    "a": "Only for problems that affect every tap, such as sediment, hardness, iron, chlorine taste in showers or bacteria in a well."
+   },
+   {
+    "q": "How do I know a filter really works?",
+    "a": "Check the exact model on the NSF, WQA or IAPMO listing for the contaminants you care about."
+   },
+   {
+    "q": "How much does a home water filter cost?",
+    "a": "Under-sink filters run $170–$580 installed (HomeGuide); whole-house systems $1,129–$3,540 (HomeAdvisor)."
+   },
+   {
+    "q": "How often do filters need changing?",
+    "a": "Follow the manufacturer’s interval; our filter replacement calculator helps you plan."
+   }
+  ],
+  "sources": [
+   "NSF International — home water treatment standards and certified listings",
+   "US EPA — Consumer Confidence Reports; Private drinking water wells",
+   "HomeGuide — water filtration and reverse osmosis system cost, checked Dec 14, 2026",
+   "HomeAdvisor — home water filtration system cost (2026), checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "System builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Bottled water vs filter cost",
+    "href": "tool-tco.dc.html"
+   },
+   {
+    "label": "Filter lifecycle cost",
+    "href": "tool-lifecycle.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Whole-house vs point-of-use",
+    "href": "tr-whole-house-vs-pou.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Whole-house water filter cost",
+    "href": "cost-whole-house-water-filter.dc.html"
+   },
+   {
+    "label": "PFAS filters",
+    "href": "filt-pfas.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "bg-septic-components.dc.html": {
+  "h1": "Septic Tank Parts and Components: What Each One Does and What It Costs to Fix",
+  "lead": "A conventional septic system is a tank, a few simple parts and a drain field. Knowing what each part does — and which ones fail — helps you read an inspection report and spot an unnecessary repair.",
+  "answer": "The main parts are the septic tank, inlet and outlet baffles or tees, an effluent filter, access risers and lids, a distribution box, the drain field and — in many systems — a pump chamber with floats and an alarm. Most single-part repairs cost a few hundred dollars (Fixr: lid $150–$500, filter $200–$300, baffle $300–$900, distribution box $500–$1,500), far less than replacing the field.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify and tools to size your own system. Product claims appear only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Main components of a conventional system."
+   },
+   {
+    "t": "h2",
+    "text": "The parts and what they do"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "What it does",
+     "Common problems"
+    ],
+    "rows": [
+     [
+      "Septic tank",
+      "Settles solids; scum floats, sludge sinks",
+      "Cracks, leaks, overdue pumping"
+     ],
+     [
+      "Inlet baffle or tee",
+      "Slows incoming wastewater and directs it down",
+      "Corroded or missing; causes scum to block the inlet"
+     ],
+     [
+      "Outlet baffle or tee",
+      "Keeps scum and solids in the tank",
+      "Damage lets solids reach the field"
+     ],
+     [
+      "Effluent filter",
+      "Screens fine solids before the field",
+      "Clogs if not cleaned — slow drains"
+     ],
+     [
+      "Risers and lids",
+      "Bring access to ground level",
+      "Cracked or unsecured lids are a safety hazard"
+     ],
+     [
+      "Distribution box",
+      "Splits effluent evenly to trenches",
+      "Tilts or settles, overloading one trench"
+     ],
+     [
+      "Pump chamber, pump and floats",
+      "Lifts effluent to a mound or uphill field",
+      "Pump or float failure"
+     ],
+     [
+      "High-water alarm",
+      "Warns when the pump chamber is too full",
+      "Silenced and forgotten"
+     ],
+     [
+      "Drain field (leach field)",
+      "Soil treats and absorbs effluent",
+      "Saturation, biomat clogging, crushed pipes"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Repair and replacement costs by part"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Fixr (labor included)",
+     "HomeAdvisor"
+    ],
+    "rows": [
+     [
+      "Lid",
+      "$150 – $500",
+      "—"
+     ],
+     [
+      "Float switch",
+      "$150 – $500",
+      "—"
+     ],
+     [
+      "Effluent filter",
+      "$200 – $300",
+      "$200 – $300"
+     ],
+     [
+      "Pump",
+      "$250 – $500",
+      "$250 – $400 (repair)"
+     ],
+     [
+      "Baffle",
+      "$300 – $900",
+      "$300 – $900"
+     ],
+     [
+      "Distribution box",
+      "$500 – $1,500",
+      "—"
+     ],
+     [
+      "Lateral line",
+      "$1,250 – $4,250",
+      "$1,100 – $4,200 (line repair)"
+     ],
+     [
+      "Leach field",
+      "$2,000 – $20,000",
+      "$2,000 – $20,000"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Tank materials"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Material",
+     "Strengths",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Concrete",
+      "Heavy, durable, widely approved",
+      "Cracking, corrosion of older baffles"
+     ],
+     [
+      "Plastic (polyethylene)",
+      "Light, easy to deliver to tight sites",
+      "Must be installed to prevent floating or deforming"
+     ],
+     [
+      "Fiberglass",
+      "Corrosion-resistant, light",
+      "Same installation care as plastic"
+     ],
+     [
+      "Steel (older systems)",
+      "—",
+      "Rusts through; usually replaced"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Upgrades worth considering"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Risers and secured lids: faster, cheaper pump-outs and safer access.",
+     "An effluent filter if your tank lacks one: protects the drain field.",
+     "A high-water alarm on any pump chamber.",
+     "Inspection ports on the drain field so ponding can be checked."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Septic gases can kill within minutes and lids can collapse. Inspections, pumping and repairs are licensed-professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the main parts of a septic system?",
+    "a": "Tank, baffles or tees, effluent filter, risers and lids, distribution box, drain field, and often a pump chamber with floats and an alarm."
+   },
+   {
+    "q": "How much does it cost to replace a septic baffle?",
+    "a": "Fixr and HomeAdvisor both list $300 to $900."
+   },
+   {
+    "q": "What does an effluent filter do?",
+    "a": "It screens fine solids before they reach the drain field; clean it at every pump-out."
+   },
+   {
+    "q": "Do I need septic risers?",
+    "a": "They are not always required, but they bring lids to ground level and save digging at every service."
+   },
+   {
+    "q": "Which septic tank material is best?",
+    "a": "Concrete, plastic and fiberglass are all approved in many areas; installation quality and local code matter more."
+   },
+   {
+    "q": "What does a distribution box do?",
+    "a": "It splits effluent evenly between drain field trenches; if it tilts, one trench gets overloaded."
+   }
+  ],
+  "sources": [
+   "US EPA — Types of septic systems; SepticSmart homeowner guide",
+   "Fixr — septic tank repair cost, checked Dec 14, 2026",
+   "HomeAdvisor — septic tank repair cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size calculator",
+    "href": "tool-septic-size.dc.html"
+   },
+   {
+    "label": "Septic drain field calculator",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank replacement and repair cost",
+    "href": "cost-septic-tank-replacement.dc.html"
+   },
+   {
+    "label": "Baffles and effluent filters",
+    "href": "sep-effluent-filter.dc.html"
+   },
+   {
+    "label": "Septic risers and lids",
+    "href": "sep-risers-lids.dc.html"
+   },
+   {
+    "label": "Concrete vs plastic vs fiberglass tanks",
+    "href": "sep-tank-materials.dc.html"
+   },
+   {
+    "label": "Drain fields and leach fields",
+    "href": "sep-drain-field-anatomy.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "home-sewer-cleaning.dc.html": {
+  "h1": "Main Sewer Line Cleaning: Signs, Methods, Costs and Prevention",
+  "lead": "When one drain is slow, the clog is usually in that fixture’s branch. When several drains back up — especially the lowest one in the house — the main sewer line is the likely problem.",
+  "answer": "Signs of a main-line clog are several slow drains at once, water backing up into a basement floor drain or tub when a toilet flushes, and gurgling fixtures. Snaking the main line costs about $150 to $500 and hydro jetting $250 to $800 (HomeGuide). If clogs keep coming back, a camera inspection shows whether roots or a broken pipe are the cause.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/65a38d32df23a9682023bfd48c9e8608",
+    "alt": "Exterior sewer cleanout cap in a lawn beside a house foundation. Labels: Sewer cleanout cap.",
+    "caption": "Exterior sewer cleanout cap in a lawn beside a house foundation. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Signs of a main-line clog"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "More than one fixture drains slowly at the same time.",
+     "Water comes up in a basement floor drain, shower or tub when you flush or run the washer.",
+     "Toilets gurgle or bubble.",
+     "Sewage odor near drains or the cleanout.",
+     "Clogs return soon after a drain is cleared."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to do right away"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Stop using water — every flush adds to the backup.",
+     "Check the outdoor cleanout cap; water in it points to a main-line clog.",
+     "Do not pour chemical drain cleaners into a backed-up main line.",
+     "Call a drain or sewer professional; ask whether they can camera the line."
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/sewer-cleanout-auger.webp",
+    "alt": "Drain auger fed through an outdoor cleanout to clear a main sewer line blockage",
+    "caption": "Drain auger fed through an outdoor cleanout to clear a main sewer line blockage.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Cleaning methods compared"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Method",
+     "Published cost",
+     "Best for",
+     "Limits"
+    ],
+    "rows": [
+     [
+      "Snaking (cable auger)",
+      "$150 – $500 (HomeGuide)",
+      "Simple clogs, quick relief",
+      "Punches a hole; roots and grease can return"
+     ],
+     [
+      "Hydro jetting",
+      "$250 – $800 (HomeGuide)",
+      "Grease, scale, recurring roots",
+      "Can damage weak or old pipes — camera first"
+     ],
+     [
+      "Camera inspection",
+      "$100 – $300 as an add-on (HomeGuide)",
+      "Finding the cause and location",
+      "Diagnosis, not a cure"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "The cleanout gives access to the building sewer."
+   },
+   {
+    "t": "h2",
+    "text": "When to get a camera inspection"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "A clog comes back within weeks or months.",
+     "You see roots on the snake head.",
+     "Before agreeing to a sewer line repair or replacement.",
+     "When buying an older home."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Prevention"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Flush only toilet paper — “flushable” wipes do not break down like paper.",
+     "Keep cooking fats, oils and grease out of drains.",
+     "Know where your cleanout is and keep it accessible.",
+     "If roots are a repeat problem, ask about a camera inspection and repair rather than yearly cutting."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "On a septic system?",
+    "text": "a backup can also mean a full tank, a clogged effluent filter or a failing drain field. Have the tank checked before paying for repeated line cleaning."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do I know if my main sewer line is clogged?",
+    "a": "Several drains back up at once, water rises in a floor drain or tub when you flush, and fixtures gurgle."
+   },
+   {
+    "q": "How much does sewer line cleaning cost?",
+    "a": "HomeGuide lists snaking the main line at $150 to $500 and hydro jetting at $250 to $800."
+   },
+   {
+    "q": "Is hydro jetting better than snaking?",
+    "a": "It cleans pipe walls more thoroughly, but it can damage weak pipes; a camera check first is standard."
+   },
+   {
+    "q": "Can I clear a main sewer line myself?",
+    "a": "Small rental augers exist, but main lines and backups with sewage are usually best left to professionals."
+   },
+   {
+    "q": "How often should a sewer line be cleaned?",
+    "a": "Only as needed; repeat clogs mean it is time for a camera inspection."
+   },
+   {
+    "q": "Do chemical drain cleaners work on main lines?",
+    "a": "They rarely clear main-line clogs and can harm pipes and people working on the line afterward."
+   }
+  ],
+  "sources": [
+   "HomeGuide — main sewer line cleaning and hydro jetting cost, checked Dec 14, 2026",
+   "Angi — sewer line camera inspection cost, checked Dec 14, 2026",
+   "US EPA — Fats, oils and grease (FOG) guidance for households"
+  ],
+  "tools": [
+   {
+    "label": "Home maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hydro jetting cost",
+    "href": "cost-hydro-jetting.dc.html"
+   },
+   {
+    "label": "Sewer camera inspection cost",
+    "href": "cost-sewer-camera.dc.html"
+   },
+   {
+    "label": "Main sewer line clog",
+    "href": "home-main-sewer-clog.dc.html"
+   },
+   {
+    "label": "Sewer backup: what to do",
+    "href": "home-sewer-backup.dc.html"
+   },
+   {
+    "label": "Sewer line repair and replacement cost",
+    "href": "home-sewer-line-cost.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "filt-choose-company.dc.html": {
+  "h1": "How to Choose a Water Softener or Water Treatment Company",
+  "lead": "The equipment from two companies can be nearly identical; the test, sizing, contract and service are what differ. A good company sizes from real test results and puts everything in writing.",
+  "answer": "Choose a company that sizes from a real water test (a state-certified lab for health contaminants), quotes a specific model, capacity and certification in writing, explains purchase, financing and rental totals, and has staff with recognized credentials such as WQA professional certification. Compare at least two quotes for the same specifications. For in-home sales, the FTC Cooling-Off Rule generally gives you three business days to cancel.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/water-treatment-company-free-water-test-quote.webp",
+    "alt": "Water treatment service visit: free water test with a test kit, softener service and a written quote",
+    "caption": "What to expect from a water treatment dealer visit: a water test, a service check and a written quote.",
+    "w": 1116,
+    "h": 627
+   },
+   {
+    "t": "h2",
+    "text": "Checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Licensed where your state requires it, insured, and able to pull plumbing permits.",
+     "Staff with recognized credentials, such as Water Quality Association (WQA) professional certification.",
+     "Sizing based on your actual hardness, iron and flow — with the numbers shown to you.",
+     "A written quote with model number, capacity, certification, warranty and service terms.",
+     "Clear purchase, financing and rental totals over several years.",
+     "References or reviews you can verify, and a local service presence."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "In-home test vs certified lab"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "In-home dealer test",
+     "State-certified lab"
+    ],
+    "rows": [
+     [
+      "Good for",
+      "Hardness, iron, pH, TDS screening",
+      "Health contaminants: lead, arsenic, nitrate, bacteria, PFAS"
+     ],
+     [
+      "Cost",
+      "Often free with a sales visit",
+      "Varies by test panel"
+     ],
+     [
+      "Independence",
+      "Done by the seller",
+      "Independent result"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Compare quotes line by line"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Line item",
+     "What to compare"
+    ],
+    "rows": [
+     [
+      "Equipment",
+      "Model number, grain capacity, valve type, NSF/ANSI 44 listing"
+     ],
+     [
+      "Installation",
+      "Bypass, drain, permit, plumbing changes"
+     ],
+     [
+      "Service",
+      "What visits include, response time, cost after year one"
+     ],
+     [
+      "Salt and supplies",
+      "Delivery cost and frequency"
+     ],
+     [
+      "Warranty",
+      "Tank, valve and labor coverage in years"
+     ],
+     [
+      "Total cost",
+      "Purchase vs finance vs rent over five years"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Rent, finance or buy"
+   },
+   {
+    "t": "p",
+    "text": "Angi reports water softener rentals at about $20 to $50 a month. Renting can suit a short stay; for most owners, buying costs less over the life of the equipment. Compare five-year totals including service and salt."
+   },
+   {
+    "t": "h2",
+    "text": "Sales red flags"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Scare tactics or dramatic in-home demonstrations that do not measure specific contaminants.",
+     "Pressure to sign the same day, or a price that drops sharply when you hesitate.",
+     "No model number or certification in writing.",
+     "A “lifetime” promise without written warranty terms.",
+     "Long financing or rental contracts with large early-termination fees."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Your cancellation right"
+   },
+   {
+    "t": "p",
+    "text": "The Federal Trade Commission’s Cooling-Off Rule generally lets you cancel sales of $25 or more made at your home within three business days, and the seller must tell you about that right in writing. Some states add stronger protections."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do I choose a water softener company?",
+    "a": "Look for sizing from real test results, written quotes with model and certification, clear contract totals and credentialed staff, then compare two quotes for the same specifications."
+   },
+   {
+    "q": "Are free in-home water tests reliable?",
+    "a": "They are fine for hardness and iron. Use a state-certified lab for health contaminants."
+   },
+   {
+    "q": "Should I rent or buy a water softener?",
+    "a": "Angi reports rentals at about $20–$50 a month; buying usually costs less over the life of the equipment."
+   },
+   {
+    "q": "Can I cancel a water softener contract?",
+    "a": "For sales made at your home, the FTC Cooling-Off Rule generally allows three business days to cancel."
+   },
+   {
+    "q": "What credentials should installers have?",
+    "a": "Any license your state requires, plus recognized training such as WQA professional certification."
+   },
+   {
+    "q": "How many quotes should I get?",
+    "a": "At least two, for equipment with the same capacity, valve type and certification."
+   }
+  ],
+  "sources": [
+   "Federal Trade Commission — Cooling-Off Rule",
+   "Water Quality Association — professional certification program",
+   "NSF — NSF/ANSI 44 certified softener listings",
+   "Angi — water softener rental cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Compare products side by side",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   },
+   {
+    "label": "Culligan water softeners",
+    "href": "brand-culligan.dc.html"
+   },
+   {
+    "label": "Rent vs buy a water softener",
+    "href": "soft-rent-vs-buy.dc.html"
+   },
+   {
+    "label": "Find a certified water testing lab",
+    "href": "wq-find-lab.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-emergency-pumping.dc.html": {
+  "h1": "Emergency Septic Pumping: What to Do Right Now and What Comes Next",
+  "lead": "Sewage backing up into the house, a pump alarm that will not stop or wastewater surfacing in the yard all need same-day attention. The steps you take in the first hour limit damage and keep people safe.",
+  "answer": "Stop using water, keep children and pets away from any sewage, silence (but do not unplug) a pump alarm unless the panel says otherwise, and call a licensed septic service. Do not open the tank yourself. Routine pumping costs about $290 to $560; emergency and after-hours calls typically cost more, so ask for the call-out fee when you phone.",
+  "chips": [
+   [
+    "danger",
+    "Emergency guide"
+   ],
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Stop running water: no laundry, showers or flushing.",
+    "Keep children and pets away from sewage; wear gloves if you must clean.",
+    "If an alarm sounds, silence it but leave the pump circuit on unless the panel says otherwise.",
+    "Call a septic professional; describe backups, alarms or surfacing sewage.",
+    "Do not open the tank or enter a pit or chamber."
+   ],
+   "doNot": "Do not pour chemicals or drain cleaners into a septic system, and never enter a septic tank or pump chamber."
+  },
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Right now:",
+    "text": "stop running water, keep everyone away from sewage, and never open or lean into the tank. If sewage has reached electrical outlets or appliances, keep away and call for help."
+   },
+   {
+    "t": "h2",
+    "text": "What to do in the first hour"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Stop all water use: no showers, laundry, dishwasher or flushing.",
+     "Keep children and pets away from backed-up sewage; wear gloves if you must clean.",
+     "If an alarm sounds, silence it but leave the pump circuit on unless the panel instructions say otherwise.",
+     "Call a licensed septic service and describe the backup, alarm or surfacing sewage.",
+     "Photograph damage for insurance before cleanup."
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/septic-pump-chamber-cutaway.webp",
+    "alt": "Septic pump chamber with effluent pump, floats and alarm",
+    "caption": "Septic pump chamber with effluent pump, floats and alarm.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Signs it cannot wait"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Sewage backing up into tubs, showers or floor drains.",
+     "A high-water alarm on a pump chamber.",
+     "Wastewater pooling or surfacing over the tank or drain field.",
+     "Strong sewage odor indoors.",
+     "Toilets that will not flush at all."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What usually causes it"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Cause",
+     "Clue",
+     "Fix"
+    ],
+    "rows": [
+     [
+      "Tank overdue for pumping",
+      "No pump-out in many years",
+      "Pump and inspect"
+     ],
+     [
+      "Clogged effluent filter or outlet",
+      "Tank level high but field dry",
+      "Clean or replace the filter"
+     ],
+     [
+      "Failed pump or float (pump systems)",
+      "Alarm on",
+      "Repair or replace the pump or float"
+     ],
+     [
+      "Blocked building sewer",
+      "Tank level normal",
+      "Clear the line between house and tank"
+     ],
+     [
+      "Saturated or failing drain field",
+      "Soggy ground, backups after rain",
+      "Field evaluation and repair"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What it costs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Average or note"
+    ],
+    "rows": [
+     [
+      "HomeAdvisor",
+      "$291 – $561",
+      "Average $426"
+     ],
+     [
+      "This Old House",
+      "$290 – $560",
+      "About $0.23–$0.40 per gallon"
+     ],
+     [
+      "Angi",
+      "$200 – $1,240",
+      "Large tanks closer to $1,000"
+     ],
+     [
+      "US EPA",
+      "$250 – $500",
+      "Routine maintenance every 3–5 years"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Emergency, weekend and after-hours calls usually carry an extra fee; ask for it when you call. Repairs found during the visit — filter, pump, baffle or line — are priced separately."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "About the prices:",
+    "text": "ranges are national figures published by the cost-data sites named in each row (checked Dec 14, 2026), not quotes we collected. Use them to sanity-check two or three itemized local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "After the emergency"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Ask for the scum and sludge measurements and the cause, in writing.",
+     "Fix the cause, not just the symptom — a full tank pumped without checking the filter or field may back up again.",
+     "Set a pumping schedule with our calculator.",
+     "Install risers and an alarm if your system lacks them.",
+     "Clean up sewage safely or hire a restoration company for large spills."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Septic gases can kill within minutes and lids can collapse. Inspections, pumping and repairs are licensed-professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What counts as a septic emergency?",
+    "a": "Sewage backing up inside, a pump alarm, or wastewater surfacing in the yard."
+   },
+   {
+    "q": "How much does emergency septic pumping cost?",
+    "a": "Routine pumping runs about $290 to $560 (HomeAdvisor, This Old House); emergency and after-hours calls usually add a fee — ask when you call."
+   },
+   {
+    "q": "Should I unplug the septic alarm?",
+    "a": "Silence it, but leave the pump circuit on unless the panel instructions say otherwise."
+   },
+   {
+    "q": "Can I use water while waiting for the pump truck?",
+    "a": "Avoid it; every flush or drain adds to the backup."
+   },
+   {
+    "q": "Will pumping fix the problem?",
+    "a": "Only if a full tank caused it. Filters, pumps, sewer lines and drain fields can also cause backups."
+   },
+   {
+    "q": "Is sewage cleanup covered by insurance?",
+    "a": "It depends on the policy and cause; many policies need a sewer backup endorsement. Photograph the damage and call your insurer."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: How to Care for Your Septic System; Why Maintain Your Septic System",
+   "HomeAdvisor — septic tank pumping cost, checked Dec 14, 2026",
+   "This Old House — cost to pump a septic tank, checked Dec 14, 2026",
+   "Angi — septic tank pumping cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency calculator",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank pumping",
+    "href": "sep-pumping.dc.html"
+   },
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Septic tank pumping cost",
+    "href": "cost-septic-pumping.dc.html"
+   },
+   {
+    "label": "Drain field failure",
+    "href": "sep-drain-field-failure.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "prob-water-softener-problems.dc.html": {
+  "h1": "Water Softener Problems: Hard Water Returns, Salt Bridges and More",
+  "lead": "Softener problems usually show up as hard water returning, salt not going down, a brine tank full of water, salty water or resin beads in the plumbing.",
+  "answer": "Check the simple things first: salt level and salt bridges, the bypass valve position, power and the controller clock and settings. Problems inside the control valve — injectors, seals, motors — are best handled with the manual or a service technician.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Symptom guide"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Symptom",
+     "Likely cause",
+     "First step"
+    ],
+    "rows": [
+     [
+      "Hard water returns",
+      "Out of salt, salt bridge, bypass open, settings",
+      "Check salt and bypass; reset clock"
+     ],
+     [
+      "Salt level never drops",
+      "Salt bridge or blocked brine draw",
+      "Gently break the bridge; check the injector"
+     ],
+     [
+      "Brine tank full of water",
+      "Clogged injector, drain restriction, float fault",
+      "Check drain line; service the valve"
+     ],
+     [
+      "Salty water",
+      "Incomplete rinse, wrong settings",
+      "Check rinse settings; call service"
+     ],
+     [
+      "Resin beads in faucets",
+      "Broken distributor or underdrain",
+      "Professional repair"
+     ],
+     [
+      "Not regenerating",
+      "Power, clock, motor or settings",
+      "Check power and settings"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Safe homeowner checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Look into the brine tank — is there salt, and is there a hard crust over empty space?",
+     "Confirm the bypass valve is in the service position.",
+     "Check the controller time and hardness setting after any power cut.",
+     "Test the softened water with a hardness strip."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Salt top-up, break a salt bridge, reset clock",
+      "Homeowner",
+      "Low risk"
+     ],
+     [
+      "Clean injector, brine tank",
+      "Manual-guided",
+      "Valve-specific steps"
+     ],
+     [
+      "Resin replacement, valve rebuild",
+      "Licensed pro",
+      "Specialist parts and tools"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "The regeneration cycle that a failing injector or controller interrupts."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a water softener last?",
+    "a": "Life varies with hardness, iron and maintenance; resin and valve seals wear over time. Follow the manufacturer’s guidance."
+   },
+   {
+    "q": "How do I break a salt bridge?",
+    "a": "Gently push a broom handle down through the crust, taking care not to damage the brine tank or float."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt consumption calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hard water deposits",
+    "href": "prob-hard-water-deposits.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a water softener service pro",
+  "proCta": "Get softener service quotes"
+ },
+ "home-sewer-line-replacement.dc.html": {
+  "h1": "Sewer Line Replacement: When to Replace, Methods and What It Costs",
+  "lead": "A sewer line is usually replaced when a camera inspection shows a collapse, a long belly (sag), widespread cracking or a pipe material known to fail, such as Orangeburg.",
+  "answer": "Spot repairs fix one bad section. Replacement makes sense when defects are spread along the line. Contractors either dig a trench and lay new pipe or use trenchless methods — pipe bursting or lining — where the code and site allow. HomeAdvisor’s 2025 data puts typical sewer line replacement around $1,388–$5,323, with trenchless work quoted by the foot.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "The building sewer runs from just outside the foundation to the city main or septic tank."
+   },
+   {
+    "t": "h2",
+    "text": "Repair or replace?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Camera finding",
+     "Usual response"
+    ],
+    "rows": [
+     [
+      "One cracked joint or root entry point",
+      "Spot repair or point liner"
+     ],
+     [
+      "Repeated roots along many joints",
+      "Lining or replacement"
+     ],
+     [
+      "Belly holding water over a long run",
+      "Replace that run (lining follows the sag)"
+     ],
+     [
+      "Collapsed or flattened pipe",
+      "Replacement or pipe bursting"
+     ],
+     [
+      "Orangeburg (tar-paper) pipe",
+      "Usually full replacement"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Steps in a typical replacement"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Camera inspection with a recorded video and footage marks.",
+     "Locate utilities (811) and the property line / city connection.",
+     "Permit from the city or county; some cities require their own inspector at the tap.",
+     "Excavation or trenchless setup at access pits.",
+     "New pipe at the code slope, bedding, cleanouts, inspection, backfill."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Cost item (HomeAdvisor / Angi, 2025)",
+     "Range"
+    ],
+    "rows": [
+     [
+      "Sewer line replacement (typical)",
+      "$1,388–$5,323"
+     ],
+     [
+      "Trenchless replacement",
+      "about $60–$250 per foot"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Prices:",
+    "text": "we only publish dated, sourced ranges. Always compare itemized written quotes for your property."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Sewage safety:",
+    "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a sewer line last?",
+    "a": "It depends on material and conditions: PVC and ABS are long-lived; clay joints let roots in; cast iron corrodes; Orangeburg deforms. A camera inspection tells you the condition."
+   },
+   {
+    "q": "Who owns the sewer line?",
+    "a": "In most cities the homeowner owns the lateral from the house to the main or to the property line; check your city’s rules."
+   },
+   {
+    "q": "Is sewer line replacement covered by insurance?",
+    "a": "Standard homeowner policies often exclude wear and tree roots; some insurers sell service-line coverage. Read your policy."
+   }
+  ],
+  "sources": [
+   "HomeAdvisor / Angi — Sewer line replacement cost (2025 data; trenchless per-foot ranges)",
+   "International Plumbing Code §§716–717 — replacing building sewers by pipe bursting and relining (camera survey required)",
+   "City of Ann Arbor and City of Tempe — Orangeburg (bituminized fiber) sewer pipe",
+   "Angi — Types of sewer pipe (PVC, ABS, cast iron, clay, Orangeburg)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Trenchless sewer repair & pipe lining",
+    "href": "home-trenchless-sewer-repair.dc.html"
+   },
+   {
+    "label": "Sewer line repair & replacement cost",
+    "href": "home-sewer-line-cost.dc.html"
+   },
+   {
+    "label": "Drain & sewer pipe types",
+    "href": "home-drain-sewer-pipe-types.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "well-pump-repair.dc.html": {
+  "h1": "Well Pump Repair or Replacement: Safe Checks and How Pros Decide",
+  "lead": "Most “dead pump” calls start with something simpler: a tripped breaker, a pressure switch, a waterlogged tank or low water in the well.",
+  "answer": "Homeowners can safely check breakers, the pressure gauge and visible leaks. Testing the motor, control box, wiring or pulling the pump is licensed work. Technicians check voltage and amperage, the pressure switch and tank, and the well’s water level before deciding whether to repair or replace.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/well-pump-replacement-pulling-submersible-pump.webp",
+    "alt": "Pulling a well pump for repair: pump hoist over the well, drop pipe and pump wire inside the casing, submersible pump below the water",
+    "caption": "Repairing or replacing a submersible pump means lifting the drop pipe, wire and pump out of the well with a hoist.",
+    "w": 1085,
+    "h": 610
+   },
+   {
+    "t": "h2",
+    "text": "Safe checks you can do"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Check the pump breaker; reset once if tripped — if it trips again, stop and call.",
+     "Read the pressure gauge: is it near zero, cycling quickly or stuck?",
+     "Look for leaks or a broken pipe between the well and tank.",
+     "Note whether the problem followed heavy water use (possible low water level)."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What a technician tests"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Voltage and amp draw at the control",
+     "Pressure switch contacts and setting",
+     "Tank pre-charge and bladder",
+     "Well water level and recovery",
+     "Motor insulation and wiring (when the pump is pulled)"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Do not:",
+    "text": "open the pressure switch or control box, bypass a switch or pull the pump yourself — line voltage and heavy pipe columns cause serious injuries."
+   },
+   {
+    "t": "cta",
+    "title": "Narrow it down",
+    "text": "The troubleshooting assistant asks safe questions and tells you when to stop.",
+    "links": [
+     {
+      "label": "Troubleshooting assistant",
+      "href": "TroubleAssistant.dc.html"
+     },
+     {
+      "label": "Choosing a replacement pump",
+      "href": "bg-well-pumps.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Well pump repair cost by part"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Note"
+    ],
+    "rows": [
+     [
+      "HomeGuide · typical repair",
+      "$300 – $600",
+      "Average $450; $150 low, $1,500 high"
+     ],
+     [
+      "HomeAdvisor · pressure switch",
+      "$120 – $180",
+      "Capacitor $100–$150"
+     ],
+     [
+      "HomeGuide · control box",
+      "$300 – $600",
+      "Check valve $150–$200; foot valve $150–$400"
+     ],
+     [
+      "HomeAdvisor · service call",
+      "$100 – $150",
+      "Up to $300, before parts"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Ranges checked Dec 14, 2026. Control boxes and pressure switches carry live line voltage; testing and replacing them is work for a licensed well contractor or electrician."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long do well pumps last?",
+    "a": "It varies with water quality, sizing and cycling; frequent short cycles shorten life."
+   },
+   {
+    "q": "Repair or replace?",
+    "a": "Age, the failed part, and whether the pump was sized correctly decide — ask for the test readings."
+   },
+   {
+    "q": "How much does well pump repair cost?",
+    "a": "HomeGuide reports $300 to $600 for typical repairs, averaging $450; a pressure switch runs about $120 to $180 installed (HomeAdvisor)."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "HomeGuide — well pump repair cost, checked Dec 14, 2026",
+   "HomeAdvisor — well pump repair cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   },
+   {
+    "label": "Drawdown calculator",
+    "href": "TankDrawdown.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "No water from the well",
+    "href": "Troubleshoot.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "well-low-yield-cistern.dc.html": {
+  "h1": "Low-Yield Well Solutions: Storage Cisterns and Booster Pumps",
+  "lead": "A low-yield well recovers more slowly than the household uses water at peak times.",
+  "answer": "Atmospheric storage — a tank filled slowly by the well pump and delivered by a booster pump — is a common fix. Pump protection controls, conservation, and in some cases deepening or hydrofracturing are other options a well professional may suggest.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Atmospheric storage tank",
+      "t": "Well fills a tank slowly; a booster pump supplies the house."
+     },
+     {
+      "h": "Pump protection",
+      "t": "Controls that stop the pump before it runs dry."
+     },
+     {
+      "h": "Conservation",
+      "t": "Spread laundry and irrigation through the day."
+     },
+     {
+      "h": "Well improvement",
+      "t": "Deepening or hydrofracturing, by licensed contractors."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Storage sanitation"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Sealed, screened tanks approved for potable water.",
+     "Periodic inspection and disinfection.",
+     "Water testing after installation."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size the storage",
+    "text": "Use your well test numbers to estimate storage.",
+    "links": [
+     {
+      "label": "Storage calculator",
+      "href": "tool-storage.dc.html"
+     },
+     {
+      "label": "Well yield calculator",
+      "href": "tool-well-yield.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a low-yield well a problem when selling?",
+    "a": "Lenders and buyers may ask for a yield test; storage can address peak demand."
+   },
+   {
+    "q": "Does storage need treatment?",
+    "a": "Stored water can need disinfection; follow professional advice."
+   }
+  ],
+  "sources": [
+   "National Ground Water Association — well owner resources",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Well storage & cistern",
+    "href": "tool-storage.dc.html"
+   },
+   {
+    "label": "Well yield calculator",
+    "href": "tool-well-yield.dc.html"
+   },
+   {
+    "label": "Booster pump calculator",
+    "href": "tool-booster-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "VFD constant pressure",
+    "href": "well-vfd.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-fridge-brands.dc.html": {
+  "h1": "Refrigerator Water Filter Replacement by Brand: GE, Samsung, Frigidaire and More",
+  "lead": "The only reliable way to choose a refrigerator water filter is your fridge’s full model number checked in the manufacturer’s filter finder or manual. Similar-looking cartridges are not proof of compatibility.",
+  "answer": "GE, Samsung and Frigidaire all publish filter finders. GE’s current main styles include XWFE, RPWFE and MWF, and GE states XWFE replaces and is backward compatible with XWF. Samsung recommends replacing its filters every six months. Frigidaire’s PureSource filters are rated for six months or a set number of gallons, whichever comes first.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/0c08b94e77d460a24a1e9d38ae5f80e9",
+    "alt": "Hands replacing a generic white refrigerator water filter cartridge inside a fridge compartment, no brand marks. Labels: Water filter cartridge, Insert per the manual.",
+    "caption": "Hands replacing a generic white refrigerator water filter cartridge inside a fridge compartment, no brand marks. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "table",
+    "head": [
+     "Brand",
+     "What the manufacturer says",
+     "Where to check"
+    ],
+    "rows": [
+     [
+      "GE",
+      "Main styles XWFE, RPWFE, MWF; XWFE replaces XWF (backward compatible)",
+      "GE water filter finder by model number"
+     ],
+     [
+      "Samsung",
+      "Replace about every 6 months; reset the filter indicator; use Samsung filters",
+      "Samsung filter finder by model number"
+     ],
+     [
+      "Frigidaire",
+      "PureSource Plus (WFCB): 6 months or 200 gal; PureSource Ultra II (EPTWFU01): 6 months or 125 gal",
+      "Frigidaire “Find the right filter” tool"
+     ],
+     [
+      "LG, Whirlpool (EveryDrop), Bosch, others",
+      "Use the brand’s own finder",
+      "Model-number lookup on the brand site"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility claims:",
+    "text": "we list only what manufacturers publish. Third-party “compatible” filters may not be certified to the same claims; Samsung’s support page warns third-party filters may cause leaks."
+   },
+   {
+    "t": "h2",
+    "text": "Replacing most fridge filters"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the model number label inside the fridge.",
+     "Look up the filter in the brand’s finder.",
+     "Follow the brand’s twist or push steps.",
+     "Flush the amount the instructions state to clear air and carbon fines.",
+     "Reset the filter light (often a 3-second button press)."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Look up and plan",
+    "text": "Compatibility guidance and reminders.",
+    "links": [
+     {
+      "label": "Filter compatibility finder",
+      "href": "FilterFinder.dc.html"
+     },
+     {
+      "label": "Filter replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is my filter light still on?",
+    "a": "Most fridges need a manual reset after a change — see your manual."
+   },
+   {
+    "q": "Can I run the fridge without a filter?",
+    "a": "Many models need a bypass plug; follow the manufacturer."
+   }
+  ],
+  "sources": [
+   "GE Appliances — water filter finder and XWFE / RPWFE / MWF support pages",
+   "Samsung US Support — How to replace the water filter in a Samsung refrigerator",
+   "Frigidaire — PureSource water filter product pages and instructions",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   },
+   {
+    "label": "Inline filters",
+    "href": "filt-inline.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "well-pressure-gauge.dc.html": {
+  "h1": "Well Water Pressure Gauge: How to Read It and When to Replace It",
+  "lead": "The pressure gauge on your tank tee shows the system pressure and is your best tool for spotting pump and tank problems early.",
+  "answer": "Watch one full cycle: pressure should fall to the cut-in setting, the pump should start, and pressure should rise to cut-out and stop. A needle stuck at one value, a fogged face or a reading that disagrees with a test gauge suggests the gauge has failed.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/2d34ad221a862fd73b90b7c9671697a0",
+    "alt": "Close-up of a 0-100 psi water pressure gauge on a well tank tee. Labels: Pressure needle, PSI scale, Tank tee connection.",
+    "caption": "Close-up of a 0-100 psi water pressure gauge on a well tank tee. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "The gauge sits on the tank tee next to the pressure switch."
+   },
+   {
+    "t": "h2",
+    "text": "Reading a cycle"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Run a tap and watch the pressure fall.",
+     "Note where the pump starts (cut-in).",
+     "Note where it stops (cut-out).",
+     "Compare with your switch setting, such as 40/60."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Replacing a gauge"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Switch off the pump at the breaker.",
+     "Open a tap to drain pressure to zero.",
+     "Unscrew the old gauge; seal the thread with PTFE tape.",
+     "Fit a gauge with a range about double your cut-out pressure.",
+     "Restore power and check for leaks."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Stop and call a pro",
+    "text": "if the tee fitting is corroded, the pressure will not drop, or anything electrical is involved."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What gauge range should I buy?",
+    "a": "Commonly 0–100 psi for typical 40/60 systems — follow the system installer’s guidance."
+   },
+   {
+    "q": "Why does my gauge read zero with water flowing?",
+    "a": "The gauge or its port may be clogged; test with a second gauge."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Drawdown calculator",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Pressure switch settings",
+    "href": "well-pressure-switch.dc.html"
+   },
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "bg-well-pumps.dc.html": {
+  "h1": "Well Pump Buying Guide: Type, Total Dynamic Head, Flow and Controls",
+  "lead": "The right well pump delivers your household’s peak flow at the pressure your switch needs, from the depth your water actually sits — without pumping the well dry.",
+  "answer": "Gather well depth, static and pumping water level and well yield; calculate total dynamic head; then pick a pump whose manufacturer curve meets your GPM at that head. Electrical work, wiring and installation belong to licensed professionals.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/d347875da6f86682de6b205af1a12a5e",
+    "alt": "Stainless steel submersible well pump and motor lying on a clean workbench, generic unbranded. Labels: Pump end (stages), Motor, Power cable.",
+    "caption": "Stainless steel submersible well pump and motor lying on a clean workbench, generic unbranded. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "Information you need"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Well depth and casing diameter (well log)",
+     "Static and pumping water level",
+     "Well yield (GPM) from a pump test",
+     "Elevation to the pressure tank and the switch setting",
+     "Pipe size and run length"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Pump types"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Shallow-well jet",
+      "Water within about 25 ft of the pump"
+     ],
+     [
+      "Deep-well jet",
+      "Deeper water with two pipes; above-ground pump"
+     ],
+     [
+      "Submersible (2-wire or 3-wire)",
+      "Most drilled wells"
+     ],
+     [
+      "Constant-pressure (VFD)",
+      "Steady pressure with compatible motor"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Calculate TDH and GPM",
+    "text": "Our estimator shows total dynamic head; final selection uses the manufacturer’s pump curve.",
+    "links": [
+     {
+      "label": "Well pump sizing",
+      "href": "tool-well-pump.dc.html"
+     },
+     {
+      "label": "Well yield",
+      "href": "tool-well-yield.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical hazard:",
+    "text": "pumps run on 115 or 230 volts. Pulling, wiring or replacing a pump is licensed work."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+    "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+    "caption": "Where the pump sits in a drilled well."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bigger horsepower is better?",
+    "a": "No — an oversized pump can draw the well down, pull sand and short-cycle."
+   },
+   {
+    "q": "How long do well pumps last?",
+    "a": "It varies with water quality, cycling and sizing; manufacturer warranties give a guide."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   },
+   {
+    "label": "Well yield",
+    "href": "tool-well-yield.dc.html"
+   },
+   {
+    "label": "Head loss",
+    "href": "tool-head-loss.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Submersible vs jet",
+    "href": "well-submersible-vs-jet.dc.html"
+   },
+   {
+    "label": "2-wire vs 3-wire",
+    "href": "well-2wire-3wire.dc.html"
+   },
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "brand-aquasana.dc.html": {
+  "h1": "Aquasana Filters: Claryum Under-Sink and Rhino Whole-House Specs",
+  "lead": "Aquasana, part of A. O. Smith, sells under-sink, countertop, shower and whole-house filters.",
+  "answer": "Aquasana’s Claryum 3-stage (AQ-5300) performance data sheet documents certification to NSF/ANSI 42, 53 and 401, a 600-gallon rated capacity and a 20–80 psi operating range for cold water only. The Rhino EQ-600 whole-house data sheet lists 600,000 gallons, 7.0 GPM rated flow, 100 psi maximum and 40–90°F.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/whole-house-water-filtration-system-sediment-carbon.webp",
+    "alt": "Whole-house water filtration system: main shut-off, sediment pre-filter, carbon filter tank, post-filter and bypass valves",
+    "caption": "A typical whole-house filtration layout where the main line enters the home.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "Aquasana: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Claryum AQ-5300 certification",
+      "NSF/ANSI 42, 53 and 401 (claims on the data sheet)",
+      "AQ-5300 performance data sheet"
+     ],
+     [
+      "Claryum capacity & pressure",
+      "600 gallons; 20–80 psi; cold water only",
+      "AQ-5300 performance data sheet"
+     ],
+     [
+      "Rhino EQ-600",
+      "600,000 gallons; 7.0 GPM; 100 psi max; 40–90°F",
+      "EQ-600 performance data sheet"
+     ],
+     [
+      "Rhino certification",
+      "Check the current data sheet and listing — certified vs “tested to” claims differ by model",
+      "Aquasana certified products page"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Choosing by goal"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Health-related contaminants at the kitchen tap: look for NSF/ANSI 53, 58 or 401 claims for your contaminant.",
+     "Chlorine taste and odor across the house: whole-house carbon, checking NSF/ANSI 42 claims.",
+     "Well water: test first; carbon is not disinfection."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Rhino need a prefilter?",
+    "a": "Follow the installation manual for the model; many whole-house systems include a sediment prefilter."
+   },
+   {
+    "q": "How do I check a claim?",
+    "a": "Use the model’s performance data sheet and the certifier’s listing."
+   }
+  ],
+  "sources": [
+   "Aquasana — AQ-5300 performance data sheet",
+   "Aquasana — EQ-600 Rhino performance data sheet",
+   "Aquasana — Certified products information page",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "PFAS filters",
+    "href": "filt-pfas.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "sep-maintenance-guide.dc.html": {
+  "h1": "Septic System Maintenance: A Homeowner’s Care Checklist",
+  "lead": "Septic care comes down to four habits: inspect and pump on schedule, use water efficiently, flush only toilet paper and human waste, and protect the drain field.",
+  "answer": "EPA recommends a professional inspection at least every three years and pumping typically every three to five years. EPA describes routine maintenance as roughly $250 to $500 every three to five years, compared with $5,000 to $15,000 to repair or replace a conventional system.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Inspect & pump",
+      "t": "Inspection at least every 3 years; pumping typically every 3–5 years."
+     },
+     {
+      "h": "Use water wisely",
+      "t": "Spread laundry through the week; fix leaks."
+     },
+     {
+      "h": "Flush only paper & waste",
+      "t": "No wipes, grease, medicines or chemicals."
+     },
+     {
+      "h": "Shield the field",
+      "t": "No parking, building or roof water on it."
+     }
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/septic-system-maintenance-effluent-filter-drain-field-care.webp",
+    "alt": "Septic system care: riser and lid at grade, effluent filter in the tank outlet, grass only and no vehicles over the drain field",
+    "caption": "Good septic care: keep vehicles and trees off the drain field, keep the riser accessible and clean the effluent filter at each pumping.",
+    "w": 725,
+    "h": 408
+   },
+   {
+    "t": "h2",
+    "text": "A yearly checklist"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Walk the tank and field: soggy spots, odors, unusually green grass.",
+     "Check that lids are secure and risers are intact.",
+     "Test the pump-chamber alarm if you have one (per the panel instructions).",
+     "Review your pumping date and book ahead.",
+     "File receipts and inspection reports."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Costs quoted:",
+    "text": "EPA’s published figures, checked Dec 13, 2026 — your local prices will differ."
+   },
+   {
+    "t": "cta",
+    "title": "Plan it",
+    "text": "Build a reminder schedule for your system.",
+    "links": [
+     {
+      "label": "Septic maintenance planner",
+      "href": "tool-septic-planner.dc.html"
+     },
+     {
+      "label": "Septic pumping planner",
+      "href": "tool-septic-pumping.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need septic additives?",
+    "a": "EPA does not recommend relying on them; see our additives guide."
+   },
+   {
+    "q": "Is a garbage disposal OK on septic?",
+    "a": "It adds solids and usually means more frequent pumping."
+   }
+  ],
+  "sources": [
+   "US EPA — Why Maintain Your Septic System (lifespan and cost figures)",
+   "US EPA — SepticSmart: homeowner septic system care",
+   "US EPA — How to Care for Your Septic System (drain cleaners, water use)"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank treatments",
+    "href": "sep-additives.dc.html"
+   },
+   {
+    "label": "Septic-safe products",
+    "href": "sep-safe-products.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-emergency-purification.dc.html": {
+  "h1": "Emergency and Backcountry Water Purification: Filters, Tablets and Boiling",
+  "lead": "Boiling is the most reliable way to kill germs in water; CDC says to hold a rolling boil for 1 minute, or 3 minutes above 6,500 feet.",
+  "answer": "If you cannot boil, CDC suggests filtering and then disinfecting. Filters with an absolute pore size of 1 micron or smaller remove parasites such as Giardia and Cryptosporidium but not viruses; chlorine and iodine kill bacteria and viruses but not Cryptosporidium; chlorine dioxide tablets are somewhat effective against it with a long contact time. Reverse osmosis removes parasites, bacteria and viruses.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Method (CDC)",
+     "Parasites",
+     "Bacteria",
+     "Viruses",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Boil 1 min (3 min > 6,500 ft)",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Most reliable"
+     ],
+     [
+      "Filter ≤1 µm absolute",
+      "Yes",
+      "Partial (≤0.3 µm better)",
+      "No",
+      "Look for NSF 53/58 cyst claim"
+     ],
+     [
+      "Chlorine or iodine",
+      "Weak on Crypto",
+      "Yes",
+      "Yes",
+      "Filter cloudy water first"
+     ],
+     [
+      "Chlorine dioxide tablets",
+      "Somewhat (Crypto needs hours)",
+      "Yes",
+      "Yes",
+      "Follow contact time"
+     ],
+     [
+      "UV pen",
+      "Yes in clear water",
+      "Yes",
+      "Yes",
+      "Needs clear water, batteries"
+     ],
+     [
+      "Portable RO (“emergency RO”)",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Also removes salt; slow; needs pressure"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Boiling and chemicals:",
+    "text": "boiling and disinfectant tablets kill germs but do not remove chemical contaminants such as lead, nitrate, fuel or pesticides."
+   },
+   {
+    "t": "h2",
+    "text": "Choosing gear"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hiking: a ≤1 µm filter plus chlorine dioxide tablets covers most risks.",
+     "Home emergency kit: stored water, unscented bleach and a pot for boiling.",
+     "Water bottles with filters: check the claim (cyst, bacteria) and capacity.",
+     "Personal straws: good for parasites and bacteria if certified; not for viruses unless stated."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Flood water:",
+    "text": "if a well or tank was flooded, do not rely on portable filters — use bottled water and get the system disinfected and tested."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the best water purification tablets for hiking?",
+    "a": "CDC notes chlorine dioxide tablets cover Giardia and somewhat Cryptosporidium with long contact times; follow the label."
+   },
+   {
+    "q": "Does a portable filter make water safe?",
+    "a": "Most portable filters remove parasites but not viruses; combine with a disinfectant."
+   },
+   {
+    "q": "Can I purify water at home without power?",
+    "a": "Boil on a gas stove or grill outdoors, or use unscented bleach as CDC directs."
+   }
+  ],
+  "sources": [
+   "CDC — About water treatment options when hiking, camping or traveling (boil; ≤1 micron filters; chlorine dioxide)",
+   "CDC — Guide to water treatment while hiking, camping and traveling (backcountry chart, 2021)",
+   "CDC Yellow Book — Water disinfection for travelers",
+   "Minnesota Department of Health — Water treatment in the backcountry",
+   "CDC — Making water safe in an emergency"
+  ],
+  "tools": [
+   {
+    "label": "Water quality risk check",
+    "href": "tool-risk.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Boil water advisory",
+    "href": "wq-boil-water.dc.html"
+   },
+   {
+    "label": "Emergency water storage",
+    "href": "filt-emergency-storage.dc.html"
+   },
+   {
+    "label": "Portable water filters",
+    "href": "filt-portable.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-drain-cleaning-service.dc.html": {
+  "h1": "Drain Cleaning Services: How to Choose One Near You (Real Providers Listed)",
+  "lead": "For a single slow sink, try a plunger or hand snake first; for repeated clogs, a main-line backup or an emergency, call a licensed drain cleaning service.",
+  "answer": "Below are national drain cleaning networks with official location finders, listed alphabetically. Each location is company-owned or an independently owned franchise, so service, hours and pricing vary. We do not rank, review or receive referral fees from these companies, and listing is not an endorsement — always check the local license and get a written quote.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "National network (alphabetical)",
+     "Official site / locator",
+     "Notes from the company"
+    ],
+    "rows": [
+     [
+      "Benjamin Franklin Plumbing",
+      "benjaminfranklinplumbing.com — enter your ZIP",
+      "Franchise network"
+     ],
+     [
+      "Mr. Rooter Plumbing",
+      "mrrooter.com — “Find a Mr. Rooter near me”",
+      "Neighborly brand; independently owned franchises in the US and Canada"
+     ],
+     [
+      "Roto-Rooter",
+      "rotorooter.com — location finder",
+      "Company-owned and franchised locations"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Local companies too:",
+    "text": "independent local plumbers and drain specialists often do the same work. Use our local finder, ask neighbors, and check the license the same way."
+   },
+   {
+    "t": "h2",
+    "text": "Before you hire"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Look up the plumbing license on your state licensing board’s website.",
+     "Ask for proof of insurance.",
+     "Ask how they price: flat rate, hourly, trip or after-hours fees.",
+     "Ask whether a camera inspection is included or extra.",
+     "Get the price in writing before work starts."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What a good service visit includes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Access through a cleanout (not by pulling a toilet unless needed)",
+     "Cable or hydro-jet sized for the line",
+     "Camera inspection for repeat or main-line clogs",
+     "A clear explanation and video of any damage found"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Watch for:",
+    "text": "pressure to replace a whole sewer line on the first visit without video, or quotes given only verbally."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Sewage safety:",
+    "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does drain cleaning cost?",
+    "a": "It depends on the fixture, access, time of day and method; get written quotes. We do not publish unsourced prices."
+   },
+   {
+    "q": "Is a 24/7 drain cleaning service worth it?",
+    "a": "For a sewage backup, yes; for a slow sink, waiting for regular hours usually costs less."
+   },
+   {
+    "q": "Should drain cleaning include a camera?",
+    "a": "For repeat or main-line clogs, a camera inspection shows the cause."
+   }
+  ],
+  "sources": [
+   "Roto-Rooter — location finder (company-owned and franchised locations), rotorooter.com",
+   "Mr. Rooter Plumbing — brand entity page (Neighborly; independently owned franchises), mrrooter.com",
+   "Benjamin Franklin Plumbing — location finder (franchise network), benjaminfranklinplumbing.com",
+   "Your state plumbing licensing board (license lookup)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Main sewer line clog",
+    "href": "home-main-sewer-clog.dc.html"
+   },
+   {
+    "label": "Sewer & main drain cleaning",
+    "href": "home-sewer-cleaning.dc.html"
+   },
+   {
+    "label": "Trenchless sewer repair",
+    "href": "home-trenchless-sewer-repair.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "tr-deionization.dc.html": {
+  "h1": "Deionized (DI) Water: How Deionization Works and Where It Is Used",
+  "lead": "Deionized water has had almost all dissolved ions removed by ion-exchange resins.",
+  "answer": "Water passes cation resin, which swaps positive ions for hydrogen, and anion resin, which swaps negative ions for hydroxide; these combine into water. DI removes dissolved ions but not bacteria, most organics or particles. It is used for spot-free rinsing, labs and aquariums, usually after RO, rather than as a home drinking-water system.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+    "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+    "caption": "Two-bed deionization."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "DI",
+     "Reverse osmosis",
+     "Distillation"
+    ],
+    "rows": [
+     [
+      "Removes dissolved ions",
+      "Yes (very low TDS)",
+      "Most",
+      "Most"
+     ],
+     [
+      "Removes bacteria",
+      "No",
+      "Not certified for it",
+      "Yes (by boiling)"
+     ],
+     [
+      "Typical use",
+      "Rinse, lab, aquarium",
+      "Drinking water",
+      "Drinking water, appliances"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Spot-free rinse:",
+    "text": "many car-wash and window-cleaning systems use DI because water with almost no dissolved minerals dries without spots."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is DI water safe to drink?",
+    "a": "It lacks minerals and is not treated for microbes; it is not marketed as drinking water."
+   },
+   {
+    "q": "How long does DI resin last?",
+    "a": "It depends on feed TDS; a conductivity meter shows when it is exhausted."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Distillation",
+    "href": "tr-distillation.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-refrigerator-filters.dc.html": {
+  "h1": "Refrigerator Water Filters: Compatibility, Certification and Counterfeits",
+  "lead": "Refrigerator filters are model-specific cartridges. The right one is the one your refrigerator maker lists for your model.",
+  "answer": "Find the filter part number in the refrigerator manual or on the old cartridge, buy that part or a replacement the refrigerator maker or certifier documents as compatible, and check its certified claims. Counterfeit cartridges exist; uncertified look-alikes may not fit, seal or perform.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "ol",
+    "items": [
+     "Find the model number inside the refrigerator.",
+     "Look up the filter part number in the manual or maker’s site.",
+     "Check the cartridge on the certifier’s listing.",
+     "Replace on the maker’s schedule and flush as directed."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a filter is shown as compatible only when the refrigerator maker or certifier documents it — matching shape alone is not enough."
+   },
+   {
+    "t": "cta",
+    "title": "Find your filter",
+    "text": "Search by refrigerator model or part number.",
+    "links": [
+     {
+      "label": "Filter finder",
+      "href": "FilterFinder.dc.html"
+     },
+     {
+      "label": "Replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are generic fridge filters safe?",
+    "a": "Only if certified for the claims you need and documented as compatible; check the listing."
+   },
+   {
+    "q": "Why is water slow after a new filter?",
+    "a": "Air in the line; flush as the manual directs."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "All filter types compared",
+    "href": "filt-point-of-use-types.dc.html"
+   },
+   {
+    "label": "Cartridge replacement",
+    "href": "filt-cartridge-replacement.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-cesspools.dc.html": {
+  "h1": "Cesspools: What They Are and How They Differ From Septic Systems",
+  "lead": "A cesspool is an underground pit or chamber where untreated sewage drains directly into the soil, without a separate tank and drain field.",
+  "answer": "Unlike a septic system, a cesspool does not settle solids before discharge or spread effluent through a designed drain field, so it can let poorly treated wastewater reach groundwater. EPA bans new large-capacity cesspools, and some states and localities restrict or require replacement of residential cesspools — check your local rules.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Cesspool",
+     "Septic system"
+    ],
+    "rows": [
+     [
+      "Settling tank",
+      "No",
+      "Yes"
+     ],
+     [
+      "Designed drain field",
+      "No",
+      "Yes"
+     ],
+     [
+      "Treatment before soil",
+      "Minimal",
+      "Settling, digestion, soil treatment"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If you have a cesspool"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Find out whether your state or county requires upgrading — often at sale.",
+     "Have a septic professional evaluate it; do not open it yourself.",
+     "Test a nearby private well for bacteria and nitrate."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank. Gases can kill within minutes and lids can collapse. Pumping is professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are cesspools legal?",
+    "a": "Federal rules ban large-capacity cesspools; residential rules vary by state and locality."
+   },
+   {
+    "q": "Can a cesspool be converted?",
+    "a": "Usually it is replaced with a septic system or connected to sewer under a permit."
+   }
+  ],
+  "sources": [
+   "US EPA — Underground Injection Control: large-capacity cesspools",
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State onsite wastewater rules"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "How septic systems work",
+    "href": "sep-how-it-works.dc.html"
+   },
+   {
+    "label": "Home-buying inspections",
+    "href": "sep-home-buying.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "home-utility-pumps.dc.html": {
+  "h1": "Utility, Transfer and Trash Pumps: Uses and Safety",
+  "lead": "Utility and transfer pumps move clear water from one place to another; trash pumps are built to pass debris and solids in dirty water.",
+  "answer": "Common home uses include draining a water heater, emptying a flooded window well or moving water between tanks. They are not a replacement for a permanently installed sump pump, and gas-engine pumps must never run indoors or in enclosed spaces because of carbon monoxide.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Pump",
+     "Best for",
+     "Not for"
+    ],
+    "rows": [
+     [
+      "Utility / transfer",
+      "Clear water: tanks, heaters, small floods",
+      "Sewage or debris"
+     ],
+     [
+      "Trash pump (usually gas)",
+      "Muddy water with solids outdoors",
+      "Indoor use"
+     ],
+     [
+      "Drill pump",
+      "Small volumes of clear water",
+      "Continuous duty"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "use GFCI-protected outlets for electric pumps around water, and never run a gasoline pump in a basement, garage or crawl space — carbon monoxide can kill."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Drinking water:",
+    "text": "pumps used for floodwater or sewage should not later move drinking water."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a transfer pump drain a water heater faster?",
+    "a": "Yes, if rated for hot water; check the temperature rating."
+   },
+   {
+    "q": "Is a trash pump a sump pump?",
+    "a": "No — trash pumps are portable and usually gas-powered for outdoor use."
+   }
+  ],
+  "sources": [
+   "CDC — Carbon monoxide poisoning prevention (gasoline engines indoors)",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Sump pumps",
+    "href": "home-sump-pumps.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ }
+}

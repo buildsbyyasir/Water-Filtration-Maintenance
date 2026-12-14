@@ -153,5 +153,107 @@
    "w": 1536,
    "h": 864
   }
- ]
+ ],
+ "prob-water-softener-problems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "The regeneration cycle that a failing injector or controller interrupts."
+  }
+ ],
+ "home-sewer-line-replacement.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "The building sewer runs from just outside the foundation to the city main or septic tank."
+  }
+ ],
+ "well-pump-repair.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/well-pump-replacement-pulling-submersible-pump.webp",
+   "alt": "Pulling a well pump for repair: pump hoist over the well, drop pipe and pump wire inside the casing, submersible pump below the water",
+   "caption": "Repairing or replacing a submersible pump means lifting the drop pipe, wire and pump out of the well with a hoist.",
+   "w": 1085,
+   "h": 610
+  }
+ ],
+ "well-low-yield-cistern.dc.html": [],
+ "filt-fridge-brands.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/0c08b94e77d460a24a1e9d38ae5f80e9",
+   "alt": "Hands replacing a generic white refrigerator water filter cartridge inside a fridge compartment, no brand marks. Labels: Water filter cartridge, Insert per the manual.",
+   "caption": "Hands replacing a generic white refrigerator water filter cartridge inside a fridge compartment, no brand marks. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "well-pressure-gauge.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/2d34ad221a862fd73b90b7c9671697a0",
+   "alt": "Close-up of a 0-100 psi water pressure gauge on a well tank tee. Labels: Pressure needle, PSI scale, Tank tee connection.",
+   "caption": "Close-up of a 0-100 psi water pressure gauge on a well tank tee. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "The gauge sits on the tank tee next to the pressure switch."
+  }
+ ],
+ "bg-well-pumps.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/d347875da6f86682de6b205af1a12a5e",
+   "alt": "Stainless steel submersible well pump and motor lying on a clean workbench, generic unbranded. Labels: Pump end (stages), Motor, Power cable.",
+   "caption": "Stainless steel submersible well pump and motor lying on a clean workbench, generic unbranded. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+   "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+   "caption": "Where the pump sits in a drilled well."
+  }
+ ],
+ "brand-aquasana.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/whole-house-water-filtration-system-sediment-carbon.webp",
+   "alt": "Whole-house water filtration system: main shut-off, sediment pre-filter, carbon filter tank, post-filter and bypass valves",
+   "caption": "A typical whole-house filtration layout where the main line enters the home.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "sep-maintenance-guide.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-system-maintenance-effluent-filter-drain-field-care.webp",
+   "alt": "Septic system care: riser and lid at grade, effluent filter in the tank outlet, grass only and no vehicles over the drain field",
+   "caption": "Good septic care: keep vehicles and trees off the drain field, keep the riser accessible and clean the effluent filter at each pumping.",
+   "w": 725,
+   "h": 408
+  }
+ ],
+ "filt-emergency-purification.dc.html": [],
+ "home-drain-cleaning-service.dc.html": [],
+ "tr-deionization.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+   "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+   "caption": "Two-bed deionization."
+  }
+ ],
+ "filt-refrigerator-filters.dc.html": [],
+ "sep-cesspools.dc.html": [],
+ "home-utility-pumps.dc.html": []
 }
