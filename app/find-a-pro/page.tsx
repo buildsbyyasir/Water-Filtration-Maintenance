@@ -5,10 +5,36 @@ import ZipLookup from '@/components/ZipLookup';
 import { SITE_URL } from '@/lib/pages';
 
 export const metadata: Metadata = {
-  title: { absolute: 'ZIP Code Water Lookup: Local Water Systems, Violations & Pros' },
-  description: 'Enter a ZIP code to see the public water systems that serve it, their EPA violation history, nearby USGS groundwater wells and local well, septic and water-treatment pros.',
+  title: { absolute: 'ZIP Code Water Lookup: Local Water Systems & Violations' },
+  description: 'Enter a ZIP code to see the public water systems that serve it, their EPA violation history, nearby USGS groundwater data and local water pros.',
   alternates: { canonical: SITE_URL + '/find-a-pro' },
   robots: { index: true, follow: true },
+  openGraph: {
+    type: 'website', url: SITE_URL + '/find-a-pro', siteName: 'WaterFiltrationMaintenance.com', locale: 'en_US',
+    title: 'ZIP Code Water Lookup: Local Water Systems & Violations',
+    description: 'Enter a ZIP code to see the public water systems that serve it, their EPA violation history, nearby USGS groundwater data and local water pros.',
+    images: [{ url: '/og/default.png', width: 1200, height: 630 }],
+  },
+  twitter: { card: 'summary_large_image', images: ['/og/default.png'] },
+};
+
+const FIND_A_PRO_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png' },
+    { '@type': 'WebSite', '@id': SITE_URL + '/#website', name: 'WaterFiltrationMaintenance.com', url: SITE_URL, publisher: { '@id': SITE_URL + '/#org' } },
+    {
+      '@type': 'WebApplication', '@id': SITE_URL + '/find-a-pro#page', url: SITE_URL + '/find-a-pro', name: 'ZIP Code Water Lookup',
+      applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (web browser)', isPartOf: { '@id': SITE_URL + '/#website' }, publisher: { '@id': SITE_URL + '/#org' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
+        { '@type': 'ListItem', position: 2, name: 'Local water lookup', item: SITE_URL + '/find-a-pro' },
+      ],
+    },
+  ],
 };
 
 function part(name: string): string {
@@ -18,6 +44,7 @@ function part(name: string): string {
 export default function FindAPro() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FIND_A_PRO_LD) }} />
       <div dangerouslySetInnerHTML={{ __html: part('_header-findapro') }} />
       <main id="main" className="wf-page">
         <header className="wf-hero">

@@ -1,0 +1,34 @@
+// @generated from source/canvas/tool-maint-planner.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"well": true, "tank": true, "soft": true, "carbon": false, "ro": true, "septic": true};
+const META = {"h1": "Home Water Maintenance Planner", "lead": "Tick the equipment you have and get one combined maintenance calendar — then export reminders from My Water Records.", "assume": "Intervals are general guidance from CDC and EPA (testing and septic) and common manufacturer practice; your manuals take priority.", "limit": "Planner only; it does not replace manufacturer instructions or professional inspection.", "method": ["Each ticked asset adds its recurring task and interval", "Green items come from federal guidance; blue items from manufacturer practice"], "sources": ["CDC — private well testing", "US EPA SepticSmart", "Equipment manuals"], "related": [{"label": "Septic maintenance planner", "href": "tool-septic-planner.dc.html"}, {"label": "Filter replacement planner", "href": "tool-filter-interval.dc.html"}], "next": [{"label": "Export to calendar (.ics)", "href": "Dashboard.dc.html"}, {"label": "Open My Water Records", "href": "Dashboard.dc.html"}], "inTitle": "1. Your equipment", "outTitle": "2. Your maintenance calendar"};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [C('well', 'Well pump'), C('tank', 'Pressure tank'), C('soft', 'Water softener'), C('carbon', 'Whole-house carbon filter'), C('ro', 'Under-sink RO'), C('septic', 'Septic tank')];
+    const T = [];
+    if (s.well) T.push(['ok', 'Well — every spring:', 'test water (coliform, nitrate, TDS, pH) and inspect the wellhead and cap.']);
+    if (s.tank) T.push(['info', 'Pressure tank — yearly:', 'check pre-charge with the tank drained and power off, per the tank manual.']);
+    if (s.soft) T.push(['info', 'Softener — monthly:', 'check salt and salt bridges; clean the brine tank as the manual recommends.']);
+    if (s.carbon) T.push(['info', 'Carbon filter — per rating:', 'replace media or cartridges by gallons treated or the manufacturer’s time limit.']);
+    if (s.ro) T.push(['info', 'RO — per manual:', 'change pre- and post-filters on schedule; track TDS to time membrane replacement.']);
+    if (s.septic) T.push(['ok', 'Septic — every 3 years:', 'professional inspection (EPA); pumping typically every 3–5 years as inspection shows.']);
+    if (!T.length) r = { bad: true, error: 'Tick at least one piece of equipment.', fields };
+    else r = { ok: true, fields, headLabel: 'Your household calendar', headValue: T.length + ' recurring tasks', headSub: 'Manufacturer and authority schedules take priority over these general intervals.', tiles: [], notes: T.map(([t, a, b]) => ({ tone: t, title: a, text: b })) };
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;

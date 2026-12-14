@@ -197,6 +197,7 @@ async function places(need: string, place: NonNullable<LookupResult['place']>, m
       next: { revalidate: DAY },
     } as RequestInit);
     if (!r.ok) throw new Error('Google Places → HTTP ' + r.status);
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- Places API (New) response is loosely typed
     const j = (await r.json()) as { places?: Record<string, any>[] };
     const results: Pro[] = (j.places || [])
       .filter((p) => !p.businessStatus || p.businessStatus === 'OPERATIONAL')

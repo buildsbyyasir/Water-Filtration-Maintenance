@@ -52,8 +52,21 @@ function abs(url: string): string {
 }
 
 /** JSON-LD graph built only from facts in the page manifest (no invented authors, ratings or reviews). */
+const OG_SECTIONS: Record<string, string> = {
+  'water-filtration': 'water-filtration', treatment: 'water-filtration', 'well-water': 'well-water', septic: 'septic',
+  'water-quality': 'water-quality', problems: 'problems', maintenance: 'maintenance', costs: 'maintenance',
+  products: 'products', reviews: 'products', tools: 'tools', states: 'states',
+};
+
+/** Share image for Open Graph / Twitter, one per site section (public/og/*.png, 1200x630). */
+export function ogImageFor(url: string): string {
+  const first = url.split('/')[1] || '';
+  return '/og/' + (OG_SECTIONS[first] || 'default') + '.png';
+}
+
 export function jsonLd(p: PageEntry): object {
   const org = { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png' };
+  const site = { '@type': 'WebSite', '@id': SITE_URL + '/#website', name: SITE_NAME, url: SITE_URL, publisher: { '@id': SITE_URL + '/#org' }, inLanguage: 'en-US' };
   const graph: object[] = [org];
   const types = p.schema.split(/[,(]/).map((s) => s.trim()).filter(Boolean);
   const main = types.find((t) => !['BreadcrumbList', 'Organization', 'noindex)'].includes(t)) || 'WebPage';
@@ -66,10 +79,11 @@ export function jsonLd(p: PageEntry): object {
     const node: Record<string, unknown> = {
       '@type': main, '@id': p.canonical + '#page', url: p.canonical, name: p.title, description: p.description,
       isPartOf: { '@id': SITE_URL + '/#website' }, publisher: { '@id': SITE_URL + '/#org' }, dateModified: UPDATED, inLanguage: 'en-US',
+      primaryImageOfPage: { '@type': 'ImageObject', url: SITE_URL + ogImageFor(p.url), width: 1200, height: 630 },
     };
     if (main === 'Article') { node.headline = p.h1 || p.title; node.author = { '@id': SITE_URL + '/#org' }; }
     if (main === 'WebApplication') { node.applicationCategory = 'UtilitiesApplication'; node.operatingSystem = 'Any (web browser)'; }
-    graph.push(node);
+    graph.push(site, node);
   }
   if (p.crumbs && p.crumbs.length > 1) {
     graph.push({

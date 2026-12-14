@@ -1,0 +1,35 @@
+// @generated from source/canvas/tool-compare.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"need": "8", "n1": "Product A", "p1": "", "y1": "", "g1": "", "n2": "Product B", "p2": "", "y2": "", "g2": "", "n3": "Product C", "p3": "", "y3": "", "g3": "", "n4": "", "p4": "", "y4": "", "g4": ""};
+const META = {"h1": "Side-by-Side Product Comparison Tool", "lead": "Compare up to four products on the numbers that matter over time — not just the sticker price.", "assume": "Nothing is pre-filled with product data. Enter specs from manufacturer documentation and certifier listings.", "limit": "Comparison of the values you enter. Certifications, micron ratings and warranty terms should be compared in the buying guide table.", "method": ["5-year TCO = price + yearly consumables × 5", "Flow compared with your peak demand"], "sources": ["Manufacturer performance data sheets", "NSF/ANSI certification listings"], "related": [{"label": "Whole-house filter buying guide", "href": "BuyingGuide.dc.html"}, {"label": "Lifecycle cost calculator", "href": "tool-lifecycle.dc.html"}], "next": [{"label": "Read the buying guides", "href": "hub-products.dc.html"}, {"label": "Get installation quotes", "href": "LocalLookup.dc.html"}]};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('need', 'Your peak flow requirement', 'GPM', { wide: true, help: 'From the peak flow calculator.' })];
+    [1, 2, 3, 4].forEach(i => { fields.push({ type: 'text', label: 'Product ' + i + ' name', value: s['n' + i], onChange: (e) => this.setState({ ['n' + i]: e.target.value }) }); fields.push(F('p' + i, 'Price', '$')); fields.push(F('y' + i, 'Yearly consumables', '$')); fields.push(F('g' + i, 'Rated flow', 'GPM')); });
+    const prods = [1, 2, 3, 4].filter(i => (s['n' + i] || '').trim() && isFinite(n('p' + i))).map(i => ({ name: s['n' + i], tco: n('p' + i) + (isFinite(n('y' + i)) ? n('y' + i) : 0) * 5, gpm: n('g' + i) }));
+    if (prods.length < 2) r = { bad: true, error: 'Enter a name and price for at least two products, from manufacturer specifications.', fields };
+    else {
+      const best = prods.reduce((a, b) => (b.tco < a.tco ? b : a)); const need = n('need');
+      r = { ok: true, fields, headLabel: 'Lowest 5-year cost of ownership', headValue: best.name + ' · ' + money(best.tco), headSub: 'Cost is one factor. Check certification scope for your contaminants and that flow meets demand.',
+        tiles: prods.map(p => ({ label: p.name + (isFinite(p.gpm) && isFinite(need) && p.gpm < need ? ' — below your GPM' : ''), value: money(p.tco) + (isFinite(p.gpm) ? ' · ' + p.gpm + ' GPM' : '') })),
+        steps: ['5-year TCO = price + yearly consumables × 5'],
+        notes: [{ tone: 'info', title: 'Enter verified data:', text: 'use the manufacturer’s performance data sheet and the certifier’s listing for each product, and note the date.' }] };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;

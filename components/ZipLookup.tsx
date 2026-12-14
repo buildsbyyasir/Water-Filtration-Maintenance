@@ -1,4 +1,5 @@
 'use client';
+import Link from 'next/link';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { LookupResult, Pro } from '@/lib/lookup';
@@ -57,6 +58,7 @@ function MapView({ center, pros }: { center: { lat: number; lng: number }; pros:
         if (GKEY) {
           await loadScript(`https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(GKEY)}&v=weekly`);
           if (cancelled || !ref.current) return;
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any -- Google Maps JS has no bundled types here
           const g = (window as any).google;
           const map = new g.maps.Map(ref.current, { center, zoom: 10, mapTypeControl: false, streetViewControl: false });
           new g.maps.Marker({ position: center, map, title: 'ZIP code center', icon: { path: g.maps.SymbolPath.CIRCLE, scale: 8, fillColor: '#1F4E5F', fillOpacity: 1, strokeColor: '#FFFFFF', strokeWeight: 2 } });
@@ -77,6 +79,7 @@ function MapView({ center, pros }: { center: { lat: number; lng: number }; pros:
           }
           await loadScript('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js');
           if (cancelled || !ref.current) return;
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any -- Leaflet is loaded from a CDN at runtime
           const L = (window as any).L;
           ref.current.innerHTML = '';
           const map = L.map(ref.current, { scrollWheelZoom: false }).setView([center.lat, center.lng], 11);
@@ -234,7 +237,7 @@ export default function ZipLookup() {
                 </table>
               </div>
             ) : (
-              <p style={{ margin: 0 }}>No active public water system is listed for this area in EPA SDWIS. If you are on a private well, test it yourself: <a href="/well-water">private well guide</a>.</p>
+              <p style={{ margin: 0 }}>No active public water system is listed for this area in EPA SDWIS. If you are on a private well, test it yourself: <Link href="/well-water">private well guide</Link>.</p>
             )}
           </section>
 

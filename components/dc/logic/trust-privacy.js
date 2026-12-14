@@ -1,0 +1,8 @@
+// @generated from source/canvas/trust-privacy.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+class Component extends DCLogic {
+  renderVals() { return { page: {"h1": "Privacy policy", "lead": "What we collect, why, for how long and how to delete it.", "answer": "What we collect, why, for how long and how to delete it.", "chips": [["info", "Trust & legal"], ["ok", "Policy page"]], "emergency": null, "blocks": [{"t": "h2", "text": "Tools"}, {"t": "p", "text": "Calculators run in your browser; inputs are not stored unless you choose to save them."}, {"t": "h2", "text": "My Water Records"}, {"t": "p", "text": "Stored on your device by default; optional account sync; export or delete any time."}, {"t": "h2", "text": "Uploads"}, {"t": "p", "text": "Lab reports are processed for your session and not used for advertising or training without explicit consent."}, {"t": "h2", "text": "Quote requests"}, {"t": "p", "text": "Shared with a named partner only after you confirm."}], "faq": [], "sources": ["WaterFiltrationMaintenance.com site policies"], "tools": [], "guides": [{"label": "About us", "href": "trust-about.dc.html"}, {"label": "Contact us", "href": "trust-contact.dc.html"}, {"label": "Editorial policy", "href": "trust-editorial-policy.dc.html"}, {"label": "Research & calculation methodology", "href": "Methodology.dc.html"}, {"label": "Corrections policy", "href": "trust-corrections.dc.html"}, {"label": "Terms of use", "href": "trust-terms.dc.html"}], "proTitle": "Questions about this policy?", "proCta": "Contact us"} }; }
+}
+
+export default Component;

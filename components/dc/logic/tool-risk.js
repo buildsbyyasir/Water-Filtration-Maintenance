@@ -1,0 +1,30 @@
+// @generated from source/canvas/tool-risk.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"src": "well", "age": "pre", "pipe": "unknown", "last": "never", "ag": false, "sep": false};
+const META = {"h1": "Home Water Quality Risk Assessment", "lead": "Answer six questions to see which tests matter most for your home. The output is a testing plan, not a health verdict.", "assume": "Factors follow EPA and CDC guidance on lead in plumbing and private well testing.", "limit": "This tool never scores water as safe or unsafe and does not diagnose health effects.", "method": ["Each answer maps to a testing priority with its reason", "Ordering: known lead first, then plumbing age, then source-water tests"], "sources": ["US EPA — Lead in drinking water", "CDC — Private well testing", "Your utility’s Consumer Confidence Report"], "related": [{"label": "Well testing planner", "href": "tool-well-testing.dc.html"}, {"label": "Report analyzer", "href": "ReportAnalyzer.dc.html"}], "next": [{"label": "Find a certified lab", "href": "LocalLookup.dc.html"}, {"label": "Analyze results", "href": "ReportAnalyzer.dc.html"}], "inTitle": "1. About your home", "outTitle": "2. Your testing priorities"};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [Sel('src', 'Water source', [['well', 'Private well'], ['city', 'Public / city water']]), Sel('age', 'Home built', [['pre', 'Before 1986'], ['post', '1986 or later'], ['unk', 'Not sure']]), Sel('pipe', 'Service line / pipes', [['lead', 'Lead service line known'], ['galv', 'Galvanized steel'], ['copper', 'Copper'], ['plastic', 'Plastic'], ['unknown', 'Not sure']]), Sel('last', 'Last water test', [['never', 'Never'], ['old', 'More than a year ago'], ['recent', 'Within a year']]), C('ag', 'Farming nearby'), C('sep', 'Septic nearby')];
+    const P = [];
+    if (s.pipe === 'lead') P.push(['danger', 'Lead — priority.', 'A known lead service line: test at the tap and contact your utility about replacement programs.']);
+    if (s.age !== 'post' || s.pipe === 'galv' || s.pipe === 'unknown') P.push(['warn', 'Lead and copper at the tap.', 'Lead solder and fixtures were common before the 1986 ban; galvanized pipe can hold lead from upstream.']);
+    if (s.src === 'well') { P.push([s.last === 'recent' ? 'info' : 'warn', 'Annual well tests.', 'Total coliform, nitrate, TDS and pH yearly (CDC).']); if (s.ag || s.sep) P.push(['warn', 'Nitrate and bacteria.', 'Farming or septic nearby raises the importance of these tests.']); }
+    else P.push(['info', 'Read your Consumer Confidence Report.', 'Your utility tests the source; household plumbing issues are yours to check.']);
+    r = { ok: true, fields, headLabel: 'Testing priorities', headValue: P.length + ' to review', headSub: 'Priorities for testing — not a judgement that your water is safe or unsafe.', tiles: [], notes: P.map(([t, a, b]) => ({ tone: t, title: a, text: b })) };
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;

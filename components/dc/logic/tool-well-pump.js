@@ -1,0 +1,35 @@
+// @generated from source/canvas/tool-well-pump.dc.html — the template's logic class, unchanged.
+import { DCLogic } from '@/lib/dc-runtime';
+
+const DEF = {"pwl": "120", "lift": "10", "fric": "15", "psi": "60", "gpm": "10"};
+const META = {"h1": "Well Pump Horsepower & Sizing Calculator", "lead": "Work out the total dynamic head your pump must overcome and the flow it must deliver — the two numbers needed to read a pump curve.", "assume": "Pressure head = psi × 2.31 ft. Friction loss is entered from the head loss calculator. Required flow should cover your peak demand (see the peak flow calculator).", "limit": "Preliminary framework only. Final pump model and horsepower must come from manufacturer pump curves and a qualified well professional.", "method": ["TDH = pumping water level + elevation to tank + friction loss + pressure head", "Pressure head (ft) = psi × 2.31", "Water horsepower = GPM × TDH ÷ 3,960"], "sources": ["Water Systems Council — pump sizing guidance", "Pump manufacturer performance curves", "National Ground Water Association"], "related": [{"label": "Head loss calculator", "href": "tool-head-loss.dc.html"}, {"label": "Pressure tank drawdown", "href": "TankDrawdown.dc.html"}, {"label": "Well pump problems", "href": "prob-well-pump-problems.dc.html"}], "next": [{"label": "Find a licensed pump technician", "href": "LocalLookup.dc.html"}, {"label": "Size the pressure tank", "href": "TankDrawdown.dc.html"}], "diagram": {"title": "Where the submersible pump sits in a well system", "src": "/_blob/16ccb283883583915a1876058a857d2c", "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO."}};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = Object.assign({}, DEF); }
+  renderVals() {
+    const s = this.state;
+    const n = (k) => { const v = parseFloat(s[k]); return isFinite(v) ? v : NaN; };
+    const F = (id, label, unit, extra) => Object.assign({ label, unit, value: s[id], onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const C = (id, label, extra) => Object.assign({ type: 'check', label, checked: !!s[id], onChange: () => this.setState({ [id]: !this.state[id] }) }, extra || {});
+    const Sel = (id, label, opts, extra) => Object.assign({ type: 'select', label, value: s[id], options: opts.map(([v, l]) => ({ v, l })), onChange: (e) => this.setState({ [id]: e.target.value }) }, extra || {});
+    const fmt = (x, d) => Number(x).toLocaleString('en-US', { maximumFractionDigits: d == null ? 0 : d });
+    const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    let r = { ok: false, bad: false };
+
+    const fields = [F('pwl', 'Pumping water level', 'ft', { help: 'Depth to water while pumping — not total well depth.' }), F('lift', 'Elevation from wellhead to pressure tank', 'ft'), F('fric', 'Friction loss in pipe', 'ft', { help: 'From the head loss calculator (psi × 2.31).' }), F('psi', 'Pressure switch cut-out', 'psi'), F('gpm', 'Required flow', 'GPM')];
+    const a = n('pwl'), b = n('lift'), f = n('fric'), p = n('psi'), q = n('gpm');
+    if (!(a >= 0 && f >= 0 && p > 0 && q > 0 && isFinite(b))) r = { bad: true, error: 'Enter a pumping water level, friction loss, cut-out pressure and required flow.', fields };
+    else {
+      const pft = p * 2.31, tdh = a + b + f + pft, whp = q * tdh / 3960;
+      const type = a <= 25 ? 'A shallow-well jet pump may be possible (suction lift is generally limited to about 25 ft); a submersible also works.' : 'A submersible pump is the usual choice at this depth; deep-well jet pumps are used in some shallower deep wells.';
+      r = { ok: true, fields, headLabel: 'Total dynamic head (TDH)', headValue: fmt(tdh) + ' ft at ' + fmt(q, 1) + ' GPM', headSub: 'Select a pump whose manufacturer curve delivers at least this flow at this head, near its best-efficiency range.',
+        tiles: [{ label: 'Pressure head', value: fmt(pft) + ' ft' }, { label: 'Lift + elevation', value: fmt(a + b) + ' ft' }, { label: 'Water horsepower', value: fmt(whp, 2) + ' hp' }],
+        steps: ['Pressure head = ' + p + ' psi × 2.31 = ' + fmt(pft, 1) + ' ft', 'TDH = ' + a + ' + ' + b + ' + ' + f + ' + ' + fmt(pft, 1) + ' = ' + fmt(tdh, 1) + ' ft', 'Water hp = GPM × TDH ÷ 3,960 = ' + fmt(whp, 2)],
+        notes: [{ tone: 'warn', title: 'Not motor horsepower.', text: 'Water horsepower ignores pump and motor efficiency. Motor size comes from the manufacturer’s curve — never from well depth alone.' }, { tone: 'info', title: 'Pump type:', text: type }] };
+    }
+    r.fields = r.fields || fields;
+
+    return { calc: Object.assign({}, META, r) };
+  }
+}
+
+export default Component;
