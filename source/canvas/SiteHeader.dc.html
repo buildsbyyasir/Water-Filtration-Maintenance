@@ -87,64 +87,104 @@ input,select,button,textarea{font:inherit}
 .wf-logo-dk .wf-lockup{color:#5B6770}
 @media (max-width:1320px){.wf-hh .wf-l1{font-size:18px}.wf-hh .wf-l2{font-size:11px;letter-spacing:.38em}.wf-hh .wf-mark{width:36px;height:36px}}
 @media (max-width:520px){.wf-l1{font-size:16.5px}.wf-l2{font-size:10px;letter-spacing:.36em;margin-top:5px}.wf-mark{width:34px;height:34px}}
+
+.wf-h{position:relative;z-index:30;font-family:Inter,system-ui,sans-serif}
+.wf-strip{background:#0D2747;color:#E2ECF7;font-size:13px}
+.wf-strip-in{max-width:1480px;margin:0 auto;padding:7px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wf-strip-l{display:flex;align-items:center;gap:8px;font-weight:500}
+.wf-strip-r{display:flex;align-items:center;gap:0}
+.wf-strip-r span,.wf-strip-r a{display:inline-flex;align-items:center;gap:7px;color:#E2ECF7;text-decoration:none;white-space:nowrap}
+.wf-strip-r a:hover{color:#FFFFFF;text-decoration:underline}
+.wf-strip-r>*+*::before{content:"";display:inline-block;width:1px;height:14px;background:rgba(255,255,255,.35);margin:0 16px}
+.wf-mid{background:#FFFFFF}
+.wf-mid-in{max-width:1480px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:28px;min-height:92px}
+.wf-mark{flex:0 0 auto;width:46px;height:46px}
+.wf-lockup{display:flex;flex-direction:column;line-height:1;color:#5B6770;white-space:nowrap}
+.wf-l1{font-size:23px;font-weight:700;letter-spacing:.01em}
+.wf-l2{margin-top:7px;font-size:13px;font-weight:400;letter-spacing:.43em}
+.wf-sbox{flex:1 1 auto;max-width:600px;display:flex;align-items:stretch;height:46px;border:1px solid #B9C6D6;border-radius:8px;overflow:hidden;background:#FFFFFF;margin-left:auto}
+.wf-sbox:focus-within{border-color:#1565D8;box-shadow:0 0 0 3px rgba(21,101,216,.15)}
+.wf-sbox svg{align-self:center;margin:0 4px 0 14px;flex:0 0 auto}
+.wf-sbox input{flex:1;min-width:0;border:0;outline:none;padding:0 10px;font-size:15px;color:#0F2233;background:transparent}
+.wf-sbox button{appearance:none;border:0;margin:4px;padding:0 26px;border-radius:6px;background:#1565D8;color:#FFFFFF;font-size:15px;font-weight:700;cursor:pointer}
+.wf-sbox button:hover{background:#0F52B5}
+.wf-qk{display:flex;align-items:center;gap:6px;margin-left:auto}
+.wf-qk a{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:84px;padding:6px 8px;border-radius:8px;color:#0D2747;text-decoration:none;font-size:13.5px;font-weight:700;white-space:nowrap}
+.wf-qk a:hover{background:#F1F5FB;color:#1565D8}
+.wf-qk svg{width:28px;height:28px}
+.wf-nav2{background:linear-gradient(180deg,#123A66 0%,#0E2F55 100%)}
+.wf-nav2-in{max-width:1480px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;min-height:52px}
+.wf-nav2 ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;justify-content:space-between;width:100%}
+.wf-nav2 li{position:relative}
+.wf-nav2 li>a{display:flex;align-items:center;gap:7px;min-height:52px;padding:0 14px;color:#FFFFFF;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.wf-nav2 li>a.wf-home{min-height:34px;padding:0 26px;border-radius:7px;background:#1E73E8}
+.wf-nav2 li>a[aria-current=page]:not(.wf-home){box-shadow:inset 0 -3px 0 #4C9AFF}
+.wf-nav2 li>a:hover{background:rgba(255,255,255,.1)}
+.wf-nav2 li>a.wf-home:hover{background:#1765D0}
+.wf-chev{width:10px;height:10px;transition:transform .15s}
+.wf-dd:hover .wf-chev,.wf-dd:focus-within .wf-chev{transform:rotate(180deg)}
+.wf-ddm{position:absolute;top:100%;left:0;min-width:270px;padding:10px;background:#FFFFFF;border:1px solid #DCE4EE;border-radius:0 0 10px 10px;box-shadow:0 18px 40px rgba(13,39,71,.18);display:none;flex-direction:column}
+.wf-nav2 li:nth-last-child(-n+2) .wf-ddm{left:auto;right:0}
+.wf-dd:hover .wf-ddm,.wf-dd:focus-within .wf-ddm{display:flex}
+.wf-ddm a{display:block;padding:9px 12px;border-radius:6px;color:#0D2747;font-size:14.5px;font-weight:500;text-decoration:none}
+.wf-ddm a:hover{background:#EEF4FC;color:#1565D8}
+.wf-ddm a.wf-all{margin-top:4px;border-top:1px solid #E5EBF2;border-radius:0 0 6px 6px;color:#1565D8;font-weight:700}
+.wf-crumbs{background:#FFFFFF;border-bottom:1px solid #E2E8F0}
+.wf-burger2{display:none}
+.wf-burger2>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid #B9C6D6;border-radius:8px}
+.wf-burger2>summary::-webkit-details-marker{display:none}
+.wf-mnav2{position:absolute;left:0;right:0;top:100%;z-index:50;background:#FFFFFF;border-bottom:1px solid #DCE4EE;box-shadow:0 14px 28px rgba(13,39,71,.16);padding:8px 16px 16px;max-height:75vh;overflow:auto}
+.wf-mnav2 details{border-bottom:1px solid #EEF2F6}
+.wf-mnav2 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:700;color:#0D2747}
+.wf-mnav2 summary::-webkit-details-marker{display:none}
+.wf-mnav2 details a{display:block;padding:9px 12px;color:#334155;text-decoration:none}
+.wf-mnav2 .wf-mq{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.wf-mnav2 .wf-mq a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid #E2E8F0;border-radius:8px;font-size:12.5px;font-weight:700;color:#0D2747;text-decoration:none}
+@media (max-width:1400px){.wf-nav2 li>a{padding:0 10px;font-size:14.5px}.wf-qk a{min-width:72px}.wf-mid-in{gap:20px}}
+@media (max-width:1280px){.wf-qk a span{display:none}.wf-qk a{min-width:48px}.wf-nav2 li>a{padding:0 8px;font-size:14px}.wf-nav2 li>a.wf-home{padding:0 16px}.wf-l1{font-size:20px}.wf-l2{font-size:11.5px;letter-spacing:.4em}}
+@media (max-width:1120px){.wf-strip-r>:nth-child(2){display:none}.wf-nav2 li>a{padding:0 6px;font-size:13.5px;gap:4px}}
+@media (max-width:1000px){.wf-nav2,.wf-qk{display:none}.wf-burger2{display:block;margin-left:auto}.wf-mid-in{flex-wrap:wrap;gap:12px 16px;padding:12px 16px;min-height:0}.wf-sbox{order:3;max-width:none;width:100%;margin-left:0}.wf-strip-r{display:none}.wf-strip-in{padding:7px 16px;justify-content:center}}
+@media (max-width:520px){.wf-l1{font-size:17px}.wf-l2{font-size:10px;letter-spacing:.36em;margin-top:5px}.wf-mark{width:36px;height:36px}.wf-sbox button{padding:0 16px}.wf-strip{font-size:12px}}
 </style>
 </helmet>
-<sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}">
-<header class="wf-hh">
+<header class="wf-h">
 <a class="wf-skip" href="#main">Skip to content</a>
-<div class="wf-hh-in">
-<a class="wf-logo wf-logo-dk" href="Main.dc.html" aria-label="Water Filtration &amp; Maintenance home"><svg class="wf-mark" aria-hidden="true" viewBox="0 0 100 100" width="44" height="44"><g fill="none" stroke="#5B6770" stroke-width="10" stroke-linecap="round"><path d="M8 10 Q50 36 92 10"/><path d="M8 34 Q50 60 92 34"/><path d="M8 58 Q50 84 92 58"/><path d="M8 82 Q50 108 92 82"/></g></svg><span class="wf-lockup"><span class="wf-l1">WATER FILTRATION</span><span class="wf-l2">&amp; MAINTENANCE</span></span></a>
-<ul class="wf-hh-nav" aria-label="Primary">
-<sc-for list="{{ homeNav }}" as="n" hint-placeholder-count="6"><li><a href="{{ n.href }}">{{ n.label }}</a></li></sc-for>
-</ul>
-<form class="wf-hh-search" role="search" onSubmit="{{ noSubmit }}" action="/search">
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#64748B" stroke-width="1.6" fill="none"/><path d="M11 11 L14 14" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/></svg>
-<label for="hh-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</label>
-<input id="hh-q" name="q" type="search" placeholder="Search GPG, codes, models…" autocomplete="off">
-</form>
-<a class="wf-hh-sicon" href="/search" aria-label="Search"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#334155" stroke-width="1.6" fill="none"/><path d="M11 11 L14 14" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-<a class="wf-btn wf-cta" href="SoftenerCalc.dc.html" style="margin-left:0">Size Your System</a>
-<details class="wf-burger">
-<summary aria-label="Open menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M3 6 H19 M3 11 H19 M3 16 H19" stroke="#0F2233" stroke-width="2" stroke-linecap="round"/></svg></summary>
-<nav class="wf-mnav" aria-label="Mobile">
-<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{ n.href }}">{{ n.label }}</a></sc-for>
-<a href="Dashboard.dc.html">My Water Records</a>
-<a class="wf-btn" href="SoftenerCalc.dc.html">Size Your System</a>
-</nav>
-</details>
-</div>
-</header>
-</sc-if>
-<sc-if value="{{ notHome }}" hint-placeholder-val="{{ true }}">
-<header class="wf-hdr">
-<a class="wf-skip" href="#main">Skip to content</a>
-<div class="wf-top">
-<div class="wf-top-in">
-<a class="wf-logo" href="Main.dc.html" aria-label="Water Filtration &amp; Maintenance home"><svg class="wf-mark" aria-hidden="true" viewBox="0 0 100 100" width="44" height="44"><g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"><path d="M8 10 Q50 36 92 10"/><path d="M8 34 Q50 60 92 34"/><path d="M8 58 Q50 84 92 58"/><path d="M8 82 Q50 108 92 82"/></g></svg><span class="wf-lockup"><span class="wf-l1">WATER FILTRATION</span><span class="wf-l2">&amp; MAINTENANCE</span></span></a>
-<form class="wf-search" role="search" onSubmit="{{ noSubmit }}" action="/search">
-<svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6" fill="none" style="color:#CBD5E1"/><path d="M11 11 L14 14" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/></svg>
+<div class="wf-strip"><div class="wf-strip-in">
+<span class="wf-strip-l"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" fill="#22C55E"/><path d="M4.6 8.3 6.9 10.5 11.4 5.8" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>A Trusted Resource for Home Water, Well &amp; Septic Systems</span>
+<span class="wf-strip-r">
+<a href="Methodology.dc.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#E2ECF7" stroke-width="1.5" stroke-linecap="round"><path d="M2 14 7 9M9.5 2.5l4 4-5 5-4-4z"/><path d="M11.5 8.5 14 11"/></svg>Evidence-Based Information</a>
+<a href="trust-editorial-policy.dc.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#E2ECF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2h7l3 3v9H3z"/><path d="M5.5 8.5 7 10l3.5-3.5"/></svg>Sources Cited on Every Page</a>
+<span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#E2ECF7" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 7h12M5 1.5v3M11 1.5v3"/></svg>Last Updated: Dec 14, 2026</span>
+</span>
+</div></div>
+<div class="wf-mid"><div class="wf-mid-in">
+<a class="wf-logo" href="Main.dc.html" aria-label="Water Filtration &amp; Maintenance home"><svg class="wf-mark" aria-hidden="true" viewBox="0 0 100 100" width="46" height="46"><g fill="none" stroke="#5B6770" stroke-width="10" stroke-linecap="round"><path d="M8 10 Q50 36 92 10"/><path d="M8 34 Q50 60 92 34"/><path d="M8 58 Q50 84 92 58"/><path d="M8 82 Q50 108 92 82"/></g></svg><span class="wf-lockup"><span class="wf-l1">WATER FILTRATION</span><span class="wf-l2">&amp; MAINTENANCE</span></span></a>
+<form class="wf-sbox" role="search" onSubmit="{{ noSubmit }}" action="/search">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#0D2747" stroke-width="1.8" fill="none"/><path d="M11 11 L14 14" stroke="#0D2747" stroke-width="1.8" stroke-linecap="round"/></svg>
 <label for="hdr-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</label>
-<input id="hdr-q" name="q" type="search" placeholder="Search guides, tools, models…" autocomplete="off">
+<input id="hdr-q" name="q" type="search" placeholder="Search for guides, tools, products, or problems..." autocomplete="off">
+<button type="submit">Search</button>
 </form>
-<a class="wf-rec" href="Dashboard.dc.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5" stroke="#FFFFFF" stroke-width="1.5" fill="none"/><path d="M5 6 H11 M5 9 H11 M5 12 H8" stroke="#FFFFFF" stroke-width="1.5"/></svg>My Water Records</a>
-<details class="wf-burger">
-<summary aria-label="Open menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M3 6 H19 M3 11 H19 M3 16 H19" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></summary>
-<nav class="wf-mnav" aria-label="Mobile">
-<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{ n.href }}" aria-current="{{ n.current }}">{{ n.label }}</a></sc-for>
-<a href="Dashboard.dc.html">My Water Records</a>
-<a class="wf-btn" href="ReportAnalyzer.dc.html">Analyze Water Test</a>
+<nav class="wf-qk" aria-label="Quick links">
+<a href="ToolsHub.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="16" height="22" rx="3"/><rect x="9" y="6" width="10" height="5" rx="1"/><path d="M10 15h.01M14 15h.01M18 15h.01M10 19h.01M14 19h.01M18 19h.01"/></svg><span>Tools</span></a>
+<a href="tool-compare.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v20M8 24h12M5 8h18M14 5.5l-1.5 2.5h3z"/><path d="M5 8l-3.5 8a4 3 0 0 0 7 0z"/><path d="M23 8l-3.5 8a4 3 0 0 0 7 0z"/></svg><span>Compare</span></a>
+<a href="LocalLookup.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 25s-8-7.6-8-13.5a8 8 0 0 1 16 0C22 17.4 14 25 14 25z"/><circle cx="14" cy="11.5" r="3"/></svg><span>Find a Pro</span></a>
+<a href="hub-learn.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#1565D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6c4-1.5 7.5-1.5 11 1v16c-3.5-2.5-7-2.5-11-1z"/><path d="M25 6c-4-1.5-7.5-1.5-11 1v16c3.5-2.5 7-2.5 11-1z"/></svg><span>Guides</span></a>
+<a href="ReportAnalyzer.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3h6M12 3v8L5.5 22a2 2 0 0 0 1.7 3h13.6a2 2 0 0 0 1.7-3L16 11V3"/><path d="M8.5 18h11"/></svg><span>Test Analyzer</span></a>
+</nav>
+<details class="wf-burger2">
+<summary aria-label="Open menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M3 6 H19 M3 11 H19 M3 16 H19" stroke="#0D2747" stroke-width="2" stroke-linecap="round"/></svg></summary>
+<nav class="wf-mnav2" aria-label="Mobile">
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:48px;font-weight:700;color:#1565D8;text-decoration:none;border-bottom:1px solid #EEF2F6">Home</a>
+<sc-for list="{{ menu }}" as="m" hint-placeholder-count="8"><details><summary>{{ m.label }}<span aria-hidden="true">▾</span></summary><sc-for list="{{ m.links }}" as="l" hint-placeholder-count="5"><a href="{{ l.href }}">{{ l.label }}</a></sc-for><a href="{{ m.href }}" style="color:#1565D8;font-weight:700">View all {{ m.label }} →</a></details></sc-for>
+<div class="wf-mq"><a href="ToolsHub.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="16" height="22" rx="3"/><rect x="9" y="6" width="10" height="5" rx="1"/><path d="M10 15h.01M14 15h.01M18 15h.01M10 19h.01M14 19h.01M18 19h.01"/></svg>Tools</a><a href="tool-compare.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v20M8 24h12M5 8h18M14 5.5l-1.5 2.5h3z"/><path d="M5 8l-3.5 8a4 3 0 0 0 7 0z"/><path d="M23 8l-3.5 8a4 3 0 0 0 7 0z"/></svg>Compare</a><a href="LocalLookup.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 25s-8-7.6-8-13.5a8 8 0 0 1 16 0C22 17.4 14 25 14 25z"/><circle cx="14" cy="11.5" r="3"/></svg>Find a Pro</a><a href="hub-learn.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#1565D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6c4-1.5 7.5-1.5 11 1v16c-3.5-2.5-7-2.5-11-1z"/><path d="M25 6c-4-1.5-7.5-1.5-11 1v16c3.5-2.5 7-2.5 11-1z"/></svg>Guides</a><a href="ReportAnalyzer.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3h6M12 3v8L5.5 22a2 2 0 0 0 1.7 3h13.6a2 2 0 0 0 1.7-3L16 11V3"/><path d="M8.5 18h11"/></svg>Test Analyzer</a><a href="hub-states.dc.html"><svg viewBox="0 0 28 28" fill="none" stroke="#0D2747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 25s-8-7.6-8-13.5a8 8 0 0 1 16 0C22 17.4 14 25 14 25z"/><circle cx="14" cy="11.5" r="3"/></svg>States</a></div>
 </nav>
 </details>
-</div>
-</div>
-<nav class="wf-nav" aria-label="Primary">
-<div class="wf-nav-in">
-<ul>
-<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><li><a href="{{ n.href }}" aria-current="{{ n.current }}">{{ n.label }}</a></li></sc-for>
-</ul>
-<a class="wf-btn wf-cta" href="ReportAnalyzer.dc.html">Analyze Water Test</a>
-</div>
-</nav>
+</div></div>
+<nav class="wf-nav2" aria-label="Primary"><div class="wf-nav2-in"><ul>
+<li><a class="wf-home" href="Main.dc.html" aria-current="{{ homeCur }}">Home</a></li>
+<sc-for list="{{ menu }}" as="m" hint-placeholder-count="8"><li class="wf-dd"><a href="{{ m.href }}" aria-current="{{ m.cur }}">{{ m.label }}<svg class="wf-chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="wf-ddm"><sc-for list="{{ m.links }}" as="l" hint-placeholder-count="5"><a href="{{ l.href }}">{{ l.label }}</a></sc-for><a class="wf-all" href="{{ m.href }}">View all {{ m.label }} →</a></div></li></sc-for>
+</ul></div></nav>
 <sc-if value="{{ hasCrumbs }}" hint-placeholder-val="{{ true }}">
 <nav class="wf-crumbs" aria-label="Breadcrumb">
 <ol>
@@ -153,23 +193,22 @@ input,select,button,textarea{font:inherit}
 </nav>
 </sc-if>
 </header>
-</sc-if>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"crumbs":{"editor":"text","default":"Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator"},"active":{"editor":"enum","options":["home","filtration","well","septic","quality","maintenance","tools","products","resources"],"default":"tools"},"$preview":{"width":1440,"height":200}}'>
+<script type="text/x-dc" data-dc-script data-props='{"crumbs":{"editor":"text","default":"Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator"},"active":{"editor":"enum","options":["home","filtration","well","septic","quality","maintenance","tools","products","resources"],"default":"tools"},"$preview":{"width":1440,"height":240}}'>
+const MENU = [
+  ['filtration', 'Water Filtration', 'hub-water-filtration.dc.html', [['Whole-House Filters','bg-whole-house-filters.dc.html'],['Reverse Osmosis Systems','bg-reverse-osmosis.dc.html'],['Water Softeners','bg-water-softeners.dc.html'],['Under-Sink Carbon Filters','filt-under-sink-carbon.dc.html'],['UV Disinfection','tr-uv-disinfection.dc.html'],['PFAS Filtration','filt-pfas.dc.html'],['Changing Filter Cartridges','filt-cartridge-replacement.dc.html']]],
+  ['well', 'Well Water', 'HubWell.dc.html', [['How a Private Well Works','well-anatomy.dc.html'],['Pressure Tanks','well-pressure-tanks.dc.html'],['Well Pump Repair','well-pump-repair.dc.html'],['Submersible vs Jet Pumps','well-submersible-vs-jet.dc.html'],['Shock Chlorination','well-shock-chlorination.dc.html'],['Annual Well Inspection','well-annual-inspection.dc.html'],['No Water From the Well','Troubleshoot.dc.html']]],
+  ['septic', 'Septic Systems', 'hub-septic.dc.html', [['How Septic Systems Work','sep-how-it-works.dc.html'],['Septic Pumping','sep-pumping.dc.html'],['Septic Tank Sizes','sep-tank-sizes.dc.html'],['Septic Warning Signs','prob-septic-warning-signs.dc.html'],['Drain Field Failure','sep-drain-field-failure.dc.html'],['Septic Installation Cost','cost-septic-installation.dc.html'],['Buying a Home With Septic','sep-home-buying.dc.html']]],
+  ['quality', 'Water Quality', 'hub-water-quality.dc.html', [['Hard Water','wq-hardness.dc.html'],['Iron & Manganese','Guide.dc.html'],['Lead in Drinking Water','wq-lead.dc.html'],['Nitrate','wq-nitrate.dc.html'],['Arsenic','wq-arsenic.dc.html'],['Test Kits vs Certified Labs','wq-test-kits-vs-labs.dc.html'],['Reading a Lab Report','wq-read-lab-report.dc.html']]],
+  ['maintenance', 'Maintenance', 'hub-maintenance.dc.html', [['Maintenance Planner','tool-maint-planner.dc.html'],['Septic Maintenance Guide','sep-maintenance-guide.dc.html'],['Water Heater Maintenance','home-wh-maintenance.dc.html'],['Sump Pumps','home-sump-pumps.dc.html'],['Sewer Line Cleaning','home-sewer-cleaning.dc.html'],['Problems & Troubleshooting','hub-problems.dc.html']]],
+  ['products', 'Products', 'hub-products.dc.html', [['Brita','brand-brita.dc.html'],['PUR','brand-pur.dc.html'],['Culligan','brand-culligan.dc.html'],['Aquasana','brand-aquasana.dc.html'],['SpringWell','brand-springwell.dc.html'],['Pentair Big Blue','brand-pentair-big-blue.dc.html'],['Refrigerator Filters by Brand','filt-fridge-brands.dc.html']]],
+  ['tools', 'Tools & Calculators', 'ToolsHub.dc.html', [['Water Softener Sizing','SoftenerCalc.dc.html'],['Pressure Tank Drawdown','TankDrawdown.dc.html'],['Well Pump Sizing','tool-well-pump.dc.html'],['Septic Tank Size','tool-septic-size.dc.html'],['RO Performance Analyzer','ROAnalyzer.dc.html'],['Water Test Analyzer','ReportAnalyzer.dc.html'],['Softener Salt Calculator','tool-salt.dc.html']]],
+  ['resources', 'Resources', 'hub-states.dc.html', [['50-State Directory','hub-states.dc.html'],['ZIP Water Lookup & Pros','LocalLookup.dc.html'],['My Water Records','Dashboard.dc.html'],['Learning Center','hub-learn.dc.html'],['Calculation Methodology','Methodology.dc.html'],['Editorial Policy','trust-editorial-policy.dc.html'],['About Us','trust-about.dc.html']]]
+];
 class Component extends DCLogic {
   renderVals() {
     const active = this.props.active ?? 'tools';
-    const items = [
-      ['tools','Calculators & Tools','ToolsHub.dc.html'],
-      ['filtration','Water Filtration','hub-water-filtration.dc.html'],
-      ['well','Well Systems','HubWell.dc.html'],
-      ['septic','Septic Care','hub-septic.dc.html'],
-      ['quality','Water Quality','hub-water-quality.dc.html'],
-      ['maintenance','Maintenance','hub-maintenance.dc.html'],
-      ['products','Products','hub-products.dc.html'],
-      ['resources','50-State Directory','hub-states.dc.html']
-    ];
-    const nav = items.map(([k,label,href]) => ({ label, href, current: k === active ? 'page' : null }));
+    const menu = MENU.map(([k, label, href, links]) => ({ label, href, cur: k === active ? 'page' : null, links: links.map(([l, h]) => ({ label: l, href: h })) }));
     const raw = this.props.crumbs ?? 'Home=Main.dc.html|Tools=ToolsHub.dc.html|Water Softener Sizing Calculator';
     const parts = raw ? raw.split('|') : [];
     const crumbs = parts.map((p, i) => {
@@ -177,9 +216,7 @@ class Component extends DCLogic {
       const last = i === parts.length - 1;
       return { label, href: href || '#', link: !last, last, cur: last ? 'page' : null };
     });
-    const homeNav = [['Calculators & Tools','ToolsHub.dc.html'],['Water Filtration','hub-water-filtration.dc.html'],['Well Systems','HubWell.dc.html'],['Septic Care','hub-septic.dc.html'],['Water Quality','hub-water-quality.dc.html'],['50-State Directory','hub-states.dc.html']].map(([label, href]) => ({ label, href }));
-    const isHome = this.props.variant === 'home';
-    return { nav, homeNav, isHome, notHome: !isHome, crumbs, hasCrumbs: parts.length > 1, noSubmit: (e) => e.preventDefault() };
+    return { menu, homeCur: active === 'home' ? 'page' : null, crumbs, hasCrumbs: parts.length > 1, noSubmit: (e) => e.preventDefault() };
   }
 }
 </script>
