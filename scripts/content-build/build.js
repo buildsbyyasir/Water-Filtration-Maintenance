@@ -155,7 +155,7 @@ const helmetAll = new Map();
 const out = [];
 const problems = [];
 // Pages that still hold fill-in template text (no verified product, lab or cost data yet): live but kept out of the index.
-const NOINDEX = new Set(['BuyingGuide', 'FilterFinder', 'LocalLookup', 'CostGuide']);
+const NOINDEX = new Set(['BuyingGuide', 'FilterFinder', 'CostGuide']);
 for (const [file, m] of Object.entries(manifest)) {
   if (m.url.includes('[')) continue;
   const name = file.replace(/\.dc\.html$/, '');
@@ -190,7 +190,7 @@ for (const [file, m] of Object.entries(manifest)) {
   });
 }
 // header/footer fragments for Next-rendered pages (search, 404)
-for (const [key, crumbs] of [['search', 'Home=Main.dc.html|Search'], ['notfound', 'Home=Main.dc.html|Page not found']]) {
+for (const [key, crumbs] of [['search', 'Home=Main.dc.html|Search'], ['notfound', 'Home=Main.dc.html|Page not found'], ['findapro', 'Home=Main.dc.html|Resources=hub-states.dc.html|Local water lookup']]) {
   const r = new Renderer(REG, { link, src });
   fs.writeFileSync(path.join(pagesDir, '_header-' + key + '.html'), r.comp('SiteHeader', { crumbs, active: '' }, 'h'));
 }

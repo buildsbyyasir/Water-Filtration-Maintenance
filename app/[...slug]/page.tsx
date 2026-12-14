@@ -8,7 +8,7 @@ type Props = { params: Promise<{ slug: string[] }> };
 
 export function generateStaticParams(): { slug: string[] }[] {
   return allPages()
-    .filter((p) => p.url !== '/' && p.url !== '/search')
+    .filter((p) => p.url !== '/' && p.url !== '/search' && p.url !== '/find-a-pro')
     .map((p) => ({ slug: p.slug }));
 }
 

@@ -213,6 +213,7 @@ class Component extends DCLogic {
     else { const t = (y) => up + yr * y; r = { ok: true, fields, headLabel: '10-year total cost of ownership', headValue: money(t(10)), headSub: fmt(t(10) / (g * 3650) * 100, 2) + '¢ per gallon over 10 years (' + fmt(g * 3650) + ' gal)',
       tiles: [{ label: '1-year TCO', value: money(t(1)) }, { label: '5-year TCO', value: money(t(5)) }, { label: '10-year TCO', value: money(t(10)) }, { label: 'Yearly running cost', value: money(yr) }],
       steps: ['Upfront = purchase + installation = ' + money(up), 'Yearly = cartridges × changes + maintenance = ' + money(yr), 'TCO(n) = upfront + yearly × n', 'Cost per gallon = TCO ÷ (gal/day × 365 × years)'],
+      chart: { kind: 'stacked', title: '10-year cumulative cost: upfront vs running costs', unit: '$', labels: [0,1,2,3,4,5,6,7,8,9,10].map(y => 'Year ' + y), series: [{ name: 'Upfront (purchase + install)', values: [0,1,2,3,4,5,6,7,8,9,10].map(() => up), color: '#1F4E5F' }, { name: 'Cartridges', values: [0,1,2,3,4,5,6,7,8,9,10].map(y => v('cart') * v('per') * y), color: '#4A8A9E' }, { name: 'Other maintenance', values: [0,1,2,3,4,5,6,7,8,9,10].map(y => v('maint') * y), color: '#2E9E6A' }] },
       notes: v('war') < 10 ? [{ tone: 'info', title: 'Beyond warranty:', text: 'repairs after year ' + v('war') + ' are not modeled. Energy, salt and water costs can be added as yearly maintenance.' }] : [] }; }
     r.fields = r.fields || fields;
 
