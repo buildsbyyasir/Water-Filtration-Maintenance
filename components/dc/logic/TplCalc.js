@@ -124,6 +124,8 @@ class Component extends DCLogic {
       hasChart: !!ch, ch: ch || {},
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCap: s.diagram ? s.diagram.caption || '' : '',
       hasTable: !!tb, tb: tb || {},
+      guide: (s.guide || []).map(g => ({ h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0 })),
+      faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
       method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault()
     } };
   }

@@ -1,0 +1,146 @@
+# Guide + FAQ content for calculator pages (TplCalc), Dec 15, 2026.
+# Worked examples use example inputs chosen by us; the arithmetic is ours and follows the formula shown on each page.
+# Patched into each tool's META by scripts/content-build/patch_tools.py (idempotent).
+
+def G(h, ps=(), items=()):
+    return {"h": h, "ps": list(ps), "items": list(items)}
+
+def Q(q, a):
+    return {"q": q, "a": a}
+
+TOOLS = {
+ 'tool-anode-rod.dc.html': dict(guide=[
+   G('What the anode rod does', ['A storage water heater has a sacrificial anode — usually magnesium or aluminum — that corrodes so the steel tank does not. When the anode is mostly gone, the tank starts to corrode from the inside.']),
+   G('Signs it is time to check', items=['Rotten-egg smell from hot water only.', 'Rusty or discolored hot water.', 'The heater is past its warranty period and has never had the anode checked.', 'Hard or softened water — both can change how fast anodes wear.']),
+   G('Safety first', ['Checking an anode means turning off power or gas, closing the cold supply, relieving pressure and loosening a tight hex plug. If you are not comfortable with that, a plumber can inspect it during a flush.'])],
+  faq=[Q('How often should I check a water heater anode rod?', 'Many manufacturers suggest every few years; check your manual and inspect sooner with softened water.'),
+       Q('Can I remove the anode to stop the smell?', 'No — that can void the warranty and shorten tank life. Ask about an aluminum/zinc or powered anode instead.')]),
+
+ 'tool-booster-pump.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Incoming 40 psi, target 60 psi, highest fixture 10 ft above the meter: boost = 60 − 40 + 0.433 × 10 = 24.3 psi. Head = 24.3 × 2.31 ≈ 56 ft. At 10 GPM, water horsepower = 10 × 56 ÷ 3,960 ≈ 0.14 hp before pump and motor efficiency.']),
+   G('Before you buy a booster', items=['Check for a clogged filter, failing pressure-reducing valve or partly closed main valve.', 'Ask your utility about pressure in your area and any backflow-prevention rules.', 'On a well, adjust the pressure switch range only within the pump and tank ratings.'])],
+  faq=[Q('How much pressure boost do I need?', 'The difference between target and incoming pressure, plus about 0.433 psi per foot your highest fixture sits above the meter.'),
+       Q('Is water horsepower the motor size?', 'No. Divide by pump efficiency, then pick a motor size from the maker’s pump curve.')]),
+
+ 'tool-compare.dc.html': dict(guide=[
+   G('How to compare fairly', items=['Compare certified claims for the exact model, not the brand.', 'Use the same years of ownership for every option.', 'Price a full year of cartridges or media, not just the first one.', 'Check that rated flow meets your peak flow.']),
+   G('What the tool does not judge', ['It does not test or rank products. It adds up the numbers you enter so you can see total cost and flow side by side.'])],
+  faq=[Q('What is a 5-year total cost of ownership?', 'Purchase price plus five years of cartridges and other recurring costs.'),
+       Q('Why does flow rate matter?', 'A unit rated below your peak flow can drop pressure when several fixtures run at once.')]),
+
+ 'tool-drain-field.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['If design flow is 450 gallons per day and the soil’s application rate is 0.6 gal/day/ft², absorption area = 450 ÷ 0.6 = 750 ft². With 3-ft-wide trenches, trench length = 750 ÷ 3 = 250 ft. These inputs are examples — your state code and soil evaluation set the real values.']),
+   G('What decides the real size', items=['A licensed soil evaluator’s perc test or soil profile.', 'Your state or county design flow per bedroom.', 'Required reserve area and setbacks.', 'Whether an alternative system is needed.'])],
+  faq=[Q('Can I size my own drain field?', 'This gives a planning estimate only; permits require a design approved by your health department.'),
+       Q('Why is my soil’s application rate important?', 'Slow-draining soil needs more area to absorb the same daily flow.')]),
+
+ 'tool-filter-interval.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A cartridge rated 300 gallons for 3 people using about 1 gallon each per day lasts 300 ÷ 3 = 100 days by capacity. If the maker also says 6 months maximum (about 182 days), replace at the smaller number: 100 days.']),
+   G('Replace sooner if', items=['Flow drops noticeably.', 'Taste or odor returns.', 'The housing sat unused for weeks.', 'Your water has high sediment.'])],
+  faq=[Q('Should I change filters by time or gallons?', 'Whichever comes first, as the manufacturer states.'),
+       Q('Does a filter keep working after its rated capacity?', 'It may still pass water, but certified reduction claims only apply up to the rated capacity.')]),
+
+ 'tool-hardness-converter.dc.html': dict(guide=[
+   G('Quick conversions', items=['1 grain per gallon (gpg) ≈ 17.1 mg/L as calcium carbonate.', 'mg/L and ppm are treated as equal for drinking water.', 'Example (our arithmetic): 171 mg/L ÷ 17.1 = 10 gpg.']),
+   G('Which scale to use', ['Softener makers size equipment in grains per gallon. Lab reports and utility reports usually use mg/L. The USGS and WQA scales on this page label the same numbers slightly differently, so compare like with like.'])],
+  faq=[Q('How do I convert mg/L to grains per gallon?', 'Divide mg/L by about 17.1.'),
+       Q('What hardness needs a softener?', 'Many owners consider treatment above about 7 gpg (120 mg/L), where scale problems become common.')]),
+
+ 'tool-hardness-map.dc.html': dict(guide=[
+   G('Using local data well', items=['On city water, read your utility’s Consumer Confidence Report for your service area.', 'On a private well, only a test of your own water tells you its hardness.', 'Regional maps show patterns, not your house.']),
+   G('Next step', ['Once you have a number, convert units with our hardness converter and size a softener with the sizing calculator.'])],
+  faq=[Q('Can a map tell me my exact water hardness?', 'No. Use your utility report or test your own water.')]),
+
+ 'tool-head-loss.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Lifting water 20 ft costs 0.433 × 20 ≈ 8.7 psi of static pressure before any friction loss. Long runs, small pipe and many fittings add friction on top.']),
+   G('Reducing pressure loss', items=['Use larger pipe for long runs.', 'Reduce fittings where possible.', 'Replace old galvanized pipe that has narrowed with scale.', 'Check filters and valves for restrictions.'])],
+  faq=[Q('How much pressure do I lose per foot of height?', 'About 0.433 psi per foot of vertical rise.'),
+       Q('What is the C factor?', 'A Hazen-Williams roughness value; smoother pipe has a higher C and less friction.')]),
+
+ 'tool-iron-filter.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A 10-inch tank has a bed area of π × (10 ÷ 12)² ÷ 4 ≈ 0.55 ft². If the media maker lists a service rate of 5 gpm/ft², the tank serves about 0.55 × 5 ≈ 2.7 gpm — check that against your peak flow. Use the media’s published rates, not this example.']),
+   G('Why backwash flow matters', ['Backwashing filters need a strong flow to lift and clean the bed. If your well cannot supply the required backwash rate, the filter will foul — a common reason iron filters fail.'])],
+  faq=[Q('What size iron filter do I need?', 'One whose bed area meets your peak flow at the media’s service rate, with backwash flow your well can supply.'),
+       Q('Do I need a lab test first?', 'Yes — iron, manganese, hydrogen sulfide and pH all change which media works.')]),
+
+ 'tool-lifecycle.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A $200 system with $50 installation and two $60 cartridge sets a year costs 250 + (120 × 5) = $850 over five years. Divide by the gallons you treat to get cost per gallon.']),
+   G('Costs people forget', items=['Membranes, UV lamps and specialty media.', 'Water and salt used by softeners and RO.', 'Electricity for UV or tankless RO.', 'Professional service visits.'])],
+  faq=[Q('Why look at lifecycle cost instead of price?', 'Cheap systems with expensive cartridges can cost more over time.')]),
+
+ 'tool-maint-planner.dc.html': dict(guide=[
+   G('How to use the plan', items=['Tick each system you have.', 'Add the tasks to your calendar with the intervals shown.', 'Write down dates and readings — records make troubleshooting easier.']),
+   G('About the intervals', ['Green items follow federal guidance (for example CDC well testing and EPA septic inspection). Blue items follow common manufacturer practice — your manual wins where it differs.'])],
+  faq=[Q('What maintenance does a home on a well and septic need?', 'At minimum yearly well water testing and septic inspection about every three years, plus your equipment makers’ schedules.')]),
+
+ 'tool-peak-flow.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['If a shower (2.5 gpm), kitchen faucet (1.5 gpm) and washing machine (3 gpm) can run together, peak flow = 2.5 + 1.5 + 3 = 7 gpm. Use the flow ratings on your own fixtures.']),
+   G('Where peak flow is used', items=['Sizing whole-house filters, softeners and UV units.', 'Choosing pipe size.', 'Checking whether a well pump can keep up.'])],
+  faq=[Q('Should I add every fixture in the house?', 'No — only the ones that realistically run at the same time.')]),
+
+ 'tool-risk.dc.html': dict(guide=[
+   G('How the priorities are set', ['Known lead sources come first, then the age of your plumbing, then the source of your water. Each item shows why it was added so you can decide what to test.']),
+   G('After you test', items=['Use a certified lab for results you will act on.', 'Read results with our report analyzer.', 'Retest after any treatment is installed.'])],
+  faq=[Q('Is this a diagnosis of my water?', 'No. It is a list of testing priorities; only a lab test shows what is in your water.')]),
+
+ 'tool-salt.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A 32,000-grain softener holds about 32,000 ÷ 32,000 = 1 ft³ of resin. At a salt dose of 8 lb per ft³, each regeneration uses about 8 lb of salt. Lower doses save salt but give less capacity per regeneration.']),
+   G('Cutting salt use', items=['Use a demand-initiated (metered) valve.', 'Set hardness to a recent test, adding iron compensation only if your dealer recommends it.', 'Fix leaks and running toilets.', 'Bypass outdoor taps.'])],
+  faq=[Q('How much salt does a water softener use per month?', 'It depends on hardness, water use and the salt dose setting — this calculator estimates it from your numbers.')]),
+
+ 'tool-septic-planner.dc.html': dict(guide=[
+   G('Building your schedule', items=['Enter the dates of your last inspection and pumping.', 'Add components like pumps, alarms or effluent filters.', 'Save the dates in your calendar and keep service reports.']),
+   G('Why inspection is separate from pumping', ['EPA recommends inspection at least every three years. The inspector measures sludge and scum, and that measurement — not the calendar — decides when to pump.'])],
+  faq=[Q('How often should a septic system be inspected?', 'EPA recommends at least every three years; alternative systems often need more frequent service.')]),
+
+ 'tool-septic-pumping.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A 1,000-gallon tank with 4 people has an occupancy ratio of 4 ÷ (1,000 ÷ 1,000) = 4, which falls in the 2–3 year planning band. With a garbage disposal, the band shortens to 1–2 years.']),
+   G('What really sets the schedule', items=['Measured sludge and scum depth at inspection.', 'Water use and leaks.', 'What goes down the drains.', 'System type and local rules.'])],
+  faq=[Q('How often should a 1,000-gallon septic tank be pumped?', 'EPA says typically every three to five years; heavy use can need it sooner. Inspection decides.')]),
+
+ 'tool-septic-size.dc.html': dict(guide=[
+   G('How sizing works', ['Codes start from bedrooms because they predict how many people a home can hold. The calculator multiplies bedrooms by a flow per bedroom, then applies detention time and compares the result with the code minimum.']),
+   G('Check with your health department', items=['Minimum tank sizes vary by state and county.', 'Some areas require two-compartment tanks or effluent filters.', 'Additions that add bedrooms can require a larger tank.'])],
+  faq=[Q('What size septic tank do I need for 3 bedrooms?', 'Many states set about 1,000 gallons as the minimum for three bedrooms, but your local code decides.')]),
+
+ 'tool-storage.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['A well recovering 2 gpm supplies 2 × 60 × 2 = 240 gallons over a 2-hour peak. If the household uses 400 gallons in that window, the shortfall is 160 gallons; add a 100-gallon reserve for 260 gallons of storage.']),
+   G('Storage system basics', items=['Use a tank rated for potable water (NSF/ANSI 61).', 'Add a booster pump and pressure tank after storage.', 'Screen vents and overflows; keep hatches sealed.'])],
+  faq=[Q('How big a storage tank does a low-yield well need?', 'Enough to cover the gap between peak use and what the well supplies in that time, plus a reserve.')]),
+
+ 'tool-tco.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Two people drinking 1 gallon each per day use 2 × 1 × 365 = 730 gallons a year. A pitcher filter rated 40 gallons would need 730 ÷ 40 = 18.25, rounded up to 19 filters a year.']),
+   G('What to include', items=['Bottled water price per gallon you actually pay.', 'Filter or cartridge price and rated gallons.', 'Any install cost for under-sink systems.'])],
+  faq=[Q('Is a water filter cheaper than bottled water?', 'Usually over time, but enter your own prices — the tool shows the break-even.')]),
+
+ 'tool-uv-sizing.dc.html': dict(guide=[
+   G('Sizing in two checks', items=['Choose a unit rated at or above your peak flow at the Class A dose.', 'Make sure water meets the maker’s pretreatment limits (iron, manganese, hardness, turbidity, UVT).']),
+   G('Why pretreatment matters', ['UV light must reach every microbe. Particles, iron and scale on the quartz sleeve shield microbes and cut the dose, so the system can pass unsafe water while appearing to run normally.'])],
+  faq=[Q('What size UV system do I need?', 'One rated for your peak flow at an NSF/ANSI 55 Class A dose, with water pretreated to the maker’s limits.')]),
+
+ 'tool-water-usage.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Two 8-minute showers a day at 2.0 gpm use 2 × 8 × 2.0 = 32 gallons a day, or about 32 × 30.4 ≈ 973 gallons a month.']),
+   G('Where the number is used', items=['Softener sizing and salt estimates.', 'Septic pumping planning.', 'Well and storage sizing.', 'Spotting leaks when your bill jumps.'])],
+  faq=[Q('How much water does a household use per day?', 'It varies widely with people, fixtures and habits — enter your own uses for a realistic number.')]),
+
+ 'tool-well-cost.dc.html': dict(guide=[
+   G('How to use the estimate', items=['Get per-foot rates and fixed prices from written quotes.', 'Enter the depth range the driller expects.', 'Add pump, tank, permit and water test lines.', 'Compare quotes on the same items.']),
+   G('Why totals vary', ['Depth, geology, casing length and pump size drive most of the cost. A dry or low-yield hole can change the plan, so ask each driller how they handle it.'])],
+  faq=[Q('Does this calculator know well prices in my area?', 'No — it adds up the rates you enter. Use local written quotes or our sourced well drilling cost guide.')]),
+
+ 'tool-well-pump.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Pumping water level 100 ft + 10 ft rise to the tank + 15 ft friction + 50 psi × 2.31 (115.5 ft) gives total dynamic head ≈ 240.5 ft. At 10 GPM, water horsepower = 10 × 240.5 ÷ 3,960 ≈ 0.61 hp before efficiency.']),
+   G('From horsepower to a real pump', items=['Pick a pump whose curve delivers your GPM at your TDH.', 'Do not exceed your well’s sustainable yield.', 'Match the pressure tank drawdown to minimum run time.'])],
+  faq=[Q('What horsepower well pump do I need?', 'Calculate total dynamic head and required flow, then read the maker’s pump curve.'),
+       Q('What is total dynamic head?', 'Lift from the pumping water level, plus elevation, friction and pressure head.')]),
+
+ 'tool-well-testing.dc.html': dict(guide=[
+   G('The baseline every year', ['CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH. The planner adds tests based on your answers and shows the reason for each.']),
+   G('Make results count', items=['Use a state-certified lab.', 'Follow the lab’s bottle and timing instructions.', 'Keep results to compare year to year.', 'Check your state page for local programs and free tests.'])],
+  faq=[Q('What should I test my well water for?', 'At least yearly coliform bacteria, nitrate, TDS and pH, plus local concerns like arsenic, uranium or radon.')]),
+
+ 'tool-well-yield.dc.html': dict(guide=[
+   G('Worked example (our arithmetic)', ['Static level 50 ft and pumping level 90 ft give 40 ft of drawdown. Pumping 8 gpm, specific capacity = 8 ÷ 40 = 0.2 gpm per foot. If the level recovers 30 ft in your test window, recovery = 30 ÷ 40 = 75%.']),
+   G('Reading the result', items=['Low specific capacity or slow recovery suggests storage may help.', 'Compare with your well log’s original yield test.', 'A contractor’s yield test is the reliable measurement.'])],
+  faq=[Q('What is a good well recovery rate?', 'It depends on your household demand; compare recovery with peak use or add storage.')]),
+}

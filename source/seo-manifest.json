@@ -10,7 +10,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration"
  },
@@ -25,7 +25,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic"
  },
@@ -40,7 +40,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality"
  },
@@ -55,7 +55,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment"
  },
@@ -70,7 +70,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance"
  },
@@ -85,7 +85,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems"
  },
@@ -100,7 +100,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/reviews"
  },
@@ -115,7 +115,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/research"
  },
@@ -130,7 +130,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/learn"
  },
@@ -145,7 +145,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states"
  },
@@ -463,7 +463,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #2",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-softener-salt-calculator",
   "cpc": null
@@ -479,7 +479,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #3",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-hardness-converter",
   "cpc": null
@@ -495,7 +495,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #4",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/household-water-usage-calculator",
   "cpc": 0.0
@@ -511,7 +511,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #5",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/peak-flow-rate-calculator",
   "cpc": 0.0
@@ -527,7 +527,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #6",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-pressure-head-loss-calculator",
   "cpc": 0.0
@@ -543,7 +543,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #7",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/well-pump-sizing-calculator",
   "cpc": null
@@ -559,7 +559,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #9",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/well-storage-cistern-calculator",
   "cpc": 0.0
@@ -575,7 +575,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #10",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/well-drilling-cost-estimator",
   "cpc": null
@@ -591,7 +591,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #11",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/septic-tank-size-calculator",
   "cpc": null
@@ -607,7 +607,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #12",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/septic-pumping-frequency-calculator",
   "cpc": null
@@ -623,7 +623,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #13",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/septic-drain-field-calculator",
   "cpc": 0.0
@@ -639,7 +639,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #15",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-filter-replacement-calculator",
   "cpc": 2.21
@@ -655,7 +655,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #16",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-filter-lifecycle-cost-calculator",
   "cpc": 3.19
@@ -671,7 +671,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #22",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/well-water-testing-planner",
   "cpc": 0.0
@@ -687,7 +687,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #23",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/septic-maintenance-planner",
   "cpc": null
@@ -703,7 +703,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #24",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-filter-comparison-tool",
   "cpc": 1.4
@@ -719,7 +719,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #25",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/home-water-quality-risk-assessment",
   "cpc": 3.61
@@ -735,7 +735,7 @@
   "metric_source": "Semrush US: no data returned (Dec 13, 2026)",
   "template": "E · Tool #26",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/bottled-water-vs-filter-cost"
  },
@@ -750,7 +750,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #27",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/home-water-maintenance-planner",
   "cpc": 0.0
@@ -1350,7 +1350,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #29",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-hardness-map",
   "cpc": 0.56
@@ -1366,7 +1366,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #30",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/well-yield-recovery-calculator",
   "cpc": 6.45
@@ -1382,7 +1382,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #31",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/uv-sterilizer-sizing-calculator",
   "cpc": null
@@ -1398,7 +1398,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #32",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/iron-manganese-sulfur-filter-calculator",
   "cpc": "1.9"
@@ -1414,7 +1414,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #33",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-pressure-booster-pump-calculator",
   "cpc": null
@@ -1430,7 +1430,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #34",
   "parent": "/tools",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-heater-anode-rod-advisor",
   "cpc": 0.0
@@ -5895,7 +5895,7 @@
   "primary_keyword": "home water system costs",
   "template": "Category hub",
   "parent": "/",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/costs"
  },

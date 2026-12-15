@@ -61,6 +61,8 @@ class Component extends DCLogic {
       hasImg: !!s.img, imgSrc: s.img ? s.img.src : '', imgAlt: s.img ? s.img.alt : '', imgCap: s.img ? s.img.caption || '' : '',
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCaption: s.diagram ? s.diagram.caption : '',
       clusters: (s.clusters || []).map(c => ({ h: c.h, note: c.note || '', hasNote: !!c.note, links: c.links })),
+      guide: (s.guide || []).map(g => ({ h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0 })),
+      faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
       states: STATES.map(n => ({ l: n, v: 'state-' + n.toLowerCase().replace(/ /g, '-') + '.dc.html' })),
       stateTitle: s.stateTitle || '50-State Rules & Resources Directory', stateText: s.stateText || 'Choose a state for its well, septic and drinking-water agencies, permit offices and certified-lab lists.',
       proTitle: s.proTitle || 'Find a qualified local professional', proText: s.proText || 'Look up licensed well, septic and water-treatment contractors and certified labs near your ZIP code.', sourcesLine: s.sourcesLine || ''

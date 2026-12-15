@@ -64,6 +64,7 @@
 .wf-legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
 .wf-meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 .wf-meta ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;color:#334155}
+.wf-guide p{margin:0 0 12px;font-size:15px;line-height:1.65;color:#334155}.wf-guide ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;color:#334155}.wf-guide p b{color:#0F2233}
 .wf-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
 .wf-links a{font-size:14.5px;font-weight:600}
 .wf-status{margin:14px 0 0;padding:11px 13px;border-radius:8px;background:#F1F5F9;font-size:13.5px;line-height:1.55;color:#334155}
@@ -142,6 +143,19 @@
 <h2>{{ c.tb.title }}</h2>
 <sc-if value="{{ c.tb.sub }}" hint-placeholder-val="{{ false }}"><p class="wf-cap" style="margin: -8px 0 16px">{{ c.tb.sub }}</p></sc-if>
 <div class="wf-tbl-wrap"><table class="wf-tbl"><thead><tr><sc-for list="{{ c.tb.head }}" as="h" hint-placeholder-count="4"><th scope="col">{{ h }}</th></sc-for></tr></thead><tbody><sc-for list="{{ c.tb.rows }}" as="r" hint-placeholder-count="4"><tr><sc-for list="{{ r.cells }}" as="v" hint-placeholder-count="4"><td>{{ v }}</td></sc-for></tr></sc-for></tbody></table></div>
+</section>
+</sc-if>
+<sc-for list="{{ c.guide }}" as="gs" hint-placeholder-count="0">
+<section class="wf-card wf-guide" aria-label="{{ gs.h }}">
+<h2>{{ gs.h }}</h2>
+<sc-for list="{{ gs.ps }}" as="pp" hint-placeholder-count="1"><p>{{ pp }}</p></sc-for>
+<sc-if value="{{ gs.hasItems }}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{ gs.items }}" as="it" hint-placeholder-count="3"><li>{{ it }}</li></sc-for></ul></sc-if>
+</section>
+</sc-for>
+<sc-if value="{{ c.hasFaq }}" hint-placeholder-val="{{ false }}">
+<section class="wf-card wf-guide" aria-label="Frequently asked questions">
+<h2>Frequently asked questions</h2>
+<sc-for list="{{ c.faq }}" as="q" hint-placeholder-count="2"><p><b>{{ q.q }}</b><br>{{ q.a }}</p></sc-for>
 </section>
 </sc-if>
 <div class="wf-meta">
@@ -282,6 +296,8 @@ class Component extends DCLogic {
       hasChart: !!ch, ch: ch || {},
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCap: s.diagram ? s.diagram.caption || '' : '',
       hasTable: !!tb, tb: tb || {},
+      guide: (s.guide || []).map(g => ({ h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0 })),
+      faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
       method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault()
     } };
   }
