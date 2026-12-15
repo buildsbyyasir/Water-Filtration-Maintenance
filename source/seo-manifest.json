@@ -862,7 +862,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/lead-in-water",
   "cpc": 1.7
@@ -1469,8 +1469,8 @@
  },
  "sep-effluent-filter.dc.html": {
   "url": "/septic/two-compartment-tanks-and-effluent-filters",
-  "meta_title": "Two-Compartment Septic Tanks & Effluent Filters",
-  "meta_description": "Why many tanks have two compartments, how an effluent filter protects the drain field, and how often filters need professional cleaning.",
+  "meta_title": "Effluent Filters and Two-Compartment Septic Tanks",
+  "meta_description": "How septic effluent filters and two-compartment tanks protect the drain field, cleaning the filter safely, signs of a clog, alarms, and adding a filter.",
   "h1": "Two-Compartment Septic Tanks and Effluent Filters Explained",
   "primary_keyword": "septic tank filter",
   "volume": 1600,
@@ -1478,7 +1478,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/two-compartment-tanks-and-effluent-filters",
   "cpc": null
@@ -1974,15 +1974,15 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/pfas-filters",
   "cpc": null
  },
  "filt-acid-neutralizer.dc.html": {
   "url": "/water-filtration/acid-neutralizer",
-  "meta_title": "Acid Neutralizer Filters (Calcite) for Low-pH Water",
-  "meta_description": "How calcite and magnesium-oxide neutralizer tanks raise low pH, what they add to water, maintenance and when chemical feed is better.",
+  "meta_title": "Acid Neutralizers for Low-pH Well Water: How They Work",
+  "meta_description": "How acid neutralizers raise low-pH well water with calcite or magnesium oxide, signs you need one, sizing, upflow vs backwashing, media top-ups and hardness.",
   "h1": "Acid Neutralizer Filters for Low-pH, Corrosive Water",
   "primary_keyword": "acid neutralizer",
   "volume": 1600,
@@ -1990,7 +1990,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/acid-neutralizer",
   "cpc": null
@@ -3816,7 +3816,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/how-to-find-your-septic-tank"
  },
@@ -3912,8 +3912,8 @@
  },
  "sep-permits-diy.dc.html": {
   "url": "/septic/septic-permits-and-diy-installation",
-  "meta_title": "DIY Septic System? Permits, Rules & Risks",
-  "meta_description": "Whether homeowners can install their own septic system, the permits, soil tests and inspections involved, and why most work must be done by licensed installers.",
+  "meta_title": "Septic Permits and DIY Installation: What Is Allowed",
+  "meta_description": "Septic permits explained: who issues them, site evaluation and design, homeowner installation rules, inspections, and why most hire licensed installers.",
   "h1": "Septic Permits: Can You Install Your Own Septic System?",
   "primary_keyword": "diy septic system",
   "volume": 1600,
@@ -3921,7 +3921,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-permits-and-diy-installation"
  },
@@ -3966,7 +3966,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/choosing-a-well-contractor"
  },
@@ -4062,8 +4062,8 @@
  },
  "soft-parts.dc.html": {
   "url": "/water-filtration/water-softener-parts",
-  "meta_title": "Water Softener Parts Explained (With Diagram)",
-  "meta_description": "The main parts of a water softener — control valve, resin tank, distributor, brine tank, float and bypass — what each does and which are serviceable.",
+  "meta_title": "Water Softener Parts: What Each Does and Common Repairs",
+  "meta_description": "Water softener parts explained — control valve, resin tank, distributor, brine tank, float and safety valve, injector, bypass — and the common repairs for each.",
   "h1": "Water Softener Parts: Control Valve, Resin Tank, Brine Tank and Bypass",
   "primary_keyword": "water softener parts",
   "volume": 1600,
@@ -4071,7 +4071,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-parts"
  },
@@ -4596,7 +4596,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/yard-and-storm-drains"
  },
@@ -4911,7 +4911,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/types-of-septic-systems"
  },
@@ -4977,8 +4977,8 @@
  },
  "well-artesian.dc.html": {
   "url": "/well-water/artesian-wells",
-  "meta_title": "What Is an Artesian Well? (USGS Explained)",
-  "meta_description": "What an artesian well is, how a confined aquifer creates pressure, flowing vs non-flowing artesian wells, and why artesian water is not chemically different.",
+  "meta_title": "Artesian Wells: What They Are and How They Work",
+  "meta_description": "What an artesian well is, confined aquifers and pressure, flowing vs non-flowing artesian wells, owning one, controlling flow, and water quality testing.",
   "h1": "Artesian Wells: What They Are and Whether Artesian Water Is Different",
   "primary_keyword": "what is an artesian well",
   "volume": 1600,
@@ -4986,7 +4986,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/artesian-wells"
  },
@@ -5307,8 +5307,8 @@
  },
  "filt-bath-filters.dc.html": {
   "url": "/water-filtration/bath-and-bathtub-filters",
-  "meta_title": "Bathtub Water Filter Guide (Chlorine & Claims)",
-  "meta_description": "How bath and bathtub faucet filters work, what NSF/ANSI 177 does (and doesn’t) cover, chlorine vs chloramine, and when a whole-house filter makes more sense.",
+  "meta_title": "Bath and Bathtub Filters: What They Remove and Limits",
+  "meta_description": "Bath and bathtub filters explained: vitamin C and KDF chlorine media, tub-spout attachment, certification limits, cartridge life and alternatives.",
   "h1": "Bath and Bathtub Filters: What They Can and Can’t Do",
   "primary_keyword": "bath filter",
   "volume": 1600,
@@ -5316,7 +5316,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/bath-and-bathtub-filters"
  },
@@ -5472,8 +5472,8 @@
  },
  "wq-microbiology.dc.html": {
   "url": "/water-quality/water-microbiology-basics",
-  "meta_title": "Water Microbiology Basics for Well Owners",
-  "meta_description": "Total coliform, E. coli and other germs in plain English: what a positive result means and how often to test a private well.",
+  "meta_title": "Water Microbiology Basics: Coliform, E. coli, Testing",
+  "meta_description": "Drinking water microbiology basics: total coliform and E. coli indicators, bacteria vs viruses vs protozoa, lab testing, and positive results.",
   "h1": "Water Microbiology Basics: Coliform, E. coli and Other Germs",
   "primary_keyword": "water microbiology",
   "volume": 1600,
@@ -5481,7 +5481,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/water-microbiology-basics"
  },
@@ -5601,7 +5601,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/frigidaire-puresource"
  },
@@ -5661,7 +5661,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/3m-aqua-pure"
  },

@@ -18753,5 +18753,1693 @@
   ],
   "proTitle": "Find a water treatment installer",
   "proCta": "Get local quotes"
+ },
+ "well-contractor.dc.html": {
+  "h1": "How to Choose a Water Well Driller or Pump Contractor",
+  "lead": "Use the official directories below to find real, licensed well drillers and pump installers; we do not rank or recommend individual contractors.",
+  "answer": "Most states license or register water well drillers and many license pump installers. Confirm the license with the state agency, ask about well construction standards and disinfection, and make sure you receive the well log and pump records.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Where to find real well contractors",
+     "What it is"
+    ],
+    "rows": [
+     [
+      "NGWA contractor lookup (wellowner.org “Find a Contractor”)",
+      "National Ground Water Association member and NGWA-certified contractors by state and service; NGWA says it does not endorse listed companies"
+     ],
+     [
+      "Your state well-construction licensing agency",
+      "Official driller and pump-installer license lookup (linked from our state pages)"
+     ],
+     [
+      "State well-record databases",
+      "See which drillers built nearby wells (for instance Ohio DNR, Minnesota Well Index)"
+     ],
+     [
+      "Our local finder",
+      "Search by ZIP for official program links"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Verify:",
+    "text": "NGWA asks owners to check state-specific requirements before hiring; confirm the license on the state site."
+   },
+   {
+    "t": "h2",
+    "text": "Questions to ask"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "What is your state license or registration number?",
+     "Who files the well construction log with the state?",
+     "How will the casing be grouted and the wellhead finished?",
+     "Do you disinfect and test after work?",
+     "What warranty covers the pump and workmanship?"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Records to keep"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Well construction log (depth, casing, yield)",
+     "Pump model, setting depth and wire size",
+     "Pressure tank and switch settings",
+     "Water test results"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Check licenses",
+    "text": "State well programs and licensing agencies.",
+    "links": [
+     {
+      "label": "Rules in your state",
+      "href": "StatePage.dc.html"
+     },
+     {
+      "label": "Find local services",
+      "href": "LocalLookup.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+    "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+    "caption": "A correctly built well: casing, grout seal and sanitary cap."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does a new well cost?",
+    "a": "See our sourced well drilling cost guide and estimator."
+   },
+   {
+    "q": "Should I test water after pump work?",
+    "a": "Yes — disinfect and test for bacteria after work that opens the well."
+   }
+  ],
+  "sources": [
+   "National Ground Water Association — well owner resources",
+   "Water Systems Council — wellcare® well owner information",
+   "State water well licensing programs"
+  ],
+  "tools": [
+   {
+    "label": "Well drilling estimator",
+    "href": "tool-well-cost.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well drilling cost",
+    "href": "cost-well-drilling.dc.html"
+   },
+   {
+    "label": "Shock chlorination",
+    "href": "well-shock-chlorination.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "brand-frigidaire-puresource.dc.html": {
+  "h1": "Frigidaire Water Filters: PureSource 3 (WF3CB), PurePour PWF-1 and More",
+  "lead": "Frigidaire uses several refrigerator filter families — PureSource 3 (WF3CB), PureSource Plus, PureSource Ultra, PurePour PWF-1 and others — each fitting specific models.",
+  "answer": "Frigidaire says to replace the PureSource 3 (WF3CB) filter every 6 months or 200 gallons, whichever comes first, and states it is tested and certified by NSF International against NSF/ANSI 42, 53 and 401. Frigidaire’s filter pages list alternate part numbers and a model-number lookup.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Frigidaire PureSource: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "PureSource 3 (WF3CB)",
+      "Every 6 months or 200 gallons; NSF/ANSI 42, 53, 401",
+      "Frigidaire WF3CB product page"
+     ],
+     [
+      "WF3CB alternate numbers",
+      "242069601, 242069603, 242086203, 242294501 and others",
+      "Frigidaire WF3CB page"
+     ],
+     [
+      "PurePour PWF-1",
+      "Model FPPWFU01",
+      "Frigidaire owner support"
+     ],
+     [
+      "Other families",
+      "PureSource Plus (WFCB), PureSource 2 (WF2CB), PureSource Ultra (ULTRAWF), PurePour Connect PWF-2",
+      "Frigidaire water filters page"
+     ],
+     [
+      "Priming",
+      "Run water ~3 minutes / 1.5 gallons after installing and discard",
+      "Frigidaire WF3CB instructions"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Find the right filter"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find your refrigerator model number (inside the fresh-food compartment).",
+     "Enter it in Frigidaire’s filter finder.",
+     "Or match the name on your current filter."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Look-alikes:",
+    "text": "Frigidaire warns that other sellers’ filters may look similar but could be counterfeit."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I change a Frigidaire filter?",
+    "a": "Every 6 months or 200 gallons for PureSource 3, sooner with heavy use."
+   },
+   {
+    "q": "What is WF3CB?",
+    "a": "Frigidaire’s PureSource 3 water and ice filter part number."
+   }
+  ],
+  "sources": [
+   "Frigidaire — PureSource 3 WF3CB product page",
+   "Frigidaire — water filters catalog and filter finder",
+   "Frigidaire — PurePour PWF-1 (FPPWFU01) owner support",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   },
+   {
+    "label": "Fridge filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-3m-aqua-pure.dc.html": {
+  "h1": "Aqua-Pure Water Filters (Formerly 3M): Whole-House and Under-Sink Systems",
+  "lead": "3M’s home drinking water filtration line is now branded Aqua-Pure Water Filtration and is owned and manufactured by Solventum.",
+  "answer": "Solventum states that 3M Drinking Water Filtration is now Aqua-Pure Water Filtration, so labels may mention Solventum. The AP900 series whole-house systems (AP902, AP903, AP904) use sanitary quick-change cartridges; Solventum describes AP900-series replacement cartridges such as the AP910R as activated carbon with a nominal 5-micron particulate rating. Under-sink lines include AP Easy and dedicated-faucet systems.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Aqua-Pure (formerly 3M): documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Brand owner",
+      "Solventum (Aqua-Pure Water Filtration, formerly 3M Drinking Water Filtration)",
+      "Solventum Aqua-Pure pages"
+     ],
+     [
+      "Whole-house systems",
+      "AP900 series (AP902, AP903, AP904)",
+      "3M / Solventum product pages"
+     ],
+     [
+      "AP900 series cartridge",
+      "AP910R — activated carbon, nominal 5 micron",
+      "Solventum product page"
+     ],
+     [
+      "Under-sink",
+      "AP Easy series; dedicated faucet systems (e.g., EP25 cartridge)",
+      "3M / Solventum product pages"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Choosing cartridges"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Match the cartridge to the housing series (AP900 vs AP800 vs AP Easy).",
+     "Check the performance data sheet for certified claims.",
+     "Install a bypass so cartridges can be changed without cutting water to the house."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Name change:",
+    "text": "older 3M part numbers remain on many products; use the model number on your housing."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Aqua-Pure still 3M?",
+    "a": "The line is now Aqua-Pure Water Filtration from Solventum, the company spun off from 3M."
+   },
+   {
+    "q": "Which cartridge fits my AP900 system?",
+    "a": "Use AP900-series cartridges listed for your housing model."
+   }
+  ],
+  "sources": [
+   "Solventum — Aqua-Pure Water Filtration (3M Drinking Water Filtration is now Aqua-Pure)",
+   "Solventum — AP900 series cartridge (AP910R) product page",
+   "3M — Aqua-Pure product catalog",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Whole-house filters",
+    "href": "bg-whole-house-filters.dc.html"
+   },
+   {
+    "label": "Replace filter cartridges",
+    "href": "filt-cartridge-replacement.dc.html"
+   },
+   {
+    "label": "Under-sink filters",
+    "href": "filt-under-sink-carbon.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "wq-lead.dc.html": {
+  "h1": "Lead in Drinking Water: Sources, Testing and Certified Filters",
+  "lead": "Lead in tap water usually comes from the plumbing — lead service lines, lead solder used before the 1986 ban, and some brass fixtures — rather than from the water source.",
+  "answer": "EPA’s health goal for lead is zero, and no safe level is known. The current action level is 0.015 mg/L (15 ppb); EPA’s Lead and Copper Rule Improvements lower it to 0.010 mg/L when compliance begins. Test at your tap, and use a filter certified to NSF/ANSI 53 or 58 for lead reduction if lead is found.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/lead-service-line-diagram-water-main-to-kitchen-tap.webp",
+    "alt": "Lead service line diagram: water main, curb stop, lead service line, water meter and kitchen tap",
+    "caption": "Where lead can enter drinking water: the service line between the curb stop and the water meter in older homes.",
+    "w": 1100,
+    "h": 618
+   },
+   {
+    "t": "h2",
+    "text": "Who is most at risk"
+   },
+   {
+    "t": "p",
+    "text": "Infants, young children and pregnant people are most vulnerable to lead exposure."
+   },
+   {
+    "t": "h2",
+    "text": "Reduce exposure now"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use only cold water for drinking, cooking and formula.",
+     "Run the tap until the water is noticeably colder after it has sat for hours.",
+     "Clean faucet aerators.",
+     "Ask your utility whether your service line is lead and about replacement programs."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Collect a first-draw sample after water has sat 6+ hours, following your lab’s instructions.",
+     "Many utilities offer lead testing for customers.",
+     "Private well owners test lead at the tap, especially in older homes or with low pH water."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Certified filters"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Carbon block (NSF/ANSI 53)",
+      "t": "Pitchers, faucet mounts and under-sink units certified for lead."
+     },
+     {
+      "h": "Reverse osmosis (NSF/ANSI 58)",
+      "t": "Point-of-use units with lead listed."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the listing:",
+    "text": "a product is certified only for the contaminants named on the certifier’s listing — not every product in a brand’s range."
+   },
+   {
+    "t": "h2",
+    "text": "What changes in 2027"
+   },
+   {
+    "t": "p",
+    "text": "EPA’s Lead and Copper Rule Improvements, finalized in 2024, lower the lead action level for public water systems from 15 µg/L (0.015 mg/L) to 10 µg/L (0.010 mg/L) starting in November 2027 and require most systems to replace lead service lines within 10 years. Utilities must publish an inventory of service line materials, so you can look up whether your address has a lead, galvanized or unknown line."
+   },
+   {
+    "t": "h2",
+    "text": "Where lead comes from in a home"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Lead service lines — common in homes built before about 1986",
+     "Lead solder on copper pipe, banned for drinking-water plumbing in 1986",
+     "Older brass faucets and fittings; since January 2014 federal law limits wetted surfaces of plumbing products to a weighted average of 0.25% lead",
+     "Galvanized pipe that sat downstream of a lead line and collected lead in its scale"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Reduce exposure today"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Use only cold water for drinking, cooking and baby formula — hot water dissolves more lead.",
+     "Run the tap for several minutes, or until it is cold, after water has sat for hours; a shower or laundry load also flushes the line.",
+     "Clean faucet aerators, which can trap lead particles.",
+     "Use a filter certified to NSF/ANSI 53 for lead (or NSF/ANSI 58 for RO) and change the cartridge on schedule.",
+     "Boiling does not remove lead."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing for lead correctly"
+   },
+   {
+    "t": "p",
+    "text": "Lead varies from sample to sample. A first-draw sample (the first liter after at least six hours of no use) shows the worst case from your faucet and plumbing; a flushed sample shows what comes from the service line and main. Many utilities offer free lead testing — call them first. CDC states that no safe blood lead level in children has been identified, so any detectable lead in a home with children or a pregnant person is worth acting on."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does boiling remove lead?",
+    "a": "No. Boiling does not remove lead."
+   },
+   {
+    "q": "Was lead banned in plumbing?",
+    "a": "The 1986 Safe Drinking Water Act amendments banned lead pipe and solder in new plumbing; older homes may still have it."
+   },
+   {
+    "q": "Will a pitcher filter remove lead?",
+    "a": "Only if it is certified to NSF/ANSI 53 for lead reduction. Check the listing — not all pitcher filters carry that claim."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "US EPA — Lead in drinking water and Lead and Copper Rule Improvements (status checked [date])",
+   "CDC — Lead in drinking water",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Home water risk assessment",
+    "href": "tool-risk.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   },
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "filt-acid-neutralizer.dc.html": {
+  "h1": "Acid Neutralizer Filters for Low-pH, Corrosive Water",
+  "lead": "Acid neutralizers raise the pH of corrosive water by letting it dissolve a mineral media bed — usually calcite (calcium carbonate), sometimes blended with magnesium oxide.",
+  "answer": "Neutralizers protect plumbing and reduce lead and copper leaching from low-pH water. They add hardness, need media top-ups as it dissolves, and may not suit very low pH, where chemical feed is often used.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Media",
+     "Effect",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Calcite",
+      "Raises pH gently",
+      "Self-limiting; adds hardness"
+     ],
+     [
+      "Magnesium oxide blend",
+      "Stronger correction",
+      "Risk of overcorrection if misapplied"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/acid-neutralizer-calcite-filter-well-water.webp",
+    "alt": "Acid neutralizer for well water: neutralizer tank with calcite media, control valve, inlet from well and outlet to house",
+    "caption": "A calcite acid neutralizer raises the pH of acidic well water before it reaches the plumbing.",
+    "w": 1091,
+    "h": 613
+   },
+   {
+    "t": "h2",
+    "text": "Maintenance"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Check and top up media as the manufacturer advises.",
+     "Retest pH, lead and copper after installation.",
+     "A softener may be needed afterwards if hardness rises."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Will a neutralizer stop blue-green stains?",
+    "a": "Raising pH reduces copper corrosion that causes them."
+   },
+   {
+    "q": "Where does it go?",
+    "a": "Usually early in the train, before a softener."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "State cooperative extension water quality fact sheets",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   },
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-bath-filters.dc.html": {
+  "h1": "Bath and Bathtub Filters: What They Can and Can’t Do",
+  "lead": "Bath filters attach to a tub spout or hang in the water to reduce chlorine; there is no NSF standard written specifically for bathtub filters.",
+  "answer": "NSF/ANSI 177 covers shower filters for free chlorine reduction, and some bath products borrow that media. Claims beyond chlorine — hardness, skin or hair benefits — are usually not independently certified. If chlorine or chloramine bothers you throughout the house, a whole-house carbon filter treats every tap.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Typical media",
+     "Claim to check"
+    ],
+    "rows": [
+     [
+      "Spout-mounted bath filter",
+      "KDF, carbon, vitamin C",
+      "Chlorine reduction data"
+     ],
+     [
+      "Hanging bath ball",
+      "Vitamin C or carbon",
+      "Manufacturer test data"
+     ],
+     [
+      "Whole-house carbon",
+      "GAC / catalytic carbon",
+      "NSF/ANSI 42 chlorine or chloramine"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Chloramine:",
+    "text": "many cities use chloramine; small bath filters with little contact time reduce it poorly."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No health claims:",
+    "text": "we do not make skin or health claims for bath filters; evidence is limited."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do bath filters soften water?",
+    "a": "No — they do not remove hardness."
+   },
+   {
+    "q": "Are bath filters worth it?",
+    "a": "For chlorine smell in the tub, maybe; for the whole house, consider whole-house carbon."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 177 — Shower filtration systems (free available chlorine reduction)",
+   "NSF/ANSI 42 and 53 — aesthetic and health-effect claims for drinking water filters",
+   "US EPA — Chlorine and chloramine in drinking water (residual disinfectant)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Shower filters",
+    "href": "filt-shower-filters.dc.html"
+   },
+   {
+    "label": "KDF filter media",
+    "href": "filt-kdf.dc.html"
+   },
+   {
+    "label": "Whole-house filters",
+    "href": "bg-whole-house-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "well-artesian.dc.html": {
+  "h1": "Artesian Wells: What They Are and Whether Artesian Water Is Different",
+  "lead": "An artesian well taps a confined aquifer — water trapped under pressure between layers that water cannot easily pass through.",
+  "answer": "USGS explains that when a confined aquifer is tapped, the water rises above the top of the aquifer and may even flow out at the surface, which is a flowing artesian well. USGS also notes that artesian groundwater is not chemically or physically different from other groundwater; it simply reaches the surface differently.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Confined (artesian) aquifer below a confining layer, with shallow and deeper wells."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Artesian (confined) well",
+     "Water-table well"
+    ],
+    "rows": [
+     [
+      "Aquifer",
+      "Confined",
+      "Unconfined"
+     ],
+     [
+      "Water level in well",
+      "Rises above aquifer top",
+      "At the water table"
+     ],
+     [
+      "May flow at surface",
+      "Sometimes",
+      "No"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Owning a flowing well"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Flowing wells need proper caps and controls so water is not wasted.",
+     "Uncontrolled flow can erode the ground around the casing.",
+     "Test water like any private well."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "“Artesian” on a label",
+    "text": "describes where the water came from, not purity."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is artesian water safer?",
+    "a": "Not automatically — test any private well."
+   },
+   {
+    "q": "Is there an artesian well near me?",
+    "a": "State well-record databases and geological surveys show local wells and aquifers."
+   }
+  ],
+  "sources": [
+   "USGS Water Science School — Artesian water and artesian wells",
+   "National Ground Water Association — Confined or artesian groundwater"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "What is an aquifer",
+    "href": "wq-aquifers.dc.html"
+   },
+   {
+    "label": "Find your well records",
+    "href": "well-records-lookup.dc.html"
+   },
+   {
+    "label": "Private well anatomy",
+    "href": "well-anatomy.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "sep-permits-diy.dc.html": {
+  "h1": "Septic Permits: Can You Install Your Own Septic System?",
+  "lead": "In most of the United States a septic system needs a permit, a site and soil evaluation, an approved design and inspections before it is covered.",
+  "answer": "Some states let homeowners install their own system under a permit and inspection, but many require licensed installers or designers. Either way, the design must match the soil and lot, and unpermitted systems can fail, pollute wells and complicate a home sale.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "ol",
+    "items": [
+     "Contact the county or state onsite program.",
+     "Arrange the soil evaluation or perc test.",
+     "Get a design approved for your lot.",
+     "Obtain the installation permit.",
+     "Install with required inspections before backfilling.",
+     "Keep the as-built drawing and approval."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Not a DIY job:",
+    "text": "trench work, heavy tanks and confined spaces cause serious injuries. Never enter a tank or excavation without proper shoring and training."
+   },
+   {
+    "t": "cta",
+    "title": "Your state’s rules",
+    "text": "Links to official septic programs.",
+    "links": [
+     {
+      "label": "Rules in your state",
+      "href": "StatePage.dc.html"
+     },
+     {
+      "label": "Perc tests",
+      "href": "sep-perc-tests.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need a permit to repair a septic system?",
+    "a": "Many repairs — and all replacements — need a permit; check locally."
+   },
+   {
+    "q": "Can I install a septic tank myself?",
+    "a": "Only where state rules allow owner installation, under permit and inspection."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State and county onsite wastewater (septic) program rules",
+   "NOWRA — onsite wastewater homeowner resources"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   },
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic installation cost",
+    "href": "cost-septic-installation.dc.html"
+   },
+   {
+    "label": "Perc tests",
+    "href": "sep-perc-tests.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "sep-effluent-filter.dc.html": {
+  "h1": "Two-Compartment Septic Tanks and Effluent Filters Explained",
+  "lead": "Two-compartment tanks add a second settling chamber; an effluent filter at the outlet catches fine solids before they reach the drain field.",
+  "answer": "Both features protect the drain field — usually the most expensive part to replace. Effluent filters need periodic cleaning by a septic professional; a clogged filter can cause slow drains or backups.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "The effluent filter sits in the outlet baffle (orange in this schematic)."
+   },
+   {
+    "t": "h2",
+    "text": "Effluent filter care"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Cleaned or replaced on the manufacturer’s schedule, often at inspection or pumping visits.",
+     "Cleaned over the tank opening by a professional so solids stay in the tank.",
+     "Some filters connect to an alarm that warns of clogging."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs of a clogged filter"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Slow drains throughout the house",
+     "Gurgling",
+     "High-water alarm (if fitted)"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Gases inside can kill within minutes, and lids can collapse. Inspections and pumping are professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do all septic tanks have effluent filters?",
+    "a": "No. Many newer systems do; older tanks can often be retrofitted. Ask your septic professional."
+   },
+   {
+    "q": "Can I clean the filter myself?",
+    "a": "It involves opening the tank and sewage contact — use a septic professional."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic drainage problems",
+    "href": "prob-septic-drainage-problems.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "soft-parts.dc.html": {
+  "h1": "Water Softener Parts: Control Valve, Resin Tank, Brine Tank and Bypass",
+  "lead": "A softener has a control valve on top of a resin tank, a brine tank with a float and brine line, a drain line and a bypass valve.",
+  "answer": "The control valve runs the regeneration cycle; the resin tank holds the ion-exchange beads; the brine tank supplies salt solution. Seals, pistons, injectors, floats and resin are replaceable parts on most residential units — use the valve maker’s part numbers.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/14480aa2dd95a2f01bab0602079d0ab0",
+    "alt": "Close-up of a water softener control valve head on a resin tank, generic unbranded. Labels: Control valve, Display and settings, Resin tank, Water in, Soft water out.",
+    "caption": "Close-up of a water softener control valve head on a resin tank, generic unbranded. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "Service, backwash, brine draw, rinse and refill."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Job",
+     "Serviceable?"
+    ],
+    "rows": [
+     [
+      "Control valve",
+      "Times and directs regeneration",
+      "Seals, piston, injector, motor"
+     ],
+     [
+      "Resin tank & distributor",
+      "Holds resin; spreads flow",
+      "Resin re-bed, distributor tube"
+     ],
+     [
+      "Brine tank, float, brine line",
+      "Makes and delivers brine",
+      "Float, check valve, cleaning"
+     ],
+     [
+      "Drain line & flow control",
+      "Sends backwash to drain",
+      "Must keep an air gap"
+     ],
+     [
+      "Bypass valve",
+      "Isolates the softener",
+      "O-rings, handle"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Compatibility:",
+    "text": "only use parts the valve manufacturer lists for your model; similar-looking parts may not fit or seal."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the most common part to fail?",
+    "a": "Valve seals and brine-system parts, depending on water and age."
+   },
+   {
+    "q": "Does the drain line need an air gap?",
+    "a": "Yes — codes require an air gap to prevent backflow."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Bypass valve",
+    "href": "filt-softener-bypass.dc.html"
+   },
+   {
+    "label": "Brine tank maintenance",
+    "href": "filt-brine-tank.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-microbiology.dc.html": {
+  "h1": "Water Microbiology Basics: Coliform, E. coli and Other Germs",
+  "lead": "Drinking water labs look first for indicator bacteria: total coliform (a sign the system may be open to contamination) and E. coli (a sign of fecal contamination).",
+  "answer": "EPA’s Revised Total Coliform Rule uses these indicators for public systems. CDC recommends private well owners test at least once a year for total coliform bacteria. A positive E. coli result means don’t drink the water without boiling or an alternative supply until the well is fixed, disinfected and retested.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Organism",
+     "What it indicates"
+    ],
+    "rows": [
+     [
+      "Total coliform",
+      "Possible pathway for contamination"
+     ],
+     [
+      "E. coli",
+      "Fecal contamination — health risk"
+     ],
+     [
+      "Iron/sulfur bacteria",
+      "Nuisance slime and odor (not disease)"
+     ],
+     [
+      "Giardia, Cryptosporidium",
+      "Parasites from surface water influence"
+     ],
+     [
+      "Legionella",
+      "Grows in building plumbing; inhaled in mist"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If a test is positive"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Use bottled or boiled water for drinking and cooking.",
+     "Inspect the wellhead, cap and casing.",
+     "Shock chlorinate as directed, then retest.",
+     "Find and fix the cause; consider continuous disinfection if it recurs."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Boiling and chemicals:",
+    "text": "boiling and disinfectant tablets kill germs but do not remove chemical contaminants such as lead, nitrate, fuel or pesticides."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I test my well for bacteria?",
+    "a": "CDC: at least once a year, and after flooding or repairs."
+   },
+   {
+    "q": "Does boiling kill coliform?",
+    "a": "Yes — a rolling boil for 1 minute (3 above 6,500 ft)."
+   }
+  ],
+  "sources": [
+   "US EPA — Revised Total Coliform Rule and E. coli",
+   "CDC — Private ground water wells: testing (test at least once a year for total coliform bacteria)",
+   "CDC — About water treatment options when hiking, camping or traveling (boil; ≤1 micron filters; chlorine dioxide)",
+   "CDC — Legionella: about water management in buildings"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Water quality risk check",
+    "href": "tool-risk.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Coliform / E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   },
+   {
+    "label": "Shock chlorination",
+    "href": "well-shock-chlorination.dc.html"
+   },
+   {
+    "label": "UV disinfection",
+    "href": "tr-uv-disinfection.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "home-yard-storm-drains.dc.html": {
+  "h1": "Yard, Roof and Storm Drain Cleaning: What Homeowners Can Do",
+  "lead": "Yard drains, catch basins and buried downspout lines clog with leaves, silt and roots; most can be kept clear with regular debris removal and occasional flushing.",
+  "answer": "Street storm drains and the pipes under the road usually belong to the city or county, which you should call instead of entering them. Storm drains carry runoff, usually without treatment, to streams, so nothing but rain should go into them.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Homeowner maintenance"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Clear grates and catch-basin baskets in fall and after storms.",
+     "Flush buried downspout lines with a garden hose from the top.",
+     "Check the outlet (pop-up emitter or daylight end) is open.",
+     "Keep mulch and soil off grates."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Call a professional when"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Water backs up out of the grate in moderate rain",
+     "Flushing pushes water up but not through",
+     "Roots or crushed pipe are suspected (needs camera)",
+     "A commercial parking-lot or roof drain system is involved"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Never enter",
+    "text": "a storm sewer, culvert or manhole — these are confined spaces with drowning and gas hazards."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Public storm drains:",
+    "text": "report clogged street inlets to your city’s public works or stormwater department."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I put my sump pump into the storm drain?",
+    "a": "Rules vary; many cities allow it to a yard or storm system but not to the sanitary sewer. Check locally."
+   },
+   {
+    "q": "Who cleans street storm drains?",
+    "a": "Usually the city or county public works department."
+   }
+  ],
+  "sources": [
+   "US EPA — Stormwater BMP fact sheets: dry detention ponds and wet ponds (EPA-832-F-21-031)",
+   "US EPA Underground Injection Control — Stormwater drainage wells and Class V wells (dry wells)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Dry wells",
+    "href": "home-dry-wells.dc.html"
+   },
+   {
+    "label": "French drains",
+    "href": "home-french-drain.dc.html"
+   },
+   {
+    "label": "Drain cleaning services",
+    "href": "home-drain-cleaning-service.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "filt-pfas.dc.html": {
+  "h1": "PFAS (\"Forever Chemicals\") in Drinking Water: Limits and Certified Filters",
+  "lead": "PFAS are a large group of long-lasting synthetic chemicals. Some, such as PFOA and PFOS, are regulated in drinking water.",
+  "answer": "EPA’s 2024 rule set enforceable limits of 4.0 parts per trillion each for PFOA and PFOS. In May 2026 EPA proposed keeping those limits while extending some compliance deadlines to 2031 and rescinding limits for several other PFAS; those proposals were not final when this page was checked. For home treatment, choose products certified for PFOA/PFOS reduction — typically RO or carbon systems listed under NSF/ANSI 53 or 58.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/pfas-water-filter-carbon-block-reverse-osmosis.webp",
+    "alt": "PFAS filtration: PFAS molecules, carbon block, RO membrane, clean water and concentrate to drain",
+    "caption": "How PFAS are reduced at the tap: activated carbon adsorbs them and a reverse osmosis membrane rejects them to the drain line.",
+    "w": 1308,
+    "h": 363
+   },
+   {
+    "t": "h2",
+    "text": "Regulatory status (checked December 2026)"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Status"
+    ],
+    "rows": [
+     [
+      "PFOA, PFOS MCLs",
+      "4.0 ppt each (2024 rule)"
+     ],
+     [
+      "Original compliance date",
+      "April 2029"
+     ],
+     [
+      "May 2026 proposals",
+      "Possible extension to 2031; rescind PFHxS, PFNA, GenX and Hazard Index limits — not final"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Utility customers: check your CCR and utility PFAS sampling.",
+     "Private wells: PFAS testing needs specialized lab methods; ask your state program."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Certified treatment"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Look for PFOA/PFOS on the NSF/ANSI 58 listing."
+     },
+     {
+      "h": "Carbon block",
+      "t": "Look for PFOA/PFOS on the NSF/ANSI 53 listing."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the listing:",
+    "text": "PFAS reduction claims vary by model; confirm on the certifier’s website."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does boiling remove PFAS?",
+    "a": "No."
+   },
+   {
+    "q": "Are all PFAS regulated?",
+    "a": "No — only some, and the list is under review."
+   }
+  ],
+  "sources": [
+   "US EPA — PFAS National Primary Drinking Water Regulation (2024)",
+   "US EPA — Proposed PFOA/PFOS compliance extension and PFAS rescission rules (May 2026)",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-types-of-systems.dc.html": {
+  "h1": "Types of Septic Systems: Conventional, Chamber, Mound, Aerobic and More",
+  "lead": "Most homes use a conventional gravity system — a septic tank plus a gravel or chamber drain field — but poor soil, high groundwater or small lots call for alternative designs.",
+  "answer": "EPA lists ten common types: the septic tank and conventional and chamber systems, plus alternatives such as drip distribution, aerobic treatment units (ATUs), mound systems, recirculating sand filters, evapotranspiration systems, constructed wetlands and cluster/community systems. The site’s soil evaluation and your state code decide which can be used.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Used where",
+     "Extra needs"
+    ],
+    "rows": [
+     [
+      "Conventional (gravel trenches)",
+      "Good, deep soil",
+      "Least maintenance"
+     ],
+     [
+      "Chamber",
+      "Similar sites; lighter install",
+      "Same as conventional"
+     ],
+     [
+      "Drip distribution",
+      "Shallow soil",
+      "Dose tank, pump, controls"
+     ],
+     [
+      "Aerobic treatment unit",
+      "Poor soil, sensitive water",
+      "Electricity; service contract"
+     ],
+     [
+      "Mound",
+      "Shallow soil or high water table",
+      "Pump; larger footprint"
+     ],
+     [
+      "Recirculating sand filter",
+      "Higher treatment needed",
+      "Pumps; media upkeep"
+     ],
+     [
+      "Evapotranspiration",
+      "Arid climates",
+      "Lined bed; climate-limited"
+     ],
+     [
+      "Constructed wetland",
+      "Specific sites",
+      "Plant and media care"
+     ],
+     [
+      "Cluster / community",
+      "Several homes",
+      "Shared management"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+    "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+    "caption": "Gravel vs chamber trenches — the two conventional field types."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Installed cost:",
+    "text": "Angi reports conventional systems at the lower end and aerobic or mound systems at the higher end of a $3,000–$20,000 range; get local quotes."
+   },
+   {
+    "t": "h2",
+    "text": "Septic tank types"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Concrete, polyethylene and fiberglass tanks",
+     "Single- or two-compartment",
+     "With or without an effluent filter"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which septic system is best?",
+    "a": "The one your soil evaluation and permit allow; there is no universal best."
+   },
+   {
+    "q": "Who designs a septic system?",
+    "a": "A licensed designer, engineer or the health department, depending on your state."
+   }
+  ],
+  "sources": [
+   "US EPA — Types of Septic Systems (conventional, chamber, drip, ATU, mound, sand filter, ET, wetland, cluster)",
+   "Angi — Types of septic systems and installed cost ranges",
+   "State and county onsite wastewater (septic) program rules"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   },
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Alternative septic systems",
+    "href": "sep-alternative-systems.dc.html"
+   },
+   {
+    "label": "Concrete vs plastic tanks",
+    "href": "sep-tank-materials.dc.html"
+   },
+   {
+    "label": "Septic aerators & ATUs",
+    "href": "sep-aerators.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "sep-find-tank.dc.html": {
+  "h1": "How to Find Your Septic Tank: Records First, Then the Yard",
+  "lead": "Start with paperwork: most permitted septic systems have a record at the county or state health department showing where the tank was placed.",
+  "answer": "EPA suggests checking your home’s as-built drawing, looking for lids or manhole covers in the yard, or contacting a septic inspector or pumper. Signs you are on septic include a private well, no sewer charge on your water bill, or neighbors on septic.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Step by step"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Ask the county or state health department for the septic permit or as-built drawing.",
+     "Check home-sale disclosures, inspection reports and pumping receipts.",
+     "Find where the main sewer pipe leaves the basement or crawl space wall.",
+     "Look outside in that direction for risers, lids, a slight mound or a patch where snow melts first.",
+     "If nothing is visible, call a septic pumper or inspector — many locate tanks with probes or transmitters."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Probing and digging:",
+    "text": "call 811 before any digging, probe gently, and never stand on an unknown lid — old covers can be weak."
+   },
+   {
+    "t": "h2",
+    "text": "After you find it"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Measure from two fixed house corners and record it.",
+     "Ask about installing risers so future service does not need digging.",
+     "Keep cars and heavy equipment off the tank and field."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "The tank sits between the house sewer and the drain field."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How far is a septic tank from the house?",
+    "a": "Codes set minimum setbacks; the actual distance varies. Your permit drawing shows it."
+   },
+   {
+    "q": "Does a metal detector find septic tanks?",
+    "a": "It can find reinforcing steel or lid handles on some concrete tanks; it will not detect plastic tanks."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart Homeowner’s Guide to Septic Systems (finding your system)",
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State and county onsite wastewater (septic) program rules"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic risers & lids",
+    "href": "sep-risers-lids.dc.html"
+   },
+   {
+    "label": "Septic system diagram & parts",
+    "href": "sep-system-diagram.dc.html"
+   },
+   {
+    "label": "Home-buying septic inspections",
+    "href": "sep-home-buying.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
  }
 }

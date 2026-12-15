@@ -1118,5 +1118,97 @@
    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
    "caption": "Stages: sediment, carbon, membrane, storage tank, post-carbon."
   }
+ ],
+ "well-contractor.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+   "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+   "caption": "A correctly built well: casing, grout seal and sanitary cap."
+  }
+ ],
+ "brand-frigidaire-puresource.dc.html": [],
+ "brand-3m-aqua-pure.dc.html": [],
+ "wq-lead.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/lead-service-line-diagram-water-main-to-kitchen-tap.webp",
+   "alt": "Lead service line diagram: water main, curb stop, lead service line, water meter and kitchen tap",
+   "caption": "Where lead can enter drinking water: the service line between the curb stop and the water meter in older homes.",
+   "w": 1100,
+   "h": 618
+  }
+ ],
+ "filt-acid-neutralizer.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/acid-neutralizer-calcite-filter-well-water.webp",
+   "alt": "Acid neutralizer for well water: neutralizer tank with calcite media, control valve, inlet from well and outlet to house",
+   "caption": "A calcite acid neutralizer raises the pH of acidic well water before it reaches the plumbing.",
+   "w": 1091,
+   "h": 613
+  }
+ ],
+ "filt-bath-filters.dc.html": [],
+ "well-artesian.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Confined (artesian) aquifer below a confining layer, with shallow and deeper wells."
+  }
+ ],
+ "sep-permits-diy.dc.html": [],
+ "sep-effluent-filter.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "The effluent filter sits in the outlet baffle (orange in this schematic)."
+  }
+ ],
+ "soft-parts.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/14480aa2dd95a2f01bab0602079d0ab0",
+   "alt": "Close-up of a water softener control valve head on a resin tank, generic unbranded. Labels: Control valve, Display and settings, Resin tank, Water in, Soft water out.",
+   "caption": "Close-up of a water softener control valve head on a resin tank, generic unbranded. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "Service, backwash, brine draw, rinse and refill."
+  }
+ ],
+ "wq-microbiology.dc.html": [],
+ "home-yard-storm-drains.dc.html": [],
+ "filt-pfas.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/pfas-water-filter-carbon-block-reverse-osmosis.webp",
+   "alt": "PFAS filtration: PFAS molecules, carbon block, RO membrane, clean water and concentrate to drain",
+   "caption": "How PFAS are reduced at the tap: activated carbon adsorbs them and a reverse osmosis membrane rejects them to the drain line.",
+   "w": 1308,
+   "h": 363
+  }
+ ],
+ "sep-types-of-systems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+   "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+   "caption": "Gravel vs chamber trenches — the two conventional field types."
+  }
+ ],
+ "sep-find-tank.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "The tank sits between the house sewer and the drain field."
+  }
  ]
 }

@@ -2716,5 +2716,275 @@
   "name": "replacing-ro-membrane-housing-under-sink",
   "alt": "Replacing a reverse osmosis membrane in its housing under a sink",
   "brief": "Real-looking photo: hands sliding membrane element into housing, towel below. No brand."
+ },
+ {
+  "page": "well-contractor.dc.html",
+  "url": "/well-water/choosing-a-well-contractor",
+  "after": "Records to keep",
+  "kind": "diagram",
+  "name": "hiring-a-well-contractor-steps",
+  "alt": "Hiring a well contractor: verify license, get written estimates, confirm permit, review well log, test water after completion",
+  "brief": "Five-step process with icons. Mobile vertical."
+ },
+ {
+  "page": "well-contractor.dc.html",
+  "url": "/well-water/choosing-a-well-contractor",
+  "after": "Compare estimates on the same basis",
+  "kind": "image",
+  "name": "water-well-drilling-rig-residential",
+  "alt": "Water well drilling rig set up in a residential yard",
+  "brief": "Real-looking photo: truck-mounted drilling rig with mast raised, pipe rack. No company names, no faces."
+ },
+ {
+  "page": "brand-frigidaire-puresource.dc.html",
+  "url": "/products/brands/frigidaire-puresource",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "refrigerator-filter-replacement-steps",
+  "alt": "Refrigerator water filter replacement: locate, remove old, remove cap, install new, flush water, reset indicator",
+  "brief": "Six numbered mini-illustrations. No brand. Mobile 2-column."
+ },
+ {
+  "page": "brand-frigidaire-puresource.dc.html",
+  "url": "/products/brands/frigidaire-puresource",
+  "after": "If water is slow after a change",
+  "kind": "image",
+  "name": "fridge-base-grille-filter-replacement",
+  "alt": "Replacing a push-in refrigerator water filter at the base grille",
+  "brief": "Real-looking photo: hand removing filter from lower grille of fridge. No brand."
+ },
+ {
+  "page": "brand-3m-aqua-pure.dc.html",
+  "url": "/products/brands/3m-aqua-pure",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "quick-change-sanitary-cartridge-vs-housing",
+  "alt": "Quick-change sanitary cartridge vs traditional housing: twist-off sealed cartridge compared with drop-in cartridge in a sump",
+  "brief": "Two cutaways with steps and mess icons. No brand. Mobile stacked."
+ },
+ {
+  "page": "brand-3m-aqua-pure.dc.html",
+  "url": "/products/brands/3m-aqua-pure",
+  "after": "Before ordering cartridges",
+  "kind": "image",
+  "name": "under-sink-quick-change-filter-head",
+  "alt": "Under-sink quick-change water filter cartridge on a mounting head",
+  "brief": "Real-looking photo: cylindrical cartridge twisted into wall-mounted head in cabinet. No brand."
+ },
+ {
+  "page": "wq-lead.dc.html",
+  "url": "/water-quality/lead-in-water",
+  "after": "Testing for lead correctly",
+  "kind": "diagram",
+  "name": "lead-sources-from-main-to-tap",
+  "alt": "Where lead can enter drinking water: lead service line, lead solder, brass fixtures, from water main to kitchen tap",
+  "brief": "House-to-street section with service line, meter, solder joints, faucet; highlight lead sources. Mobile vertical."
+ },
+ {
+  "page": "wq-lead.dc.html",
+  "url": "/water-quality/lead-in-water",
+  "after": "Testing for lead correctly",
+  "kind": "image",
+  "name": "lead-service-line-at-water-meter",
+  "alt": "Dull gray lead service pipe entering a home next to the water meter",
+  "brief": "Real-looking photo: soft gray pipe with bulb-shaped joint at basement meter. No brand."
+ },
+ {
+  "page": "filt-acid-neutralizer.dc.html",
+  "url": "/water-filtration/acid-neutralizer",
+  "after": "Signs of acidic water",
+  "kind": "diagram",
+  "name": "acid-neutralizer-calcite-tank",
+  "alt": "Acid neutralizer tank: low-pH water flows through calcite media, dissolving minerals and raising pH; media level drops over time",
+  "brief": "Tank cutaway with calcite bed, flow arrows, pH meter before (low) and after (near neutral); media top-up note. Mobile."
+ },
+ {
+  "page": "filt-acid-neutralizer.dc.html",
+  "url": "/water-filtration/acid-neutralizer",
+  "after": "Media types",
+  "kind": "image",
+  "name": "acid-neutralizer-tank-with-control-valve",
+  "alt": "Acid neutralizer tank with control valve on a well water system",
+  "brief": "Real-looking photo: mineral tank with head and drain line in basement. No brand."
+ },
+ {
+  "page": "filt-bath-filters.dc.html",
+  "url": "/water-filtration/bath-and-bathtub-filters",
+  "after": "Types",
+  "kind": "diagram",
+  "name": "bath-filter-options-tub-spout-vs-whole-house",
+  "alt": "Bath filter options: tub-spout filter, dechlorination ball, or whole-house carbon filter",
+  "brief": "Bathroom sketch with three options labeled. Mobile."
+ },
+ {
+  "page": "filt-bath-filters.dc.html",
+  "url": "/water-filtration/bath-and-bathtub-filters",
+  "after": "What to check",
+  "kind": "image",
+  "name": "bathtub-spout-filter-attached",
+  "alt": "Bathtub spout with an attached water filter unit",
+  "brief": "Real-looking photo: tub spout with cylindrical filter, tub filling. No brand."
+ },
+ {
+  "page": "well-artesian.dc.html",
+  "url": "/well-water/artesian-wells",
+  "after": "Owning a flowing well",
+  "kind": "diagram",
+  "name": "artesian-well-confined-aquifer-pressure",
+  "alt": "Artesian well: recharge area at higher elevation, confined aquifer between impermeable layers, potentiometric surface, flowing and non-flowing wells",
+  "brief": "Landscape cross-section: hills recharge, sloping confined aquifer between clay layers, dashed pressure line, two wells (one flowing). Mobile."
+ },
+ {
+  "page": "well-artesian.dc.html",
+  "url": "/well-water/artesian-wells",
+  "after": "Artesian vs regular wells",
+  "kind": "image",
+  "name": "flowing-artesian-well-pipe",
+  "alt": "Flowing artesian well pipe with water spilling out in a rural setting",
+  "brief": "Real-looking photo: pipe from ground with steady water flow into a channel. No people."
+ },
+ {
+  "page": "sep-permits-diy.dc.html",
+  "url": "/septic/septic-permits-and-diy-installation",
+  "after": "Permit process",
+  "kind": "diagram",
+  "name": "septic-permit-process-steps",
+  "alt": "Septic permit process: site evaluation, design, permit, installation, inspection, final approval",
+  "brief": "Six-step timeline with icons. Mobile vertical."
+ },
+ {
+  "page": "sep-permits-diy.dc.html",
+  "url": "/septic/septic-permits-and-diy-installation",
+  "after": "Before attempting DIY",
+  "kind": "image",
+  "name": "septic-installation-excavator-site",
+  "alt": "Excavator digging for a new septic system on a residential lot",
+  "brief": "Real-looking photo: mini excavator, open trench, tank on site. No logos, no faces."
+ },
+ {
+  "page": "sep-effluent-filter.dc.html",
+  "url": "/septic/two-compartment-tanks-and-effluent-filters",
+  "after": "Signs of a clogged filter",
+  "kind": "diagram",
+  "name": "two-compartment-septic-tank-effluent-filter",
+  "alt": "Two-compartment septic tank with effluent filter at the outlet: first chamber settles most solids, second clarifies, filter screens particles",
+  "brief": "Tank cutaway with dividing wall, transfer port, layers, outlet filter cartridge. Mobile."
+ },
+ {
+  "page": "sep-effluent-filter.dc.html",
+  "url": "/septic/two-compartment-tanks-and-effluent-filters",
+  "after": "Cleaning outline",
+  "kind": "image",
+  "name": "septic-effluent-filter-being-cleaned",
+  "alt": "Septic effluent filter cartridge being hosed off over an open tank",
+  "brief": "Real-looking photo: gloved hands holding a slotted filter above a riser, hose spray. No faces."
+ },
+ {
+  "page": "soft-parts.dc.html",
+  "url": "/water-filtration/water-softener-parts",
+  "after": "",
+  "kind": "diagram",
+  "name": "water-softener-parts-labeled-cutaway",
+  "alt": "Water softener parts labeled: control valve, bypass, resin tank, distributor tube, resin bed, brine tank, brine well, float, injector",
+  "brief": "Labeled cutaway of a single-tank softener with brine tank. Mobile."
+ },
+ {
+  "page": "soft-parts.dc.html",
+  "url": "/water-filtration/water-softener-parts",
+  "after": "Ordering parts",
+  "kind": "image",
+  "name": "water-softener-control-valve-parts-kit",
+  "alt": "Water softener control valve seal and spacer kit laid out on a workbench",
+  "brief": "Real-looking photo: piston, seals, spacers and O-rings beside a valve body. No brand."
+ },
+ {
+  "page": "wq-microbiology.dc.html",
+  "url": "/water-quality/water-microbiology-basics",
+  "after": "If a test is positive",
+  "kind": "diagram",
+  "name": "microbe-sizes-and-treatment-barriers",
+  "alt": "Microbe sizes compared to filtration barriers: protozoa, bacteria, viruses vs micron filters, ultrafiltration, RO and UV",
+  "brief": "Log-scale size bar with organism icons and treatment ranges. Mobile."
+ },
+ {
+  "page": "wq-microbiology.dc.html",
+  "url": "/water-quality/water-microbiology-basics",
+  "after": "Sampling for bacteria",
+  "kind": "image",
+  "name": "sterile-bacteria-sample-bottle-at-faucet",
+  "alt": "Filling a sterile bacteria sample bottle at a kitchen faucet",
+  "brief": "Real-looking photo: small sterile bottle under faucet, gloved hand. No lab name."
+ },
+ {
+  "page": "home-yard-storm-drains.dc.html",
+  "url": "/maintenance/yard-and-storm-drains",
+  "after": "Call a professional when",
+  "kind": "diagram",
+  "name": "yard-drainage-catch-basin-to-outlet",
+  "alt": "Yard drainage: catch basin grate, sump, solid pipe sloping to a pop-up emitter or daylight outlet",
+  "brief": "Side section of yard with catch basin, pipe slope arrow, outlet; inset grate cleaning. Mobile."
+ },
+ {
+  "page": "home-yard-storm-drains.dc.html",
+  "url": "/maintenance/yard-and-storm-drains",
+  "after": "Common yard drain types",
+  "kind": "image",
+  "name": "yard-catch-basin-grate-cleaning",
+  "alt": "Cleaning leaves from a yard catch basin grate",
+  "brief": "Real-looking photo: square plastic grate lifted, debris basket, lawn. No people faces."
+ },
+ {
+  "page": "filt-pfas.dc.html",
+  "url": "/water-filtration/pfas-filters",
+  "after": "Certified treatment",
+  "kind": "diagram",
+  "name": "pfas-filter-technologies-compared",
+  "alt": "PFAS filter technologies: activated carbon, ion exchange resin and reverse osmosis, with point-of-use and whole-house placement",
+  "brief": "Three technology cards with how they capture PFAS molecules; house sketch showing POU vs POE. Mobile stacked."
+ },
+ {
+  "page": "filt-pfas.dc.html",
+  "url": "/water-filtration/pfas-filters",
+  "after": "Checking a PFAS claim",
+  "kind": "image",
+  "name": "under-sink-ro-for-pfas-reduction",
+  "alt": "Under-sink reverse osmosis system with labeled filter stages in a kitchen cabinet",
+  "brief": "Real-looking photo: RO system with clear housings and tank. No brand."
+ },
+ {
+  "page": "sep-types-of-systems.dc.html",
+  "url": "/septic/types-of-septic-systems",
+  "after": "Septic tank types",
+  "kind": "diagram",
+  "name": "types-of-septic-systems-overview",
+  "alt": "Types of septic systems overview: conventional gravity, chamber, pressure distribution, mound, aerobic treatment unit, sand filter, drip",
+  "brief": "Grid of seven simplified cross-section icons with labels. Mobile 2-column."
+ },
+ {
+  "page": "sep-types-of-systems.dc.html",
+  "url": "/septic/types-of-septic-systems",
+  "after": "Which one fits your lot?",
+  "kind": "image",
+  "name": "septic-mound-system-raised-lawn",
+  "alt": "Septic mound system as a raised grassy berm in a back yard",
+  "brief": "Real-looking photo: long grassy mound with inspection pipes. No people."
+ },
+ {
+  "page": "sep-find-tank.dc.html",
+  "url": "/septic/how-to-find-your-septic-tank",
+  "after": "After you find it",
+  "kind": "diagram",
+  "name": "how-to-find-septic-tank-from-house",
+  "alt": "How to find your septic tank: locate main drain exit in basement, follow line out, probe soil, find lid typically several feet from the foundation",
+  "brief": "Plan view of house with drain exit, dashed line to tank, probe icon. No specific distances invented. Mobile."
+ },
+ {
+  "page": "sep-find-tank.dc.html",
+  "url": "/septic/how-to-find-your-septic-tank",
+  "after": "Clues in the yard",
+  "kind": "image",
+  "name": "probing-soil-to-locate-septic-tank-lid",
+  "alt": "Using a metal soil probe in a lawn to locate a buried septic tank lid",
+  "brief": "Real-looking photo: T-handle probe in grass, flag markers. No faces."
  }
 ]
