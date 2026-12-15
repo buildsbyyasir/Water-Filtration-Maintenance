@@ -208,7 +208,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/yellow-water",
   "cpc": null
@@ -990,7 +990,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/uv-disinfection",
   "cpc": null
@@ -1821,8 +1821,8 @@
  },
  "well-air-in-lines.dc.html": {
   "url": "/well-water/air-in-water-lines",
-  "meta_title": "Air in Well Water Lines: Why Faucets Sputter",
-  "meta_description": "Sputtering taps on a private well can mean a low water level, a leak in the drop pipe, a failed check valve or gas in the water.",
+  "meta_title": "Air in Water Lines on a Well: Causes and Fixes",
+  "meta_description": "Why air spurts from faucets on a well: drawdown near the pump, drop pipe leaks, failed check valves, gases like methane, treatment equipment, and what to do.",
   "h1": "Air in Well Water Lines: Sputtering Faucets and Their Causes",
   "primary_keyword": "air in water lines",
   "volume": 1000,
@@ -1830,7 +1830,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/air-in-water-lines",
   "cpc": null
@@ -2092,8 +2092,8 @@
  },
  "wq-tannins.dc.html": {
   "url": "/water-quality/tannins-in-water",
-  "meta_title": "Tannins in Water: Tea-Colored Water & Treatment",
-  "meta_description": "Tannins turn well water yellow or tea-colored. How to tell tannins from iron, how to test, and how anion-exchange media remove them.",
+  "meta_title": "Tannins in Water: Signs, Testing and Treatment",
+  "meta_description": "Tannins in well water: what causes the tea-colored tint, how to tell tannins from iron, testing, anion exchange and other treatment options, and effects on UV.",
   "h1": "Tannins in Well Water: Tea-Colored Water and Anion Resin Treatment",
   "primary_keyword": "tannins in water",
   "volume": 1000,
@@ -2101,7 +2101,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/tannins-in-water",
   "cpc": null
@@ -3106,7 +3106,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/apec",
   "cpc": 1.05
@@ -4041,7 +4041,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-regeneration-settings"
  },
@@ -4881,7 +4881,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/basement-toilet-and-laundry-pumps"
  },
@@ -5001,7 +5001,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/sand-point-and-shallow-wells"
  },
@@ -5031,7 +5031,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/well-drop-pipe-and-wiring"
  },
@@ -5046,7 +5046,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/find-well-records"
  },
@@ -5157,8 +5157,8 @@
  },
  "filt-ro-aquarium.dc.html": {
   "url": "/water-filtration/ro-water-for-aquariums",
-  "meta_title": "RO Water for Aquariums & RODI Systems",
-  "meta_description": "Why aquarium keepers use RO or RO/DI water, how an RODI unit differs from a drinking-water RO, measuring TDS, and remineralizing for fish and plants.",
+  "meta_title": "RO and RODI Water for Aquariums: Setup and Tips",
+  "meta_description": "RO and RODI water for aquariums: why reef and some freshwater keepers use it, how RODI works, TDS checks, remineralizing, storing water, and waste water use.",
   "h1": "RO and RO/DI Water for Aquariums: What Hobbyists Should Know",
   "primary_keyword": "ro water for aquarium",
   "volume": 1000,
@@ -5166,7 +5166,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/ro-water-for-aquariums"
  },
@@ -5292,8 +5292,8 @@
  },
  "filt-microplastics.dc.html": {
   "url": "/water-filtration/microplastics-water-filters",
-  "meta_title": "Water Filter for Microplastics: NSF 401 Explained",
-  "meta_description": "Which filters reduce microplastics, what the NSF/ANSI 401 claim tests (0.5–1 micron particles), and why most labels are unverified.",
+  "meta_title": "Water Filters for Microplastics: Certified Claims",
+  "meta_description": "Do water filters remove microplastics? NSF/ANSI 401 and 53 claims, particle sizes, carbon block vs RO, how to verify a product, and limits of current testing.",
   "h1": "Water Filters for Microplastics: What Certification Actually Proves",
   "primary_keyword": "water filter microplastics",
   "volume": 1000,
@@ -5301,7 +5301,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/microplastics-water-filters"
  },
@@ -5526,7 +5526,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/brita-vs-pur"
  },
@@ -5631,7 +5631,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/bosch-refrigerator-filters"
  },
@@ -5676,7 +5676,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/multipure"
  },

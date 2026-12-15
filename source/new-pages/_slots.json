@@ -3256,5 +3256,275 @@
   "name": "septic-aerator-compressor-housing-yard",
   "alt": "Septic aerator compressor housing beside aerobic unit lids in a yard",
   "brief": "Real-looking photo: small vented compressor box on ground, lids nearby. No logos."
+ },
+ {
+  "page": "well-records-lookup.dc.html",
+  "url": "/well-water/find-well-records",
+  "after": "Search tips",
+  "kind": "diagram",
+  "name": "how-to-read-a-well-log",
+  "alt": "How to read a well log: total depth, casing depth, geology layers, static water level, yield test result, pump setting",
+  "brief": "Annotated generic well log form beside a borehole column showing each value. No real state form. Mobile."
+ },
+ {
+  "page": "well-records-lookup.dc.html",
+  "url": "/well-water/find-well-records",
+  "after": "What each entry tells you",
+  "kind": "image",
+  "name": "well-log-paper-record-on-desk",
+  "alt": "Printed well completion report on a desk next to a pressure gauge",
+  "brief": "Real-looking photo: generic form (unreadable text) with gauge and pen. No state names."
+ },
+ {
+  "page": "well-drop-pipe.dc.html",
+  "url": "/well-water/well-drop-pipe-and-wiring",
+  "after": "Symptoms that point here",
+  "kind": "diagram",
+  "name": "well-drop-pipe-wiring-torque-arrestor",
+  "alt": "Well drop pipe assembly: pitless adapter, drop pipe, safety rope, wire taped to pipe, torque arrestor, check valves, submersible pump",
+  "brief": "Vertical well section with labeled components and taped wire spacing. Mobile."
+ },
+ {
+  "page": "well-drop-pipe.dc.html",
+  "url": "/well-water/well-drop-pipe-and-wiring",
+  "after": "Pipe materials",
+  "kind": "image",
+  "name": "well-drop-pipe-coil-and-pump-on-ground",
+  "alt": "Black polyethylene well drop pipe coiled on the ground next to a pulled submersible pump",
+  "brief": "Real-looking photo: coil of poly pipe with taped wire, stainless pump on tarp. No logos, no faces."
+ },
+ {
+  "page": "home-basement-toilet-pumps.dc.html",
+  "url": "/maintenance/basement-toilet-and-laundry-pumps",
+  "after": "Questions for your plumber",
+  "kind": "diagram",
+  "name": "macerating-toilet-vs-sewage-ejector-basin",
+  "alt": "Macerating toilet system vs sewage ejector basin for a basement bathroom",
+  "brief": "Two basement sketches: macerator behind toilet with small discharge pipe; floor basin with ejector pump and vent. Mobile stacked."
+ },
+ {
+  "page": "home-basement-toilet-pumps.dc.html",
+  "url": "/maintenance/basement-toilet-and-laundry-pumps",
+  "after": "Macerating unit or ejector basin?",
+  "kind": "image",
+  "name": "upflush-toilet-basement-bathroom",
+  "alt": "Upflush toilet with macerating unit behind it in a basement bathroom",
+  "brief": "Real-looking photo: toilet with box behind, small discharge pipe up the wall. No brand."
+ },
+ {
+  "page": "prob-yellow-water.dc.html",
+  "url": "/problems/yellow-water",
+  "after": "Treatment options and limits",
+  "kind": "diagram",
+  "name": "yellow-water-tannins-vs-iron-glass-test",
+  "alt": "Yellow water glass test: tannins stay evenly tinted; iron particles settle and turn orange over time",
+  "brief": "Two glasses at 0 and 24 hours showing even tint vs settled orange sediment. Mobile."
+ },
+ {
+  "page": "prob-yellow-water.dc.html",
+  "url": "/problems/yellow-water",
+  "after": "Treatment options and limits",
+  "kind": "image",
+  "name": "yellow-tinted-well-water-in-glass",
+  "alt": "Glass of pale yellow tannin-tinted well water on a windowsill",
+  "brief": "Real-looking photo: evenly tea-tinted water in clear glass, daylight. No brand."
+ },
+ {
+  "page": "well-sand-point-shallow.dc.html",
+  "url": "/well-water/sand-point-and-shallow-wells",
+  "after": "Before you drive a well",
+  "kind": "diagram",
+  "name": "sand-point-driven-well-cross-section",
+  "alt": "Sand point driven well: drive point screen in sandy aquifer, drive pipe, pitcher or jet pump, shallow water table",
+  "brief": "Cross-section showing sandy layer, water table, screen point, pipe, surface pump. Mobile."
+ },
+ {
+  "page": "well-sand-point-shallow.dc.html",
+  "url": "/well-water/sand-point-and-shallow-wells",
+  "after": "Shallow well risks",
+  "kind": "image",
+  "name": "hand-pitcher-pump-on-shallow-well",
+  "alt": "Cast iron pitcher pump on a shallow driven well in a yard",
+  "brief": "Real-looking photo: old-style hand pump on pipe in garden. No people."
+ },
+ {
+  "page": "brand-bosch-filter.dc.html",
+  "url": "/products/brands/bosch-refrigerator-filters",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "refrigerator-filter-flush-after-install",
+  "alt": "After installing a refrigerator filter: flush water through the dispenser to clear air and carbon fines, then reset the indicator",
+  "brief": "Sequence graphic: install → dispense into pitcher → discard → reset. No brand. Mobile."
+ },
+ {
+  "page": "brand-bosch-filter.dc.html",
+  "url": "/products/brands/bosch-refrigerator-filters",
+  "after": "Verify a certification claim",
+  "kind": "image",
+  "name": "water-dispenser-filling-pitcher-after-filter-change",
+  "alt": "Refrigerator water dispenser filling a pitcher to flush a new filter",
+  "brief": "Real-looking photo: stainless fridge door dispenser, pitcher filling. No brand."
+ },
+ {
+  "page": "brand-multipure.dc.html",
+  "url": "/products/brands/multipure",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "solid-carbon-block-filter-structure",
+  "alt": "Solid carbon block filter structure: outer prefilter wrap, compressed carbon block, inner core, flow from outside to center",
+  "brief": "Cutaway cylinder with radial flow arrows. No brand. Mobile."
+ },
+ {
+  "page": "brand-multipure.dc.html",
+  "url": "/products/brands/multipure",
+  "after": "Verify a certification claim",
+  "kind": "image",
+  "name": "countertop-stainless-carbon-block-filter",
+  "alt": "Countertop stainless steel carbon block water filter connected to a kitchen faucet",
+  "brief": "Real-looking photo: steel canister on counter with diverter hose. No brand."
+ },
+ {
+  "page": "brand-apec.dc.html",
+  "url": "/products/brands/apec",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "five-stage-ro-system-stages-explained",
+  "alt": "Five-stage reverse osmosis system: sediment, carbon, carbon block, RO membrane, post carbon, with tank and faucet",
+  "brief": "Under-sink schematic with numbered stages and what each removes. No brand. Mobile."
+ },
+ {
+  "page": "brand-apec.dc.html",
+  "url": "/products/brands/apec",
+  "after": "Verify a certification claim",
+  "kind": "image",
+  "name": "five-stage-ro-system-white-housings",
+  "alt": "Five-stage reverse osmosis system with white filter housings and a storage tank under a sink",
+  "brief": "Real-looking photo: RO unit in cabinet with tubing. No brand."
+ },
+ {
+  "page": "brand-brita-vs-pur.dc.html",
+  "url": "/products/brands/brita-vs-pur",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "pitcher-filter-comparison-method",
+  "alt": "How to compare pitcher filters: certified claims, gallons per cartridge, replacement interval, cost per gallon",
+  "brief": "Comparison card template with four criteria and placeholders A/B (no real numbers beyond page). Mobile."
+ },
+ {
+  "page": "brand-brita-vs-pur.dc.html",
+  "url": "/products/brands/brita-vs-pur",
+  "after": "Verify a certification claim",
+  "kind": "image",
+  "name": "two-water-filter-pitchers-side-by-side",
+  "alt": "Two water filter pitchers side by side on a kitchen counter",
+  "brief": "Real-looking photo: two generic pitchers, one filled. No brand."
+ },
+ {
+  "page": "wq-tannins.dc.html",
+  "url": "/water-quality/tannins-in-water",
+  "after": "Where tannins come from",
+  "kind": "diagram",
+  "name": "tannin-removal-anion-exchange-system",
+  "alt": "Tannin removal with anion exchange resin: tea-colored water in, tannins held by resin, salt brine regeneration",
+  "brief": "Tank cutaway with resin, colored to clear water arrows, brine tank. Mobile."
+ },
+ {
+  "page": "wq-tannins.dc.html",
+  "url": "/water-quality/tannins-in-water",
+  "after": "Testing",
+  "kind": "image",
+  "name": "tea-colored-tannin-water-bathtub",
+  "alt": "Bathtub filled with tea-colored water from tannins in well water",
+  "brief": "Real-looking photo: white tub with light brown water. No brand."
+ },
+ {
+  "page": "well-air-in-lines.dc.html",
+  "url": "/well-water/air-in-water-lines",
+  "after": "Next steps",
+  "kind": "diagram",
+  "name": "air-in-well-water-lines-causes",
+  "alt": "Air in well water lines causes: low water level near pump intake, drop pipe leak, failed check valve, dissolved gas",
+  "brief": "Well cross-section with numbered causes at each point. Mobile."
+ },
+ {
+  "page": "well-air-in-lines.dc.html",
+  "url": "/well-water/air-in-water-lines",
+  "after": "Next steps",
+  "kind": "image",
+  "name": "faucet-sputtering-air-and-water",
+  "alt": "Kitchen faucet sputtering a mix of air and water",
+  "brief": "Real-looking photo: irregular spray from faucet with splashes. No brand."
+ },
+ {
+  "page": "soft-regeneration.dc.html",
+  "url": "/water-filtration/water-softener-regeneration-settings",
+  "after": "Signs settings are off",
+  "kind": "diagram",
+  "name": "softener-capacity-reserve-and-regeneration",
+  "alt": "Water softener capacity and reserve: gallons used count down until reserve is reached, triggering regeneration",
+  "brief": "Bar chart over days showing remaining capacity, reserve line, regeneration reset. Use variables. Mobile."
+ },
+ {
+  "page": "soft-regeneration.dc.html",
+  "url": "/water-filtration/water-softener-regeneration-settings",
+  "after": "Worked example (our arithmetic)",
+  "kind": "image",
+  "name": "softener-control-head-programming-buttons",
+  "alt": "Programming hardness and capacity on a water softener control head",
+  "brief": "Real-looking close-up: LCD showing settings menu, finger on button. No brand."
+ },
+ {
+  "page": "filt-ro-aquarium.dc.html",
+  "url": "/water-filtration/ro-water-for-aquariums",
+  "after": "Practical tips",
+  "kind": "diagram",
+  "name": "rodi-system-stages-for-aquarium",
+  "alt": "RODI system for aquariums: sediment, carbon, RO membrane, DI resin, TDS meters before and after",
+  "brief": "Inline schematic with TDS meter icons reading in/out values as variables. Mobile."
+ },
+ {
+  "page": "filt-ro-aquarium.dc.html",
+  "url": "/water-filtration/ro-water-for-aquariums",
+  "after": "RO vs RODI vs tap for tanks",
+  "kind": "image",
+  "name": "rodi-unit-filling-aquarium-water-container",
+  "alt": "RODI filter unit filling a container with water for an aquarium",
+  "brief": "Real-looking photo: wall-mounted RODI with clear housings, hose to bucket, aquarium in background. No brand."
+ },
+ {
+  "page": "filt-microplastics.dc.html",
+  "url": "/water-filtration/microplastics-water-filters",
+  "after": "How to check a claim",
+  "kind": "diagram",
+  "name": "microplastic-particle-size-vs-filter-pore",
+  "alt": "Microplastic particle sizes compared with filter pore sizes: carbon block, ultrafiltration, reverse osmosis",
+  "brief": "Log-scale bar from millimeters to nanometers with filter ranges. Mobile."
+ },
+ {
+  "page": "filt-microplastics.dc.html",
+  "url": "/water-filtration/microplastics-water-filters",
+  "after": "Which filter types can help",
+  "kind": "image",
+  "name": "carbon-block-cartridge-cutaway-fine-pores",
+  "alt": "Cut carbon block filter cartridge showing dense filter material",
+  "brief": "Real-looking close-up of sliced carbon block. No brand."
+ },
+ {
+  "page": "tr-uv-disinfection.dc.html",
+  "url": "/treatment/uv-disinfection",
+  "after": "Certifications",
+  "kind": "diagram",
+  "name": "uv-water-disinfection-system-cutaway",
+  "alt": "UV water disinfection system: stainless chamber, UV lamp inside quartz sleeve, ballast, sensor, prefilter upstream",
+  "brief": "Cutaway of UV chamber with flow spiral around sleeve, prefilter upstream, ballast box. Mobile."
+ },
+ {
+  "page": "tr-uv-disinfection.dc.html",
+  "url": "/treatment/uv-disinfection",
+  "after": "Maintenance",
+  "kind": "image",
+  "name": "whole-house-uv-system-on-well-line",
+  "alt": "Whole-house UV disinfection system with prefilters on a well water line",
+  "brief": "Real-looking photo: steel UV chamber on wall with ballast and filter housings. No brand."
  }
 ]

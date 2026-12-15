@@ -1269,5 +1269,104 @@
  "home-booster-pumps.dc.html": [],
  "wq-test-chlorine.dc.html": [],
  "soft-service.dc.html": [],
- "sep-aerators.dc.html": []
+ "sep-aerators.dc.html": [],
+ "well-records-lookup.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Well water comes from aquifers — the log shows which layer your well draws from."
+  }
+ ],
+ "well-drop-pipe.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+   "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+   "caption": "Drilled well: cap, casing, pitless adapter, drop pipe and submersible pump."
+  }
+ ],
+ "home-basement-toilet-pumps.dc.html": [],
+ "prob-yellow-water.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/yellow-water-tannins-vs-iron-glass-test.webp",
+   "alt": "Yellow water glass test: tea-colored tannins, rusty iron and iron sediment settled at the bottom",
+   "caption": "Tannins stay evenly tea-colored; iron settles out as rusty sediment when the glass stands.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "well-sand-point-shallow.dc.html": [],
+ "brand-bosch-filter.dc.html": [],
+ "brand-multipure.dc.html": [],
+ "brand-apec.dc.html": [],
+ "brand-brita-vs-pur.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+   "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+   "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+   "w": 1161,
+   "h": 653
+  }
+ ],
+ "wq-tannins.dc.html": [],
+ "well-air-in-lines.dc.html": [],
+ "soft-regeneration.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/softener-regeneration-cycle.webp",
+   "alt": "Ion-exchange softener regeneration cycle: backwash, brine draw, slow rinse, fast rinse and brine refill",
+   "caption": "Ion-exchange softener regeneration cycle: backwash, brine draw, slow rinse, fast rinse and brine refill.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "The five regeneration stages."
+  }
+ ],
+ "filt-ro-aquarium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+   "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+   "caption": "Deionization resin polishes RO water to very low conductivity."
+  }
+ ],
+ "filt-microplastics.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/microplastics-in-water-carbon-block-filter.webp",
+   "alt": "Microplastic particles in a glass of water, a carbon block filter and filtered water",
+   "caption": "Fine carbon block filters can reduce microplastic particles; check the listing for the claim.",
+   "w": 1209,
+   "h": 680
+  }
+ ],
+ "tr-uv-disinfection.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/a320b5283115961527ccd9dc69298fc7",
+   "alt": "Stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Labels: Sediment pre-filter, UV chamber, Controller.",
+   "caption": "Stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+   "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+   "caption": "Inside a whole-house UV system — original schematic, not to scale."
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "UV is usually the last stage of a whole-house train, after particles, iron and hardness are removed."
+  }
+ ]
 }

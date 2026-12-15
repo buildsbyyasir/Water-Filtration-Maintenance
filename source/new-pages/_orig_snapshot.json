@@ -22195,5 +22195,1723 @@
   ],
   "proTitle": "Find a licensed septic professional",
   "proCta": "Get septic service quotes"
+ },
+ "well-records-lookup.dc.html": {
+  "h1": "Find Your Well Records: State Well Logs and Where Well Water Comes From",
+  "lead": "Most states keep well construction reports (well logs) filed by licensed drillers, and many let you search them online for free.",
+  "answer": "A well log shows depth, casing length, geology, static water level and often yield — useful for repairs, testing plans and understanding where your well water comes from. Ohio DNR keeps over 725,000 well records filed since 1945; Minnesota’s Well Index and Wisconsin’s well construction report search are other official record searches. USGS compiles state records into a National Water-Well Database.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "State",
+     "Official tool"
+    ],
+    "rows": [
+     [
+      "Ohio",
+      "ODNR Division of Water — water well log search (by log number, county, township or road)"
+     ],
+     [
+      "Minnesota",
+      "MDH Minnesota Well Index (County Well Index)"
+     ],
+     [
+      "Wisconsin",
+      "DNR well construction report search (by Wisconsin Unique Well Number or location)"
+     ],
+     [
+      "Illinois",
+      "State Water Survey and Geological Survey well records"
+     ],
+     [
+      "Other states",
+      "Your state well-construction or water-rights agency; see our state pages"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Search tips"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Search by the original owner name and approximate year if no well number is on file.",
+     "Older wells may be filed by township, range and section.",
+     "Not every record is mapped; ask the agency for an offline search.",
+     "Check property disclosures and the well cap for an ID tag."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Well water comes from aquifers — the log shows which layer your well draws from."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where does well water come from?",
+    "a": "From groundwater stored in aquifers — sand, gravel or fractured rock below the water table."
+   },
+   {
+    "q": "How deep is my well?",
+    "a": "Check the well log; a well professional can also measure it."
+   }
+  ],
+  "sources": [
+   "Ohio DNR Division of Water — Water well log search (725,000+ records since 1945)",
+   "Minnesota Department of Health — Minnesota Well Index (County Well Index)",
+   "Wisconsin DNR — Well construction reports search",
+   "Illinois State Water Survey / State Geological Survey — well records (cited by Illinois DPH)",
+   "USGS — National Water-Well Database (state well records compiled)"
+  ],
+  "tools": [
+   {
+    "label": "Well yield calculator",
+    "href": "tool-well-yield.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "What is an aquifer",
+    "href": "wq-aquifers.dc.html"
+   },
+   {
+    "label": "Private well anatomy",
+    "href": "well-anatomy.dc.html"
+   },
+   {
+    "label": "Choosing a well contractor",
+    "href": "well-contractor.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "well-drop-pipe.dc.html": {
+  "h1": "Well Drop Pipe, Wiring and Pitless Adapters (Submersible Pumps)",
+  "lead": "A submersible well pump hangs on drop pipe inside the casing, with its power cable taped alongside, and connects to the house line through a pitless adapter below the frost line.",
+  "answer": "Drop pipe may be polyethylene, PVC or galvanized steel depending on depth and pump weight. A torque arrestor centers the pump; a check valve prevents backflow; a 3-wire pump uses a control box while a 2-wire pump does not. Pulling a pump is heavy, technical work for well professionals.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+    "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+    "caption": "Drilled well: cap, casing, pitless adapter, drop pipe and submersible pump."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Job"
+    ],
+    "rows": [
+     [
+      "Drop pipe",
+      "Carries water up from the pump"
+     ],
+     [
+      "Torque arrestor",
+      "Keeps the pump centered when it starts"
+     ],
+     [
+      "Check valve(s)",
+      "Holds water in the pipe"
+     ],
+     [
+      "Submersible cable and splice kit",
+      "Powers the motor"
+     ],
+     [
+      "Pitless adapter",
+      "Exits the casing below frost"
+     ],
+     [
+      "Sanitary well cap",
+      "Seals the top against insects and surface water"
+     ],
+     [
+      "Control box (3-wire)",
+      "Start components above ground"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Symptoms that point here"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pump runs, little water — possible split drop pipe or failed check valve",
+     "Breaker trips — possible cable or motor fault",
+     "Pressure drops when no water is used — leaking check valve"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "well pumps and controls run on line voltage. Turn off the breaker and leave wiring and pump pulling to licensed well professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size is well drop pipe?",
+    "a": "Commonly 1 to 1-1/4 inch for homes; it is matched to the pump."
+   },
+   {
+    "q": "Why does a well pump blow a fuse or trip?",
+    "a": "Motor, wiring, pressure switch or control box faults; call a well professional."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information (pressure tanks, pitless adapters, drop pipe)",
+   "National Ground Water Association — well owner resources (wellowner.org)"
+  ],
+  "tools": [
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "2-wire vs 3-wire pumps",
+    "href": "well-2wire-3wire.dc.html"
+   },
+   {
+    "label": "Well cap & wellhead",
+    "href": "well-cap-wellhead.dc.html"
+   },
+   {
+    "label": "Well pump repair or replace",
+    "href": "well-pump-repair.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "home-basement-toilet-pumps.dc.html": {
+  "h1": "Basement Toilet Pumps: Upflush (Macerating) Systems vs Sewage Ejectors",
+  "lead": "When a basement fixture sits below the sewer line, its waste has to be pumped up — by a sewage ejector in a sealed pit, a macerating (upflush) toilet system, or a gray-water/utility sink pump.",
+  "answer": "Macerating systems must meet ASME A112.3.4/CSA B45.9, and codes limit where they can go — Minnesota, for instance, allows them only in one- or two-family homes when gravity flow is not possible and for no more than one bathroom group. Sewage ejectors are covered by IPC §712. Both still need vents.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Option",
+     "Handles",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Sewage ejector pit",
+      "Toilet and other fixtures",
+      "Sealed, vented basin; needs a pit in the floor"
+     ],
+     [
+      "Macerating (upflush) system",
+      "One bathroom group typically",
+      "No floor breaking; must be listed to ASME A112.3.4"
+     ],
+     [
+      "Gray-water / utility sink pump",
+      "Sink, laundry, shower (no toilet)",
+      "Smaller; not for solid waste"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Questions for your plumber"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Is gravity drainage possible with a deeper line?",
+     "What will the discharge height and distance be?",
+     "Where will the vent tie in?",
+     "Is a permit required for this fixture?"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Cheap imports:",
+    "text": "unlisted macerators can fail inspection; ask for the ASME/CSA listing."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do upflush toilets need a vent?",
+    "a": "Yes, codes require venting."
+   },
+   {
+    "q": "Can a utility sink pump take a toilet?",
+    "a": "No — use an ejector or macerating system rated for toilets."
+   }
+  ],
+  "sources": [
+   "ASME A112.3.4/CSA B45.9 — macerating toilet systems and waste-pumping systems for plumbing fixtures",
+   "Minnesota Rules 4715.2450 — macerating toilet systems (one bathroom group, gravity not possible)",
+   "International Plumbing Code §712 — sumps, sewage pumps and ejectors"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Sewage ejector & grinder pumps",
+    "href": "home-sewage-pumps.dc.html"
+   },
+   {
+    "label": "Sump pump types & sizing",
+    "href": "home-sump-pump-sizing.dc.html"
+   },
+   {
+    "label": "Plumbing vents",
+    "href": "home-plumbing-vents.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "prob-yellow-water.dc.html": {
+  "h1": "Yellow or Tea-Coloured Water: Tannins, Iron and Other Causes",
+  "lead": "A pale yellow or tea colour usually means tannins — natural organic matter from decaying vegetation — or a small amount of iron. On city water it can follow hydrant flushing.",
+  "answer": "If the colour stays evenly mixed in a glass and does not settle, tannins are a likely cause, especially in shallow wells near wetlands or woods. If it settles as orange particles, iron is more likely. Test before buying treatment.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/yellow-water-tannins-vs-iron-glass-test.webp",
+    "alt": "Yellow water glass test: tea-colored tannins, rusty iron and iron sediment settled at the bottom",
+    "caption": "Tannins stay evenly tea-colored; iron settles out as rusty sediment when the glass stands.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "Tannins or iron?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Glass test result",
+     "Likely cause"
+    ],
+    "rows": [
+     [
+      "Colour stays evenly suspended",
+      "Tannins (humic substances)"
+     ],
+     [
+      "Orange particles settle out",
+      "Iron"
+     ],
+     [
+      "Clears after running water",
+      "Utility flushing or stagnant pipes"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Tannins",
+      "t": "Organic acids from peat, leaves and soil, common in shallow and surface-influenced wells."
+     },
+     {
+      "h": "Iron",
+      "t": "Low levels can tint water yellow before visible orange staining appears."
+     },
+     {
+      "h": "Utility work",
+      "t": "Flushing or a main repair can stir sediment for a few hours."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Tests to request"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Tannins (ask the lab — not part of a basic panel)",
+     "Iron, manganese, pH and hardness",
+     "Total coliform bacteria if the well is shallow or the colour changes after rain"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options and limits"
+   },
+   {
+    "t": "p",
+    "text": "Tannins are usually treated with specialised anion-exchange media, sometimes combined with a softener. Iron, hardness and pH all affect which media work, so treatment is designed from a full lab report."
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Glass test and sampling",
+      "Homeowner",
+      "Low risk"
+     ],
+     [
+      "Tannin system selection and setup",
+      "Licensed pro",
+      "Depends on full chemistry"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are tannins harmful?",
+    "a": "Tannins are mainly an aesthetic concern, but they can interfere with other treatment such as UV disinfection."
+   },
+   {
+    "q": "Can a carbon filter remove the yellow colour?",
+    "a": "Carbon can reduce some colour, but heavy tannin levels usually need dedicated media."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "Water Quality Association — hardness and treatment technical resources",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "well-sand-point-shallow.dc.html": {
+  "h1": "Sand Point (Driven) Wells and Shallow Well Pumps",
+  "lead": "A sand point (driven) well is made by driving small-diameter pipe with a screened tip into sandy ground until it reaches the water table.",
+  "answer": "State health agencies describe driven wells as typically shallow — Illinois notes hand-driven wells reach about 30 feet, and EPA and MassDEP materials put them around 30–50 feet in sand and gravel with a high water table. Because they are shallow, they are more susceptible to contamination from septic systems and fertilizers, and many states require a permit before construction.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Pump",
+     "Typical setup"
+    ],
+    "rows": [
+     [
+      "Pitcher (hand) pump",
+      "On top of the drive pipe; needs priming; check valve or foot valve"
+     ],
+     [
+      "Shallow-well jet pump",
+      "Suction lift from shallow water; with pressure tank"
+     ],
+     [
+      "Convertible jet pump",
+      "Can work shallow or deeper with an ejector"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before you drive a well"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Check state or county permit rules.",
+     "Look up nearby well logs to see depth to water and soils.",
+     "Keep required distances from septic systems and other hazards.",
+     "Plan a sanitary seal and cap at the surface.",
+     "Test the water before drinking it."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Shallow-well suction limits:",
+    "text": "surface-mounted suction pumps can only lift water from a limited depth; deeper water needs a different pump."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Irrigation vs drinking:",
+    "text": "some states treat driven wells for irrigation differently from drinking water wells — check before connecting to the house."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "well pumps and controls run on line voltage. Turn off the breaker and leave wiring and pump pulling to licensed well professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How deep can a sand point well go?",
+    "a": "Hand-driven wells usually stay shallow (about 30 ft per Illinois DPH); depth depends on soil."
+   },
+   {
+    "q": "Can I put a check valve on top of a shallow well?",
+    "a": "Pitcher pumps and jet pumps use check or foot valves per the pump maker; follow the manual."
+   },
+   {
+    "q": "Is a sand point well safe to drink?",
+    "a": "Only if it is properly sited, sealed and tested."
+   }
+  ],
+  "sources": [
+   "Illinois Department of Public Health — Driven (sand-point) wells fact sheet",
+   "Wisconsin DNR DG-022 — Driven point (sand point) wells",
+   "US EPA / MassDEP — Dug, driven and drilled wells (driven wells typically 30–50 ft deep)",
+   "North Dakota DEQ — Well testing brochure (driven-point wells generally under 30 ft)"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Submersible vs jet pumps",
+    "href": "well-submersible-vs-jet.dc.html"
+   },
+   {
+    "label": "Find your well records",
+    "href": "well-records-lookup.dc.html"
+   },
+   {
+    "label": "Well testing kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "brand-bosch-filter.dc.html": {
+  "h1": "Bosch Refrigerator Water Filters: UltraClarity and UltraClarity Pro",
+  "lead": "Most Bosch refrigerators with water dispensers use either the UltraClarity filter or the newer UltraClarity Pro filter.",
+  "answer": "Bosch recommends replacing the water filter every 6 months or when the refrigerator indicates it is time. Bosch lists UltraClarity part numbers BORPLFTR10, BORPLFTR30, RA450010, RA450021, REPLFLTR10 and REPLFLTR30 (item 11034152), and UltraClarity Pro as BORPLFTR50, BORPLFTR55, RA450022 and REPLFLTR55.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Bosch refrigerator filters: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Replacement interval",
+      "Every 6 months or when indicated",
+      "Bosch filter finder and product pages"
+     ],
+     [
+      "UltraClarity",
+      "BORPLFTR10, BORPLFTR30, RA450010, RA450021, REPLFLTR10, REPLFLTR30 (11034152)",
+      "Bosch product page"
+     ],
+     [
+      "UltraClarity Pro",
+      "BORPLFTR50, BORPLFTR55, RA450022, REPLFLTR55 (11032531)",
+      "Bosch filter catalog"
+     ],
+     [
+      "Bypass",
+      "SCRNFLTR10 bypass filter available",
+      "Bosch filter catalog"
+     ],
+     [
+      "Certification",
+      "Bosch states its filters are NSF certified",
+      "Bosch UltraClarityPro page"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Find your filter"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find your refrigerator model number.",
+     "Enter it in Bosch’s water filter finder.",
+     "Order the filter that matches your model."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Counterfeits:",
+    "text": "Bosch advises buying original filters to avoid counterfeits."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often do I change a Bosch fridge filter?",
+    "a": "Every 6 months or when the refrigerator indicates."
+   },
+   {
+    "q": "Is UltraClarity Pro the same as UltraClarity?",
+    "a": "No — they are different part numbers for different models."
+   }
+  ],
+  "sources": [
+   "Bosch Home US — UltraClarity water filter (11034152) product page",
+   "Bosch Home US — water filter finder; UltraClarityPro page",
+   "Bosch Home US — refrigerator water filter catalog",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   },
+   {
+    "label": "Fridge filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-multipure.dc.html": {
+  "h1": "Multipure Drinking Water Systems: Carbon Block Models and Certifications",
+  "lead": "Multipure, based in Las Vegas, makes countertop and under-sink drinking water systems built around solid carbon block filters.",
+  "answer": "Multipure lists its main systems as Aqualuxe, Aquaperform, Aquaversa and Aquamini, and states they are NSF certified; Aquaversa is listed with NSF/ANSI 42, 53 and 401 certifications, and Aquaperform adds certified reduction of arsenic V and PFOA/PFOS. Confirm each claim for your exact model on NSF’s listing.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Multipure: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Technology",
+      "Solid carbon block filters (Aquaversa rated to 0.5 micron)",
+      "Multipure website"
+     ],
+     [
+      "Aquaversa",
+      "NSF/ANSI 42, 53 and 401",
+      "Multipure website; NSF listing"
+     ],
+     [
+      "Aquaperform",
+      "Adds arsenic V and PFOA/PFOS reduction",
+      "Multipure website"
+     ],
+     [
+      "Company",
+      "Multipure Drinking Water Systems, Las Vegas, NV",
+      "NSF listing"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before buying"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Check which contaminants matter for your water.",
+     "Verify the claims for the model on NSF’s listing.",
+     "Note filter replacement interval and cost."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Sales model:",
+    "text": "Multipure products are often sold through independent distributors; buy from authorized sellers to keep warranties."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Multipure NSF certified?",
+    "a": "Multipure states its drinking water systems are NSF certified; verify the exact model and claims on NSF’s listing."
+   },
+   {
+    "q": "Does Multipure remove PFAS?",
+    "a": "Certain models (e.g., Aquaperform) list PFOA/PFOS reduction."
+   }
+  ],
+  "sources": [
+   "Multipure — drinking water systems and certifications pages",
+   "NSF — Multipure product listings",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Under-sink filters",
+    "href": "filt-under-sink-carbon.dc.html"
+   },
+   {
+    "label": "Countertop filters",
+    "href": "filt-countertop.dc.html"
+   },
+   {
+    "label": "PFAS filters",
+    "href": "filt-pfas.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-apec.dc.html": {
+  "h1": "APEC Water Reverse Osmosis Systems: ROES-50 and Certification Scope",
+  "lead": "APEC Water Systems makes under-sink reverse osmosis systems, including the Essence ROES-50.",
+  "answer": "APEC markets the ROES-50 as a 5-stage, 50 gallon-per-day system that is WQA Gold Seal certified to NSF/ANSI 58. Its own materials describe that testing as TDS reduction — read the performance data sheet for the exact certified claims.",
+  "chips": [
+   [
+    "info",
+    "Brand guide · RO"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "APEC Water: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Model",
+      "Essence ROES-50, 5-stage, 50 GPD",
+      "APEC product page"
+     ],
+     [
+      "Certification",
+      "WQA Gold Seal, NSF/ANSI 58 (tested for TDS reduction)",
+      "APEC product page"
+     ],
+     [
+      "Storage",
+      "Comes with a storage tank and dedicated faucet",
+      "APEC product page"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Certified vs marketed claims"
+   },
+   {
+    "t": "p",
+    "text": "A system certified to NSF/ANSI 58 for TDS reduction is not automatically certified for every contaminant in its marketing. Use the performance data sheet and WQA listing to confirm the contaminant you care about."
+   },
+   {
+    "t": "h2",
+    "text": "Owner tasks"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Replace pre/post filters on schedule.",
+     "Track TDS rejection to judge the membrane.",
+     "Check tank pre-charge if flow is slow."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is WQA Gold Seal as good as NSF?",
+    "a": "Both are accredited certifiers testing to the same ANSI standards; check the specific claims listed."
+   },
+   {
+    "q": "Why does RO make wastewater?",
+    "a": "The membrane needs concentrate flow to carry rejected minerals to drain."
+   }
+  ],
+  "sources": [
+   "APEC Water Systems — ROES-50 product page",
+   "WQA — Gold Seal product certification directory",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Under-sink RO stages",
+    "href": "filt-under-sink-ro.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-brita-vs-pur.dc.html": {
+  "h1": "Brita vs PUR: Filter Life, Lead Certification and Faucet Filters Compared",
+  "lead": "Brita and PUR both sell pitcher and faucet-mount filters; the right one depends on which contaminants are certified for the exact filter and how often you want to change it.",
+  "answer": "From the makers’ own documents: Brita’s Elite pitcher filter lasts 120 gallons (about 6 months) and is NSF/ANSI 53 certified for lead; Brita’s Original lasts 40 gallons. PUR’s PUR PLUS pitcher filter lasts 40 gallons (2 months) and is WQA certified for lead. For faucet filters, Brita lists 100 gallons (~4 months) and PUR lists 100 gallons (~3 months) with NSF/ANSI 42, 53 and 401 certification.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+    "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+    "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+    "w": 1161,
+    "h": 653
+   },
+   {
+    "t": "h2",
+    "text": "Brita vs PUR: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Brita Elite pitcher filter",
+      "120 gal / ~6 months; NSF/ANSI 53 lead",
+      "Brita"
+     ],
+     [
+      "Brita Original pitcher filter",
+      "40 gal / ~2 months; chlorine taste & odor",
+      "Brita"
+     ],
+     [
+      "PUR PLUS pitcher filter",
+      "40 gal / 2 months; WQA certified lead",
+      "PUR"
+     ],
+     [
+      "Brita faucet (FF-100/SAFF-100)",
+      "100 gal / ~4 months",
+      "Brita"
+     ],
+     [
+      "PUR PLUS faucet (RF9999)",
+      "100 gal / ~3 months; NSF/ANSI 42, 53, 401",
+      "PUR"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to choose"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Read your utility’s Consumer Confidence Report or test your water first.",
+     "Match the certified claims (lead, PFAS, microplastics) to your concerns.",
+     "Compare cost per gallon using rated capacity.",
+     "Check faucet fit for faucet-mount models."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No winner here:",
+    "text": "we don’t test or rank these products; both makers publish performance data sheets you can compare."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Brita or PUR better for lead?",
+    "a": "Both sell lead-certified filters (Brita Elite; PUR PLUS); compare the performance data sheets."
+   },
+   {
+    "q": "Which lasts longer?",
+    "a": "By documented capacity, Brita’s Elite pitcher filter (120 gallons) lasts longer than standard 40-gallon pitcher filters."
+   }
+  ],
+  "sources": [
+   "Brita — FAQ and Elite performance data",
+   "PUR — pitcher and faucet filter packaging and certification text",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brita",
+    "href": "brand-brita.dc.html"
+   },
+   {
+    "label": "PUR",
+    "href": "brand-pur.dc.html"
+   },
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "wq-tannins.dc.html": {
+  "h1": "Tannins in Well Water: Tea-Colored Water and Anion Resin Treatment",
+  "lead": "Tannins (humic and fulvic substances) come from decaying vegetation and give water a yellow to tea color, sometimes with an earthy taste.",
+  "answer": "Tannins are mainly an aesthetic concern but can interfere with UV disinfection and stain fixtures. Anion-exchange resin designed for organics is the usual treatment, often combined with softening; iron and hardness must be considered in the design.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Tannins or iron?"
+   },
+   {
+    "t": "p",
+    "text": "In a glass, tannin color stays evenly suspended; oxidized iron settles as particles. A lab test for tannins confirms."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Tannin-selective anion resin with salt regeneration",
+     "Combination tannin/softener systems",
+     "Carbon for light color, with limited capacity"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "UV users:",
+    "text": "tannins absorb UV light; manufacturers often require their removal ahead of UV."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are tannins harmful?",
+    "a": "Generally considered aesthetic, but they affect other treatment."
+   },
+   {
+    "q": "Do tannins come and go?",
+    "a": "Levels can change seasonally with rainfall."
+   }
+  ],
+  "sources": [
+   "State cooperative extension water quality fact sheets",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "UV sizing",
+    "href": "tool-uv-sizing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Yellow water",
+    "href": "prob-yellow-water.dc.html"
+   },
+   {
+    "label": "Specialty media",
+    "href": "tr-specialty-media.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-air-in-lines.dc.html": {
+  "h1": "Air in Well Water Lines: Sputtering Faucets and Their Causes",
+  "lead": "Spitting faucets and air bursts on a well system mean air or gas is getting into the water somewhere between the well and the tap.",
+  "answer": "The most common causes are a water level drawn down near the pump intake, a leak in the drop pipe, a faulty check valve, or dissolved gases. Cloudy water that clears from the bottom up is harmless dissolved air.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Clue",
+     "Possible cause"
+    ],
+    "rows": [
+     [
+      "Sputters after long water use",
+      "Water level drawn down to the intake"
+     ],
+     [
+      "Air every morning",
+      "Check valve or drop pipe leak"
+     ],
+     [
+      "Persistent fizzy water, odor",
+      "Dissolved gases (e.g. hydrogen sulfide, methane)"
+     ],
+     [
+      "Only hot water",
+      "Water heater issue"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Methane:",
+    "text": "if you suspect gas in water (fizzing with no odor near gas drilling areas), ventilate, avoid ignition sources near the wellhead and contact your health department."
+   },
+   {
+    "t": "h2",
+    "text": "Next steps"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Note when it happens and for how long.",
+     "Have a well professional check water level, check valves and the drop pipe.",
+     "Test for gases if suspected."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is air in water lines dangerous?",
+    "a": "Air itself is not, but the cause may need repair; gases like methane need attention."
+   },
+   {
+    "q": "Can a pressure tank cause air?",
+    "a": "A failed bladder can, but drop pipe and water level are more common causes."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources",
+   "CDC — Private Ground Water Wells: testing and treatment"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   },
+   {
+    "label": "Well yield calculator",
+    "href": "tool-well-yield.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "Cloudy water",
+    "href": "prob-cloudy-water.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "soft-regeneration.dc.html": {
+  "h1": "Water Softener Regeneration Settings: How Often and How to Set Hardness",
+  "lead": "How often a softener regenerates depends on your hardness, water use and the unit’s capacity — not a fixed number of days.",
+  "answer": "Metered (demand) valves count gallons and regenerate when capacity is nearly used; timer valves regenerate on a schedule. Setting the hardness correctly — including any iron allowance your manual specifies — is the most important setting.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Settings that matter"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hardness (grains per gallon) from a recent test",
+     "Iron compensation if your manual calls for it",
+     "Reserve capacity on metered valves",
+     "Regeneration time (usually overnight, when no water is used)",
+     "Salt dose per regeneration"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/softener-regeneration-cycle.webp",
+    "alt": "Ion-exchange softener regeneration cycle: backwash, brine draw, slow rinse, fast rinse and brine refill",
+    "caption": "Ion-exchange softener regeneration cycle: backwash, brine draw, slow rinse, fast rinse and brine refill.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Estimate days between regenerations"
+   },
+   {
+    "t": "p",
+    "text": "Days ≈ usable capacity (grains) ÷ (hardness in gpg × gallons used per day). Worked calculation: 24,000 ÷ (15 × 240) ≈ 6.7 days. Your valve’s manual governs the actual setup."
+   },
+   {
+    "t": "h2",
+    "text": "Signs settings are off"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hard water returns before the next regeneration",
+     "Salt used much faster than expected",
+     "Salty taste after regeneration"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "The five regeneration stages."
+   },
+   {
+    "t": "cta",
+    "title": "Do the math",
+    "text": "Size capacity and salt for your household.",
+    "links": [
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Salt calculator",
+      "href": "tool-salt.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should a softener regenerate every night?",
+    "a": "Only if capacity and use require it; unnecessary regeneration wastes salt and water."
+   },
+   {
+    "q": "Where do I find the hardness setting?",
+    "a": "In the control valve’s programming menu — see its manual (Fleck, Clack and others differ)."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "USGS — Hardness of Water"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Brine tank maintenance",
+    "href": "filt-brine-tank.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-ro-aquarium.dc.html": {
+  "h1": "RO and RO/DI Water for Aquariums: What Hobbyists Should Know",
+  "lead": "Many aquarium keepers use RO or RO/DI (reverse osmosis plus deionization) water to start from very low dissolved solids and then add exactly the minerals their tank needs.",
+  "answer": "An RODI unit adds deionization resin after the RO membrane to remove most remaining ions; it is designed for aquarium make-up water, not as a drinking-water system. Pure RO/DI water lacks minerals fish and plants need, so hobbyists add salt mixes (marine) or remineralizers (freshwater) following the product directions.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+    "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+    "caption": "Deionization resin polishes RO water to very low conductivity."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Drinking RO",
+     "Aquarium RO/DI"
+    ],
+    "rows": [
+     [
+      "Final stage",
+      "Carbon post-filter",
+      "DI resin"
+     ],
+     [
+      "Goal",
+      "Taste and contaminant reduction",
+      "Near-zero TDS"
+     ],
+     [
+      "Use water as-is?",
+      "Yes",
+      "No — remineralize or add salt mix"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Practical tips"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use an inline TDS meter after the membrane and after the DI.",
+     "Replace DI resin when TDS rises above your target.",
+     "Store make-up water covered and aerated as your livestock guide advises."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Chloramine:",
+    "text": "city water treated with chloramine needs good carbon pre-filtration so it does not reach the membrane or tank."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I drink RODI water?",
+    "a": "It is not meant as drinking water; it lacks minerals and DI resin is not a drinking-water certification."
+   },
+   {
+    "q": "What TDS should aquarium RO water have?",
+    "a": "Follow your livestock or coral guidance; many target near zero before remineralizing."
+   }
+  ],
+  "sources": [
+   "Manufacturer RO service schedules for pre-filters, membranes and storage tanks",
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems",
+   "US EPA — Chlorine and chloramine in drinking water (residual disinfectant)"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Deionized water",
+    "href": "tr-deionization.dc.html"
+   },
+   {
+    "label": "Distilled vs DI vs RO water",
+    "href": "wq-distilled-di-ro.dc.html"
+   },
+   {
+    "label": "Total dissolved solids",
+    "href": "wq-tds.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-microplastics.dc.html": {
+  "h1": "Water Filters for Microplastics: What Certification Actually Proves",
+  "lead": "Filters can be independently certified for microplastics reduction under NSF/ANSI 401, which tests removal of particles about 0.5 to 1 micron in size.",
+  "answer": "Only some filter models carry that certified claim, so a box that just says “removes microplastics” may reflect the manufacturer’s own testing. Reverse osmosis and fine carbon-block or membrane filters are the technologies most often listed. Health effects of microplastics in drinking water are still being studied.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/microplastics-in-water-carbon-block-filter.webp",
+    "alt": "Microplastic particles in a glass of water, a carbon block filter and filtered water",
+    "caption": "Fine carbon block filters can reduce microplastic particles; check the listing for the claim.",
+    "w": 1209,
+    "h": 680
+   },
+   {
+    "t": "h2",
+    "text": "How to check a claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model on the NSF, IAPMO or WQA listing.",
+     "Look for “Microplastics” or “particles 0.5 to <1 µm” under NSF/ANSI 401.",
+     "Note the rated capacity — performance drops as the filter is used up."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Filter type",
+     "Often listed for microplastics?"
+    ],
+    "rows": [
+     [
+      "Reverse osmosis",
+      "Common"
+     ],
+     [
+      "Carbon block (fine)",
+      "Some models"
+     ],
+     [
+      "Pitchers",
+      "A few models"
+     ],
+     [
+      "Shower filters",
+      "Not a drinking-water claim"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No federal limit:",
+    "text": "there is no EPA drinking water standard for microplastics today; filters are a personal choice."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do Brita filters remove microplastics?",
+    "a": "Check whether the specific model lists an NSF/ANSI 401 microplastics claim."
+   },
+   {
+    "q": "Does boiling remove microplastics?",
+    "a": "Boiling is for germs; it is not a microplastics treatment."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 401 — Emerging compounds/incidental contaminants (microplastics claim tested with 0.5–1 µm particles)",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Countertop RO",
+    "href": "filt-countertop-ro.dc.html"
+   },
+   {
+    "label": "Under-sink filters",
+    "href": "filt-under-sink-carbon.dc.html"
+   },
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "tr-uv-disinfection.dc.html": {
+  "h1": "UV Water Disinfection: How It Works and What It Needs",
+  "lead": "Ultraviolet light damages microbes’ genetic material so they cannot reproduce. Water flows past a UV lamp inside a quartz sleeve.",
+  "answer": "UV is an effective barrier against bacteria, viruses and protozoa when water is clear and the unit is sized for your flow. It adds no chemicals, leaves no residual, removes nothing else, and needs pre-filtration, an annual lamp change and power at all times.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/a320b5283115961527ccd9dc69298fc7",
+    "alt": "Stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Labels: Sediment pre-filter, UV chamber, Controller.",
+    "caption": "Stainless steel whole-house UV disinfection chamber with controller, plumbed after a sediment filter. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+    "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+    "caption": "Inside a whole-house UV system — original schematic, not to scale."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "UV is usually the last stage of a whole-house train, after particles, iron and hardness are removed."
+   },
+   {
+    "t": "h2",
+    "text": "Requirements"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Clear water: low turbidity, iron, manganese and hardness, as the manufacturer specifies.",
+     "Pre-filtration (often around 5 microns) ahead of the chamber.",
+     "A unit rated for your peak flow (GPM).",
+     "Annual lamp replacement and sleeve cleaning."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Certifications"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "NSF/ANSI 55 Class A — designed to disinfect water against microbes.",
+     "Class B — supplemental treatment of already-safe water; not for contaminated water."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Fix the source first:",
+    "text": "if a well tests positive for bacteria, find and correct the cause with your health department — UV is a barrier, not a repair."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does UV remove chemicals?",
+    "a": "No. It only inactivates microbes."
+   },
+   {
+    "q": "What happens in a power cut?",
+    "a": "Untreated water flows through. Some units include alarms or solenoid shut-offs."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Coliform or E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   },
+   {
+    "label": "Water turbidity",
+    "href": "wq-turbidity.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
  }
 }
