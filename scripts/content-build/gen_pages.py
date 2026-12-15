@@ -4,7 +4,7 @@ Each data module defines PAGES = [ {file, url, title, desc, h1, crumb, parent_la
 active, lead, answer, blocks, faq, sources, tools, guides, proTitle, proCta, chips} ].
 Writes source/canvas/<file> and upserts source/seo-manifest.json.
 """
-import glob, importlib.util, json, os, html, sys
+import glob, importlib.util, json, os, html, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://waterfiltrationmaintenance.com'
@@ -86,6 +86,27 @@ SNAP = os.path.join(ROOT, 'source', 'new-pages', '_media_snapshot.json')
 SLOTS_OUT = os.path.join(ROOT, 'source', 'new-pages', '_slots.json')
 
 
+
+def slot_block(b):
+    """Image block for a slot whose file has been added; None while the file is missing."""
+    if b.get('kind') == 'diagram':
+        fp = os.path.join(ROOT, 'source', 'diagrams', b['name'] + '.svg')
+        if not os.path.exists(fp):
+            return None
+        svg = open(fp, encoding='utf-8').read(4000)
+        m = re.search(r'viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)', svg)
+        w, h = (round(float(m.group(1))), round(float(m.group(2)))) if m else (1200, 800)
+        src = '/diagrams/' + b['name'] + '.svg'
+    else:
+        fp = os.path.join(ROOT, 'source', 'images', b['name'] + '.webp')
+        if not os.path.exists(fp):
+            return None
+        from PIL import Image
+        w, h = Image.open(fp).size
+        src = '/images/' + b['name'] + '.webp'
+    return {"t": "image", "src": src, "alt": b['alt'], "caption": b.get('caption') or b['alt'], "w": w, "h": h}
+
+
 def rewrite(target, rw, man, slots):
     """Replace a topic page's content with a deeper version (source/new-pages/deep_*.py REWRITE).
     {"t": "media", "i": n} re-uses the page's original image/diagram n (snapshotted on first run).
@@ -131,7 +152,11 @@ def rewrite(target, rw, man, slots):
                 blocks.append(snap[target][b['i']])
             continue
         if b['t'] == 'slot':
-            slots.append(dict(page=target, url=man[target]['url'], after=last_h2, **{k: v for k, v in b.items() if k != 't'}))
+            # A slot stays hidden until its file exists: source/images/<name>.webp (photo) or source/diagrams/<name>.svg (diagram).
+            filled = slot_block(b)
+            slots.append(dict(page=target, url=man[target]['url'], after=last_h2, filled=bool(filled), **{k: v for k, v in b.items() if k != 't'}))
+            if filled:
+                blocks.append(filled)
             continue
         if b['t'] == 'h2':
             last_h2 = b['text']
