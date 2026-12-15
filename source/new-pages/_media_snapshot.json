@@ -2050,5 +2050,77 @@
    "t": "photo",
    "text": "Map slot · Nevada outline from public-domain boundaries · /images/states/state-nevada.svg"
   }
+ ],
+ "state-north-carolina.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · North Carolina outline from public-domain boundaries · /images/states/state-north-carolina.svg"
+  }
+ ],
+ "state-north-dakota.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · North Dakota outline from public-domain boundaries · /images/states/state-north-dakota.svg"
+  }
+ ],
+ "state-ohio.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Ohio outline from public-domain boundaries · /images/states/state-ohio.svg"
+  }
+ ],
+ "state-oklahoma.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Oklahoma outline from public-domain boundaries · /images/states/state-oklahoma.svg"
+  }
+ ],
+ "state-new-hampshire.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · New Hampshire outline from public-domain boundaries · /images/states/state-new-hampshire.svg"
+  }
+ ],
+ "state-new-jersey.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · New Jersey outline from public-domain boundaries · /images/states/state-new-jersey.svg"
+  }
+ ],
+ "state-new-mexico.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · New Mexico outline from public-domain boundaries · /images/states/state-new-mexico.svg"
+  }
+ ],
+ "state-new-york.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · New York outline from public-domain boundaries · /images/states/state-new-york.svg"
+  }
+ ],
+ "state-oregon.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Oregon outline from public-domain boundaries · /images/states/state-oregon.svg"
+  }
+ ],
+ "state-pennsylvania.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Pennsylvania outline from public-domain boundaries · /images/states/state-pennsylvania.svg"
+  }
+ ],
+ "state-rhode-island.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Rhode Island outline from public-domain boundaries · /images/states/state-rhode-island.svg"
+  }
+ ],
+ "state-south-carolina.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · South Carolina outline from public-domain boundaries · /images/states/state-south-carolina.svg"
+  }
  ]
 }

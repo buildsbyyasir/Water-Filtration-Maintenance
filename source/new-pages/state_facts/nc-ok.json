@@ -1,0 +1,41 @@
+{
+"north-carolina": {
+ "testing": [["New wells", "All newly constructed private wells must be tested by the North Carolina State Laboratory of Public Health (scheduled through your local health department) or a state-certified commercial lab.", "NCDHHS — Well Water & Health FAQs", "https://epi.publichealth.nc.gov/oee/wellwater/faqs.html"],
+             ["Existing wells", "Owners of existing wells can request testing through the local health department or a state-certified lab; procedures and fees vary by county.", "NCDHHS — Well Water & Health FAQs", "https://epi.publichealth.nc.gov/oee/wellwater/faqs.html"],
+             ["Recommended tests", "NCDHHS recommends testing every year for total and fecal coliform bacteria.", "NCDHHS — Well Water & Health FAQs", "https://epi-test.dph.ncdhhs.gov/oee/wellwater/faqs.html"]],
+ "records": [["Testing rule", "The new-well sampling requirement is in 15A NCAC 18A .3800, effective July 1, 2008.", "NC Environmental Health — 15A NCAC 18A .3800", "https://ehs.dph.ncdhhs.gov/oswp/docs/3800-Rules.pdf"],
+             ["County results map", "NCDHHS publishes county reports of contaminants found in private well samples tested by the State Lab, and an NC Private Well Water StoryMap.", "NCDHHS — Contaminant Maps by County", "https://epi-prod.dph.ncdhhs.gov/oee/wellwater/by_county.html"]],
+ "local": ["UNC notes that households whose wells are contaminated and whose income is at or below 300% of the federal poverty level can apply for help from the Bernard Allen Fund through the county health department.",
+           "Private wells are handled by county health departments and the NCDHHS Division of Public Health, according to NC DEQ."],
+ "local_src": [["UNC Gillings — All About Well Testing", "https://sph.unc.edu/?p=384883"], ["NC DEQ — Private Well Information", "https://deq.nc.gov/about/divisions/water-resources/water-quality-regional-operations/groundwater-protection/ground-water-quality-monitoring/private-well-water-quality"]]
+},
+"north-dakota": {
+ "testing": [["Who tests", "Well owners are responsible for safe water; several labs in the state test for chemical and bacterial contamination, and NDDEQ can help you find one.", "NDDEQ — Private Well Owner’s Guide: Well Water Testing", "https://deq.nd.gov/publications/WQ/1_GW/PrivateWells/PrivateWellSampling.pdf"],
+             ["State lab", "NDDEQ’s Division of Chemistry tests water samples and mails sampling kits; call for current pricing.", "NDSU Extension — Lab information", "https://www.ag.ndsu.edu/waterquality/documents/lab-information"],
+             ["Bacteria testing", "North Dakota HHS Laboratory Services provides a bacteriological private well water collection form.", "ND HHS — Bacteriological Private Well Water Collection Form", "https://www.hhs.nd.gov/sites/www/files/documents/DOH%20Legacy/Lab_Services/BacteriologicalPrivateWellWaterCollectionForm.pdf"]],
+ "records": [["Well construction", "The North Dakota Board of Water Well Contractors oversees well construction requirements.", "NDDEQ — Private water well construction and testing brochure", "https://www.deq.nd.gov/Publications/WQ/1_GW/General/WellTestingBrochure.pdf"]],
+ "local": ["NDDEQ states that water quality in private wells is not regulated by the state of North Dakota.",
+           "NDDEQ publishes fact sheets for well owners on arsenic, uranium and lead in drinking water."],
+ "local_src": [["NDDEQ — Uranium in drinking water fact sheet", "https://deq.nd.gov/publications/wq/1_GW/Uranium/GW_UraniumDrinkingWater_FactSheetFinal.pdf?v=1"], ["NDDEQ — Arsenic in drinking water fact sheet", "https://deq.nd.gov/publications/wq/1_GW/Arsenic/GW_ArsenicDrinkingWater_FactSheetFinal.pdf"]]
+},
+"ohio": {
+ "testing": [["Who regulates", "Private water systems are regulated by the Ohio Department of Health and administered with local health districts under ORC 3701.344–3701.347 and OAC Chapter 3701-28.", "Harrison County, Ohio — Private Water Systems", "https://www.harrisoncountyohio.gov/private-water-systems"],
+             ["Required tests", "ODH requires testing for a few basic contaminants when a private water system is completed or altered under a permit.", "Portage County, Ohio — Private Water Systems Information", "https://www.portagecounty-oh.gov/node/5413"],
+             ["Recommended tests", "ODH recommends regular testing for total coliform, E. coli, nitrate and arsenic.", "Ohio State University — Know Your Well Water", "https://ohiowatersheds.osu.edu/know-your-well-water/well-owners"]],
+ "records": [["Well logs", "Ohio law has required drillers to file a well log since 1945; ODNR’s water well database is searchable online.", "Ohio State University Extension — Private water testing (SOGD-ENV1)", "https://ohioline.osu.edu/factsheet/SOGD-ENV1"],
+             ["Contractors", "Private water systems contractors must register annually with ODH and meet bonding requirements.", "Ohio Revised Code § 3701.344", "https://codes.ohio.gov/ohio-revised-code/section-3701.344"]],
+ "local": ["Ohio State University, with ODH and Ohio EPA, offers an online well water interpretation tool for test results.",
+           "If a well log is not in ODNR’s files, it may be on file at your county health department."],
+ "local_src": [["OSU — Well Water Interpretation Tool", "https://ohiowatersheds.osu.edu/know-your-well-water/well-water-interpretation-tool"], ["ODNR — Well log search", "https://apps.ohiodnr.gov/water/maptechs/wellogs"]]
+},
+"oklahoma": {
+ "testing": [["Who regulates", "Federal and Oklahoma governments do not regulate privately owned wells; owners are responsible for water quality.", "Oklahoma DEQ — Private Water Well Analysis", "https://www.deq.ok.gov/wp-content/uploads/deqmainresources/PrivateWaterWellAnalysis.pdf"],
+             ["State lab", "DEQ’s State Environmental Laboratory is EPA-certified and tests private well water; contact it to discuss options.", "Oklahoma DEQ — Home Water Testing", "https://www.deq.ok.gov/wp-content/uploads/deqmainresources/HomeWaterTesting.pdf"],
+             ["Recommended test", "DEQ recommends testing private wells for coliform bacteria every year.", "OSU Extension — Drinking Water Testing", "https://extension.okstate.edu/fact-sheets/drinking-water-testing"]],
+ "records": [["Well records", "The Oklahoma Water Resources Board oversees well drilling and pump installation, keeps a list of licensed contractors and runs an interactive well map.", "OSU Extension — Well Water Basics", "https://extension.okstate.edu/fact-sheets/well-water-basics"],
+             ["Home sales", "There are no state rules requiring testing of private wells, though most lenders require tests before closing — most often coliform/E. coli, lead and nitrate/nitrite.", "Oklahoma DEQ — Real estate sampling", "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/RealEstateSampling.pdf"]],
+ "local": ["Oklahoma State University lists a DEQ program, “How Well is Your Well Water?”, bundling an annual private well test for bacteria, nitrate, pH and conductivity — confirm current price with DEQ.",
+           "Septic system records can be requested from DEQ’s Central Records with the property address."],
+ "local_src": [["OSU — Oklahoma Well Owner Network", "https://water.okstate.edu/our-work/oklahoma-well-owner-network"], ["Oklahoma DEQ — Records requests", "https://www.deq.state.ok.us/apps/nondiv/permitspublic/storedpermits/2309.pdf"]]
+}
+}

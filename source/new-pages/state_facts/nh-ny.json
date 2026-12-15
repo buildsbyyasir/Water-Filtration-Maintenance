@@ -1,0 +1,39 @@
+{
+"new-hampshire": {
+ "testing": [["State requirement", "New Hampshire has no statewide private well testing or treatment requirement; some municipalities require testing.", "NHDES — Private Wells in Portsmouth (Sept 2021)", "https://portsmouthnh.gov/sites/default/files/2021-09/Portsmouth%20SWAG%20Sep%201%202021%20DES.pdf"],
+             ["Common contaminants", "NHDES lists radon, arsenic and bacteria as the most common problems; its testing guidance also covers uranium, manganese and PFAS.", "NH DHHS/NHDES — Water well testing brochure", "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents/2021-11/water-well-testing-brochure.pdf"],
+             ["Home buyers", "Home buyers can order the NH Well Water Test for Home Buyers from the State Public Health Lab and many other labs.", "NH DHHS/NHDES — Water well testing brochure", "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents/2021-11/water-well-testing-brochure.pdf"]],
+ "records": [["Interpret results", "NHDES’s Be Well Informed tool helps interpret results and suggests treatment.", "NHDES — Be Well Informed", "https://www4.des.state.nh.us/DWITool/"]],
+ "local": ["Nearly half of New Hampshire residents get household water from a private well, according to NHDES.",
+           "NH DHHS reports recent test results show about 1 in 5 wells above the standard for arsenic, and PFAS are detected at elevated levels more often in southern New Hampshire."],
+ "local_src": [["NHDES — Private Wells", "https://www.des.nh.gov/water/drinking-water/private-wells"], ["NH DHHS — Drinking water risks", "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/ehrisks-drinking-water.pdf"], ["NHDES — PFAS and private wells", "https://pfas.des.nh.gov/drinking-water/private-wells"]]
+},
+"new-jersey": {
+ "testing": [["Private Well Testing Act", "New Jersey requires testing of untreated water from a private well when a property is sold; every contract of sale must include the testing provision.", "NJDEP — Private Well Testing Act", "https://deptest.nj.gov/privatewells/?p=80"],
+             ["Rentals", "Testing is also required every five years if the property is leased.", "NJ Department of Health — Private well FAQ", "https://nj.gov/health/ceohs/documents/pw_faq.pdf"],
+             ["Results", "DEP sends results to local health authorities.", "NJDEP — Private Well Testing Act", "https://deptest.nj.gov/privatewells/?p=80"]],
+ "records": [["Law and rules", "The act is N.J.S.A. 58:12A-26 et seq., with rules at N.J.A.C. 7:9E; it took effect in September 2002.", "NJDEP — PWTA report", "https://www.nj.gov/dep/pwta/pwta_report_final.pdf"]],
+ "local": ["When the act took effect, NJDEP described New Jersey as the only state requiring statewide private well testing at the sale of a home.",
+           "NJDEP says roughly 25% of the state’s wells have been tested under the act."],
+ "local_src": [["NJDEP — Initial results of private well testing (Mar 2, 2004)", "https://www.nj.gov/dep/newsrel/2004/04_0015.htm"], ["NJDEP — Private Well Testing Act", "https://deptest.nj.gov/privatewells/wp-json/wp/v2/pages/80"]]
+},
+"new-mexico": {
+ "testing": [["Who regulates private wells", "NMED’s Drinking Water Bureau does not regulate private wells, which fall outside its authority.", "NMED — Guidance for Owners of Private Wells", "https://www.env.nm.gov/drinking_water/private-wells/"],
+             ["Free testing", "NMED runs two free programs for private domestic wells: Water Fair events around the state, and testing through the Liquid Waste (septic) Program at district offices.", "NMED — Free Well Water Testing", "https://www.env.nm.gov/general/free-well-water-testing/"],
+             ["Targeted testing (2026)", "NMED announced targeted heavy-metal and PFAS testing near the Hermits Peak–Calf Canyon burn scar, and PFAS testing with free filters for affected wells in Santa Fe and Curry counties.", "NMED — Free well water testing statewide (Aug 13, 2026)", "https://www.env.nm.gov/wp-content/uploads/2026/08/2026-08-13-COMMS-NMED-offers-free-well-water-testing-statewide-Final.pdf"]],
+ "records": [],
+ "local": ["The New Mexico Department of Health has said about 20 percent of New Mexicans get water from private wells.",
+           "NMED says that since 2022 it has tested more than 800 private wells at 34 water fairs."],
+ "local_src": [["NMDOH — Free water tests (2015)", "https://nmhealth.org/news/healthy/2015/3/?view=225"], ["NMED — Tijeras water fair release", "https://cloud.env.nm.gov/resources/_translator.php/NzdjNmUyYzg4OTBkMTRjM2M3OThiNzQzMV8yMjY3NzM~.pdf"]]
+},
+"new-york": {
+ "testing": [["Recommended tests", "The New York State Department of Health urges testing once a year for bacteria and every three to five years for other contaminants.", "NYSDOH — Urges regular private well testing (Mar 22, 2024)", "https://healthweb-back.health.ny.gov/press/releases/2024/2024-03-22_wells.htm"],
+             ["State requirement", "New York has no statewide requirement for regular private well sampling and maintenance.", "CDC — Private Well Repair Program (New York)", "https://cdc.gov/environmental-health-practice/php/gateway/private-well-repair-program.html"],
+             ["Local programs", "Some counties run their own programs — for example, Suffolk County’s health department offers private well testing for a fee.", "Suffolk County — Private Well Water Testing Program", "https://www.suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"]],
+ "records": [["Risk map", "NYSDOH’s Private Well Risk Mapper shows potential risks near your address from flooding, agriculture and other sources.", "NYSDOH — Urges regular private well testing", "https://healthweb-back.health.ny.gov/press/releases/2024/2024-03-22_wells.htm"],
+             ["Drillers", "Use a driller registered with the NYS Department of Environmental Conservation.", "Tompkins County Health Department — Private Water Wells", "https://tompkinscountyny.gov/files2/health/eh/water/privatewell.htm"]],
+ "local": ["NYSDOH says over one million New York homes are served by individual water supply wells.",
+           "NYSDOH advises stopping use of a well for drinking and food preparation and contacting your local health department if tests show contaminants."],
+ "local_src": [["NYSDOH — Individual Water Supply Wells Fact Sheet #7", "https://Health.NY.Gov/environmental/water/drinking/regulations/fact_sheets/docs/fs7_individual_water_supply_wells.pdf"], ["NYSDOH — Urges regular private well testing", "https://healthweb-back.health.ny.gov/press/releases/2024/2024-03-22_wells.htm"]]
+}
+}

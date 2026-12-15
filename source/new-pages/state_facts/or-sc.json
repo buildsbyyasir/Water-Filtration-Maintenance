@@ -1,0 +1,40 @@
+{
+"oregon": {
+ "testing": [["Home sales", "Under the Domestic Well Testing Act (ORS 448.271), a seller must have the well tested for arsenic, nitrate and total coliform bacteria after accepting an offer.", "Oregon OAR 333-061-0325 — Domestic Well Tests", "https://oregon.public.law/oar_333-061-0325"],
+             ["Reporting", "The seller has 90 days to send the Real Estate Transaction form and results to the Oregon Health Authority.", "OHA — Well Testing & Regulations", "https://oregon.gov/oha/ph/HealthyEnvironments/DrinkingWater/SourceWater/DomesticWellSafety/Pages/Testing-Regulations.aspx"],
+             ["Routine testing", "OHA recommends testing for coliform/E. coli and nitrate every year and arsenic every three to five years; testing is only required at the sale of a property.", "OHA — Testing Recommendations", "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/Testing-Recommendations.aspx"]],
+ "records": [["Test validity", "Lab tests for arsenic, nitrate and coliform are valid for one year when tied to the sale of the property.", "Oregon OAR 333-061-0325", "https://oregon.public.law/oar_333-061-0325"]],
+ "local": ["OHA lists typical lab costs of about $20–$40 for bacteria or nitrate tests and $25–$45 for arsenic (OHA figures; confirm with the lab).",
+           "Free services are available for private well users in the Lower Umatilla Basin Groundwater Management Area, where wells have tested high in nitrate."],
+ "local_src": [["OHA — Testing Recommendations", "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/Testing-Recommendations.aspx"], ["OHA — Domestic Well Safety Program", "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY"]]
+},
+"pennsylvania": {
+ "testing": [["State regulation", "PA DEP does not regulate private wells, and Pennsylvania has no statewide regulations for private well construction, maintenance or water quality testing.", "PA DOH — Private Well Water fact sheet", "https://www.health.pa.gov:443/topics/Documents/Environmental%20Health/Private%20Well%20Water%20Factsheet.pdf"],
+             ["Free limited testing", "Some private well owners can get free limited testing through Penn State Extension’s Drinking Water Program, funded through the CDC Environmental Health Capacity program.", "PA DOH — Private Well Water", "https://health.pa.gov:443/topics/envirohealth/Pages/Well-Water.aspx"],
+             ["Labs", "Use a DEP-accredited lab; Penn State’s Agricultural Analytical Services Lab is accredited for drinking water analysis.", "Penn State AASL — Drinking Water Testing", "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"]],
+ "records": [["County data", "Penn State publishes yearly drinking water test summaries by county from samples sent to its lab.", "Penn State Extension — County summaries of groundwater data", "https://extension.psu.edu/county-summaries-of-pennsylvania-groundwater-well-and-spring-data"]],
+ "local": ["Penn State Extension says private wells, springs and cisterns supply nearly 3 million Pennsylvanians, and about 45% of the state’s roughly 1 million wells have never been tested by an accredited lab.",
+           "Penn State’s Master Well Owner Network trains volunteers who help private water system owners."],
+ "local_src": [["Penn State Extension — Planning for private water supplies", "https://extension.psu.edu/planning-for-private-water-supplies-in-your-community"], ["Penn State Extension — Best management practices for private wells", "https://extension.psu.edu/best-management-practices-for-private-water-wells"]]
+},
+"rhode-island": {
+ "testing": [["Home sales", "Rhode Island law requires that a home with a private well have its water tested before it is sold or transferred.", "RIDOH — Testing Your Well Water", "https://health.ri.gov/private-wells/testing-your-well-water?language=kh"],
+             ["State lab", "Pick up sample bottles at the State Health Laboratory in Providence; results usually take 10–15 business days.", "RIDOH — Testing Your Well Water", "https://health.ri.gov/private-wells/testing-your-well-water?language=so"],
+             ["PFAS", "RIDOH recommends PFAS testing if your well is near a potential source and offers a special testing map tool.", "RIDOH — Testing Your Well Water", "https://health.ri.gov/private-wells/testing-your-well-water?language=fa"]],
+ "records": [["Licensed samplers", "RIDOH licenses Private Well Samplers and Interpreters to ensure accurate required testing.", "RIDOH — Private Well Program", "https://health.ri.gov/private-wells/private-well-program?language=hi"],
+             ["Purchase contracts", "Every purchase and sale agreement for a home on a private well must allow buyers a ten-day testing period unless the parties agree otherwise.", "R.I. Gen. Laws § 5-20.8-12", "https://law.justia.com/codes/rhode-island/2017/title-5/chapter-5-20.8/section-5-20.8-12/"]],
+ "local": ["RIDOH cautions that store-bought test kits or companies not using a certified lab may not give accurate results.",
+           "URI’s Water Quality Program and RIDOH’s Private Wells Program can talk through results and treatment options."],
+ "local_src": [["RIDOH — Testing Your Well Water", "https://health.ri.gov/private-wells/testing-your-well-water"], ["RIDOH — Testing Your Well Water", "https://health.ri.gov/private-wells/testing-your-well-water?language=kh"]]
+},
+"south-carolina": {
+ "testing": [["Kits", "Get a sample kit from a local SC Department of Environmental Services regional office or health department — one kit for coliform bacteria, another for metals and minerals.", "SCDES — Well Water Quality Testing Services", "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"],
+             ["New wells", "Owners who applied for a private well permit may get the first coliform test at no extra charge.", "SCDES — Well Water Quality Testing Services", "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"],
+             ["Turnaround", "Bacteria results typically take 2–3 weeks; metals and minerals 8–12 weeks.", "SCDES — Analytical and Radiological Environmental Services", "https://des.sc.gov/programs/bureau-regional-laboratory-services/scdes-laboratories/analytical-and-radiological-environmental-services-division"]],
+ "records": [["New wells", "South Carolina requires notifying SCDES with a Notice of Intent before a new private drinking water well is installed.", "Clemson HGIC — Testing Drinking Water", "https://hgic.clemson.edu/factsheet/testing-drinking-water/"],
+             ["PFAS assessment", "Private well owners can apply for a PFAS assessment; where PFAS are found, owners may qualify for filtration or funding to connect to public water.", "SCDES — Well Water Quality Testing Services", "https://www.des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"]],
+ "local": ["SCDES notes it does not regulate the water quality of private wells.",
+           "Clemson Extension, citing the state, says more than 20% of South Carolina residents depend on private wells."],
+ "local_src": [["SCDES — Analytical and Radiological Environmental Services", "https://des.sc.gov/programs/bureau-regional-laboratory-services/scdes-laboratories/analytical-and-radiological-environmental-services-division"], ["Clemson HGIC — Well water quality", "https://hgic.clemson.edu/?p=30147"]]
+}
+}
