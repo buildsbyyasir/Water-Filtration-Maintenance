@@ -1366,5 +1366,275 @@
   "name": "replacing-refrigerator-water-filter-inside",
   "alt": "Replacing a refrigerator water filter cartridge inside the fridge compartment",
   "brief": "Real-looking photo: hand twisting a generic cartridge into the upper right housing. No brand marks."
+ },
+ {
+  "page": "filt-softener-installation.dc.html",
+  "url": "/water-filtration/installing-a-water-softener",
+  "after": "Installation overview",
+  "kind": "diagram",
+  "name": "water-softener-installation-plumbing-layout",
+  "alt": "Water softener installation layout: main line, shutoff, sediment filter, bypass valve, softener, brine tank, drain air gap, outdoor taps left hard",
+  "brief": "Plumbing schematic: well/meter → shutoff → hose-bib branch (hard) → filter → bypass → softener → house; drain line to air gap, brine overflow. Mobile vertical."
+ },
+ {
+  "page": "filt-softener-installation.dc.html",
+  "url": "/water-filtration/installing-a-water-softener",
+  "after": "Parts checklist",
+  "kind": "image",
+  "name": "water-softener-bypass-valve-installation",
+  "alt": "Water softener control head with bypass valve and connected inlet and outlet pipes",
+  "brief": "Real-looking close-up photo: softener head, bypass valve knobs, PEX or copper connections labeled in/out. No brand."
+ },
+ {
+  "page": "sep-home-buying.dc.html",
+  "url": "/septic/septic-inspection-home-buying",
+  "after": "Visual vs full inspection",
+  "kind": "diagram",
+  "name": "septic-inspection-home-buyer-checklist",
+  "alt": "Septic inspection checklist for home buyers: records, tank levels, baffles, filter, distribution box, drain field signs",
+  "brief": "Cross-section of system with checklist callouts numbered at each part. Mobile vertical."
+ },
+ {
+  "page": "sep-home-buying.dc.html",
+  "url": "/septic/septic-inspection-home-buying",
+  "after": "Using the report",
+  "kind": "image",
+  "name": "septic-inspector-measuring-sludge-layer",
+  "alt": "Septic inspector measuring sludge depth with a sludge judge at an open tank lid",
+  "brief": "Real-looking photo: clear measuring tube held above an open riser, inspector from outside the tank. No logos, face not visible."
+ },
+ {
+  "page": "filt-countertop.dc.html",
+  "url": "/water-filtration/countertop-water-filters",
+  "after": "Types compared",
+  "kind": "diagram",
+  "name": "countertop-water-filter-types",
+  "alt": "Countertop water filter types: gravity dispenser, faucet diverter unit and countertop reverse osmosis",
+  "brief": "Three simple product silhouettes with flow arrows and labels. Mobile stacked."
+ },
+ {
+  "page": "filt-countertop.dc.html",
+  "url": "/water-filtration/countertop-water-filters",
+  "after": "Keep it clean",
+  "kind": "image",
+  "name": "countertop-gravity-water-filter-kitchen",
+  "alt": "Countertop gravity water filter dispenser on a kitchen counter",
+  "brief": "Real-looking photo: stainless or clear gravity filter with spigot, glass below. No brand."
+ },
+ {
+  "page": "wq-tap-water-safety.dc.html",
+  "url": "/water-quality/is-tap-water-safe",
+  "after": "Check your water in four steps",
+  "kind": "diagram",
+  "name": "is-my-tap-water-safe-decision-flow",
+  "alt": "Is my tap water safe? Decision flow: public or private water, CCR and notices, lead pipes, testing, and treatment",
+  "brief": "Flowchart starting with “Public system or private well?” branching to CCR/notices/lead line vs well testing; ends at “filter certified for X” or “no action”. Mobile vertical."
+ },
+ {
+  "page": "wq-tap-water-safety.dc.html",
+  "url": "/water-quality/is-tap-water-safe",
+  "after": "Where problems come from",
+  "kind": "image",
+  "name": "glass-of-tap-water-kitchen-faucet",
+  "alt": "Glass being filled with tap water from a kitchen faucet",
+  "brief": "Real-looking photo: clear glass under running faucet, bright kitchen. No brand."
+ },
+ {
+  "page": "filt-rainwater.dc.html",
+  "url": "/water-filtration/rainwater-filtration",
+  "after": "Treatment train for household use",
+  "kind": "diagram",
+  "name": "rainwater-treatment-train-for-household-use",
+  "alt": "Rainwater treatment train: roof, first flush, tank with floating intake, pump, sediment filter, carbon filter, UV to tap",
+  "brief": "Left-to-right (mobile vertical) process diagram with numbered stages. Labels."
+ },
+ {
+  "page": "filt-rainwater.dc.html",
+  "url": "/water-filtration/rainwater-filtration",
+  "after": "Testing",
+  "kind": "image",
+  "name": "rainwater-cistern-pump-filters-uv",
+  "alt": "Rainwater cistern system with pump, filter housings and UV unit",
+  "brief": "Real-looking photo: shed wall with pump, two filter housings, UV chamber; tank outside. No logos."
+ },
+ {
+  "page": "filt-tankless-ro.dc.html",
+  "url": "/water-filtration/tankless-reverse-osmosis",
+  "after": "Reading the specs",
+  "kind": "diagram",
+  "name": "tankless-vs-tank-reverse-osmosis",
+  "alt": "Tankless vs tank reverse osmosis: direct membrane-to-faucet flow with booster pump versus storage tank system",
+  "brief": "Side-by-side under-sink sketches with flow arrows, pump icon, tank icon. Mobile stacked."
+ },
+ {
+  "page": "filt-tankless-ro.dc.html",
+  "url": "/water-filtration/tankless-reverse-osmosis",
+  "after": "Is it right for you?",
+  "kind": "image",
+  "name": "tankless-ro-unit-under-kitchen-sink",
+  "alt": "Compact tankless reverse osmosis unit installed under a kitchen sink with a dedicated faucet",
+  "brief": "Real-looking photo: slim box-shaped RO unit in cabinet, power cord, tubing. No brand marks."
+ },
+ {
+  "page": "home-unclog-sink.dc.html",
+  "url": "/maintenance/unclog-a-sink-septic-safe",
+  "after": "Step by step",
+  "kind": "diagram",
+  "name": "kitchen-sink-drain-p-trap-clog-points",
+  "alt": "Kitchen sink drain: disposal, P-trap, trap arm and wall drain, showing where clogs usually form",
+  "brief": "Under-sink drain diagram with double bowl, disposal, continuous waste, P-trap and wall stub; clog icons at trap and arm. Mobile."
+ },
+ {
+  "page": "home-unclog-sink.dc.html",
+  "url": "/maintenance/unclog-a-sink-septic-safe",
+  "after": "Prevent the next clog",
+  "kind": "image",
+  "name": "cleaning-p-trap-under-kitchen-sink",
+  "alt": "Homeowner removing a P-trap under a kitchen sink with a bucket underneath",
+  "brief": "Real-looking photo: hands loosening a white PVC slip nut, bucket below, tools nearby. No faces, no logos."
+ },
+ {
+  "page": "home-toilet-flange.dc.html",
+  "url": "/maintenance/toilet-flanges",
+  "after": "Flange types",
+  "kind": "diagram",
+  "name": "toilet-flange-height-and-wax-seal",
+  "alt": "Toilet flange cross-section: flange on top of finished floor, wax ring, toilet horn, closet bolts and drain pipe",
+  "brief": "Cross-section of floor layers, flange top above finished floor, wax ring compressed by toilet horn. Inset showing low flange with spacer. Mobile."
+ },
+ {
+  "page": "home-toilet-flange.dc.html",
+  "url": "/maintenance/toilet-flanges",
+  "after": "Wax vs wax-free seals",
+  "kind": "image",
+  "name": "toilet-flange-with-closet-bolts-floor",
+  "alt": "Toilet flange with closet bolts set in a bathroom floor after the toilet is removed",
+  "brief": "Real-looking photo: PVC flange with brass bolts on tile floor, rag nearby. No logos."
+ },
+ {
+  "page": "home-high-efficiency-water-heaters.dc.html",
+  "url": "/maintenance/high-efficiency-water-heaters",
+  "after": "Types compared",
+  "kind": "diagram",
+  "name": "heat-pump-water-heater-how-it-works",
+  "alt": "How a heat pump water heater works: fan draws room air over evaporator, compressor, condenser coil heats tank water",
+  "brief": "Cutaway of hybrid heater: fan on top, refrigerant loop with compressor, coil wrapped on tank, cool air exhaust; labels. Mobile."
+ },
+ {
+  "page": "home-high-efficiency-water-heaters.dc.html",
+  "url": "/maintenance/high-efficiency-water-heaters",
+  "after": "Understanding UEF",
+  "kind": "image",
+  "name": "heat-pump-water-heater-garage",
+  "alt": "Heat pump water heater installed in a garage with condensate line",
+  "brief": "Real-looking photo: tall hybrid water heater with top-mounted fan unit, condensate tube to drain. No brand."
+ },
+ {
+  "page": "home-cleanouts.dc.html",
+  "url": "/maintenance/plumbing-cleanouts",
+  "after": "Cleanout types",
+  "kind": "diagram",
+  "name": "sewer-cleanout-locations-house-to-street",
+  "alt": "Sewer cleanout locations from house to street: indoor cleanout, outdoor two-way cleanout, property line cleanout, city main",
+  "brief": "Side section of house with building drain → lateral → main; cleanout risers labeled. Mobile vertical stack."
+ },
+ {
+  "page": "home-cleanouts.dc.html",
+  "url": "/maintenance/plumbing-cleanouts",
+  "after": "Adding a cleanout",
+  "kind": "image",
+  "name": "outdoor-sewer-cleanout-cap-yard",
+  "alt": "Outdoor sewer cleanout with white PVC cap near a house foundation",
+  "brief": "Real-looking photo: PVC riser with threaded cap in mulch bed by foundation. No logos."
+ },
+ {
+  "page": "sep-how-it-works.dc.html",
+  "url": "/septic/how-a-septic-system-works",
+  "after": "Step by step",
+  "kind": "diagram",
+  "name": "how-a-septic-system-works-step-by-step",
+  "alt": "How a septic system works: house drain, septic tank with sludge, effluent and scum layers, distribution box, drain field trenches and soil treatment",
+  "brief": "Full cutaway: house → tank (3 layers, baffles, filter) → D-box → 3 laterals in gravel → soil arrows to groundwater. Numbered steps. Mobile vertical."
+ },
+ {
+  "page": "sep-how-it-works.dc.html",
+  "url": "/septic/how-a-septic-system-works",
+  "after": "Why systems fail",
+  "kind": "image",
+  "name": "septic-drain-field-lawn-aerial",
+  "alt": "Healthy septic drain field area in a residential back yard with grass only",
+  "brief": "Real-looking photo: lawn area with faint parallel lines, no trees or structures, house nearby. No people."
+ },
+ {
+  "page": "sep-tank-sizes.dc.html",
+  "url": "/septic/septic-tank-sizes",
+  "after": "How to find your tank size",
+  "kind": "diagram",
+  "name": "septic-tank-size-by-bedrooms",
+  "alt": "Septic tank size and bedrooms: larger homes need larger tanks under state rules; check your state minimum",
+  "brief": "Bar-style graphic with house icons (2, 3, 4, 5 bedrooms) and “state minimum” labels instead of numbers; callout “check your state code”. Mobile."
+ },
+ {
+  "page": "sep-tank-sizes.dc.html",
+  "url": "/septic/septic-tank-sizes",
+  "after": "Size and pumping",
+  "kind": "image",
+  "name": "concrete-septic-tank-being-installed",
+  "alt": "Concrete septic tank being set into an excavation by a crane truck",
+  "brief": "Real-looking photo: rectangular concrete tank lowered into hole on a building site. No logos, no faces."
+ },
+ {
+  "page": "sep-additives.dc.html",
+  "url": "/septic/septic-tank-additives-treatment",
+  "after": "Types of additives",
+  "kind": "diagram",
+  "name": "septic-additives-vs-pumping",
+  "alt": "Septic additives vs pumping: additives do not remove sludge; only pumping removes accumulated solids",
+  "brief": "Two tank cutaways: “with additive” sludge still accumulating; “after pumping” sludge removed. Mobile stacked."
+ },
+ {
+  "page": "sep-additives.dc.html",
+  "url": "/septic/septic-tank-additives-treatment",
+  "after": "What actually keeps a tank healthy",
+  "kind": "image",
+  "name": "septic-safe-household-habits",
+  "alt": "Kitchen trash can with grease container beside sink to keep fats out of a septic system",
+  "brief": "Real-looking photo: small can for grease next to sink, strainer in drain. No brand."
+ },
+ {
+  "page": "filt-inline.dc.html",
+  "url": "/water-filtration/inline-water-filters",
+  "after": "Common uses",
+  "kind": "diagram",
+  "name": "inline-water-filter-installation-flow-direction",
+  "alt": "Inline water filter installation: supply valve, tubing, filter with flow arrow, outlet to fridge or faucet",
+  "brief": "Simple line diagram with flow direction arrow emphasized, shutoff, fittings. Mobile."
+ },
+ {
+  "page": "filt-inline.dc.html",
+  "url": "/water-filtration/inline-water-filters",
+  "after": "Install tips",
+  "kind": "image",
+  "name": "inline-water-filter-refrigerator-line",
+  "alt": "Inline water filter installed on a refrigerator water supply line behind the fridge",
+  "brief": "Real-looking photo: white cylindrical inline filter with tubing clipped to wall. No brand."
+ },
+ {
+  "page": "filt-faucet-mount.dc.html",
+  "url": "/water-filtration/faucet-mount-water-filters",
+  "after": "Will it fit my faucet?",
+  "kind": "diagram",
+  "name": "faucet-mount-water-filter-diverter-valve",
+  "alt": "Faucet-mount water filter: diverter switches between unfiltered flow and filtered flow through the cartridge",
+  "brief": "Cutaway of faucet filter attached to spout with diverter lever positions and flow paths. Mobile."
+ },
+ {
+  "page": "filt-faucet-mount.dc.html",
+  "url": "/water-filtration/faucet-mount-water-filters",
+  "after": "Use and care",
+  "kind": "image",
+  "name": "faucet-mount-filter-on-kitchen-faucet",
+  "alt": "Faucet-mount water filter attached to a standard kitchen faucet",
+  "brief": "Real-looking photo: white filter unit on chrome faucet, water flowing into glass. No brand."
  }
 ]

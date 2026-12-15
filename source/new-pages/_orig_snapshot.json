@@ -10322,5 +10322,1536 @@
   ],
   "proTitle": "Find a water treatment professional",
   "proCta": "Search by ZIP code"
+ },
+ "filt-softener-installation.dc.html": {
+  "h1": "Installing a Water Softener: Steps, Requirements and Code Considerations",
+  "lead": "A softener install connects to the main line after the pressure tank (well) or meter (city), with a drain and usually power.",
+  "answer": "Plan the location, add a bypass, run the drain line to an approved air gap, decide which taps stay unsoftened, then program hardness and capacity and run a manual regeneration. Local plumbing codes may require a licensed plumber or permit.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "ol",
+    "items": [
+     "Choose a level spot near the main line, drain and outlet, protected from freezing.",
+     "Install the bypass and connect inlet and outlet in the flow direction.",
+     "Run the drain line to an air gap per code; connect the brine overflow.",
+     "Program time, hardness and capacity; fill the brine tank.",
+     "Start a manual regeneration and check for leaks."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Code check:",
+    "text": "drain air gaps, backflow protection and permits vary by locality."
+   },
+   {
+    "t": "cta",
+    "title": "Get the settings right",
+    "text": "Size capacity and the salt setting first.",
+    "links": [
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Bypass valve",
+      "href": "filt-softener-bypass.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install a softener myself?",
+    "a": "Many homeowners do; check local code and the manual, or hire a licensed plumber."
+   },
+   {
+    "q": "Where should the softener go on a well?",
+    "a": "After the pressure tank and any iron filter, before the water heater."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Quality Association — hardness and treatment technical resources",
+   "Local plumbing code"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   },
+   {
+    "label": "Treatment train order",
+    "href": "filt-treatment-train.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-home-buying.dc.html": {
+  "h1": "Buying or Selling a Home With a Septic System: Inspection Checklist",
+  "lead": "A home-sale septic inspection checks whether the system works now and how much life and maintenance it may need.",
+  "answer": "Ask for permits and pumping records, and hire a qualified inspector who uncovers and pumps the tank as needed, checks baffles and filters, and evaluates the drain field. Some states and counties require an inspection at sale — check local rules.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/septic-tank-inspection-scum-sludge-layers-baffles.webp",
+    "alt": "Septic tank inspection cutaway: riser lid, inlet baffle, scum layer, sludge layer and outlet baffle",
+    "caption": "What a septic inspector checks inside the tank: scum and sludge depths and the condition of the inlet and outlet baffles.",
+    "w": 737,
+    "h": 414
+   },
+   {
+    "t": "h2",
+    "text": "Request these records"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Permit and as-built drawing",
+     "Pumping and inspection history",
+     "Repairs and service contracts (alternative systems)"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Inspection checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Tank location, size and material",
+     "Sludge and scum levels; pumping",
+     "Baffles, effluent filter, risers and lids",
+     "Distribution box and drain field condition",
+     "Pumps, floats and alarms where present",
+     "Setbacks from the well, if any"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Private well too?",
+    "text": "test the well water at the same time — the well testing planner lists what to request."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a septic inspection required?",
+    "a": "In some states and counties, yes. Check the state page and county health department."
+   },
+   {
+    "q": "Who pays?",
+    "a": "It is negotiable; check local practice and requirements."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "State and county transfer inspection rules"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Annual well inspection checklist",
+    "href": "well-annual-inspection.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-countertop.dc.html": {
+  "h1": "Countertop Water Filters: Types, Certifications and Upkeep",
+  "lead": "Countertop filters sit beside the sink and either connect to the faucet with a diverter or hold water in a tank that filters by gravity or a small pump.",
+  "answer": "What they remove depends entirely on the cartridge and its certification. Look up the exact model in the NSF, WQA or IAPMO listing for the contaminants you care about, and replace cartridges on the rated capacity, not just the calendar.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/d1f58b21f0a1f08dfe615f0c0db32668",
+    "alt": "Countertop water filter beside a kitchen sink, connected to the faucet with a diverter. Labels: Countertop filter, Faucet diverter, Filtered water.",
+    "caption": "Countertop water filter beside a kitchen sink, connected to the faucet with a diverter. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Countertop is one of six common point-of-use types."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Pros",
+     "Limits"
+    ],
+    "rows": [
+     [
+      "Faucet-connected",
+      "Fast flow; no plumbing",
+      "Needs a compatible faucet"
+     ],
+     [
+      "Gravity tank",
+      "No connection needed",
+      "Slow; capacity limits"
+     ],
+     [
+      "Countertop RO",
+      "Broad reduction when certified",
+      "Wastes some water; uses power"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Which contaminants did your water test show?",
+     "Is the model certified for those (42, 53, 58 or 401)?",
+     "Cartridge capacity and annual cost",
+     "Space and faucet compatibility"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Compare",
+    "text": "Side-by-side filter types and lifecycle cost.",
+    "links": [
+     {
+      "label": "Filter comparison tool",
+      "href": "tool-compare.dc.html"
+     },
+     {
+      "label": "Lifecycle cost",
+      "href": "tool-lifecycle.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are countertop filters as good as under-sink?",
+    "a": "Performance depends on the certified cartridge, not the location."
+   },
+   {
+    "q": "Do countertop filters remove fluoride?",
+    "a": "Only some technologies (RO, certain media); check the listing."
+   }
+  ],
+  "sources": [
+   "NSF certified drinking water treatment unit listings (info.nsf.org)",
+   "US EPA — How to identify filters certified to reduce lead (June 2024)",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Gravity filters",
+    "href": "filt-gravity.dc.html"
+   },
+   {
+    "label": "Under-sink filters",
+    "href": "filt-under-sink-carbon.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-tap-water-safety.dc.html": {
+  "h1": "Is Tap Water Safe to Drink? How to Check Your City or Well Water",
+  "lead": "Whether tap water is safe depends on where it comes from and on your home’s plumbing.",
+  "answer": "Public water systems must meet EPA standards and publish an annual Consumer Confidence Report; check it and any boil-water or public notices. Your own plumbing can add lead or copper. Private wells are not regulated — test them yourself, at least yearly for coliform, nitrate, TDS and pH (CDC).",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/is-tap-water-safe-annual-water-quality-report.webp",
+    "alt": "Annual water quality report beside a kitchen tap and a glass of tap water",
+    "caption": "Your utility’s annual water quality report shows what was found in your tap water and how it compares with EPA limits.",
+    "w": 1375,
+    "h": 773
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "City water",
+      "t": "Read your CCR and notices; ask about lead service lines."
+     },
+     {
+      "h": "Home plumbing",
+      "t": "Older plumbing can add lead or copper; test at the tap."
+     },
+     {
+      "h": "Private well",
+      "t": "Owner responsibility; test yearly and after floods or repairs."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Boil-water notice?",
+    "text": "follow the utility’s instructions exactly. Boiling kills germs but does not remove chemicals such as lead or nitrate."
+   },
+   {
+    "t": "cta",
+    "title": "Check your water",
+    "text": "Read your CCR or enter your lab results.",
+    "links": [
+     {
+      "label": "How to read a CCR",
+      "href": "wq-ccr.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a filter make tap water safe?",
+    "a": "Only for the contaminants it is certified to reduce."
+   },
+   {
+    "q": "Is bottled water safer?",
+    "a": "Not necessarily; bottled water is regulated differently."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "CDC — Making water safe in an emergency (boil-water guidance)"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Home water risk assessment",
+    "href": "tool-risk.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Lead in water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Consumer Confidence Reports",
+    "href": "wq-ccr.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "filt-rainwater.dc.html": {
+  "h1": "Rainwater Filtration: First-Flush, Storage, Filters and Disinfection",
+  "lead": "CDC says rainwater is not necessarily safe to drink without first removing germs and chemicals, and some states regulate rainwater collection.",
+  "answer": "Systems used for household water typically combine gutter screens and a first-flush diverter, a covered tank made of drinking-water-safe material, sediment and carbon filtration, and disinfection such as UV — with regular testing. Many people use rainwater only for irrigation and other non-drinking uses.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/0656a3f3f573e69cd534639e500e4a98",
+    "alt": "Residential rainwater harvesting tank with downspout, first-flush diverter and covered inlet beside a house. Labels: Gutter and downspout, First-flush diverter, Covered storage tank, Outlet to treatment.",
+    "caption": "Residential rainwater harvesting tank with downspout, first-flush diverter and covered inlet beside a house. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/a814bdd3a60026be945aff4225f803a1",
+    "alt": "Rainwater collection: roof and gutters, first-flush diverter, covered storage tank, then sediment and carbon filters and UV disinfection.",
+    "caption": "Roof to tap: first flush, storage, filtration, disinfection."
+   },
+   {
+    "t": "image",
+    "src": "/images/rainwater-harvesting-system.webp",
+    "alt": "Rainwater harvesting: roof, gutter, downspout and storage tank feeding a garden hose",
+    "caption": "Rainwater harvesting: roof, gutter, downspout and storage tank feeding a garden hose.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Key steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Check your state’s rainwater rules.",
+     "Use roofing, gutters and tanks suitable for drinking-water contact (NSF lists certified components).",
+     "Divert the first flush — CDC notes it picks up the most dirt, germs and chemicals.",
+     "Filter and disinfect before drinking or cooking.",
+     "Test regularly and keep the system clean.",
+     "Never cross-connect rainwater with piped drinking water."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size storage",
+    "text": "Estimate tank volume for your use.",
+    "links": [
+     {
+      "label": "Well storage & cistern",
+      "href": "tool-storage.dc.html"
+     },
+     {
+      "label": "UV sizing",
+      "href": "tool-uv-sizing.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is rainwater safe to drink?",
+    "a": "Not without treatment and testing, per CDC."
+   },
+   {
+    "q": "Is rainwater collection legal?",
+    "a": "Rules vary by state — check before you build."
+   }
+  ],
+  "sources": [
+   "CDC — Collecting Rainwater and Your Health",
+   "NSF — Rainwater collection components"
+  ],
+  "tools": [
+   {
+    "label": "UV sizing",
+    "href": "tool-uv-sizing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "UV disinfection",
+    "href": "tr-uv-disinfection.dc.html"
+   },
+   {
+    "label": "Cisterns & low-yield wells",
+    "href": "well-low-yield-cistern.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-tankless-ro.dc.html": {
+  "h1": "Tankless Reverse Osmosis Systems: How They Work and Trade-Offs",
+  "lead": "A tankless reverse osmosis system makes RO water on demand with a high-flow membrane and usually an electric booster pump, instead of filling a storage tank.",
+  "answer": "Without a tank there is no stored water to go stale and the unit is compact, but it needs an outlet, flow at the faucet is limited by the membrane, and the first water after idle periods can taste flat or slightly higher in TDS. Compare models on NSF/ANSI 58 certification, rated gallons per day, recovery (waste) ratio and filter costs.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Classic tank RO; tankless units replace the tank with a high-flow membrane and pump."
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Tankless RO",
+     "Tank RO"
+    ],
+    "rows": [
+     [
+      "Space",
+      "Compact",
+      "Needs room for tank"
+     ],
+     [
+      "Power",
+      "Usually needs outlet",
+      "Often none (unless pump)"
+     ],
+     [
+      "Flow at faucet",
+      "Membrane-limited",
+      "Tank pressure; drops as tank empties"
+     ],
+     [
+      "Waste water",
+      "Often lower ratio",
+      "Varies widely"
+     ],
+     [
+      "Stored water",
+      "None",
+      "Tank can harbor bacteria if neglected"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Install notes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Drain needs an air gap per most codes.",
+     "Leave room for filter changes.",
+     "Check incoming pressure and temperature limits."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is tankless RO better?",
+    "a": "It trades a tank for power and membrane-limited flow; check certification and running costs."
+   },
+   {
+    "q": "Does tankless RO waste less water?",
+    "a": "Many claim higher recovery; compare the certified efficiency on NSF/ANSI 58 listings."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems",
+   "Minnesota Department of Health — Point-of-use reverse osmosis installations (air gap required on the drain)",
+   "Manufacturer RO service schedules for pre-filters, membranes and storage tanks"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Under-sink RO",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "RO membrane & tank replacement",
+    "href": "filt-ro-membranes-tanks.dc.html"
+   },
+   {
+    "label": "RO installation",
+    "href": "filt-ro-installation.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-unclog-sink.dc.html": {
+  "h1": "How to Unclog a Kitchen Sink Safely (Including on Septic)",
+  "lead": "Most sink clogs are grease, food or hair close to the drain and can be cleared with a plunger, by cleaning the trap, or with a small hand snake.",
+  "answer": "EPA advises septic owners to avoid chemical drain openers and use boiling water or a drain snake instead. If several fixtures are slow at once, the problem is likely the main line or septic system, not the sink.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/de889705dc66f3f1b7017d1c7991b2c9",
+    "alt": "Under-sink P-trap removed into a bucket, hand snake beside it. Labels: P-trap (removed), Bucket, Hand drain snake.",
+    "caption": "Under-sink P-trap removed into a bucket, hand snake beside it. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Remove standing water you can safely bail out.",
+     "Plunge with a cup plunger; block the second basin or overflow.",
+     "Put a bucket under the P-trap, unscrew it and clean it out.",
+     "Use a hand snake through the trap arm.",
+     "Run hot (not boiling, for plastic pipe) water to flush."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Plastic pipes and porcelain:",
+    "text": "boiling water can soften some PVC joints or crack porcelain; use very hot tap water instead where unsure."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Prevent it:",
+    "text": "scrape plates into the trash, keep grease out of drains, and use a strainer."
+   },
+   {
+    "t": "cta",
+    "title": "Bigger problem?",
+    "text": "When it is the main line or septic.",
+    "links": [
+     {
+      "label": "Main line cleaning",
+      "href": "home-sewer-cleaning.dc.html"
+     },
+     {
+      "label": "Septic warning signs",
+      "href": "prob-septic-warning-signs.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are enzyme drain cleaners septic-safe?",
+    "a": "Check the label; avoid harsh chemical openers on septic."
+   },
+   {
+    "q": "Why does my sink clog again?",
+    "a": "Grease buildup further down the line — a pro can snake or jet it."
+   }
+  ],
+  "sources": [
+   "US EPA — How to Care for Your Septic System (drain cleaners, water use)",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic-safe products",
+    "href": "sep-safe-products.dc.html"
+   },
+   {
+    "label": "Garbage disposals on septic",
+    "href": "sep-disposal-softener.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-toilet-flange.dc.html": {
+  "h1": "Toilet Flange (Closet Flange): Height, Types and Replacement",
+  "lead": "A toilet flange — also called a closet flange — connects the toilet to the 3- or 4-inch drain and anchors it to the floor with closet bolts.",
+  "answer": "Oatey and trade guidance say the flange should sit on top of the finished floor; a flange flush with or below the floor can leave the wax seal short and cause leaks. Spacers or flange extenders fix a flange left low by new flooring, and repair rings fix broken bolt slots.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Flange type",
+     "Used with"
+    ],
+    "rows": [
+     [
+      "PVC or ABS",
+      "Matching plastic drain pipe (solvent-welded)"
+     ],
+     [
+      "Cast iron",
+      "Cast iron drains"
+     ],
+     [
+      "Stainless or metal-ring PVC",
+      "Stronger bolt slots"
+     ],
+     [
+      "Offset / 45-degree",
+      "Tight clearance or slight misalignment"
+     ],
+     [
+      "Push-in / inside-fit",
+      "Retrofit into existing pipe"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Low flange after new flooring"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Shut off and drain the toilet; remove it.",
+     "Measure from the finished floor to the top of the flange.",
+     "Add flange spacers (sealed between layers) or an extender kit.",
+     "Use a new wax or wax-free seal and reset the toilet."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs of a flange problem"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Toilet rocks",
+     "Water or odor at the base",
+     "Stains on the ceiling below"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Leaks under a toilet",
+    "text": "can rot the subfloor. If the floor feels soft, call a plumber before resetting the toilet."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should a toilet flange be flush with the floor?",
+    "a": "Best practice is on top of the finished floor."
+   },
+   {
+    "q": "What size is a toilet flange?",
+    "a": "It fits a 3- or 4-inch drain; 4x3 flanges are common."
+   },
+   {
+    "q": "Can I replace a toilet flange myself?",
+    "a": "Many homeowners can on PVC; cast iron or a damaged drain is plumber work."
+   }
+  ],
+  "sources": [
+   "Oatey — Five best practices when installing a toilet flange; Plumbing & Mechanical — toilet flange installation and repair",
+   "International Plumbing Code Table 709.1 / 709.2 — drainage fixture units and minimum trap sizes (as adopted by states and cities)"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Home plumbing diagrams",
+    "href": "home-plumbing-diagrams.dc.html"
+   },
+   {
+    "label": "PVC drain pipe sizes",
+    "href": "home-pvc-drain-pipe-sizes.dc.html"
+   },
+   {
+    "label": "Leaking pipes",
+    "href": "home-leaking-pipes.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-high-efficiency-water-heaters.dc.html": {
+  "h1": "High-Efficiency Water Heaters: Heat Pump, Condensing Gas and Tankless",
+  "lead": "The most efficient home water heaters are heat pump (hybrid) electric models, condensing gas tanks and condensing tankless units.",
+  "answer": "DOE finalized new consumer water heater standards in 2024 with compliance required from May 6, 2029; DOE expects them to push most common-size electric storage heaters to heat pump technology. ENERGY STAR certifies models that beat minimum efficiency, using the Uniform Energy Factor (UEF).",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "How it saves",
+     "Consider"
+    ],
+    "rows": [
+     [
+      "Heat pump (hybrid) electric",
+      "Moves heat from the air into the tank",
+      "Needs space and airflow; cools the room; condensate drain"
+     ],
+     [
+      "Condensing gas storage",
+      "Recovers heat from exhaust",
+      "PVC venting and condensate drain"
+     ],
+     [
+      "Gas tankless (condensing)",
+      "Heats only when used; no standby loss",
+      "Gas line and venting upgrades; descaling"
+     ],
+     [
+      "Solar with backup",
+      "Sun preheats water",
+      "Roof suitability; higher upfront cost"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Picking one"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Check what fuel and venting you have now.",
+     "Size by first-hour rating (tank) or flow and temperature rise (tankless).",
+     "Compare UEF for the same draw pattern.",
+     "Ask your utility and state about rebates and check federal tax credit rules."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Hard water:",
+    "text": "scale lowers efficiency in every type. See our maintenance guide on flushing and descaling."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do high efficiency water heaters save money?",
+    "a": "Usually on energy bills; payback depends on price, fuel rates and use."
+   },
+   {
+    "q": "When do the new federal standards start?",
+    "a": "DOE set compliance from May 6, 2029 for the 2024 consumer water heater rule."
+   }
+  ],
+  "sources": [
+   "US DOE — Final rule, consumer water heater standards (Federal Register, May 6, 2024; compliance from May 6, 2029)",
+   "ENERGY STAR — Residential water heater key product criteria",
+   "US DOE Energy Saver — Sizing a New Water Heater (first-hour rating; tankless flow rate and temperature rise)"
+  ],
+  "tools": [
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Gas water heaters",
+    "href": "home-gas-water-heaters.dc.html"
+   },
+   {
+    "label": "Tankless water heaters",
+    "href": "home-tankless-water-heaters.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-cleanouts.dc.html": {
+  "h1": "Plumbing Cleanouts: Sewer Cleanout, Drain Cleanout and Septic Cleanout",
+  "lead": "A cleanout is a capped access fitting on a drain or sewer line that lets a plumber run a cable or camera without removing toilets or cutting pipe.",
+  "answer": "Under the International Plumbing Code, cleanouts are required near the junction of the building drain and building sewer, at intervals of not more than 100 feet on horizontal drains, and at certain changes of direction, with clearance left for rodding. Many homes also have an outdoor two-way cleanout near the foundation.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "The exterior cleanout sits on the building sewer just outside the house."
+   },
+   {
+    "t": "h2",
+    "text": "Where to look"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Outside near the foundation, in line with the main stack: a 3–4 inch capped pipe at grade.",
+     "In the basement or crawl space where the main drain leaves the house.",
+     "At the base of stacks or behind access panels.",
+     "Garage floors or slab homes: a flush cap in the floor."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Using it safely"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Stop using water in the house first.",
+     "Loosen the cap slowly — a full line can be under pressure and sewage can surge out.",
+     "Leave cable and jetting to a professional for main-line clogs.",
+     "Replace a cracked or missing cap so debris and pests stay out."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Septic tank cleanouts and lids:",
+    "text": "the access ports on a septic tank are not a homeowner cleanout. Gases inside can kill; leave them to a septic professional."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Sewage safety:",
+    "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do all houses have a sewer cleanout?",
+    "a": "Most newer homes do; some older homes lack an accessible one, and a plumber can add one."
+   },
+   {
+    "q": "What size is a sewer cleanout?",
+    "a": "Commonly 3 or 4 inches on the building drain and sewer."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §708 — cleanouts (100-ft spacing, building drain/sewer junction, direction changes, access clearance)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sewer & main drain cleaning",
+    "href": "home-sewer-cleaning.dc.html"
+   },
+   {
+    "label": "Main sewer line clog",
+    "href": "home-main-sewer-clog.dc.html"
+   },
+   {
+    "label": "Sewer backup: what to do",
+    "href": "home-sewer-backup.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "sep-how-it-works.dc.html": {
+  "h1": "How a Conventional Septic System Works: Tank, D-Box and Drain Field",
+  "lead": "A conventional septic system has two main parts: a watertight tank where solids settle and break down, and a drain field where the liquid effluent soaks into the soil and is treated as it percolates.",
+  "answer": "Wastewater flows by gravity into the tank. Heavy solids sink as sludge, fats and light material float as scum, and the clearer middle layer flows out past a baffle and effluent filter to a distribution box, which splits it among perforated pipes in the drain field. Soil microbes do most of the final treatment.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Original cross-section of a conventional gravity system, not to scale."
+   },
+   {
+    "t": "image",
+    "src": "/images/septic-system-diagram-tank-distribution-box-drain-field.webp",
+    "alt": "Septic system diagram: house sewer, two-compartment septic tank, distribution box and drain field trenches under the lawn",
+    "caption": "A conventional septic system: wastewater settles in the tank, then effluent flows through the distribution box into the drain field for soil treatment.",
+    "w": 740,
+    "h": 416
+   },
+   {
+    "t": "h2",
+    "text": "The parts and their jobs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "What it does"
+    ],
+    "rows": [
+     [
+      "House sewer",
+      "Carries all household wastewater to the tank"
+     ],
+     [
+      "Inlet baffle",
+      "Slows incoming flow and directs it down"
+     ],
+     [
+      "Tank",
+      "Settles solids; bacteria partly digest them"
+     ],
+     [
+      "Outlet baffle + effluent filter",
+      "Keeps scum and solids in the tank"
+     ],
+     [
+      "Distribution box",
+      "Splits effluent evenly among lines"
+     ],
+     [
+      "Drain field",
+      "Soil filters and treats effluent"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What keeps it working"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Regular inspection and pumping before solids reach the outlet.",
+     "Spreading water use through the week.",
+     "Keeping vehicles, structures and roof water off the drain field.",
+     "Only toilet paper and human waste in toilets."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Gases inside can kill within minutes, and lids can collapse. Inspections and pumping are professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a septic system last?",
+    "a": "It varies with design, soil, use and maintenance; good care is the biggest factor you control."
+   },
+   {
+    "q": "Do septic tanks need additives?",
+    "a": "EPA does not recommend relying on additives; regular pumping and inspection are what matter."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "US EPA Onsite Wastewater Treatment Systems Manual"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Drain field anatomy",
+    "href": "sep-drain-field-anatomy.dc.html"
+   },
+   {
+    "label": "Two-compartment tanks & effluent filters",
+    "href": "sep-effluent-filter.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "sep-tank-sizes.dc.html": {
+  "h1": "Septic Tank Sizes: 500, 750, 1,000 and 1,500 Gallon Tanks Explained",
+  "lead": "Septic tanks are sized by the number of bedrooms in the home, not by square footage or the number of people living there today.",
+  "answer": "State rules set the minimum liquid capacity. Many states require about 1,000 gallons for a three-bedroom home and more for each added bedroom — but the exact numbers differ by state, and your permit is what governs your system.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "State rule",
+     "≤3 bedrooms",
+     "4 bedrooms",
+     "Larger homes"
+    ],
+    "rows": [
+     [
+      "Minnesota Rules 7080.1930",
+      "1,000 gal",
+      "1,500 gal (4–5 BR)",
+      "2,000 gal for 6–7 BR"
+     ],
+     [
+      "Nevada NAC 444.8306",
+      "1,000 gal",
+      "1,200 gal",
+      "1,500 gal for 5–6 BR, +150 gal per extra BR"
+     ],
+     [
+      "Washington WAC 246-272A-0232",
+      "900 gal",
+      "1,000 gal",
+      "+250 gal per extra BR"
+     ],
+     [
+      "Nebraska (UNL Extension)",
+      "1,000 gal minimum",
+      "1,250 gal",
+      "+250 gal for a whirlpool tub"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Your local rule may differ:",
+    "text": "these are published minimums from the cited rules, checked Dec 13, 2026. Your state or county may differ or have changed; the permit for your property is the authority."
+   },
+   {
+    "t": "h2",
+    "text": "What changes the size you need"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Number of bedrooms (the occupancy proxy codes use).",
+     "Garbage disposals or large tubs, which some codes add capacity for.",
+     "Two-compartment requirements in some states.",
+     "Local soil and drain-field design."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Small and above-ground tanks"
+   },
+   {
+    "t": "p",
+    "text": "500- and 750-gallon tanks are below most current residential minimums for a whole house; they appear on older or seasonal properties and some cabins, where the local health department decides what is allowed. Above-ground tanks are generally holding or specialty installations, not a substitute for a permitted system."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Tank volume is measured as liquid capacity below the outlet."
+   },
+   {
+    "t": "cta",
+    "title": "Estimate for your home",
+    "text": "The planner shows common sizing logic and reminds you to confirm with your permit.",
+    "links": [
+     {
+      "label": "Septic tank size planner",
+      "href": "tool-septic-size.dc.html"
+     },
+     {
+      "label": "Septic rules in your state",
+      "href": "StatePage.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How big is a 1,000-gallon septic tank?",
+    "a": "Dimensions vary by manufacturer and shape; check the tank maker’s spec sheet."
+   },
+   {
+    "q": "Can I install a bigger tank than required?",
+    "a": "Often yes, with a permit; a bigger tank does not replace pumping."
+   }
+  ],
+  "sources": [
+   "Minnesota Rules 7080.1930 — septic tank capacity",
+   "Nevada NAC 444.8306 — septic tank capacity",
+   "Washington WAC 246-272A-0232 — septic tank sizing",
+   "University of Nebraska–Lincoln Extension — Septic Tank Design",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   },
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Concrete vs plastic tanks",
+    "href": "sep-tank-materials.dc.html"
+   },
+   {
+    "label": "Holding tanks & above-ground tanks",
+    "href": "sep-holding-tanks.dc.html"
+   },
+   {
+    "label": "Septic installation cost",
+    "href": "cost-septic-installation.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "sep-additives.dc.html": {
+  "h1": "Septic Tank Treatments and Additives: Do They Work?",
+  "lead": "Septic tank treatments are biological or chemical products sold to “boost” bacteria or break down solids.",
+  "answer": "EPA does not recommend relying on additives and does not endorse individual products. A healthy tank already contains the bacteria it needs; some chemical additives can push solids into the drain field. Regular pumping, inspection and careful use are what protect the system.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Biological additives",
+      "t": "Claim to add bacteria or enzymes; a working tank already has them."
+     },
+     {
+      "h": "Chemical additives",
+      "t": "Some can harm bacteria or move solids into the field."
+     },
+     {
+      "h": "What works",
+      "t": "Pumping on schedule, effluent filter care, water conservation."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Check local rules:",
+    "text": "some states restrict certain additive types."
+   },
+   {
+    "t": "cta",
+    "title": "Do this instead",
+    "text": "Plan pumping and inspection.",
+    "links": [
+     {
+      "label": "Pumping planner",
+      "href": "tool-septic-pumping.dc.html"
+     },
+     {
+      "label": "Septic-safe habits",
+      "href": "sep-safe-products.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need to add yeast or bacteria after pumping?",
+    "a": "No — household waste restores the bacteria naturally."
+   },
+   {
+    "q": "Can additives replace pumping?",
+    "a": "No."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic-safe products",
+    "href": "sep-safe-products.dc.html"
+   },
+   {
+    "label": "Septic cleaning service",
+    "href": "sep-cleaning-service.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-inline.dc.html": {
+  "h1": "Inline Water Filters: For Fridges, Ice Makers and Single Lines",
+  "lead": "An inline filter is a sealed cartridge installed in a single water line — commonly the supply to a refrigerator, ice maker or coffee machine.",
+  "answer": "They mainly improve taste and odor (chlorine) unless certified for more. Install with the arrow in the flow direction, use proper fittings, and check that a fridge with its own internal filter does not need — or prohibit — an extra inline filter.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "Shut off the supply valve before installing",
+     "Match fitting size and type",
+     "Flush per instructions to clear carbon fines and air",
+     "Date the cartridge; replace on the rated schedule"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Fridge warranty:",
+    "text": "some refrigerator makers specify only their own filters; follow the appliance manual."
+   },
+   {
+    "t": "cta",
+    "title": "Find the right cartridge",
+    "text": "Look up filter types by appliance.",
+    "links": [
+     {
+      "label": "Filter compatibility finder",
+      "href": "FilterFinder.dc.html"
+     },
+     {
+      "label": "Filter replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use an inline filter instead of the fridge filter?",
+    "a": "Only if the refrigerator allows a bypass plug — check its manual."
+   },
+   {
+    "q": "Do inline filters reduce pressure?",
+    "a": "Some flow loss is normal; a big drop means it needs replacing."
+   }
+  ],
+  "sources": [
+   "NSF certified drinking water treatment unit listings (info.nsf.org)",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   },
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-faucet-mount.dc.html": {
+  "h1": "Faucet-Mount Water Filters: Fit, Certification and Cartridge Life",
+  "lead": "Faucet-mount filters screw onto the faucet spout and divert water through a cartridge when switched to “filter”.",
+  "answer": "They are inexpensive and easy to install, but do not fit pull-down or many designer faucets, and cartridges have small capacities. For lead, EPA advises choosing filters certified to NSF/ANSI 53 for lead reduction (and 42 for particulates).",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/e795192e84a85b61c15d1c58225ae84e",
+    "alt": "Faucet-mounted water filter attached to a chrome kitchen faucet, water running. Labels: Faucet-mount filter, Filtered water, Kitchen faucet.",
+    "caption": "Faucet-mounted water filter attached to a chrome kitchen faucet, water running. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Check the faucet thread and shape compatibility list",
+     "Confirm the certification for your contaminant",
+     "Replace cartridges by gallons or indicator, whichever comes first",
+     "Use cold water only unless the maker says otherwise"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Faucet-mount vs other point-of-use types."
+   },
+   {
+    "t": "cta",
+    "title": "Plan replacements",
+    "text": "Get a reminder schedule.",
+    "links": [
+     {
+      "label": "Filter replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     },
+     {
+      "label": "Filter compatibility finder",
+      "href": "FilterFinder.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do faucet filters reduce lead?",
+    "a": "Models certified to NSF/ANSI 53 for lead do; check the listing."
+   },
+   {
+    "q": "What is a filtered water faucet?",
+    "a": "Usually a separate faucet for an under-sink filter or RO system."
+   }
+  ],
+  "sources": [
+   "US EPA — How to identify filters certified to reduce lead (June 2024)",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Lead in water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Under-sink filters",
+    "href": "filt-under-sink-carbon.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
  }
 }

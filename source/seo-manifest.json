@@ -1437,8 +1437,8 @@
  },
  "sep-how-it-works.dc.html": {
   "url": "/septic/how-a-septic-system-works",
-  "meta_title": "How a Septic System Works: Tank, D-Box & Drain Field",
-  "meta_description": "How a conventional gravity septic system treats household wastewater — the tank’s three layers, baffles, effluent filter, distribution box and drain field.",
+  "meta_title": "How a Septic System Works: Tank, Field and Soil",
+  "meta_description": "How a septic system works step by step: tank layers, baffles and effluent filter, distribution box, drain field and soil treatment, and failures.",
   "h1": "How a Conventional Septic System Works: Tank, D-Box and Drain Field",
   "primary_keyword": "how does a septic system work",
   "volume": 4400,
@@ -1446,7 +1446,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/how-a-septic-system-works",
   "cpc": 0.17
@@ -1629,8 +1629,8 @@
  },
  "sep-home-buying.dc.html": {
   "url": "/septic/septic-inspection-home-buying",
-  "meta_title": "Septic Inspection When Buying or Selling a Home",
-  "meta_description": "What a septic inspection for a home sale should include, records to request, and state or county rules that may require one.",
+  "meta_title": "Septic Inspection When Buying a House: What to Expect",
+  "meta_description": "Septic inspection for home buyers: visual vs full inspection, what inspectors check, records to request, reading the report and negotiating repairs.",
   "h1": "Buying or Selling a Home With a Septic System: Inspection Checklist",
   "primary_keyword": "septic inspection",
   "volume": 4400,
@@ -1638,7 +1638,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-inspection-home-buying",
   "cpc": null
@@ -3488,8 +3488,8 @@
  },
  "sep-additives.dc.html": {
   "url": "/septic/septic-tank-additives-treatment",
-  "meta_title": "Septic Tank Treatments & Additives: Do They Help?",
-  "meta_description": "What septic tank treatment products claim, what EPA says about additives, possible harms to the drain field, and what actually keeps a septic system healthy.",
+  "meta_title": "Septic Tank Additives and Treatments: Do They Work?",
+  "meta_description": "Do septic additives work? EPA guidance, biological vs chemical additives, why some harm the drain field, what actually keeps a tank healthy, and state rules.",
   "h1": "Septic Tank Treatments and Additives: Do They Work?",
   "primary_keyword": "septic tank treatment",
   "volume": 3600,
@@ -3497,7 +3497,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-tank-additives-treatment",
   "cpc": null
@@ -3600,8 +3600,8 @@
  },
  "wq-tap-water-safety.dc.html": {
   "url": "/water-quality/is-tap-water-safe",
-  "meta_title": "Is Tap Water Safe to Drink? How to Check Your Water",
-  "meta_description": "How to check whether your tap water is safe: your utility’s Consumer Confidence Report and notices, lead from plumbing, and well tests.",
+  "meta_title": "Is Tap Water Safe to Drink? How to Check Yours",
+  "meta_description": "How to tell if your tap water is safe: read your Consumer Confidence Report, check notices and lead service lines, test a private well, and filter.",
   "h1": "Is Tap Water Safe to Drink? How to Check Your City or Well Water",
   "primary_keyword": "is drinking water from the faucet safe",
   "volume": 4400,
@@ -3609,7 +3609,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/is-tap-water-safe",
   "cpc": null
@@ -3760,8 +3760,8 @@
  },
  "filt-softener-installation.dc.html": {
   "url": "/water-filtration/installing-a-water-softener",
-  "meta_title": "Installing a Water Softener: Steps & Requirements",
-  "meta_description": "What a water softener installation involves: location, bypass, drain with air gap, power, outdoor taps, start-up programming and when to hire a plumber.",
+  "meta_title": "Installing a Water Softener: Steps, Parts, Code Notes",
+  "meta_description": "How a water softener is installed: location, bypass valve, drain line and air gap, brine overflow, which lines stay hard, programming and sanitizing.",
   "h1": "Installing a Water Softener: Steps, Requirements and Code Considerations",
   "primary_keyword": "installing a water softener",
   "volume": 4400,
@@ -3769,7 +3769,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/installing-a-water-softener",
   "cpc": null
@@ -3792,8 +3792,8 @@
  },
  "sep-tank-sizes.dc.html": {
   "url": "/septic/septic-tank-sizes",
-  "meta_title": "Septic Tank Sizes: 1,000 vs 1,500 Gallon & Code Minimums",
-  "meta_description": "How septic tank size is set by bedrooms under state codes, real minimums from four states, typical tank dimensions and why you cannot just pick a smaller tank.",
+  "meta_title": "Septic Tank Sizes: 1,000 Gallon and Up by Bedrooms",
+  "meta_description": "Septic tank sizes explained: how states size by bedrooms, common 1,000 gallon tanks, finding your tank size, materials and pumping frequency.",
   "h1": "Septic Tank Sizes: 500, 750, 1,000 and 1,500 Gallon Tanks Explained",
   "primary_keyword": "1000 gallon septic tank",
   "volume": 4400,
@@ -3801,7 +3801,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-tank-sizes"
  },
@@ -4092,8 +4092,8 @@
  },
  "filt-countertop.dc.html": {
   "url": "/water-filtration/countertop-water-filters",
-  "meta_title": "Countertop Water Filters: What to Know",
-  "meta_description": "How countertop water filters work (faucet-connected and gravity), what NSF/ANSI certifications to look for, capacity, cartridge life and limits.",
+  "meta_title": "Countertop Water Filters: Types, Certification, Upkeep",
+  "meta_description": "Countertop water filters compared: gravity, faucet-diverter and countertop RO units, certifications, capacity, cost per gallon and upkeep.",
   "h1": "Countertop Water Filters: Types, Certifications and Upkeep",
   "primary_keyword": "best countertop water filter",
   "volume": 4400,
@@ -4101,7 +4101,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/countertop-water-filters"
  },
@@ -4122,8 +4122,8 @@
  },
  "filt-faucet-mount.dc.html": {
   "url": "/water-filtration/faucet-mount-water-filters",
-  "meta_title": "Faucet-Mount Water Filters Explained",
-  "meta_description": "How faucet-mount filters work, faucet compatibility, NSF/ANSI 42 and 53 claims including lead, cartridge capacity and when to choose under-sink instead.",
+  "meta_title": "Faucet-Mount Water Filters: Fit, Certification, Upkeep",
+  "meta_description": "Faucet-mount water filters: which faucets fit, adapters, lead certification, cartridge capacity, flow, cold water only, and alternatives.",
   "h1": "Faucet-Mount Water Filters: Fit, Certification and Cartridge Life",
   "primary_keyword": "filtered water faucet",
   "volume": 3600,
@@ -4131,14 +4131,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/faucet-mount-water-filters"
  },
  "filt-inline.dc.html": {
   "url": "/water-filtration/inline-water-filters",
-  "meta_title": "Inline Water Filters: Where They Fit",
-  "meta_description": "What inline water filters are, how they are used on refrigerator and ice-maker lines, certification, flow direction and replacement.",
+  "meta_title": "Inline Water Filters: Fridge, Ice Maker, RV, Faucet",
+  "meta_description": "Where inline water filters are used (fridge and ice-maker lines, RV hoses, under-sink), fitting sizes, flow direction, certification and changes.",
   "h1": "Inline Water Filters: For Fridges, Ice Makers and Single Lines",
   "primary_keyword": "in line water filter",
   "volume": 3600,
@@ -4146,7 +4146,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/inline-water-filters"
  },
@@ -4182,8 +4182,8 @@
  },
  "filt-rainwater.dc.html": {
   "url": "/water-filtration/rainwater-filtration",
-  "meta_title": "Rainwater Collection & Filtration Guide",
-  "meta_description": "How rainwater collection systems are filtered and disinfected, CDC cautions about drinking rainwater, first-flush diverters, tank materials and state rules.",
+  "meta_title": "Rainwater Filtration: Treating Collected Rain for Use",
+  "meta_description": "How to filter and disinfect rainwater: first flush, screening, sediment and carbon filtration, UV disinfection, testing, and treatment by use.",
   "h1": "Rainwater Filtration: First-Flush, Storage, Filters and Disinfection",
   "primary_keyword": "water filtration for rainwater",
   "volume": 4400,
@@ -4191,7 +4191,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/rainwater-filtration"
  },
@@ -4317,8 +4317,8 @@
  },
  "home-unclog-sink.dc.html": {
   "url": "/maintenance/unclog-a-sink-septic-safe",
-  "meta_title": "How to Unclog a Kitchen Sink (Septic-Safe)",
-  "meta_description": "Safe ways to clear a clogged kitchen or bathroom sink — plunger, trap cleaning, hand snake — and why EPA advises septic owners to avoid chemical drain openers.",
+  "meta_title": "How to Unclog a Kitchen Sink Without Harsh Chemicals",
+  "meta_description": "Unclog a kitchen sink safely: plunging a double sink, cleaning the P-trap, hand snakes, disposal jams, septic-safe methods and main-line signs.",
   "h1": "How to Unclog a Kitchen Sink Safely (Including on Septic)",
   "primary_keyword": "how to unclog a kitchen sink",
   "volume": 4400,
@@ -4326,7 +4326,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/unclog-a-sink-septic-safe"
  },
@@ -4482,8 +4482,8 @@
  },
  "home-cleanouts.dc.html": {
   "url": "/maintenance/plumbing-cleanouts",
-  "meta_title": "Sewer & Drain Cleanout: What It Is & Where to Find It",
-  "meta_description": "What a plumbing cleanout is, where codes require them, how to find your sewer cleanout, and why you should not open a septic tank cleanout yourself.",
+  "meta_title": "Plumbing Cleanouts: Where They Are and How to Use Them",
+  "meta_description": "What a sewer cleanout is, where to find yours (indoor, outdoor, two-way), how plumbers use it for snaking and camera inspection, safe opening, and adding one.",
   "h1": "Plumbing Cleanouts: Sewer Cleanout, Drain Cleanout and Septic Cleanout",
   "primary_keyword": "cleanout",
   "volume": 4400,
@@ -4491,7 +4491,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/plumbing-cleanouts"
  },
@@ -4647,8 +4647,8 @@
  },
  "home-toilet-flange.dc.html": {
   "url": "/maintenance/toilet-flanges",
-  "meta_title": "Toilet Flange Height: On Top of or Flush With the Floor?",
-  "meta_description": "What a toilet (closet) flange does, why it belongs on top of the finished floor, flange types, and fixing a low or broken flange.",
+  "meta_title": "Toilet Flange (Closet Flange): Types, Height, Repair",
+  "meta_description": "Toilet flange types and materials, correct height above the finished floor, repair rings and spacers, wax vs wax-free seals, and replacement signs.",
   "h1": "Toilet Flange (Closet Flange): Height, Types and Replacement",
   "primary_keyword": "closet flange",
   "volume": 4400,
@@ -4656,7 +4656,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/toilet-flanges"
  },
@@ -4752,8 +4752,8 @@
  },
  "home-high-efficiency-water-heaters.dc.html": {
   "url": "/maintenance/high-efficiency-water-heaters",
-  "meta_title": "High Efficiency Water Heater Options Compared",
-  "meta_description": "Heat pump, condensing gas, tankless and solar water heaters compared, ENERGY STAR criteria, and the federal standards starting in 2029.",
+  "meta_title": "High-Efficiency Water Heaters: Heat Pump, Condensing",
+  "meta_description": "High-efficiency water heater types — heat pump, condensing gas, tankless — UEF ratings explained, space and venting needs, climate fit and 2029 DOE standards.",
   "h1": "High-Efficiency Water Heaters: Heat Pump, Condensing Gas and Tankless",
   "primary_keyword": "high efficiency water heater",
   "volume": 4400,
@@ -4761,7 +4761,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/high-efficiency-water-heaters"
  },
@@ -5097,8 +5097,8 @@
  },
  "filt-tankless-ro.dc.html": {
   "url": "/water-filtration/tankless-reverse-osmosis",
-  "meta_title": "Tankless RO System: Pros, Cons & What to Check",
-  "meta_description": "How tankless reverse osmosis works (high-flow membranes and booster pumps), pros and cons vs tank RO, power and drain needs, waste ratio and NSF/ANSI 58 checks.",
+  "meta_title": "Tankless Reverse Osmosis Systems: Pros, Cons, Setup",
+  "meta_description": "How tankless RO systems work, flow rate in GPD vs faucet flow, waste ratio, power and space needs, filter changes, and how they compare with tank RO systems.",
   "h1": "Tankless Reverse Osmosis Systems: How They Work and Trade-Offs",
   "primary_keyword": "tankless ro system",
   "volume": 4400,
@@ -5106,7 +5106,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/tankless-reverse-osmosis"
  },

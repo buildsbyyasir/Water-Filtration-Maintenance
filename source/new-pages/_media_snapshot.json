@@ -587,5 +587,136 @@
  "home-sump-pump-sizing.dc.html": [],
  "sep-repair-replacement.dc.html": [],
  "sep-choosing-company.dc.html": [],
- "brand-everydrop.dc.html": []
+ "brand-everydrop.dc.html": [],
+ "filt-softener-installation.dc.html": [],
+ "sep-home-buying.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-tank-inspection-scum-sludge-layers-baffles.webp",
+   "alt": "Septic tank inspection cutaway: riser lid, inlet baffle, scum layer, sludge layer and outlet baffle",
+   "caption": "What a septic inspector checks inside the tank: scum and sludge depths and the condition of the inlet and outlet baffles.",
+   "w": 737,
+   "h": 414
+  }
+ ],
+ "filt-countertop.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/d1f58b21f0a1f08dfe615f0c0db32668",
+   "alt": "Countertop water filter beside a kitchen sink, connected to the faucet with a diverter. Labels: Countertop filter, Faucet diverter, Filtered water.",
+   "caption": "Countertop water filter beside a kitchen sink, connected to the faucet with a diverter. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Countertop is one of six common point-of-use types."
+  }
+ ],
+ "wq-tap-water-safety.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/is-tap-water-safe-annual-water-quality-report.webp",
+   "alt": "Annual water quality report beside a kitchen tap and a glass of tap water",
+   "caption": "Your utility’s annual water quality report shows what was found in your tap water and how it compares with EPA limits.",
+   "w": 1375,
+   "h": 773
+  }
+ ],
+ "filt-rainwater.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/0656a3f3f573e69cd534639e500e4a98",
+   "alt": "Residential rainwater harvesting tank with downspout, first-flush diverter and covered inlet beside a house. Labels: Gutter and downspout, First-flush diverter, Covered storage tank, Outlet to treatment.",
+   "caption": "Residential rainwater harvesting tank with downspout, first-flush diverter and covered inlet beside a house. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/a814bdd3a60026be945aff4225f803a1",
+   "alt": "Rainwater collection: roof and gutters, first-flush diverter, covered storage tank, then sediment and carbon filters and UV disinfection.",
+   "caption": "Roof to tap: first flush, storage, filtration, disinfection."
+  },
+  {
+   "t": "image",
+   "src": "/images/rainwater-harvesting-system.webp",
+   "alt": "Rainwater harvesting: roof, gutter, downspout and storage tank feeding a garden hose",
+   "caption": "Rainwater harvesting: roof, gutter, downspout and storage tank feeding a garden hose.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "filt-tankless-ro.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Classic tank RO; tankless units replace the tank with a high-flow membrane and pump."
+  }
+ ],
+ "home-unclog-sink.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/de889705dc66f3f1b7017d1c7991b2c9",
+   "alt": "Under-sink P-trap removed into a bucket, hand snake beside it. Labels: P-trap (removed), Bucket, Hand drain snake.",
+   "caption": "Under-sink P-trap removed into a bucket, hand snake beside it. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-toilet-flange.dc.html": [],
+ "home-high-efficiency-water-heaters.dc.html": [],
+ "home-cleanouts.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "The exterior cleanout sits on the building sewer just outside the house."
+  }
+ ],
+ "sep-how-it-works.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Original cross-section of a conventional gravity system, not to scale."
+  },
+  {
+   "t": "image",
+   "src": "/images/septic-system-diagram-tank-distribution-box-drain-field.webp",
+   "alt": "Septic system diagram: house sewer, two-compartment septic tank, distribution box and drain field trenches under the lawn",
+   "caption": "A conventional septic system: wastewater settles in the tank, then effluent flows through the distribution box into the drain field for soil treatment.",
+   "w": 740,
+   "h": 416
+  }
+ ],
+ "sep-tank-sizes.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Tank volume is measured as liquid capacity below the outlet."
+  }
+ ],
+ "sep-additives.dc.html": [],
+ "filt-inline.dc.html": [],
+ "filt-faucet-mount.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/e795192e84a85b61c15d1c58225ae84e",
+   "alt": "Faucet-mounted water filter attached to a chrome kitchen faucet, water running. Labels: Faucet-mount filter, Filtered water, Kitchen faucet.",
+   "caption": "Faucet-mounted water filter attached to a chrome kitchen faucet, water running. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Faucet-mount vs other point-of-use types."
+  }
+ ]
 }
