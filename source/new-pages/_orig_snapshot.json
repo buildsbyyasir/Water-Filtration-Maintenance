@@ -27574,5 +27574,1627 @@
   ],
   "proTitle": "Find a licensed septic professional",
   "proCta": "Get septic service quotes"
+ },
+ "prob-bacteria-positive.dc.html": {
+  "h1": "Coliform or E. coli Positive Well Test: What to Do",
+  "lead": "Total coliform bacteria indicate that surface water or contamination may be reaching your water. E. coli specifically indicates fecal contamination and needs immediate action.",
+  "answer": "Stop drinking the water untreated, use bottled water for drinking, cooking, brushing teeth and infant formula, and contact your local or state health department. Then find and fix the source, disinfect the well under professional or health-department guidance, and retest before drinking it again.",
+  "chips": [
+   [
+    "urgent",
+    "URGENT · WATER SAFETY"
+   ],
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Stop drinking untreated tap water.",
+    "Use bottled water for drinking, cooking, brushing teeth, ice and infant formula.",
+    "Call your local or state health department and follow its instructions.",
+    "If advised, boil water at a rolling boil for 1 minute (3 minutes above 6,500 ft) for microbial safety only.",
+    "Arrange a confirmation test at a state-certified laboratory."
+   ],
+   "doNot": "rely on boiling for chemical contaminants, mix bleach with other chemicals, or drink the water again until a follow-up test is clear."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Coliform vs E. coli"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Result",
+     "What it indicates",
+     "Urgency"
+    ],
+    "rows": [
+     [
+      "Total coliform — absent",
+      "No indicator bacteria detected in this sample",
+      "Keep testing yearly"
+     ],
+     [
+      "Total coliform — present",
+      "A pathway for contamination may exist",
+      "Act promptly; retest"
+     ],
+     [
+      "E. coli — present",
+      "Fecal contamination",
+      "Immediate action"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Finding the source"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Damaged or missing well cap, cracked casing or poor grading around the wellhead.",
+     "Flooding or surface water pooling near the well.",
+     "Nearby septic system, livestock or manure.",
+     "Recent well or pump work without disinfection."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "After disinfection"
+   },
+   {
+    "t": "p",
+    "text": "Shock chlorination is usually done by a well professional or with health-department instructions. Retest at a state-certified laboratory after the chlorine has been flushed — and test again later to confirm the problem has not returned."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "UV disinfection can act as an ongoing barrier, but only after the source is fixed and with clear, pre-treated water."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does boiling make the water safe?",
+    "a": "Boiling at a rolling boil for one minute (three minutes above 6,500 feet) inactivates bacteria. It does not remove chemicals such as nitrate, arsenic or lead, and can concentrate them."
+   },
+   {
+    "q": "Can I shock chlorinate myself?",
+    "a": "Some health departments publish instructions, but chlorine handling is hazardous. Use a well professional or follow official instructions exactly."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "CDC — Making water safe in an emergency (boil-water guidance)",
+   "US EPA — Private Drinking Water Wells",
+   "Your state health department’s private well program"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Cloudy water",
+    "href": "prob-cloudy-water.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-mcl-vs-smcl.dc.html": {
+  "h1": "EPA Drinking Water Standards: MCL vs SMCL vs Action Level",
+  "lead": "EPA uses several kinds of numbers for drinking water, and they mean different things.",
+  "answer": "MCLs are enforceable health-based limits for public water systems; MCLGs are non-enforceable health goals; SMCLs are non-enforceable guidelines for taste, odor and appearance; action levels (lead and copper) trigger treatment requirements. Private wells are not covered by these rules, but the numbers are useful benchmarks.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Term",
+     "Meaning",
+     "Enforceable?"
+    ],
+    "rows": [
+     [
+      "MCLG",
+      "Health goal with margin of safety",
+      "No"
+     ],
+     [
+      "MCL",
+      "Maximum Contaminant Level",
+      "Yes (public water)"
+     ],
+     [
+      "Treatment technique / action level",
+      "Required actions when exceeded (e.g. lead, copper)",
+      "Yes (public water)"
+     ],
+     [
+      "MRDL",
+      "Maximum residual disinfectant level",
+      "Yes (public water)"
+     ],
+     [
+      "SMCL",
+      "Secondary guideline for aesthetics",
+      "No"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "See your numbers",
+    "text": "The analyzer labels each result by the type of standard that applies.",
+    "links": [
+     {
+      "label": "Analyze my test",
+      "href": "ReportAnalyzer.dc.html"
+     },
+     {
+      "label": "Read a CCR",
+      "href": "wq-ccr.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do MCLs apply to my well?",
+    "a": "Not legally, but they are widely used benchmarks; your state may add guidance."
+   },
+   {
+    "q": "Is below the MCL always safe?",
+    "a": "MCLs balance health and feasibility; MCLGs show the health goal."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "US EPA — Secondary Drinking Water Standards"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Consumer Confidence Reports",
+    "href": "wq-ccr.dc.html"
+   },
+   {
+    "label": "Read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-2wire-3wire.dc.html": {
+  "h1": "2-Wire vs 3-Wire Submersible Well Pump Motors and Control Boxes",
+  "lead": "Submersible motors come in 2-wire designs, with starting components built into the motor, and 3-wire designs, which use an above-ground control box for starting components.",
+  "answer": "With a 3-wire pump the control box can be serviced without pulling the pump; with a 2-wire pump everything is down the well. Replacement motors, control boxes and wiring must match the manufacturer’s specifications — this is licensed electrical work.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "2-wire",
+     "3-wire"
+    ],
+    "rows": [
+     [
+      "Starting components",
+      "In the motor",
+      "In a control box"
+     ],
+     [
+      "Visible control box",
+      "No",
+      "Yes"
+     ],
+     [
+      "Service of start parts",
+      "Pull the pump",
+      "At the box"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to tell"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "A control box labeled with the pump’s horsepower and voltage indicates 3-wire.",
+     "Count the insulated conductors (plus ground) only from the label or documentation — do not open live boxes."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Do not open:",
+    "text": "control boxes and pressure switches carry line voltage and capacitors can hold charge. Use a licensed pump technician."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is 3-wire better?",
+    "a": "Each has trade-offs; the choice is usually made with the pump."
+   },
+   {
+    "q": "Can I replace a control box myself?",
+    "a": "This is electrical work; hire a licensed professional."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Submersible vs jet pumps",
+    "href": "well-submersible-vs-jet.dc.html"
+   },
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "sep-disposal-softener.dc.html": {
+  "h1": "Garbage Disposals and Water Softener Discharge on a Septic System",
+  "lead": "Garbage disposals add food solids that settle in the tank; water softeners send regeneration brine and rinse water to the drain.",
+  "answer": "A disposal usually means more frequent pumping, and some codes require larger tanks. For softener discharge, follow the softener manufacturer, your septic professional and local rules — some jurisdictions regulate where regeneration water may go.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Garbage disposals"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Add solids and grease to the tank.",
+     "Shorten pumping intervals — the planner accounts for this.",
+     "Composting food scraps is a septic-friendly alternative."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Softener regeneration water"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Adds a volume of water at regeneration time.",
+     "Efficient, demand-initiated valves reduce volume and salt.",
+     "Local rules may restrict discharge; check with your county."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Check the impact",
+    "text": "Estimate your pumping interval with and without a disposal.",
+    "links": [
+     {
+      "label": "Septic pumping planner",
+      "href": "tool-septic-pumping.dc.html"
+     },
+     {
+      "label": "Salt calculator",
+      "href": "tool-salt.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I have a softener with a septic system?",
+    "a": "Many homes do. Ask your septic professional and follow local rules."
+   },
+   {
+    "q": "Does a disposal require a bigger tank?",
+    "a": "Some codes require extra capacity; check yours."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "Water Quality Association — hardness and treatment technical resources",
+   "County health department rules"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic-safe habits",
+    "href": "sep-safe-products.dc.html"
+   },
+   {
+    "label": "Softening explained",
+    "href": "tr-ion-exchange-softening.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "brand-viqua.dc.html": {
+  "h1": "VIQUA UV Systems: Class A vs Class B Models, Lamps and Pretreatment",
+  "lead": "VIQUA makes ultraviolet (UV) disinfection systems for private wells and other water supplies.",
+  "answer": "VIQUA owner’s manuals state that certain models (for instance the PRO series and H/K models) are certified to NSF/ANSI 55 Class A, while other lines are non-certified or Class B. VIQUA requires lamp replacement after about 9,000 hours (roughly yearly) and a sediment prefilter of at least 5 microns nominal upstream.",
+  "chips": [
+   [
+    "info",
+    "Brand guide · UV"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "VIQUA: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Class A models",
+      "PRO10, PRO20, PRO30, PRO50 and H, K, H+, K+ (per owner’s manual)",
+      "VIQUA PRO owner’s manual"
+     ],
+     [
+      "Class B / non-certified",
+      "A, B4, C4, D4, E4, F4 lines are non-certified or Class B",
+      "VIQUA owner’s manual (D4/E4/F4)"
+     ],
+     [
+      "Lamp life",
+      "Replace after ~9,000 hours (about one year)",
+      "VIQUA lamp replacement sheet"
+     ],
+     [
+      "Seasonal homes",
+      "Lamp annually, or every two years if seasonal use; drain chamber before freezing",
+      "VIQUA lamp replacement sheet"
+     ],
+     [
+      "Pretreatment",
+      "At least one 5-micron nominal sediment filter upstream",
+      "VIQUA PRO10 performance data sheet"
+     ],
+     [
+      "Flow basis",
+      "Published flows at 95% UVT; NSF-validated models at 70% UVT",
+      "VIQUA catalog"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+    "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+    "caption": "Typical whole-house UV layout — original schematic. Follow your model’s manual."
+   },
+   {
+    "t": "h2",
+    "text": "Why Class matters"
+   },
+   {
+    "t": "p",
+    "text": "NSF/ANSI 55 Class A systems are designed to disinfect microbiologically unsafe water; Class B systems are for supplemental treatment of water already considered safe. Use our UV guide and sizing tool before choosing."
+   },
+   {
+    "t": "h2",
+    "text": "Owner tasks"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Replace the lamp on schedule — visible blue light does not prove adequate UV output.",
+     "Clean or replace the quartz sleeve as the manual directs.",
+     "Keep the prefilter changed; iron, hardness and turbidity reduce UV performance.",
+     "Disinfect plumbing and retest after lamp outages or repairs."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and UV hazard:",
+    "text": "disconnect power before service and never look at a lit UV lamp."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use a generic replacement lamp?",
+    "a": "VIQUA states non-genuine lamps can damage the controller and may not deliver equal UV dose; use the lamp listed in your manual."
+   },
+   {
+    "q": "Does UV remove chemicals?",
+    "a": "No. UV inactivates microorganisms only."
+   }
+  ],
+  "sources": [
+   "VIQUA — PRO series owner’s manual (NSF/ANSI 55 Class A)",
+   "VIQUA — UV lamp and quartz sleeve replacement instructions",
+   "VIQUA — UVMAX Pro10 performance data sheet (California Water Boards device listing)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "UV sizing & pretreatment",
+    "href": "tool-uv-sizing.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "UV disinfection explained",
+    "href": "tr-uv-disinfection.dc.html"
+   },
+   {
+    "label": "Coliform or E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "well-decommissioning.dc.html": {
+  "h1": "Decommissioning and Plugging Abandoned Water Wells",
+  "lead": "An abandoned or unused well is an open pathway for contamination into the aquifer — and an open hole can be a fall hazard.",
+  "answer": "States generally require unused wells to be properly decommissioned (plugged) by a licensed contractor with approved sealing materials, and the work recorded. Check your state’s rules.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/abandoned-well-decommissioning-grout-seal-diagram.webp",
+    "alt": "Abandoned well decommissioning: old well casing cut below grade and filled with a grout seal down to the aquifer",
+    "caption": "Properly sealing an abandoned well: the casing is cut below grade and the bore is filled with grout so surface water cannot reach the aquifer.",
+    "w": 868,
+    "h": 488
+   },
+   {
+    "t": "h2",
+    "text": "Why it matters"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Protects groundwater for you and neighbors.",
+     "Removes a safety hazard.",
+     "Often required at property sale or when a new well is drilled."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What professionals do"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Remove pump and debris.",
+     "Fill the well with approved sealing materials.",
+     "File a decommissioning record with the state."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Hazard:",
+    "text": "cover and mark any open well immediately and keep children away."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I fill an old well myself?",
+    "a": "Most states require licensed contractors and specific materials."
+   },
+   {
+    "q": "How do I find old wells?",
+    "a": "Old pipes, depressions or records; the state well database may help."
+   }
+  ],
+  "sources": [
+   "National Ground Water Association — well owner resources",
+   "State well decommissioning rules",
+   "US EPA — Private Drinking Water Wells"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Well anatomy",
+    "href": "well-anatomy.dc.html"
+   },
+   {
+    "label": "Well rules by state",
+    "href": "hub-states.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "well-sand-silt.dc.html": {
+  "h1": "Sand, Silt and Grit in Private Well Water",
+  "lead": "Sand and silt in well water wear out pumps, valves and appliances and clog filters.",
+  "answer": "Sand often means the pump is pulling too hard for the well, the screen or casing has failed, or the water level has dropped. A spin-down sediment filter protects plumbing, but the source needs a well professional’s diagnosis.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Pump too large",
+      "t": "High flow draws sediment from the formation."
+     },
+     {
+      "h": "Screen or casing failure",
+      "t": "Lets sand into the well."
+     },
+     {
+      "h": "Low water level",
+      "t": "Pump intake near sediment."
+     },
+     {
+      "h": "New well",
+      "t": "Development may not be complete."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Fixes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Spin-down sediment filter after the pressure tank.",
+     "Reduce pump flow or reposition the pump (professional).",
+     "Screen or casing repair."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Also test:",
+    "text": "turbidity that appears after rain may indicate surface water — test for bacteria."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Will a sediment filter fix sand?",
+    "a": "It protects the house but does not fix the source."
+   },
+   {
+    "q": "Can sand damage the pump?",
+    "a": "Yes, abrasive sand shortens pump life."
+   }
+  ],
+  "sources": [
+   "National Ground Water Association — well owner resources",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Well yield calculator",
+    "href": "tool-well-yield.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   },
+   {
+    "label": "Water turbidity",
+    "href": "wq-turbidity.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "well-shock-chlorination.dc.html": {
+  "h1": "Shock Chlorination of a Private Well: When It Is Needed and Who Should Do It",
+  "lead": "Shock chlorination uses a strong chlorine solution to disinfect a well and plumbing after bacterial contamination, flooding or well work.",
+  "answer": "It is a temporary fix: it kills bacteria present now but does not stop new contamination. Find the cause first, have the procedure done by a well professional or follow your health department’s instructions exactly, then retest before drinking.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/well-shock-chlorination-steps.webp",
+    "alt": "Shock chlorination steps for a well: bypass filters, add chlorine, recirculate, run taps, let it stand, flush away from the septic system, retest",
+    "caption": "Shock chlorination in order. Flush the chlorinated water onto gravel or a road edge, away from the septic system and drain field.",
+    "w": 1280,
+    "h": 719
+   },
+   {
+    "t": "h2",
+    "text": "When it is used"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Positive coliform test (after finding the cause)",
+     "After flooding",
+     "After pump or well repairs",
+     "New wells before use"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Process overview"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Identify and fix the contamination pathway.",
+     "Bypass or protect treatment equipment as directed.",
+     "Introduce and circulate the chlorine solution per the official procedure.",
+     "Allow the required contact time.",
+     "Flush thoroughly away from septic systems and sensitive areas.",
+     "Retest at a certified lab."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Chemical hazard:",
+    "text": "concentrated chlorine causes burns and dangerous gases if mixed with other chemicals. Use protective equipment and follow official instructions; we do not publish dosing."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long after shock chlorination can I test?",
+    "a": "Follow the lab and health department; testing too soon can give false results."
+   },
+   {
+    "q": "Will it fix sulfur bacteria?",
+    "a": "It can reduce them temporarily; recurring problems need professional treatment."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "State health department well disinfection procedures",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Coliform or E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   },
+   {
+    "label": "Well cap & wellhead",
+    "href": "well-cap-wellhead.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "prob-water-filter-leak.dc.html": {
+  "h1": "Leaking Water Filter Housing: Stop the Leak Safely",
+  "lead": "Most filter-housing leaks come from a twisted, dry or damaged O-ring, a cross-threaded or cracked housing, or the wrong cartridge size.",
+  "answer": "Shut off the water to the filter and relieve the pressure before touching the housing. Then inspect and reseat the O-ring. A cracked housing must be replaced, not tightened.",
+  "chips": [
+   [
+    "urgent",
+    "URGENT · ACTIVE LEAK"
+   ],
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Close the valve before the filter, or the main shut-off valve.",
+    "On a well with no isolation valve, switch off the well-pump breaker.",
+    "Press the housing’s pressure-relief button (if fitted) or open a tap after the filter.",
+    "Move valuables and electrical items away from water; use towels or a wet-vac.",
+    "Photograph the leak and the cartridge label for repair or warranty."
+   ],
+   "doNot": "unscrew a housing while it is pressurized, stand in water near electrical outlets, or tighten a cracked housing."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "O-ring problems",
+      "t": "Twisted, dry, nicked or missing O-rings are the most common cause."
+     },
+     {
+      "h": "Cracked housing",
+      "t": "Over-tightening, freezing or age can crack the sump or cap."
+     },
+     {
+      "h": "Wrong cartridge",
+      "t": "A cartridge of the wrong length or end-cap style prevents a seal."
+     },
+     {
+      "h": "Fitting leak",
+      "t": "Leaks at the inlet or outlet threads need resealing."
+     }
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/filter-housing-o-ring.webp",
+    "alt": "Filter housing O-ring seated in its groove before the sump is tightened",
+    "caption": "Filter housing O-ring seated in its groove before the sump is tightened.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Fix the seal"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "With pressure relieved, unscrew the housing with the correct filter wrench.",
+     "Remove the O-ring, clean the groove and inspect for nicks.",
+     "Lightly lubricate with food-grade silicone grease if the manual allows.",
+     "Seat the O-ring flat, refit hand-tight plus the amount the manual specifies.",
+     "Open the inlet slowly and check for drips."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Shut off, relieve pressure, reseat O-ring",
+      "Homeowner",
+      "Follow the housing manual"
+     ],
+     [
+      "Replace cracked housing or fittings",
+      "Manual-guided",
+      "Plumbing connections"
+     ],
+     [
+      "Water damage behind walls",
+      "Licensed pro",
+      "Hidden leaks and mould risk"
+     ]
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · filter housing O-ring seated in its groove · /images/maintenance/filter-housing-o-ring.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I just tighten it more?",
+    "a": "Over-tightening is a common cause of cracked housings. Reseat the O-ring instead."
+   },
+   {
+    "q": "How often should O-rings be replaced?",
+    "a": "Follow the housing manufacturer’s guidance; many recommend inspecting at every cartridge change."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement interval planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water filter clogging",
+    "href": "prob-water-filter-clogging.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "sep-winterizing.dc.html": {
+  "h1": "Preventing Frozen Septic Lines and Winter Septic Problems",
+  "lead": "Frozen septic systems are uncommon when they are well installed and used regularly, but shallow lines, compacted snow and low use can let frost in.",
+  "answer": "Keep a natural insulating cover over the tank and field, avoid compacting snow there, use water regularly, fix dripping fixtures, and call a septic professional if the system freezes — do not use antifreeze or fire to thaw it.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Prevention"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Leave grass longer in autumn and add mulch if advised.",
+     "Keep vehicles and snowmobiles off the area.",
+     "Fix leaky fixtures that trickle cold water.",
+     "Arrange regular use if the home is vacant."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If it freezes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Limit water use.",
+     "Call a septic professional.",
+     "Do not add antifreeze, salt or chemicals.",
+     "Do not light fires or use open flames to thaw."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should I pump my tank before winter?",
+    "a": "Only if it is due; a full tank is less prone to freezing than an empty one in many cases. Ask your professional."
+   },
+   {
+    "q": "Can heat tape help?",
+    "a": "Only where a professional recommends and installs it."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   },
+   {
+    "label": "Drain field anatomy",
+    "href": "sep-drain-field-anatomy.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "prob-bad-water-taste.dc.html": {
+  "h1": "Bad-Tasting Water: Metallic, Salty, Chlorine or Earthy",
+  "lead": "The kind of taste is the best clue. Metallic, salty, chlorine-like and earthy tastes come from very different sources, so treatment chosen without testing often misses.",
+  "answer": "Match the taste below, then test. Chlorine taste on city water is easy to reduce with certified carbon filtration; metallic or salty tastes need testing to find iron, copper, low pH or high dissolved solids.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Taste guide"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Taste",
+     "Common sources",
+     "Test for"
+    ],
+    "rows": [
+     [
+      "Metallic",
+      "Iron, manganese, copper from corrosion, low pH",
+      "Iron, manganese, copper, pH"
+     ],
+     [
+      "Salty",
+      "Chloride or sodium, softener rinse problems, high TDS",
+      "Chloride, sodium, TDS"
+     ],
+     [
+      "Chlorine / bleach",
+      "Utility disinfection",
+      "Usually none — check the utility CCR"
+     ],
+     [
+      "Earthy / musty",
+      "Algae-related compounds, stagnant lines",
+      "Ask the utility; flush lines"
+     ],
+     [
+      "Bitter or soapy",
+      "High alkalinity or TDS",
+      "pH, alkalinity, TDS"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Reference levels:",
+    "text": "EPA secondary guidelines include chloride 250 mg/L, TDS 500 mg/L, copper 1.0 mg/L and pH 6.5–8.5. Copper also has a health-based action level of 1.3 mg/L."
+   },
+   {
+    "t": "h2",
+    "text": "Safe homeowner checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Taste cold water from the kitchen tap and a bathroom tap.",
+     "Compare first-draw water with water after running for a minute.",
+     "If you have a softener, check whether the taste is salty only after regeneration."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Carbon filtration",
+      "t": "Reduces chlorine taste and odor; look for NSF/ANSI 42 certification for that claim."
+     },
+     {
+      "h": "Reverse osmosis",
+      "t": "Lowers dissolved solids and many specific contaminants at one tap."
+     },
+     {
+      "h": "Neutralizing filter",
+      "t": "Raises low pH that causes metallic taste and corrosion."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does my water taste metallic in the morning?",
+    "a": "Water standing in copper or brass overnight can pick up metals, especially if pH is low. Run the tap before drinking and test."
+   },
+   {
+    "q": "Does a softener make water taste salty?",
+    "a": "Softened water contains a little more sodium; a distinctly salty taste usually means a rinse or settings problem."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "US EPA — National Primary Drinking Water Regulations",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water odor",
+    "href": "prob-water-odor.dc.html"
+   },
+   {
+    "label": "Rotten egg smell",
+    "href": "prob-rotten-egg-odor.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "sep-landscaping.dc.html": {
+  "h1": "Landscaping Over a Septic Drain Field: What to Plant and Avoid",
+  "lead": "Plants over a drain field help remove moisture and prevent erosion, but roots and heavy use can damage pipes and compact soil.",
+  "answer": "A shallow-rooted grass cover is usually best. Keep trees and large shrubs well away, avoid vegetable gardens over the field, and never add structures, pavement or heavy equipment.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Do"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Maintain a grass cover.",
+     "Keep roof and surface water flowing away.",
+     "Mark the field boundaries."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Don’t"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Plant trees or water-seeking shrubs nearby.",
+     "Add soil fill or raised beds over lines.",
+     "Drive, park or build over it.",
+     "Install irrigation over the field."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How far should trees be from a drain field?",
+    "a": "It depends on species; ask your septic professional or extension service."
+   },
+   {
+    "q": "Can I grow vegetables over a drain field?",
+    "a": "Generally not recommended."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Drain field anatomy",
+    "href": "sep-drain-field-anatomy.dc.html"
+   },
+   {
+    "label": "Drain field failure",
+    "href": "sep-drain-field-failure.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "sep-tank-materials.dc.html": {
+  "h1": "Concrete vs Plastic vs Fiberglass Septic Tanks",
+  "lead": "Septic tanks are made mainly of precast concrete, polyethylene (plastic) or fiberglass. Each must be approved for use in your state.",
+  "answer": "Concrete is heavy and strong but can crack or corrode at the top over time; plastic and fiberglass are light and corrosion-resistant but must be installed carefully to avoid floating or deforming where groundwater is high. Your installer and local code decide which are allowed.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/230b7bb553c3d0a40c489c779a3bd68a",
+    "alt": "New precast concrete septic tank on a pallet at a job site before installation. Labels: Access openings, Inlet, Outlet, Precast concrete tank.",
+    "caption": "New precast concrete septic tank on a pallet at a job site before installation. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Concrete",
+     "Polyethylene",
+     "Fiberglass"
+    ],
+    "rows": [
+     [
+      "Weight",
+      "Very heavy",
+      "Light",
+      "Light"
+     ],
+     [
+      "Corrosion",
+      "Concrete can deteriorate from gases",
+      "Resistant",
+      "Resistant"
+     ],
+     [
+      "Buoyancy risk",
+      "Low",
+      "Higher — needs anchoring",
+      "Higher — needs anchoring"
+     ],
+     [
+      "Access for install",
+      "Needs heavy equipment",
+      "Easier",
+      "Easier"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What matters more than material"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Approval under your state’s tank standards.",
+     "Correct bedding, backfill and anchoring.",
+     "Watertightness testing where required.",
+     "Risers and secure lids for safe access."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Cost:",
+    "text": "tank and installation cost ranges will appear here only with dated, sourced data; compare itemized quotes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which septic tank lasts longest?",
+    "a": "Lifespan depends more on installation, soil, groundwater and maintenance than material alone."
+   },
+   {
+    "q": "Can a plastic tank float?",
+    "a": "Yes, if empty in high groundwater. Installers anchor them and avoid pumping during saturated conditions."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State onsite wastewater tank standards",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "How septic systems work",
+    "href": "sep-how-it-works.dc.html"
+   },
+   {
+    "label": "Septic risers & lids",
+    "href": "sep-risers-lids.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "prob-pressure-tank-problems.dc.html": {
+  "h1": "Pressure Tank Problems: Waterlogged Tank, Short-Cycling and Leaks",
+  "lead": "When the air cushion in a pressure tank is lost — through a failed diaphragm or bladder or low pre-charge — the tank fills with water, the pump starts and stops rapidly, and the motor can overheat.",
+  "answer": "Signs include the pump clicking on and off every few seconds, pressure swinging quickly, water coming out of the air valve, or a tank that sounds solid when tapped near the top. A tank with a failed bladder needs replacing.",
+  "chips": [
+   [
+    "urgent",
+    "URGENT · PRESSURE TANK"
+   ],
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "If the tank is leaking or a fitting has burst, switch off the well-pump breaker.",
+    "Close the valve between the tank and the house if there is one.",
+    "Open a faucet to relieve pressure.",
+    "Move items away from water and keep away from electrical outlets.",
+    "Call a licensed well or plumbing professional."
+   ],
+   "doNot": "try to loosen fittings or the air valve while the system is pressurized, or keep the pump running against a failed tank."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Signs of trouble"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pump short-cycles — starts and stops within seconds while a tap runs.",
+     "Gauge needle swings rapidly between cut-in and cut-out.",
+     "Water (not air) comes out when the Schrader valve is pressed — power off first.",
+     "Rust, weeping seams or puddles under the tank."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "Air chamber, diaphragm, drawdown volume and Schrader valve."
+   },
+   {
+    "t": "image",
+    "src": "/images/waterlogged-pressure-tank-cutaway.webp",
+    "alt": "Cutaway of a waterlogged well pressure tank with a failed bladder",
+    "caption": "Cutaway of a waterlogged well pressure tank with a failed bladder.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Safe checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Switch off the pump breaker and open a tap until pressure reads zero.",
+     "Check the air pre-charge at the Schrader valve with a tyre gauge.",
+     "Compare with the tank manual — commonly about 2 psi below cut-in.",
+     "If water comes out of the air valve, the diaphragm or bladder has failed."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Observe cycling and gauge",
+      "Homeowner",
+      "No risk"
+     ],
+     [
+      "Check or adjust pre-charge",
+      "Manual-guided",
+      "Power off and tank drained"
+     ],
+     [
+      "Replace the tank",
+      "Licensed pro",
+      "Electrical and plumbing work; weight"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I add air to a waterlogged tank?",
+    "a": "If the bladder is intact, restoring pre-charge per the manual can help. If water comes from the air valve, the tank needs replacing."
+   },
+   {
+    "q": "How big a tank do I need?",
+    "a": "Size it so each pump run meets the pump maker’s minimum run time. The drawdown calculator helps."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "National Ground Water Association — well owner resources"
+  ],
+  "tools": [
+   {
+    "label": "Pressure tank drawdown calculator",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   },
+   {
+    "label": "Well pump sizing estimator",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed pump technician",
+  "proCta": "Get well service quotes"
+ },
+ "brand-ao-smith.dc.html": {
+  "h1": "A. O. Smith Water Treatment: RO Systems, Softeners and Certification Labels",
+  "lead": "A. O. Smith is known for water heaters and also makes water treatment products: filters, softeners and reverse osmosis systems for homeowners and professionals.",
+  "answer": "A. O. Smith documents its PRO AORO-50 reverse osmosis system as tested and certified to NSF/ANSI 58 for claims including lead, copper, arsenic and cysts, and its AOS-HERO-CHR as WQA-certified to NSF/ANSI 42, 53, 58 and 401. Its DFRO800 data sheet notes the system was tested by A. O. Smith to NSF/ANSI 42 but not certified to it — a clear case of why the wording matters.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "A. O. Smith: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "AORO-50 RO",
+      "Tested and certified to NSF/ANSI 58 (lead, copper, arsenic, cysts and more)",
+      "A. O. Smith AORO-50 product page"
+     ],
+     [
+      "AOS-HERO-CHR RO",
+      "WQA certified to NSF/ANSI 42, 53, 58 and 401",
+      "A. O. Smith product page"
+     ],
+     [
+      "AOS-DFRO800",
+      "Tested by A. O. Smith to NSF/ANSI 42; not certified for NSF/ANSI 42",
+      "DFRO800 performance data sheet"
+     ],
+     [
+      "Product range",
+      "Filters, softeners/conditioners, RO; PRO line for professionals",
+      "A. O. Smith water treatment pages"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Water heaters and treatment"
+   },
+   {
+    "t": "p",
+    "text": "If you have an A. O. Smith water heater, the anode rod and softened water affect each other. Use the anode advisor and follow the heater manual."
+   },
+   {
+    "t": "cta",
+    "title": "Related tools",
+    "text": "Plan your heater and RO maintenance.",
+    "links": [
+     {
+      "label": "Anode rod advisor",
+      "href": "tool-anode-rod.dc.html"
+     },
+     {
+      "label": "RO performance analyzer",
+      "href": "ROAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is every A. O. Smith filter certified?",
+    "a": "No — check each model’s data sheet; some are certified, some are “tested to” a standard."
+   },
+   {
+    "q": "Who installs A. O. Smith PRO products?",
+    "a": "The PRO line is sold through water treatment professionals."
+   }
+  ],
+  "sources": [
+   "A. O. Smith — AORO-50 reverse osmosis product page",
+   "A. O. Smith — AOS-HERO-CHR product page",
+   "A. O. Smith — AOS-DFRO800 performance data sheet",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Rotten-egg odor",
+    "href": "prob-rotten-egg-odor.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
  }
 }

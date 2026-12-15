@@ -224,7 +224,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/bad-water-taste",
   "cpc": 0.0
@@ -288,7 +288,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/water-filter-leak",
   "cpc": 9.8
@@ -383,7 +383,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/pressure-tank-problems",
   "cpc": 6.5
@@ -447,7 +447,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/coliform-e-coli-positive",
   "cpc": 0.78
@@ -1453,8 +1453,8 @@
  },
  "sep-tank-materials.dc.html": {
   "url": "/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks",
-  "meta_title": "Concrete vs Plastic vs Fiberglass Septic Tanks Compared",
-  "meta_description": "Compare concrete, polyethylene and fiberglass septic tanks on weight, durability, buoyancy, installation and what your local code allows.",
+  "meta_title": "Concrete vs Plastic vs Fiberglass Septic Tanks",
+  "meta_description": "Septic tank materials compared: concrete, polyethylene and fiberglass — strength, weight, cracking and corrosion, flotation risk, and lifespan.",
   "h1": "Concrete vs Plastic vs Fiberglass Septic Tanks",
   "primary_keyword": "septic tank materials",
   "volume": 50,
@@ -1462,7 +1462,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks",
   "cpc": 0.0
@@ -1597,8 +1597,8 @@
  },
  "sep-disposal-softener.dc.html": {
   "url": "/septic/garbage-disposal-and-water-softener-septic",
-  "meta_title": "Garbage Disposal & Softener Backwash on Septic Systems",
-  "meta_description": "How garbage disposals add solids to septic tanks, and what to know about water softener regeneration water discharging to a septic system.",
+  "meta_title": "Garbage Disposals and Water Softeners on Septic",
+  "meta_description": "Using a garbage disposal or water softener with a septic system: extra solids and pumping, softener brine research, local rules, and options.",
   "h1": "Garbage Disposals and Water Softener Discharge on a Septic System",
   "primary_keyword": "garbage disposal septic",
   "volume": 140,
@@ -1606,15 +1606,15 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/garbage-disposal-and-water-softener-septic",
   "cpc": 0.6
  },
  "sep-landscaping.dc.html": {
   "url": "/septic/landscaping-over-drain-field",
-  "meta_title": "Landscaping Over a Drain Field: Safe Plants & Roots",
-  "meta_description": "What you can plant over a septic drain field, why grass is best, which trees and shrubs to keep away, and what not to build.",
+  "meta_title": "Landscaping Over a Septic Drain Field: Do and Don’t",
+  "meta_description": "Landscaping over a septic drain field: grasses and shallow-rooted plants, trees to avoid, no gardens or hardscape, and protecting access lids.",
   "h1": "Landscaping Over a Septic Drain Field: What to Plant and Avoid",
   "primary_keyword": "landscaping over septic field",
   "volume": 50,
@@ -1622,7 +1622,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/landscaping-over-drain-field",
   "cpc": 0.0
@@ -1645,8 +1645,8 @@
  },
  "sep-winterizing.dc.html": {
   "url": "/septic/winterizing-septic-systems",
-  "meta_title": "Winter Septic Care: Preventing Frozen Lines",
-  "meta_description": "Why septic lines freeze, how to prevent it with snow cover, mulch and steady use, and what to do if your system freezes.",
+  "meta_title": "Winterizing a Septic System and Preventing Freezing",
+  "meta_description": "Prevent a frozen septic system: insulation, snow cover, steady water use, fixing leaks, protecting pumps and lines, and what to do if it freezes.",
   "h1": "Preventing Frozen Septic Lines and Winter Septic Problems",
   "primary_keyword": "frozen septic system",
   "volume": 70,
@@ -1654,7 +1654,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/winterizing-septic-systems",
   "cpc": 0.0
@@ -1693,8 +1693,8 @@
  },
  "well-2wire-3wire.dc.html": {
   "url": "/well-water/2-wire-vs-3-wire-well-pumps",
-  "meta_title": "2-Wire vs 3-Wire Well Pumps & Control Boxes",
-  "meta_description": "The difference between 2-wire and 3-wire submersible pump motors, what a control box does, and why replacements must match.",
+  "meta_title": "2-Wire vs 3-Wire Well Pumps: Differences and Service",
+  "meta_description": "2-wire vs 3-wire submersible well pumps: where the start components live, how to tell which you have, pros and cons, service access and replacement tips.",
   "h1": "2-Wire vs 3-Wire Submersible Well Pump Motors and Control Boxes",
   "primary_keyword": "3 wire well pump",
   "volume": 170,
@@ -1702,7 +1702,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/2-wire-vs-3-wire-well-pumps",
   "cpc": 0.9
@@ -1789,8 +1789,8 @@
  },
  "well-shock-chlorination.dc.html": {
   "url": "/well-water/shock-chlorination",
-  "meta_title": "Well Shock Chlorination: When & Who Should Do It",
-  "meta_description": "When a private well needs shock chlorination, what the process involves, safety precautions, and why retesting afterwards is essential.",
+  "meta_title": "Shock Chlorination of a Well: When and How",
+  "meta_description": "Shock chlorination of a private well: when to do it, why it is temporary, process overview, bypassing equipment, flushing, safety, retesting.",
   "h1": "Shock Chlorination of a Private Well: When It Is Needed and Who Should Do It",
   "primary_keyword": "shock chlorination",
   "volume": 110,
@@ -1798,7 +1798,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/shock-chlorination",
   "cpc": 0.66
@@ -1837,8 +1837,8 @@
  },
  "well-sand-silt.dc.html": {
   "url": "/well-water/sand-in-well-water",
-  "meta_title": "Sand in Well Water: Causes & Fixes",
-  "meta_description": "Sand in well water can come from a worn screen, an oversized pump, low water levels or a new well. Causes, risks to equipment and fixes.",
+  "meta_title": "Sand in Well Water: Causes, Fixes and Filters",
+  "meta_description": "Why there is sand or silt in your well water: pump overdrawing, failed screen or casing, new wells, and fixes from spin-down filters to well rehabilitation.",
   "h1": "Sand, Silt and Grit in Private Well Water",
   "primary_keyword": "sand in well water",
   "volume": 110,
@@ -1846,7 +1846,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/sand-in-well-water",
   "cpc": 0.85
@@ -1869,8 +1869,8 @@
  },
  "well-decommissioning.dc.html": {
   "url": "/well-water/decommissioning-abandoned-wells",
-  "meta_title": "Abandoned Well Decommissioning: Why & How",
-  "meta_description": "Unused wells can contaminate groundwater and cause injuries. Why proper plugging matters, who does it and what state rules require.",
+  "meta_title": "Decommissioning Abandoned Wells: Why and How",
+  "meta_description": "Why unused wells must be decommissioned (plugged), risks of open wells, what a licensed contractor does, records to file, and finding old wells.",
   "h1": "Decommissioning and Plugging Abandoned Water Wells",
   "primary_keyword": "well decommissioning",
   "volume": 110,
@@ -1878,7 +1878,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/decommissioning-abandoned-wells",
   "cpc": 7.35
@@ -2165,7 +2165,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/mcl-vs-smcl",
   "cpc": 6.1
@@ -3010,7 +3010,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/viqua",
   "cpc": 1.86
@@ -3138,7 +3138,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/ao-smith",
   "cpc": 2.82

@@ -4066,5 +4066,275 @@
   "name": "septic-safe-toilet-paper-bathroom",
   "alt": "Roll of toilet paper and trash can for wipes in a bathroom on a septic system",
   "brief": "Real-looking photo: toilet paper holder, small lidded bin labeled for wipes. No brand."
+ },
+ {
+  "page": "prob-bacteria-positive.dc.html",
+  "url": "/problems/coliform-e-coli-positive",
+  "after": "After disinfection",
+  "kind": "diagram",
+  "name": "positive-bacteria-test-action-plan",
+  "alt": "Positive well bacteria test action plan: switch to safe water, inspect wellhead, find source, shock chlorinate, flush, retest, consider UV",
+  "brief": "Seven-step flow with icons and loop back to retest. Mobile vertical."
+ },
+ {
+  "page": "prob-bacteria-positive.dc.html",
+  "url": "/problems/coliform-e-coli-positive",
+  "after": "Common entry points",
+  "kind": "image",
+  "name": "well-cap-inspection-cracked-vent",
+  "alt": "Inspecting a well cap for cracks and missing vent screen",
+  "brief": "Real-looking close-up: old well cap with gap and damaged screen. No brand."
+ },
+ {
+  "page": "wq-mcl-vs-smcl.dc.html",
+  "url": "/water-quality/mcl-vs-smcl",
+  "after": "",
+  "kind": "diagram",
+  "name": "mcl-mclg-smcl-health-advisory-compared",
+  "alt": "Drinking water standards compared: MCLG goal, MCL enforceable limit, SMCL aesthetic guideline, health advisory",
+  "brief": "Four-level ladder graphic with definitions and enforceability tags. Mobile."
+ },
+ {
+  "page": "wq-mcl-vs-smcl.dc.html",
+  "url": "/water-quality/mcl-vs-smcl",
+  "after": "Examples of secondary standards",
+  "kind": "image",
+  "name": "stained-fixtures-secondary-contaminants",
+  "alt": "Bathroom sink with rust and dark mineral staining from secondary contaminants",
+  "brief": "Real-looking photo: white sink with orange and black staining. No brand."
+ },
+ {
+  "page": "well-2wire-3wire.dc.html",
+  "url": "/well-water/2-wire-vs-3-wire-well-pumps",
+  "after": "How to tell",
+  "kind": "diagram",
+  "name": "two-wire-vs-three-wire-well-pump-wiring",
+  "alt": "2-wire vs 3-wire well pump wiring: pressure switch directly to pump vs pressure switch to control box to pump",
+  "brief": "Two simple wiring schematics with color-coded conductors. Mobile stacked."
+ },
+ {
+  "page": "well-2wire-3wire.dc.html",
+  "url": "/well-water/2-wire-vs-3-wire-well-pumps",
+  "after": "How to tell",
+  "kind": "image",
+  "name": "well-pump-control-box-cover-closed",
+  "alt": "Well pump control box for a 3-wire pump mounted near a pressure tank",
+  "brief": "Real-looking photo: gray metal box on wall with conduit to switch. No brand."
+ },
+ {
+  "page": "sep-disposal-softener.dc.html",
+  "url": "/septic/garbage-disposal-and-water-softener-septic",
+  "after": "Softener regeneration water",
+  "kind": "diagram",
+  "name": "disposal-and-softener-discharge-to-septic",
+  "alt": "Garbage disposal solids and water softener brine entering a septic tank, with alternative softener discharge route",
+  "brief": "House cutaway with disposal and softener lines to tank; dashed alternative drain route for brine where allowed. Mobile."
+ },
+ {
+  "page": "sep-disposal-softener.dc.html",
+  "url": "/septic/garbage-disposal-and-water-softener-septic",
+  "after": "Practical options",
+  "kind": "image",
+  "name": "kitchen-sink-garbage-disposal-unit",
+  "alt": "Garbage disposal unit under a kitchen sink",
+  "brief": "Real-looking photo: disposal unit with drain connections in cabinet. No brand."
+ },
+ {
+  "page": "brand-viqua.dc.html",
+  "url": "/products/brands/viqua",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "uv-lamp-and-quartz-sleeve-replacement",
+  "alt": "UV lamp and quartz sleeve replacement: power off, remove lamp, clean or replace sleeve, reinstall with new O-rings",
+  "brief": "Step graphic with UV chamber, lamp, sleeve and O-rings. No brand. Mobile."
+ },
+ {
+  "page": "brand-viqua.dc.html",
+  "url": "/products/brands/viqua",
+  "after": "Verify a certification claim",
+  "kind": "image",
+  "name": "uv-lamp-quartz-sleeve-on-workbench",
+  "alt": "UV lamp and quartz sleeve removed from a water disinfection system",
+  "brief": "Real-looking photo: long UV lamp and glass sleeve on towel, gloves. No brand."
+ },
+ {
+  "page": "well-decommissioning.dc.html",
+  "url": "/well-water/decommissioning-abandoned-wells",
+  "after": "What professionals do",
+  "kind": "diagram",
+  "name": "abandoned-well-contamination-pathway-and-plug",
+  "alt": "Abandoned well risk and fix: open casing lets surface contaminants reach the aquifer; plugging with grout seals the pathway",
+  "brief": "Two cross-sections: open old well with arrows of runoff down; plugged well filled with grout/bentonite. Mobile stacked."
+ },
+ {
+  "page": "well-decommissioning.dc.html",
+  "url": "/well-water/decommissioning-abandoned-wells",
+  "after": "Finding old wells on your property",
+  "kind": "image",
+  "name": "old-abandoned-well-casing-in-field",
+  "alt": "Old abandoned steel well casing sticking out of the ground in a field",
+  "brief": "Real-looking photo: rusty pipe in grass. No people."
+ },
+ {
+  "page": "well-sand-silt.dc.html",
+  "url": "/well-water/sand-in-well-water",
+  "after": "Fixes",
+  "kind": "diagram",
+  "name": "sand-entering-well-causes",
+  "alt": "How sand enters a well: pump set too low or oversized, damaged screen, corroded casing, unstable formation",
+  "brief": "Well cross-section with numbered sand entry points. Mobile."
+ },
+ {
+  "page": "well-sand-silt.dc.html",
+  "url": "/well-water/sand-in-well-water",
+  "after": "Filters that help",
+  "kind": "image",
+  "name": "spin-down-sediment-filter-with-sand",
+  "alt": "Clear spin-down sediment filter with sand collected at the bottom",
+  "brief": "Real-looking photo: transparent housing with sand layer, flush valve. No brand."
+ },
+ {
+  "page": "well-shock-chlorination.dc.html",
+  "url": "/well-water/shock-chlorination",
+  "after": "Process overview",
+  "kind": "diagram",
+  "name": "well-shock-chlorination-process",
+  "alt": "Well shock chlorination process: bypass treatment, add chlorine to well, recirculate, run each tap until chlorine smell, wait, flush, retest",
+  "brief": "Numbered process around a well and house sketch. Mobile vertical."
+ },
+ {
+  "page": "well-shock-chlorination.dc.html",
+  "url": "/well-water/shock-chlorination",
+  "after": "Safety",
+  "kind": "image",
+  "name": "well-cap-removed-for-disinfection",
+  "alt": "Well cap removed to add chlorine solution during well disinfection",
+  "brief": "Real-looking photo: open casing top, cap set aside, gloved hand with funnel. No brand."
+ },
+ {
+  "page": "prob-water-filter-leak.dc.html",
+  "url": "/problems/water-filter-leak",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "filter-housing-leak-points",
+  "alt": "Filter housing leak points: housing O-ring, cracked sump, threaded inlet and outlet ports, pressure release button",
+  "brief": "Exploded filter housing with numbered leak points. Mobile."
+ },
+ {
+  "page": "prob-water-filter-leak.dc.html",
+  "url": "/problems/water-filter-leak",
+  "after": "DIY or professional?",
+  "kind": "image",
+  "name": "filter-housing-o-ring-lubrication",
+  "alt": "Lubricating a filter housing O-ring with food-grade silicone grease",
+  "brief": "Real-looking close-up: fingers applying grease to black O-ring in groove. No brand."
+ },
+ {
+  "page": "sep-winterizing.dc.html",
+  "url": "/septic/winterizing-septic-systems",
+  "after": "If it freezes",
+  "kind": "diagram",
+  "name": "septic-system-freeze-points",
+  "alt": "Septic system freeze points: building sewer, tank inlet, pump chamber and force main, drain field laterals with thin snow cover",
+  "brief": "System cutaway with frost line and snowflake icons at vulnerable points; insulation mulch layer. Mobile."
+ },
+ {
+  "page": "sep-winterizing.dc.html",
+  "url": "/septic/winterizing-septic-systems",
+  "after": "Seasonal or vacant homes",
+  "kind": "image",
+  "name": "snow-covered-yard-over-septic-field",
+  "alt": "Snow-covered back yard over a septic drain field with an undisturbed snow layer",
+  "brief": "Real-looking winter photo: smooth snow over lawn, riser lids visible. No people."
+ },
+ {
+  "page": "prob-bad-water-taste.dc.html",
+  "url": "/problems/bad-water-taste",
+  "after": "Treatment options",
+  "kind": "diagram",
+  "name": "bad-water-taste-causes-map",
+  "alt": "Bad water taste causes: chlorine, metallic, salty, earthy or musty, bitter — with likely sources and tests",
+  "brief": "Taste wheel with five segments and source icons. Mobile."
+ },
+ {
+  "page": "prob-bad-water-taste.dc.html",
+  "url": "/problems/bad-water-taste",
+  "after": "Treatment options",
+  "kind": "image",
+  "name": "person-tasting-tap-water-kitchen",
+  "alt": "Glass of tap water held at a kitchen sink for a taste check",
+  "brief": "Real-looking photo: hand holding glass near faucet; no face. No brand."
+ },
+ {
+  "page": "sep-landscaping.dc.html",
+  "url": "/septic/landscaping-over-drain-field",
+  "after": "Don’t",
+  "kind": "diagram",
+  "name": "drain-field-landscaping-zones",
+  "alt": "Drain field landscaping zones: grass over field, shallow-rooted plants at edges, trees kept well away, no structures or driveways",
+  "brief": "Plan view of yard with field outline and planting zones; tree icons outside a buffer labeled “check local guidance”. Mobile."
+ },
+ {
+  "page": "sep-landscaping.dc.html",
+  "url": "/septic/landscaping-over-drain-field",
+  "after": "Plant choices",
+  "kind": "image",
+  "name": "drain-field-lawn-with-perennial-border",
+  "alt": "Septic drain field lawn with a shallow-rooted perennial border at the edge",
+  "brief": "Real-looking photo: open lawn with low flowers along edge, no trees nearby. No people."
+ },
+ {
+  "page": "sep-tank-materials.dc.html",
+  "url": "/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks",
+  "after": "What matters more than material",
+  "kind": "diagram",
+  "name": "septic-tank-material-failure-modes",
+  "alt": "Septic tank material failure modes: concrete top corrosion and cracks, plastic deformation, fiberglass cracking, flotation in high groundwater",
+  "brief": "Three tank cutaways with failure illustrations. Mobile stacked."
+ },
+ {
+  "page": "sep-tank-materials.dc.html",
+  "url": "/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks",
+  "after": "What matters more than material",
+  "kind": "image",
+  "name": "fiberglass-septic-tank-before-install",
+  "alt": "Fiberglass septic tank on a job site before installation",
+  "brief": "Real-looking photo: ribbed fiberglass tank on ground beside excavation. No logos."
+ },
+ {
+  "page": "prob-pressure-tank-problems.dc.html",
+  "url": "/problems/pressure-tank-problems",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "pressure-tank-waterlogged-short-cycling",
+  "alt": "Waterlogged pressure tank: no air cushion causes pump short cycling and rapid pressure swings",
+  "brief": "Two tank cutaways (healthy air/water vs waterlogged) with gauge sawtooth graph. Mobile stacked."
+ },
+ {
+  "page": "prob-pressure-tank-problems.dc.html",
+  "url": "/problems/pressure-tank-problems",
+  "after": "DIY or professional?",
+  "kind": "image",
+  "name": "tapping-pressure-tank-to-find-water-line",
+  "alt": "Tapping the side of a well pressure tank to find where water and air meet",
+  "brief": "Real-looking photo: knuckles knocking on blue tank side. No brand."
+ },
+ {
+  "page": "brand-ao-smith.dc.html",
+  "url": "/products/brands/ao-smith",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "ro-certification-lookup-steps",
+  "alt": "How to verify an RO certification: find model number, search NSF or WQA listing, confirm standard and contaminant claims",
+  "brief": "Four-step graphic with magnifier icon. No brand. Mobile."
+ },
+ {
+  "page": "brand-ao-smith.dc.html",
+  "url": "/products/brands/ao-smith",
+  "after": "Questions before buying any RO system",
+  "kind": "image",
+  "name": "under-sink-ro-with-tank-and-faucet",
+  "alt": "Under-sink RO system with storage tank and dedicated faucet above",
+  "brief": "Real-looking photo: cabinet open showing RO, faucet on sink. No brand."
  }
 ]

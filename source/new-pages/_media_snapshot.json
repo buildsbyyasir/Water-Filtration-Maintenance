@@ -1571,5 +1571,89 @@
    "h": 810
   }
  ],
- "sep-safe-products.dc.html": []
+ "sep-safe-products.dc.html": [],
+ "prob-bacteria-positive.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "UV disinfection can act as an ongoing barrier, but only after the source is fixed and with clear, pre-treated water."
+  }
+ ],
+ "wq-mcl-vs-smcl.dc.html": [],
+ "well-2wire-3wire.dc.html": [],
+ "sep-disposal-softener.dc.html": [],
+ "brand-viqua.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+   "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+   "caption": "Typical whole-house UV layout — original schematic. Follow your model’s manual."
+  }
+ ],
+ "well-decommissioning.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/abandoned-well-decommissioning-grout-seal-diagram.webp",
+   "alt": "Abandoned well decommissioning: old well casing cut below grade and filled with a grout seal down to the aquifer",
+   "caption": "Properly sealing an abandoned well: the casing is cut below grade and the bore is filled with grout so surface water cannot reach the aquifer.",
+   "w": 868,
+   "h": 488
+  }
+ ],
+ "well-sand-silt.dc.html": [],
+ "well-shock-chlorination.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/well-shock-chlorination-steps.webp",
+   "alt": "Shock chlorination steps for a well: bypass filters, add chlorine, recirculate, run taps, let it stand, flush away from the septic system, retest",
+   "caption": "Shock chlorination in order. Flush the chlorinated water onto gravel or a road edge, away from the septic system and drain field.",
+   "w": 1280,
+   "h": 719
+  }
+ ],
+ "prob-water-filter-leak.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/filter-housing-o-ring.webp",
+   "alt": "Filter housing O-ring seated in its groove before the sump is tightened",
+   "caption": "Filter housing O-ring seated in its groove before the sump is tightened.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · filter housing O-ring seated in its groove · /images/maintenance/filter-housing-o-ring.webp"
+  }
+ ],
+ "sep-winterizing.dc.html": [],
+ "prob-bad-water-taste.dc.html": [],
+ "sep-landscaping.dc.html": [],
+ "sep-tank-materials.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/230b7bb553c3d0a40c489c779a3bd68a",
+   "alt": "New precast concrete septic tank on a pallet at a job site before installation. Labels: Access openings, Inlet, Outlet, Precast concrete tank.",
+   "caption": "New precast concrete septic tank on a pallet at a job site before installation. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "prob-pressure-tank-problems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "Air chamber, diaphragm, drawdown volume and Schrader valve."
+  },
+  {
+   "t": "image",
+   "src": "/images/waterlogged-pressure-tank-cutaway.webp",
+   "alt": "Cutaway of a waterlogged well pressure tank with a failed bladder",
+   "caption": "Cutaway of a waterlogged well pressure tank with a failed bladder.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "brand-ao-smith.dc.html": []
 }
