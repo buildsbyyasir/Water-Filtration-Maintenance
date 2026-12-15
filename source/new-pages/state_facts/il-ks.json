@@ -1,0 +1,40 @@
+{
+"illinois": {
+ "testing": [["Bacteria and nitrate", "Most local health departments can test for coliform bacteria and nitrate; IDPH says many provide an affordable sampling kit.", "Illinois EPA — Where to Get Help", "https://epa.illinois.gov/topics/drinking-water/private-well-users/where-to-get-help.html"],
+             ["Metals and other chemicals", "Commercial labs test for metals and other contaminants; IDPH can help you choose a lab.", "IDPH — Private Well Testing", "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"],
+             ["New or repaired wells", "IDPH recommends testing all new wells and wells that have been repaired; bottles are available from local health departments.", "IDPH — Well Sampling for Coliform & Nitrate", "https://dph.illinois.gov/topics-services/environmental-health-protection/private-water/well-sampling-coliform-nitrate"]],
+ "records": [["Contractor licensing", "IDPH licenses water well and pump installation contractors and regulates construction, modification and sealing of water wells, working with 90 local health departments.", "IDPH — Private Water & Closed Loop Wells", "https://dph.illinois.gov/topics-services/environmental-health-protection/private-water.html"],
+             ["Well logs", "The Illinois State Water Survey advises keeping a well file; the well log, with well depth, may be available from your local health department.", "IDPH — Reminder to private well owners (Apr 30, 2024)", "https://dph.illinois.gov/resource-center/news/2024/april/2024-04-30---idhp-state-water-survey-remind-private-well-owners.html"]],
+ "local": ["Illinois EPA advises owners of sand point or large-diameter dug or bored wells near where pesticides were mixed, loaded or stored to ask their local health department about pesticide testing.",
+           "IDPH and the Illinois State Water Survey encourage well owners to take the free Private Well Class."],
+ "local_src": [["Illinois EPA — Well Water Testing", "https://epa.illinois.gov/topics/drinking-water/private-well-users/well-water-testing.html"], ["Illinois Lt. Governor — Well owner reminder", "https://ltgov.illinois.gov/news/press-release.29952.html"]]
+},
+"indiana": {
+ "testing": [["Recommended testing", "The Indiana Department of Health recommends, at minimum, annual testing of private wells.", "IDOH — Well Water Quality and Testing", "https://in.gov/health/eph/well-water-quality-and-testing"],
+             ["State lab tests", "IDOH Health Laboratories offer statewide testing for bacteriology, total nitrate-nitrite, arsenic, lead-copper and fluoride.", "IDEM — Private well water", "https://in.gov/idem/cleanwater/2452.htm"],
+             ["Local help", "Your county health department may be able to sample your well or advise on testing.", "IDEM — Private well water", "https://in.gov/idem/cleanwater/2452.htm"]],
+ "records": [["Water Well Record Database", "Indiana DNR’s free online database holds records for more than 400,000 water wells; individual records can be printed at no charge.", "Indiana DNR — Water Well Record Database", "https://www.in.gov/dnr/water/water-availability-use-rights/water-well-record-database/"],
+             ["Driller licensing", "DNR’s Water Rights and Use Section licenses water well drillers and pump installers.", "Indiana DNR — Water Rights and Use Section", "https://www.in.gov/dnr/water/ground-water-wells/water-well-record-database/the-water-rights-and-use-section/"]],
+ "local": ["IDEM lists arsenic, methane and radionuclides among contaminants Indiana well owners may need to consider, alongside bacteria and nitrate.",
+           "IDOH publishes a fact sheet for well owners concerned about methane in well water."],
+ "local_src": [["IDEM — Private well water", "https://in.gov/idem/cleanwater/2452.htm"], ["IDOH — Water supply information", "https://secure.in.gov/health/eph/water-supply-information"]]
+},
+"iowa": {
+ "testing": [["Free testing", "Iowa’s Private Well Grants program provides free water testing to private well owners and users; contact your county health department.", "Boone County, Iowa — Private Well Water Testing", "https://boonecounty.iowa.gov/health_sanitation/private_well_water_testing/"],
+             ["Other well services", "The program can reimburse well assessment, shock chlorination, well plugging, cistern plugging and well reconstruction, up to set amounts.", "Iowa DNR — Private Well Grants flyer", "https://www.iowadnr.gov/media/8871"],
+             ["Pesticide testing", "For specific pesticide testing, Iowa DNR points owners to the State Hygienic Laboratory at the University of Iowa.", "Iowa DNR — Private Well Testing", "https://iowadnr.gov/Environmental-Protection/Water-Quality/Private-Well-Program/Private-Well-Testing"]],
+ "records": [["Program history", "The Private Well Grants program dates to the 1987 Iowa Groundwater Protection Act.", "Iowa HHS — Private Well Grants", "https://hhs.iowa.gov/health-prevention/environmental-health/private-well-grants"]],
+ "local": ["Iowa DNR recommends all private well owners test their water at least annually.",
+           "Free testing depends on county grant funds; some counties pause free testing late in the fiscal year, so check with your county first."],
+ "local_src": [["Boone County, Iowa — Private Well Water Testing", "https://boonecounty.iowa.gov/health_sanitation/private_well_water_testing/"], ["Jackson County, Iowa — Private Well Grant & Water Testing", "https://jacksoncounty.iowa.gov/environmental_health/private_water_supply/"]]
+},
+"kansas": {
+ "testing": [["State lab", "The Kansas Health and Environmental Laboratories discontinued coliform testing of private well samples; KDHE advises having a public health professional assess the well first.", "KDHE — Testing of Private Water Wells", "https://www.kdhe.ks.gov/1013/testing-of-private-water-wells"],
+             ["Find a sanitarian or lab", "KDHE’s Private Well Resource Map shows county sanitarians and certified labs that test private wells.", "KDHE — Private Well Resource Map", "https://www.kdhe.ks.gov/1851/private-well-resource-map"],
+             ["Recommended tests", "KDHE and K-State Research and Extension recommend annual tests for coliform bacteria and nitrate.", "K-State Research and Extension — Testing Private Water Systems (MF3655)", "https://bookstore.ksre.ksu.edu/pubs/MF3655.pdf"]],
+ "records": [["Well records (WWC5)", "Water well completion records go from KDHE to the Kansas Geological Survey, which offers a searchable WWC5 database by legal description or county.", "Kansas Geological Survey — WWC5 Database", "https://www.kgs.ku.edu/Magellan/WaterWell/"]],
+ "local": ["Some Kansas county sanitary codes require water testing for private wells, so check with your local health department or county sanitarian.",
+           "KDHE’s map also links to its water well contractors and services map for finding licensed contractors."],
+ "local_src": [["KDHE — Private Well Water (KS EPHT)", "https://keap.kdhe.ks.gov/Ephtm/PortalPages/ContentData?CID=125"], ["KDHE — Private Well Resource Map", "https://www.kdhe.ks.gov/1851/private-well-resource-map"]]
+}
+}

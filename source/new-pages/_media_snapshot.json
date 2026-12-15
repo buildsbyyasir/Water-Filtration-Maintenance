@@ -1882,5 +1882,101 @@
    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
   }
  ],
- "soft-best-water-softener.dc.html": []
+ "soft-best-water-softener.dc.html": [],
+ "state-alabama.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Alabama outline from public-domain boundaries · /images/states/state-alabama.svg"
+  }
+ ],
+ "state-alaska.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Alaska outline from public-domain boundaries · /images/states/state-alaska.svg"
+  }
+ ],
+ "state-arizona.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Arizona outline from public-domain boundaries · /images/states/state-arizona.svg"
+  }
+ ],
+ "state-arkansas.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Arkansas outline from public-domain boundaries · /images/states/state-arkansas.svg"
+  }
+ ],
+ "state-california.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · California outline from public-domain boundaries · /images/states/state-california.svg"
+  }
+ ],
+ "state-colorado.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Colorado outline from public-domain boundaries · /images/states/state-colorado.svg"
+  }
+ ],
+ "state-connecticut.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Connecticut outline from public-domain boundaries · /images/states/state-connecticut.svg"
+  }
+ ],
+ "state-delaware.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Delaware outline from public-domain boundaries · /images/states/state-delaware.svg"
+  }
+ ],
+ "state-florida.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Florida outline from public-domain boundaries · /images/states/state-florida.svg"
+  }
+ ],
+ "state-georgia.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Georgia outline from public-domain boundaries · /images/states/state-georgia.svg"
+  }
+ ],
+ "state-hawaii.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Hawaii outline from public-domain boundaries · /images/states/state-hawaii.svg"
+  }
+ ],
+ "state-idaho.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Idaho outline from public-domain boundaries · /images/states/state-idaho.svg"
+  }
+ ],
+ "state-illinois.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Illinois outline from public-domain boundaries · /images/states/state-illinois.svg"
+  }
+ ],
+ "state-indiana.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Indiana outline from public-domain boundaries · /images/states/state-indiana.svg"
+  }
+ ],
+ "state-iowa.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Iowa outline from public-domain boundaries · /images/states/state-iowa.svg"
+  }
+ ],
+ "state-kansas.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Kansas outline from public-domain boundaries · /images/states/state-kansas.svg"
+  }
+ ]
 }

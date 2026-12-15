@@ -32795,5 +32795,2879 @@
   ],
   "proTitle": "Get softener installation quotes",
   "proCta": "Get local quotes"
+ },
+ "state-alabama.dc.html": {
+  "h1": "Alabama Well Water, Water Testing and Septic Resources",
+  "lead": "The official Alabama programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Alabama, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Alabama programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "ADEM Drinking Water Branch",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Alabama Department of Environmental Management",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Alabama Department of Public Health, Division of Community Environmental Protection",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Alabama Department of Environmental Management (ADEM)",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "ADEM",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Alabama drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "ADEM Drinking Water Branch",
+      "href": "https://adem.alabama.gov/programs/water/drinkingwater.cnt"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Alabama well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "ADEM",
+      "href": "http://adem.alabama.gov/programs/water/waterforms.cnt"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Alabama setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Alabama outline from public-domain boundaries · /images/states/state-alabama.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Alabama?",
+    "a": "EPA lists ADEM Drinking Water Branch. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Alabama?",
+    "a": "EPA lists Alabama Department of Environmental Management as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Alabama?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Alabama?",
+    "a": "EPA’s state contact list names Alabama Department of Public Health, Division of Community Environmental Protection. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Alabama",
+  "proCta": "Search by ZIP code"
+ },
+ "state-alaska.dc.html": {
+  "h1": "Alaska Well Water, Water Testing and Septic Resources",
+  "lead": "The official Alaska programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Alaska, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Alaska programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Alaska DEC Drinking Water Program",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Alaska Department of Environmental Conservation",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "EPA lists a state contact (Fairbanks office) without an agency name",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "No state agency regulates or permits private wells",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "State general contractor license (outside Anchorage); no specific well-driller license",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Alaska drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Alaska DEC Drinking Water Program",
+      "href": "https://dec.alaska.gov/eh/dw/"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Note:",
+    "text": "NGWA: no statewide well-driller license in Alaska."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Alaska setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Alaska outline from public-domain boundaries · /images/states/state-alaska.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Alaska?",
+    "a": "EPA lists Alaska DEC Drinking Water Program. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Alaska?",
+    "a": "EPA lists Alaska Department of Environmental Conservation as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Alaska?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Alaska?",
+    "a": "EPA’s state contact list names EPA lists a state contact (Fairbanks office) without an agency name. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Alaska",
+  "proCta": "Search by ZIP code"
+ },
+ "state-arizona.dc.html": {
+  "h1": "Arizona Well Water, Water Testing and Septic Resources",
+  "lead": "The official Arizona programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Arizona, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Arizona programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "ADEQ Safe Drinking Water",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Arizona Department of Health Services, Office of Laboratory Licensure & Certification",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Arizona Department of Environmental Quality",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Arizona Department of Water Resources — Groundwater Permitting and Wells Unit",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Arizona Registrar of Contractors",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Arizona drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "ADEQ Safe Drinking Water",
+      "href": "https://azdeq.gov/safe-drinking-water"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Arizona well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Arizona Registrar of Contractors",
+      "href": "https://www.azwater.gov/permitting-wells/permitting-and-wells-overview"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Arizona setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Arizona outline from public-domain boundaries · /images/states/state-arizona.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Arizona?",
+    "a": "EPA lists ADEQ Safe Drinking Water. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Arizona?",
+    "a": "EPA lists Arizona Department of Health Services, Office of Laboratory Licensure & Certification as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Arizona?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Arizona?",
+    "a": "EPA’s state contact list names Arizona Department of Environmental Quality. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Arizona",
+  "proCta": "Search by ZIP code"
+ },
+ "state-arkansas.dc.html": {
+  "h1": "Arkansas Well Water, Water Testing and Septic Resources",
+  "lead": "The official Arkansas programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Arkansas, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Arkansas programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Arkansas Department of Health — Drinking Water",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Arkansas Department of Health",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Arkansas Department of Health",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Arkansas Water Well Construction Commission",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Arkansas Water Well Construction Commission (contractor license + driller/pump installer registration)",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Arkansas drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Arkansas Department of Health — Drinking Water",
+      "href": "https://www.healthy.arkansas.gov/programs-services/topics/drinking-water"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Arkansas well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Arkansas Water Well Construction Commission (contractor lice",
+      "href": "https://www.agriculture.arkansas.gov/arkansas-water-well-construction/"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Arkansas setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Arkansas outline from public-domain boundaries · /images/states/state-arkansas.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Arkansas?",
+    "a": "EPA lists Arkansas Department of Health — Drinking Water. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Arkansas?",
+    "a": "EPA lists Arkansas Department of Health as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Arkansas?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Arkansas?",
+    "a": "EPA’s state contact list names Arkansas Department of Health. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Arkansas",
+  "proCta": "Search by ZIP code"
+ },
+ "state-california.dc.html": {
+  "h1": "California Well Water, Water Testing and Septic Resources",
+  "lead": "The official California programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For California, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official California programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "State Water Resources Control Board — Drinking Water Program",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "State Water Resources Control Board (interactive map of certified labs)",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "California State Water Resources Control Board",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "California Department of Water Resources",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Contractors State License Board",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "California drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "State Water Resources Control Board — Drinking Water Program",
+      "href": "https://www.waterboards.ca.gov/drinking_water/programs/index.shtml"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "California well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Contractors State License Board",
+      "href": "https://water.ca.gov/Programs/Groundwater-Management/Wells"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Note:",
+    "text": "Check the county or local agency for the code being enforced."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "California setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · California outline from public-domain boundaries · /images/states/state-california.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in California?",
+    "a": "EPA lists State Water Resources Control Board — Drinking Water Program. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in California?",
+    "a": "EPA lists State Water Resources Control Board (interactive map of certified labs) as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in California?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in California?",
+    "a": "EPA’s state contact list names California State Water Resources Control Board. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in California",
+  "proCta": "Search by ZIP code"
+ },
+ "state-colorado.dc.html": {
+  "h1": "Colorado Well Water, Water Testing and Septic Resources",
+  "lead": "The official Colorado programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Colorado, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Colorado programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "CDPHE Water Quality Control Division",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Colorado Department of Public Health and Environment",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Colorado Department of Public Health and Environment",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Colorado Division of Water Resources",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Colorado Division of Water Resources",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Colorado drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "CDPHE Water Quality Control Division",
+      "href": "https://cdphe.colorado.gov/dwinfo"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Colorado well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Colorado Division of Water Resources",
+      "href": "https://dwr.colorado.gov/services/well-construction-inspection"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Colorado setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Colorado outline from public-domain boundaries · /images/states/state-colorado.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Colorado?",
+    "a": "EPA lists CDPHE Water Quality Control Division. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Colorado?",
+    "a": "EPA lists Colorado Department of Public Health and Environment as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Colorado?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Colorado?",
+    "a": "EPA’s state contact list names Colorado Department of Public Health and Environment. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Colorado",
+  "proCta": "Search by ZIP code"
+ },
+ "state-connecticut.dc.html": {
+  "h1": "Connecticut Well Water, Water Testing and Septic Resources",
+  "lead": "The official Connecticut programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Connecticut, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Connecticut programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "CT DPH Drinking Water Section",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Connecticut Department of Public Health",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Connecticut Department of Public Health",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Connecticut Department of Consumer Protection",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Connecticut Department of Consumer Protection — Occupational & Professional Licensing",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Connecticut drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "CT DPH Drinking Water Section",
+      "href": "https://www.ct.gov/dph/publicdrinkingwater"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Connecticut setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Connecticut outline from public-domain boundaries · /images/states/state-connecticut.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Connecticut?",
+    "a": "EPA lists CT DPH Drinking Water Section. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Connecticut?",
+    "a": "EPA lists Connecticut Department of Public Health as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Connecticut?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Connecticut?",
+    "a": "EPA’s state contact list names Connecticut Department of Public Health. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Connecticut",
+  "proCta": "Search by ZIP code"
+ },
+ "state-delaware.dc.html": {
+  "h1": "Delaware Well Water, Water Testing and Septic Resources",
+  "lead": "The official Delaware programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Delaware, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Delaware programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "DHSS Office of Drinking Water",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Delaware Health and Social Services",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Delaware DNREC, Division of Water Resources",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Delaware DNREC — Division of Water",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Delaware DNREC — Division of Water",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "Septic system inspection required before property transfer (DNREC regulations effective Jan. 11, 2014).",
+      "State statute, rule or agency page · checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Delaware drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "DHSS Office of Drinking Water",
+      "href": "https://www.dhss.delaware.gov/dhss/dph/hsp/odw.html"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Delaware setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Delaware outline from public-domain boundaries · /images/states/state-delaware.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Delaware?",
+    "a": "EPA lists DHSS Office of Drinking Water. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Delaware?",
+    "a": "EPA lists Delaware Health and Social Services as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Delaware?",
+    "a": "Septic system inspection required before property transfer (DNREC regulations effective Jan. 11, 2014)."
+   },
+   {
+    "q": "Who regulates septic systems in Delaware?",
+    "a": "EPA’s state contact list names Delaware DNREC, Division of Water Resources. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Delaware",
+  "proCta": "Search by ZIP code"
+ },
+ "state-florida.dc.html": {
+  "h1": "Florida Well Water, Water Testing and Septic Resources",
+  "lead": "The official Florida programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Florida, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Florida programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "FDEP Source & Drinking Water Program",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Florida Department of Health",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Florida Department of Environmental Protection",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Regional water management districts (five districts)",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Regional water management districts",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Florida drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "FDEP Source & Drinking Water Program",
+      "href": "https://floridadep.gov/water/source-drinking-water"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Note:",
+    "text": "Rules and permits depend on which district you are in."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Florida setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Florida outline from public-domain boundaries · /images/states/state-florida.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Florida?",
+    "a": "EPA lists FDEP Source & Drinking Water Program. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Florida?",
+    "a": "EPA lists Florida Department of Health as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Florida?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Florida?",
+    "a": "EPA’s state contact list names Florida Department of Environmental Protection. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Florida",
+  "proCta": "Search by ZIP code"
+ },
+ "state-georgia.dc.html": {
+  "h1": "Georgia Well Water, Water Testing and Septic Resources",
+  "lead": "The official Georgia programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Georgia, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Georgia programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Georgia EPD — Drinking Water",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Georgia Department of Natural Resources (EPD)",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Georgia Department of Public Health, Environmental Health Section",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Water Well Standards Advisory Council (Georgia EPD as agent); notice of intent filed with the county health department",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Water Well Standards Advisory Council — water well contractor license / pump contractor certificate",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Georgia drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Georgia EPD — Drinking Water",
+      "href": "https://epd.georgia.gov/watershed-protection-branch/drinking-water"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Georgia well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Water Well Standards Advisory Council",
+      "href": "https://epd.georgia.gov/watershed-protection-branch/water-well-standards"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Georgia setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Georgia outline from public-domain boundaries · /images/states/state-georgia.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Georgia?",
+    "a": "EPA lists Georgia EPD — Drinking Water. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Georgia?",
+    "a": "EPA lists Georgia Department of Natural Resources (EPD) as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Georgia?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Georgia?",
+    "a": "EPA’s state contact list names Georgia Department of Public Health, Environmental Health Section. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Georgia",
+  "proCta": "Search by ZIP code"
+ },
+ "state-hawaii.dc.html": {
+  "h1": "Hawaii Well Water, Water Testing and Septic Resources",
+  "lead": "The official Hawaii programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Hawaii, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Hawaii programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Hawaii DOH Safe Drinking Water Branch",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Hawaii Department of Health",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Hawaii Department of Health, Wastewater Branch",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Hawaii DLNR — Division of Water Resource Management",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Hawaii DCCA — Professional & Vocational Licensing",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Hawaii drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Hawaii DOH Safe Drinking Water Branch",
+      "href": "https://health.hawaii.gov/sdwb/"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Hawaii setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Hawaii outline from public-domain boundaries · /images/states/state-hawaii.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Hawaii?",
+    "a": "EPA lists Hawaii DOH Safe Drinking Water Branch. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Hawaii?",
+    "a": "EPA lists Hawaii Department of Health as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Hawaii?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Hawaii?",
+    "a": "EPA’s state contact list names Hawaii Department of Health, Wastewater Branch. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Hawaii",
+  "proCta": "Search by ZIP code"
+ },
+ "state-idaho.dc.html": {
+  "h1": "Idaho Well Water, Water Testing and Septic Resources",
+  "lead": "The official Idaho programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Idaho, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Idaho programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Idaho DEQ Drinking Water Bureau",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Idaho Department of Health and Welfare",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Idaho Department of Environmental Quality",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Idaho Department of Water Resources",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Idaho Department of Water Resources",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Idaho drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Idaho DEQ Drinking Water Bureau",
+      "href": "https://www.deq.idaho.gov/water-quality/drinking-water/"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Idaho setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Idaho outline from public-domain boundaries · /images/states/state-idaho.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Idaho?",
+    "a": "EPA lists Idaho DEQ Drinking Water Bureau. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Idaho?",
+    "a": "EPA lists Idaho Department of Health and Welfare as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Idaho?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Idaho?",
+    "a": "EPA’s state contact list names Idaho Department of Environmental Quality. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Idaho",
+  "proCta": "Search by ZIP code"
+ },
+ "state-illinois.dc.html": {
+  "h1": "Illinois Well Water, Water Testing and Septic Resources",
+  "lead": "The official Illinois programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Illinois, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Illinois programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Illinois EPA — Drinking Water",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Illinois EPA (chemistry) and Illinois Department of Public Health (microbiology)",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Illinois Department of Public Health",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Illinois Department of Public Health — Private Water Program",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Illinois Department of Public Health",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Illinois drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Illinois EPA — Drinking Water",
+      "href": "https://epa.illinois.gov/topics/drinking-water.html"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Illinois well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Illinois Department of Public Health",
+      "href": "http://dph.illinois.gov/topics-services/environmental-health-protection/private-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Illinois setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Illinois outline from public-domain boundaries · /images/states/state-illinois.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Illinois?",
+    "a": "EPA lists Illinois EPA — Drinking Water. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Illinois?",
+    "a": "EPA lists Illinois EPA (chemistry) and Illinois Department of Public Health (microbiology) as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Illinois?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Illinois?",
+    "a": "EPA’s state contact list names Illinois Department of Public Health. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Illinois",
+  "proCta": "Search by ZIP code"
+ },
+ "state-indiana.dc.html": {
+  "h1": "Indiana Well Water, Water Testing and Septic Resources",
+  "lead": "The official Indiana programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Indiana, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Indiana programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "IDEM Drinking Water Branch",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Indiana Department of Health Laboratories",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Indiana Department of Health (environmental public health)",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Indiana DNR — Division of Water",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Indiana DNR — Division of Water",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Indiana drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "IDEM Drinking Water Branch",
+      "href": "https://www.in.gov/idem/cleanwater/drinking-water/"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Indiana setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Indiana outline from public-domain boundaries · /images/states/state-indiana.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Indiana?",
+    "a": "EPA lists IDEM Drinking Water Branch. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Indiana?",
+    "a": "EPA lists Indiana Department of Health Laboratories as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Indiana?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Indiana?",
+    "a": "EPA’s state contact list names Indiana Department of Health (environmental public health). Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Indiana",
+  "proCta": "Search by ZIP code"
+ },
+ "state-iowa.dc.html": {
+  "h1": "Iowa Well Water, Water Testing and Septic Resources",
+  "lead": "The official Iowa programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Iowa, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Iowa programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "Iowa DNR Drinking Water Compliance",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Iowa Department of Natural Resources",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Iowa Department of Natural Resources",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "Iowa DNR — Private Well Program",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "Iowa DNR — well contractor certification",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Iowa drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "Iowa DNR Drinking Water Compliance",
+      "href": "https://www.iowadnr.gov/Environmental-Protection/Water-Quality/Drinking-Water-Compliance"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "cta",
+    "title": "Iowa well construction & licensing",
+    "text": "Official page as listed in NGWA’s state resources (links can change — confirm with the agency).",
+    "links": [
+     {
+      "label": "Iowa DNR",
+      "href": "https://www.iowadnr.gov/Environmental-Protection/Water-Quality/Certification"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Iowa setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Iowa outline from public-domain boundaries · /images/states/state-iowa.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Iowa?",
+    "a": "EPA lists Iowa DNR Drinking Water Compliance. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Iowa?",
+    "a": "EPA lists Iowa Department of Natural Resources as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Iowa?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Iowa?",
+    "a": "EPA’s state contact list names Iowa Department of Natural Resources. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Iowa",
+  "proCta": "Search by ZIP code"
+ },
+ "state-kansas.dc.html": {
+  "h1": "Kansas Well Water, Water Testing and Septic Resources",
+  "lead": "The official Kansas programs for drinking water, certified laboratories and septic systems — each with its source and the date we checked it.",
+  "answer": "For Kansas, start with the state drinking water program for water quality questions, the state laboratory certification program for a certified lab, and your county health department (under the state onsite wastewater program) for septic permits. Agency names below come from EPA’s official state listings, checked December 13, 2026.",
+  "chips": [
+   [
+    "ok",
+    "Official sources verified · Dec 13, 2026"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Official Kansas programs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Topic",
+     "Official agency or program",
+     "Source & date checked"
+    ],
+    "rows": [
+     [
+      "Drinking water program (public water systems)",
+      "KDHE Public Water Supply Section",
+      "EPA primacy agency list, updated Apr 29, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Certified drinking water laboratories",
+      "Kansas Department of Health and Environment",
+      "EPA state lab certification list, Aug 2025 · checked Dec 13, 2026"
+     ],
+     [
+      "Septic / onsite wastewater program",
+      "Kansas Department of Health and Environment",
+      "EPA state septic program contacts, updated Apr 10, 2026 · checked Dec 13, 2026"
+     ],
+     [
+      "Private well construction rules and permits",
+      "KDHE — Water Well and Technical Support Unit, Bureau of Water",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Well driller and pump installer licensing",
+      "KDHE (licensed water well contractors)",
+      "NGWA state resource page and state agency site · checked Dec 13, 2026"
+     ],
+     [
+      "Home-sale well or septic requirements",
+      "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection.",
+      "Sources checked Dec 13, 2026"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Kansas drinking water program",
+    "text": "Official program page, as listed by EPA. Many state programs also publish private well guidance or can refer you to it.",
+    "links": [
+     {
+      "label": "KDHE Public Water Supply Section",
+      "href": "https://www.kdhe.ks.gov/409/Public-Water-Supply"
+     },
+     {
+      "label": "Find a certified lab (EPA list)",
+      "href": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Septic permits are usually local:",
+    "text": "states set onsite wastewater rules, but permits and inspections are often handled by county or district health departments. Start with your county health department and confirm with the state program above."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not published here:",
+    "text": "Kansas setback distances, permit fees, hardness or groundwater figures and contractor listings. Always confirm the current rule with the agency or your county health department."
+   },
+   {
+    "t": "h2",
+    "text": "Applies in every state"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Public water systems follow EPA’s primary drinking water standards; private wells are the owner’s responsibility.",
+     "CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH.",
+     "EPA recommends inspecting septic systems at least every three years and pumping typically every three to five years.",
+     "Use a state-certified laboratory for results you will act on."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your next step",
+    "text": "Plan the right tests, then read your results.",
+    "links": [
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     },
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Map slot · Kansas outline from public-domain boundaries · /images/states/state-kansas.svg"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who runs the drinking water program in Kansas?",
+    "a": "EPA lists KDHE Public Water Supply Section. Private wells are generally not regulated as public water systems; ask the program or your county health department for private well guidance."
+   },
+   {
+    "q": "Where do I find a certified lab in Kansas?",
+    "a": "EPA lists Kansas Department of Health and Environment as the certification program; it publishes or provides the list of certified drinking water labs."
+   },
+   {
+    "q": "Is a well test or septic inspection required when selling a home in Kansas?",
+    "a": "No statewide requirement found in the sources we checked. Counties and lenders may require testing or inspection."
+   },
+   {
+    "q": "Who regulates septic systems in Kansas?",
+    "a": "EPA’s state contact list names Kansas Department of Health and Environment. Permits are often handled by county or district health departments."
+   }
+  ],
+  "sources": [
+   "NGWA — Connect with Your State: state resource pages (checked Dec 13, 2026)",
+   "US EPA — Primacy Agency Drinking Water Data (updated Apr 29, 2026)",
+   "US EPA — State Certification Programs Certify Laboratories to Conduct Drinking Water Analyses (Aug 2025)",
+   "US EPA — State Septic System Program Contacts (updated Apr 10, 2026)",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Private well hub",
+    "href": "HubWell.dc.html"
+   },
+   {
+    "label": "Septic hub",
+    "href": "hub-septic.dc.html"
+   },
+   {
+    "label": "How to read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed professional in Kansas",
+  "proCta": "Search by ZIP code"
  }
 }

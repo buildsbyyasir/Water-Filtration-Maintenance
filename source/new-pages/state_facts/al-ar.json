@@ -1,0 +1,38 @@
+{
+"alabama": {
+ "testing": [["Bacteria test for a private well", "Call your county health department; an environmentalist may collect the sample. Fees vary by county.", "ADPH — Well Water", "https://www.alabamapublichealth.gov/environmental/well-water.html"],
+             ["What ADPH tests", "Bacteria only (total and fecal coliform). Use a certified private lab for chemicals and minerals.", "Alabama Extension — Interpreting a Water Quality Report", "https://www.aces.edu/blog/topics/fish-water/interpreting-a-water-quality-report/"],
+             ["Certified labs", "ADEM publishes the list of certified drinking water labs.", "Alabama Extension — Need Your Well Water Tested", "https://www.aces.edu/wp-content/uploads/2021/03/Need-Your-Well-Water-Tested-handout.pdf"]],
+ "records": [["Licensed well drillers", "ADEM publishes the list of licensed well drillers.", "Alabama Extension — Step-by-step guide", "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"]],
+ "local": ["The Alabama Office of Water Resources reported that 11 percent of Alabamians relied on private wells in 2015 (as cited by the Alabama Private Well Program at Auburn University).",
+           "Alabama Extension and ADPH recommend testing well water every year for total coliform, fecal coliform, E. coli, nitrate, total dissolved solids and pH."],
+ "local_src": [["Alabama Private Well Program (Auburn University)", "https://aaes.auburn.edu/wrc/alabamaprivatewellprogram/"], ["Alabama Extension — Water Testing in Alabama (FOR-2151)", "https://aces.edu/wp-content/uploads/2024/02/FOR-2151_WaterTestingInAlabama-WhyWhereHow_020124L-G.pdf"]]
+},
+"alaska": {
+ "testing": [["Who tests private wells", "The owner. Alaska’s Drinking Water Program does not sample, test or regulate private wells.", "Alaska DEC — Private Drinking Water Wells & Systems", "https://dec.alaska.gov/eh/dw/dwp/private-wells"],
+             ["Recommended tests", "At minimum yearly nitrate and coliform bacteria; arsenic in certain areas.", "Alaska DEC — Private Drinking Water Wells & Systems", "https://dec.alaska.gov/eh/dw/dwp/private-wells"],
+             ["Labs", "DEC recommends sending samples to a State of Alaska certified laboratory.", "Alaska DEC — Drinking Water Program information", "https://dec.alaska.gov/eh/dw/information"]],
+ "records": [["Well logs", "Well logs are filed with Alaska DNR’s Alaska Hydrologic Survey.", "Alaska DEC — Private Drinking Water Wells & Systems", "https://dec.alaska.gov/eh/dw/dwp/private-wells"],
+             ["Separation distances", "DEC sets minimum separation distances for private water systems in 18 AAC 72.100.", "Alaska DEC — Private Drinking Water Wells & Systems", "https://dec.alaska.gov/eh/dw/dwp/private-wells"]],
+ "local": ["Alaska’s Division of Geological & Geophysical Surveys notes that soils in parts of the state contain naturally high inorganic arsenic that can reach private wells, and arsenic can vary sharply between neighboring wells.",
+           "Alaska requires well contractors to hold a general or subcontractor license, but not a well-specific certification, according to DEC."],
+ "local_src": [["Alaska DGGS — Arsenic", "https://dggs.alaska.gov/hazards/arsenic.html"], ["Alaska DEC — Private Drinking Water Wells & Systems", "https://dec.alaska.gov/eh/dw/dwp/private-wells"]]
+},
+"arizona": {
+ "testing": [["Private well water quality", "ADEQ does not regulate private well water quality; owners are responsible. ADHS publishes private well testing guidance and lab lists.", "ADEQ — PFAS resources for private well owners", "https://www.azdeq.gov/pfas_private_wells"],
+             ["Testing guidance", "ADWR points well owners to ADHS for suggested testing schedules and labs.", "ADWR — Water quality", "https://www.azwater.gov/permitting-wells/water-quality"]],
+ "records": [["Well registration", "All water wells in Arizona must be registered with ADWR.", "University of Arizona Extension — Domestic Well Registration (AZ1663)", "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1663-2015.pdf"],
+             ["Find your well record", "ADWR’s Well Registry Web Application searches by parcel, owner or well ID; parcel search is easiest.", "ADWR — Real estate and title agents", "https://www.azwater.gov/real-estate-agents-and-title-agents"]],
+ "local": ["CDC, describing an ADHS program, notes Arizona private wells may be vulnerable to arsenic, uranium and nitrate.",
+           "ADEQ offers a map showing PFAS sampling results near private wells."],
+ "local_src": [["CDC — Private Well Water Testing Program (Arizona)", "https://cdc.gov/environmental-health-practice/php/gateway/private-well-water-testing-program.html"], ["ADEQ — PFAS resources for private well owners", "https://www.azdeq.gov/pfas_private_wells"]]
+},
+"arkansas": {
+ "testing": [["Bacteria test", "The Arkansas Department of Health lab tests private water for total coliform and E. coli. Get a Water Collection Kit from your local health unit.", "ADH — Water Microbiology Laboratory", "https://healthy.arkansas.gov/?p=18835"],
+             ["Fee and timing", "ADH instructions list a $17.00 fee per sample; samples must reach the lab within 30 hours of collection.", "ADH — Instructions for Private Water Collection", "https://healthy.arkansas.gov/wp-content/uploads/Instructions_for_Private_Water_Collection.pdf"],
+             ["Not included", "The ADH test does not cover minerals, parasites or chemicals; use a private environmental lab for those.", "ADH — Water Microbiology Laboratory", "https://healthy.arkansas.gov/?p=18835"]],
+ "records": [],
+ "local": ["ADH notes its private-water test is also used when a mortgage lender requires a well test."],
+ "local_src": [["ADH — Water Microbiology Laboratory", "https://healthy.arkansas.gov/?p=18835"]]
+}
+}

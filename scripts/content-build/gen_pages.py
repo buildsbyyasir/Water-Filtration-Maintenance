@@ -114,6 +114,18 @@ def rewrite(target, rw, man, slots):
                     last_h2 = ob['text']
                 blocks.append(ob)
             continue
+        if b['t'] == 'orig_part':
+            # original blocks before (part 0) or from (part 1) the first h2 whose text equals b['split']
+            idx = next((i for i, ob in enumerate(o['blocks']) if ob['t'] == 'h2' and ob['text'] == b['split']), len(o['blocks']))
+            for ob in (o['blocks'][:idx] if b['part'] == 0 else o['blocks'][idx:]):
+                if b.get('sub') and ob.get('text'):
+                    ob = dict(ob)
+                    for old, new in b['sub']:
+                        ob['text'] = ob['text'].replace(old, new)
+                if ob['t'] == 'h2':
+                    last_h2 = ob['text']
+                blocks.append(ob)
+            continue
         if b['t'] == 'media':
             if b['i'] < len(snap[target]):
                 blocks.append(snap[target][b['i']])

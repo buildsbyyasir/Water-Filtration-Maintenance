@@ -1,0 +1,36 @@
+{
+"california": {
+ "testing": [["Who regulates private wells", "The State of California does not regulate private domestic well water quality; testing is the owner’s responsibility. The State Water Board recommends testing annually.", "State Water Board — GAMA Domestic Well Testing", "https://www.waterboards.ca.gov/gama/domestic_wells_testing.html"],
+             ["Free testing programs", "The State Water Board lists 11 domestic well testing programs it or a Regional Board funds or regulates; services vary by program.", "State Water Board — Private Domestic Well Testing", "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"],
+             ["Rental properties (AB 2454)", "Owners of a domestic well serving a rental property inside a free testing program’s boundaries must test through that program.", "State Water Board — Private Domestic Well Testing", "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"]],
+ "records": [["Well owner guide", "The GAMA Program publishes A Guide for Private Domestic Well Owners (June 2025).", "State Water Board — GAMA Well Owner Guide", "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"]],
+ "local": ["The GAMA Program says nearly 2 million Californians are served by a private domestic well or a small water system with fewer than 15 connections.",
+           "The GAMA Domestic Well Project samples volunteer wells for common chemicals at no cost when the project is active in a county."],
+ "local_src": [["State Water Board — GAMA Program", "https://water.waterboards.ca.gov/gama/"], ["State Water Board — GAMA Domestic Well Project", "https://www.waterboards.ca.gov/gama/domestic_well.html"]]
+},
+"colorado": {
+ "testing": [["State lab", "The State Public Health Laboratory tests water for microorganisms; it temporarily suspended water chemistry testing. Use an accredited commercial lab for chemistry.", "CDPHE — Submitting a water sample to the State Lab", "https://cdphe.colorado.gov/laboratory-services/submitting-water-sample-to-state-lab"],
+             ["Free PFAS testing", "Anyone with a private well in Colorado can apply for free PFAS testing through CDPHE’s PFAS Testing and Assistance Program; eligible households can receive filters.", "CDPHE — PFAS TAP", "https://cdphe.colorado.gov/pfas/pfas-health/pfas-testing"]],
+ "records": [["Well permits", "The Division of Water Resources issues well permits. Its Well Permit Search Tool finds permits by address, applicant, receipt or permit number.", "DWR — Well Permitting", "https://dwr.colorado.gov/index.php/services/well-permitting"]],
+ "local": ["According to CDPHE’s Environmental Public Health Tracking program, citing USGS, about 7% of Colorado residents get drinking water from a private well.",
+           "CDPHE lists a free private well assessment through RCAC on its private wells page."],
+ "local_src": [["CDPHE — Well water and health", "https://coepht.colorado.gov/index.php/well-water-and-health"], ["CDPHE — Drinking water: Private wells", "https://cdphe.colorado.gov/drinking-water-private-wells"]]
+},
+"connecticut": {
+ "testing": [["Arsenic and uranium", "CT DPH urges all private well owners to test for arsenic and uranium; routine well tests usually do not include them, so ask the lab.", "CT DPH — Private well owners urged to test (2021)", "https://portal.ct.gov/dph/newsroom/press-releases---2021/private-well-owners-urged-to-test-water-quality--new-report-shows-high-arsenic-uranium-in-some-wells"],
+             ["Testing guidance", "CT DPH’s Private Well Program publishes testing recommendations and is a resource for questions.", "CT DPH — Private Well Testing", "https://portal.ct.gov/DPH/Environmental-Health/Private-Well-Water-Program/Private-Well-Testing"]],
+ "records": [["Private well rules", "Connecticut’s private well rules are in Public Health Code § 19-13-B101.", "CT General Assembly OLR — Private Residential Wells (2016-R-0263)", "https://www.cga.ct.gov/2016/rpt/2016-R-0263.htm"]],
+ "local": ["A USGS study with CT DPH projected that about 3.9% of Connecticut private wells have arsenic above the federal drinking water standard, and found any private well in the state could have elevated arsenic or uranium.",
+           "By law, a local or district health director may require testing of an existing private well for contaminants such as arsenic, uranium or radon when there is reasonable suspicion."],
+ "local_src": [["USGS — High arsenic and uranium in some Connecticut wells", "https://www.usgs.gov/news/new-usgs-report-shows-high-levels-arsenic-and-uranium-some-connecticut-wells"], ["CT General Assembly OLR — Private Residential Wells", "https://www.cga.ct.gov/2016/rpt/2016-R-0263.htm"]]
+},
+"delaware": {
+ "testing": [["Free test kits", "Delaware Public Health offers private drinking water test kits at no charge, testing bacteria plus nitrate, nitrite, iron, fluoride, alkalinity, pH, chloride, sulfate, sodium and hardness.", "Delaware DPH — Private Well Owners", "https://dhss.delaware.gov/dph/homepage/about/sections/ehdishome/labs/environmental-laboratory/private-drinking-water/"],
+             ["Not for real estate", "The state’s chemical analysis form is marked for private homeowner use only, not real estate transactions.", "Delaware DPH — Private water test forms", "https://dhss.delaware.gov/wp-content/uploads/sites/10/dph/pdf/prvtwatertestforms.pdf"],
+             ["Well construction questions", "DNREC’s Division of Water handles well construction and contractor questions.", "Delaware DPH — Private Well Owners", "https://dhss.delaware.gov/dph/homepage/about/sections/ehdishome/labs/environmental-laboratory/private-drinking-water/"]],
+ "records": [["Well permit number", "The well permit number is on the tag at the wellhead; DNREC’s Division of Water can help if it is unreadable.", "Delaware DPH — Private drinking water test instructions", "https://www.dhss.delaware.gov/dph/files/PrivateDrWtrTest_CI_PUB_ENG_0323.pdf"]],
+ "local": ["Delaware DPH has estimated that about 16 percent of residents use a private well.",
+           "In 2023 Delaware DPH announced a financial assistance program for homeowners whose drinking water comes from private wells."],
+ "local_src": [["Delaware DHSS — Test well water (2016)", "https://dhss.delaware.gov/dhss/pressreleases/2016/testwellwater.092316.html"], ["Delaware News — DPH financial aid program (Aug 31, 2023)", "https://news.delaware.gov/2023/08/31/dph-launches-new-financial-aid-program-for-private-well-owners-offers-free-water-testing-kits-to-delaware-residents/"]]
+}
+}

@@ -1,0 +1,166 @@
+{
+ "florida": {
+  "testing": [
+   [
+    "Recommended tests",
+    "The Florida Department of Health strongly recommends testing private wells for bacteria and nitrate at least once a year.",
+    "Florida DOH — Private Well Testing",
+    "https://www.floridahealth.gov/environmental-health/private-well-testing/index.html"
+   ],
+   [
+    "State lab testing",
+    "DOH’s Bureau of Public Health Laboratories tests well water at its Jacksonville and Miami labs; it lists $40 for private testing through BPHL, $17 through county health departments, and about 48 hours processing.",
+    "Florida DOH — Well water testing (BPHL)",
+    "https://www.floridahealth.gov/community-environmental-public-health/public-health-laboratories/laboratory-services/environmental-laboratory-services/well-water-testing/"
+   ],
+   [
+    "Certified labs",
+    "The Florida Department of Environmental Protection maintains a database of certified laboratories.",
+    "Florida DOH — Private Wells",
+    "https://www.floridahealth.gov/Private-Wells"
+   ]
+  ],
+  "records": [
+   [
+    "Home sales",
+    "Florida has no state requirement for well sampling when private homes are sold.",
+    "Florida DOH — Private wells FAQ",
+    "https://www.floridahealth.gov/environmental-health/drinking-water/private-wells/"
+   ],
+   [
+    "Well Surveillance Program",
+    "Created in 1984, it locates and tests potentially contaminated wells; DOH offers an interactive water mapping tool and downloadable data.",
+    "Florida DOH — Well Surveillance Program",
+    "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/well-surveillance-program/"
+   ]
+  ],
+  "local": [
+   "Some Florida county health departments note they may test for certain toxic substances free of charge, and in some counties testing for naturally occurring radiological contaminants may also be recommended — ask your county.",
+   "Florida DOH publishes well disinfection (shock chlorination) instructions for private well owners."
+  ],
+  "local_src": [
+   [
+    "Florida DOH in Franklin County — Private Well Testing",
+    "https://franklin.floridahealth.gov/programs-and-services/environmental-health/private-well-testing/index.html"
+   ],
+   [
+    "UF/IFAS — Private well testing",
+    "https://nwdistrict.ifas.ufl.edu/nat/?p=5330"
+   ]
+  ]
+ },
+ "georgia": {
+  "testing": [
+   [
+    "Who regulates private wells",
+    "Private water wells in Georgia are not subject to any regulatory authority; testing is the owner’s responsibility.",
+    "Georgia DPH — Well water testing recommendations",
+    "https://dph.georgia.gov/media/91856/download"
+   ],
+   [
+    "Bacteria test",
+    "DPH recommends a yearly bacterial test (total and fecal coliform), which may be available through county environmental health offices.",
+    "Georgia DPH — Well Water",
+    "https://dph.georgia.gov/node/403"
+   ],
+   [
+    "Chemical screening (W-33C)",
+    "The Private Well Chemical Test, including arsenic and lead, is available through UGA county Extension offices; DPH recommends a chemical screening every 3 years.",
+    "Georgia DPH — Well water testing recommendations",
+    "https://dph.georgia.gov/media/91856/download"
+   ]
+  ],
+  "records": [],
+  "local": [
+   "UGA Extension estimates about 1.7 million Georgians rely on roughly 640,000 private wells.",
+   "UGA recommends well owners in the Piedmont and Blue Ridge regions test annually for uranium, and owners in the southern Coastal Plain below the fall line test for arsenic."
+  ],
+  "local_src": [
+   [
+    "UGA Extension — Web-based tool for drinking water tests",
+    "https://extension.uga.edu/about/our-impact/impact-stories/impact-brief/7279/web-based-tool-for-drinking-water-test.html"
+   ],
+   [
+    "UGA CAES Field Report — Well water testing",
+    "https://fieldreport.caes.uga.edu/news/7526/"
+   ]
+  ]
+ },
+ "hawaii": {
+  "testing": [
+   [
+    "Private well rules",
+    "Hawaii has no regulations controlling water quality in private wells serving individual homes — no enforceable limits and no required testing.",
+    "Hawaii DOH — Private Water Wells (rev. Oct 2024)",
+    "https://health.hawaii.gov/sdwb/files/2024/10/PrivateWaterWells_rev2024-10-21.pdf"
+   ],
+   [
+    "Rainwater catchment",
+    "Home rainwater catchment systems are not regulated by DOH, which points owners to the University of Hawaii CTAHR Guidelines on Rainwater Catchment Systems for Hawaii.",
+    "Hawaii DOH — Rainwater Catchment",
+    "https://health.hawaii.gov/sdwb/?p=283"
+   ]
+  ],
+  "records": [
+   [
+    "Well construction standards",
+    "The Commission on Water Resource Management publishes the Hawaii Well Construction and Pump Installation Standards.",
+    "DLNR CWRM — Well Construction & Pump Installation Standards",
+    "https://dlnr.hawaii.gov/cwrm/groundwater/wellstandards/"
+   ]
+  ],
+  "local": [
+   "Hawaii DOH advises owners of a new private well to consider testing for pesticides, organic chemicals and heavy metals before first use.",
+   "DOH’s Groundwater Protection Program tracks organic and other chemical contaminants detected in wells and springs across the state."
+  ],
+  "local_src": [
+   [
+    "Hawaii DOH — Private Water Wells",
+    "https://health.hawaii.gov/sdwb/files/2024/10/PrivateWaterWells_rev2024-10-21.pdf"
+   ],
+   [
+    "Hawaii DOH — Groundwater Protection Program",
+    "https://health.hawaii.gov/sdwb/?p=1192"
+   ]
+  ]
+ },
+ "idaho": {
+  "testing": [
+   [
+    "Who regulates private wells",
+    "No water quality regulations exist for private wells in Idaho; owners are responsible.",
+    "Idaho DEQ — Private Wells Fact Sheet",
+    "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/22298"
+   ],
+   [
+    "Free testing",
+    "The Idaho Department of Health and Welfare lists free private well water testing as available fall 2026.",
+    "IDHW — Drinking Water and Private Wells",
+    "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+   ],
+   [
+    "Local help",
+    "Public health districts advise on tests and results; DEQ says you can collect samples yourself and use an Idaho-certified lab.",
+    "Idaho DEQ — Private wells",
+    "https://www.deq.idaho.gov/?p=9436"
+   ]
+  ],
+  "records": [
+   [
+    "Well drilling",
+    "The Idaho Department of Water Resources regulates and permits all wells in Idaho.",
+    "Southwest District Health — Water",
+    "https://swdh.id.gov/?p=3222"
+   ]
+  ],
+  "local": [
+   "DEQ points owners to its Groundwater Quality Near Me map and IDWR’s groundwater quality map to see local constituents of concern."
+  ],
+  "local_src": [
+   [
+    "Idaho DEQ — Private Wells Fact Sheet",
+    "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/22298"
+   ]
+  ]
+ }
+}
