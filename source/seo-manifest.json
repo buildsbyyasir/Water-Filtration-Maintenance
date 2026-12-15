@@ -782,7 +782,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/water-ph",
   "cpc": 0.15
@@ -926,7 +926,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/consumer-confidence-report",
   "cpc": 1.03
@@ -1013,8 +1013,8 @@
  },
  "tr-iron-sulfur-removal.dc.html": {
   "url": "/treatment/iron-and-sulfur-removal",
-  "meta_title": "Iron & Sulfur Removal Systems: How They Work",
-  "meta_description": "How air-injection oxidation, catalytic media and chlorination remove iron, manganese and hydrogen sulfide from well water — and what each needs.",
+  "meta_title": "Iron and Sulfur Removal for Well Water: Options",
+  "meta_description": "Iron filter options for well water: air injection, catalytic media, chlorination with filtration, softeners for low iron, testing, sizing, upkeep.",
   "h1": "Iron and Sulfur Removal Systems: Air Injection, Catalytic Media and Chlorination",
   "primary_keyword": "iron filter for well water",
   "volume": 2900,
@@ -1022,7 +1022,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/iron-and-sulfur-removal",
   "cpc": null
@@ -3891,7 +3891,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/holding-tanks-and-above-ground-septic-tanks"
  },
@@ -3981,7 +3981,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/rent-vs-buy-water-softener"
  },
@@ -4227,8 +4227,8 @@
  },
  "wq-distilled-di-ro.dc.html": {
   "url": "/water-quality/distilled-vs-deionized-vs-reverse-osmosis-water",
-  "meta_title": "Distilled vs Deionized vs RO Water Compared",
-  "meta_description": "How distillation, deionization and reverse osmosis differ in what they remove, typical uses (drinking, labs, aquariums, steam irons) and limits.",
+  "meta_title": "Distilled vs Deionized vs Reverse Osmosis Water",
+  "meta_description": "Distilled, deionized and reverse osmosis water compared: how each is made, what each removes, typical uses, and which to use for appliances or drinking.",
   "h1": "Distilled vs Deionized vs Reverse Osmosis Water: Differences",
   "primary_keyword": "deionized water vs distilled water",
   "volume": 2900,
@@ -4236,7 +4236,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/distilled-vs-deionized-vs-reverse-osmosis-water"
  },
@@ -4296,7 +4296,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/sewer-backup-what-to-do"
  },
@@ -4392,8 +4392,8 @@
  },
  "home-sewage-pumps.dc.html": {
   "url": "/maintenance/sewage-ejector-effluent-and-grinder-pumps",
-  "meta_title": "Sewage Ejector vs Grinder vs Effluent Pumps",
-  "meta_description": "Sewage ejector vs grinder vs effluent pumps: which belongs in a basement bathroom, a septic pump chamber or a pressure sewer.",
+  "meta_title": "Sewage Ejector, Effluent and Grinder Pumps Explained",
+  "meta_description": "Sewage ejector vs effluent vs grinder pumps: what each handles, where they are used, basins and venting, check valves, alarms, and signs a pump is failing.",
   "h1": "Sewage Ejector vs Effluent vs Grinder Pumps: Which Does What",
   "primary_keyword": "sewage pump",
   "volume": 3600,
@@ -4401,7 +4401,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/sewage-ejector-effluent-and-grinder-pumps"
  },
@@ -4506,7 +4506,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/plumbing-vents"
  },
@@ -4722,8 +4722,8 @@
  },
  "home-float-valves.dc.html": {
   "url": "/maintenance/float-valves",
-  "meta_title": "Float Valve Guide: Tanks, Cisterns & Troughs",
-  "meta_description": "How float valves keep tanks, cisterns and troughs at the right level, valve vs float switch types, and fixing one that won’t shut off.",
+  "meta_title": "Float Valves for Water Tanks: Types, Install, Repair",
+  "meta_description": "Float valve types for tanks and troughs, potable ratings, backflow protection and air gaps, installation height, and fixing valves that will not close.",
   "h1": "Float Valves for Water Tanks, Cisterns and Troughs",
   "primary_keyword": "float valve",
   "volume": 2900,
@@ -4731,14 +4731,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/float-valves"
  },
  "home-gas-water-heaters.dc.html": {
   "url": "/maintenance/gas-water-heaters",
-  "meta_title": "50 Gallon Gas Water Heater: Sizes, Venting & UEF",
-  "meta_description": "Choosing a gas or LP water heater: first-hour rating, atmospheric vs power vent vs condensing, UEF, ENERGY STAR levels and safety.",
+  "meta_title": "Gas Water Heaters: Sizes, Venting Types, Upkeep",
+  "meta_description": "Gas water heaters explained: 40 and 50 gallon sizes, first-hour rating, atmospheric vs power vent vs direct vent, UEF, flushing, anode checks and safety.",
   "h1": "Gas Water Heaters: 30, 40 and 50 Gallon Sizes, Venting and Efficiency",
   "primary_keyword": "50 gal gas water heater",
   "volume": 3600,
@@ -4746,7 +4746,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/gas-water-heaters"
  },
@@ -4767,8 +4767,8 @@
  },
  "home-small-water-heaters.dc.html": {
   "url": "/maintenance/small-and-mobile-home-water-heaters",
-  "meta_title": "Small Water Heaters: Lowboy, Point-of-Use & Mobile Home",
-  "meta_description": "Point-of-use, 20-gallon and lowboy water heaters, the HUD rule for mobile home water heaters, and RV water heater bypass valves.",
+  "meta_title": "Small, Point-of-Use and Mobile Home Water Heaters",
+  "meta_description": "Small water heaters for sinks, tiny homes, mobile homes and RVs: point-of-use tank and tankless types, sizing, HUD-code rules, and installation.",
   "h1": "Small, Lowboy and Mobile Home Water Heaters",
   "primary_keyword": "small water heater",
   "volume": 2900,
@@ -4776,7 +4776,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/small-and-mobile-home-water-heaters"
  },
@@ -5337,8 +5337,8 @@
  },
  "filt-commercial.dc.html": {
   "url": "/water-filtration/commercial-water-treatment",
-  "meta_title": "Commercial Water Filtration & Softeners: Basics",
-  "meta_description": "Water treatment for small businesses: restaurant filtration for ice and coffee, commercial softeners, certification and backflow.",
+  "meta_title": "Commercial Water Treatment: Restaurants, Offices, Shops",
+  "meta_description": "Commercial water treatment for foodservice and small businesses: ice machine and coffee filtration, scale control, softening, RO and service.",
   "h1": "Light Commercial Water Treatment: Restaurants, Offices and Small Businesses",
   "primary_keyword": "commercial water treatment",
   "volume": 2900,
@@ -5346,7 +5346,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/commercial-water-treatment"
  },
@@ -5511,7 +5511,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/pur"
  },
@@ -5646,7 +5646,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/canopy-shower-filters"
  },

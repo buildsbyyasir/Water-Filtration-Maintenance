@@ -1906,5 +1906,275 @@
   "name": "plastic-drain-snake-zip-strip-hair-clog",
   "alt": "Plastic drain cleaning strip pulling a hair clog from a bathroom sink drain",
   "brief": "Real-looking photo: barbed plastic strip with hair over sink. No brand."
+ },
+ {
+  "page": "home-gas-water-heaters.dc.html",
+  "url": "/maintenance/gas-water-heaters",
+  "after": "Venting types",
+  "kind": "diagram",
+  "name": "gas-water-heater-parts-and-venting",
+  "alt": "Gas water heater parts: gas valve, burner, flue baffle, dip tube, anode rod, T&P valve, draft hood and vent",
+  "brief": "Labeled cutaway of a tank-type gas heater with venting options inset (atmospheric, power, direct). Mobile."
+ },
+ {
+  "page": "home-gas-water-heaters.dc.html",
+  "url": "/maintenance/gas-water-heaters",
+  "after": "Yearly upkeep",
+  "kind": "image",
+  "name": "gas-water-heater-with-vent-pipe-basement",
+  "alt": "Tank-type gas water heater with metal vent pipe and gas shutoff valve in a basement",
+  "brief": "Real-looking photo: 50-gallon gas heater, draft hood and vent pipe, yellow gas line with valve. No brand."
+ },
+ {
+  "page": "home-sewage-pumps.dc.html",
+  "url": "/maintenance/sewage-ejector-effluent-and-grinder-pumps",
+  "after": "Which pump does what",
+  "kind": "diagram",
+  "name": "sewage-ejector-basin-cross-section",
+  "alt": "Sewage ejector basin cross-section: sealed lid, vent pipe, inlet from basement fixtures, pump with float, check valve, discharge to main drain",
+  "brief": "Cross-section basin with labeled parts, high-water alarm float. Mobile."
+ },
+ {
+  "page": "home-sewage-pumps.dc.html",
+  "url": "/maintenance/sewage-ejector-effluent-and-grinder-pumps",
+  "after": "Signs a pump is failing",
+  "kind": "image",
+  "name": "sealed-sewage-ejector-basin-basement",
+  "alt": "Sealed sewage ejector basin with vent and discharge pipes in a basement floor",
+  "brief": "Real-looking photo: round sealed lid flush with concrete floor, two PVC pipes rising, check valve. No logos."
+ },
+ {
+  "page": "soft-rent-vs-buy.dc.html",
+  "url": "/water-filtration/rent-vs-buy-water-softener",
+  "after": "Water softener rental cost",
+  "kind": "diagram",
+  "name": "water-softener-rent-vs-buy-break-even",
+  "alt": "Water softener rent vs buy break-even: cumulative rental cost line crossing the purchase price line over years",
+  "brief": "Simple line chart: rental cumulative cost rising monthly, purchase flat line with maintenance step-ups; crossing point labeled “break-even”. Use variables, not real prices. Mobile."
+ },
+ {
+  "page": "soft-rent-vs-buy.dc.html",
+  "url": "/water-filtration/rent-vs-buy-water-softener",
+  "after": "Buying makes sense when",
+  "kind": "image",
+  "name": "water-softener-rental-unit-installed-garage",
+  "alt": "Water softener and brine tank installed in a garage",
+  "brief": "Real-looking photo: softener in garage next to water heater. No brand marks."
+ },
+ {
+  "page": "brand-canopy.dc.html",
+  "url": "/products/brands/canopy-shower-filters",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "showerhead-filter-cartridge-cutaway",
+  "alt": "Filtered showerhead cartridge cutaway with carbon, copper-zinc and calcium sulfite media layers",
+  "brief": "Cutaway of a showerhead body with cartridge, labeled media layers and flow arrows. No brand. Mobile."
+ },
+ {
+  "page": "brand-canopy.dc.html",
+  "url": "/products/brands/canopy-shower-filters",
+  "after": "Is a filtered showerhead right for you?",
+  "kind": "image",
+  "name": "filtered-showerhead-installed-tiled-shower",
+  "alt": "Filtered showerhead installed in a modern tiled shower",
+  "brief": "Real-looking photo: round showerhead with integrated filter body, water off. No brand marks."
+ },
+ {
+  "page": "home-sewer-backup.dc.html",
+  "url": "/maintenance/sewer-backup-what-to-do",
+  "after": "Sewer backup repair and cleanup cost",
+  "kind": "diagram",
+  "name": "sewer-backup-causes-house-to-main",
+  "alt": "Sewer backup causes: grease, roots, collapsed lateral, city main surcharge, and where backflow valves help",
+  "brief": "Section from house to street main with numbered causes and a backwater valve location. Mobile vertical."
+ },
+ {
+  "page": "home-sewer-backup.dc.html",
+  "url": "/maintenance/sewer-backup-what-to-do",
+  "after": "First hour checklist",
+  "kind": "image",
+  "name": "basement-floor-drain-sewer-backup-cleanup",
+  "alt": "Basement floor drain after a sewer backup with cleanup supplies nearby",
+  "brief": "Real-looking photo: wet basement floor near drain, boots, gloves, bucket. No people faces."
+ },
+ {
+  "page": "brand-pur.dc.html",
+  "url": "/products/brands/pur",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "pur-pitcher-vs-faucet-filter-capacity",
+  "alt": "Pitcher filter vs faucet-mount filter: gallons per cartridge and replacement interval compared",
+  "brief": "Two product silhouettes with capacity bars using values stated on the page (40 gal / 100 gal). Mobile stacked."
+ },
+ {
+  "page": "brand-pur.dc.html",
+  "url": "/products/brands/pur",
+  "after": "Pitcher or faucet filter?",
+  "kind": "image",
+  "name": "faucet-filter-cartridge-replacement-hands",
+  "alt": "Replacing the cartridge in a faucet-mount water filter",
+  "brief": "Real-looking photo: hands removing cartridge from a faucet filter housing. No brand."
+ },
+ {
+  "page": "wq-distilled-di-ro.dc.html",
+  "url": "/water-quality/distilled-vs-deionized-vs-reverse-osmosis-water",
+  "after": "Side by side",
+  "kind": "diagram",
+  "name": "distillation-vs-deionization-vs-reverse-osmosis",
+  "alt": "How distillation, deionization and reverse osmosis purify water: boiling and condensing, ion-exchange resin, membrane under pressure",
+  "brief": "Three mini process diagrams side by side (mobile stacked) with what is removed. Labels."
+ },
+ {
+  "page": "wq-distilled-di-ro.dc.html",
+  "url": "/water-quality/distilled-vs-deionized-vs-reverse-osmosis-water",
+  "after": "Which should I use?",
+  "kind": "image",
+  "name": "distilled-water-jug-and-ro-faucet",
+  "alt": "Gallon jug of distilled water next to a kitchen RO faucet",
+  "brief": "Real-looking photo: generic jug and slim RO faucet at sink. No brand."
+ },
+ {
+  "page": "tr-iron-sulfur-removal.dc.html",
+  "url": "/treatment/iron-and-sulfur-removal",
+  "after": "Iron types",
+  "kind": "diagram",
+  "name": "air-injection-iron-filter-how-it-works",
+  "alt": "Air-injection iron filter: air pocket at top oxidizes iron and sulfur, media bed filters particles, backwash to drain",
+  "brief": "Cutaway tank with air head, media bed, distributor; service and backwash arrows. Mobile."
+ },
+ {
+  "page": "tr-iron-sulfur-removal.dc.html",
+  "url": "/treatment/iron-and-sulfur-removal",
+  "after": "Test first",
+  "kind": "image",
+  "name": "iron-stains-toilet-tank-well-water",
+  "alt": "Orange iron staining inside a toilet tank from well water",
+  "brief": "Real-looking photo: open toilet tank with rust-orange stains and sediment. No brand."
+ },
+ {
+  "page": "home-float-valves.dc.html",
+  "url": "/maintenance/float-valves",
+  "after": "Float valve types",
+  "kind": "diagram",
+  "name": "tank-float-valve-air-gap-backflow",
+  "alt": "Tank float valve with air gap above overflow level to prevent backflow into the supply",
+  "brief": "Side section of tank: supply pipe, float valve, water level, overflow pipe, air gap dimension label. Mobile."
+ },
+ {
+  "page": "home-float-valves.dc.html",
+  "url": "/maintenance/float-valves",
+  "after": "Install tips",
+  "kind": "image",
+  "name": "brass-float-valve-in-water-tank",
+  "alt": "Brass float valve with plastic ball float inside a water storage tank",
+  "brief": "Real-looking photo: open tank lid showing float valve and ball. No brand."
+ },
+ {
+  "page": "wq-ccr.dc.html",
+  "url": "/water-quality/consumer-confidence-report",
+  "after": "What the CCR does not cover",
+  "kind": "diagram",
+  "name": "how-to-read-consumer-confidence-report-table",
+  "alt": "How to read a Consumer Confidence Report table: contaminant, level detected, range, MCL, MCLG, violation, likely source",
+  "brief": "Annotated mock table with generic rows (no real utility) and callouts explaining each column. Mobile horizontal cards."
+ },
+ {
+  "page": "wq-ccr.dc.html",
+  "url": "/water-quality/consumer-confidence-report",
+  "after": "Key terms",
+  "kind": "image",
+  "name": "reading-water-quality-report-at-kitchen-table",
+  "alt": "Person reading a printed annual water quality report at a kitchen table",
+  "brief": "Real-looking photo: printed report and glass of water on table, hands only. No real utility name visible."
+ },
+ {
+  "page": "filt-commercial.dc.html",
+  "url": "/water-filtration/commercial-water-treatment",
+  "after": "Common applications",
+  "kind": "diagram",
+  "name": "commercial-kitchen-water-treatment-map",
+  "alt": "Commercial kitchen water treatment map: incoming water, softener or scale control, carbon filters to ice machine, coffee and steam oven",
+  "brief": "Floor-plan style diagram with branch lines to equipment and filter icons. Mobile vertical."
+ },
+ {
+  "page": "filt-commercial.dc.html",
+  "url": "/water-filtration/commercial-water-treatment",
+  "after": "Service planning",
+  "kind": "image",
+  "name": "commercial-ice-machine-water-filter-system",
+  "alt": "Commercial ice machine with a wall-mounted water filtration system behind it",
+  "brief": "Real-looking photo: stainless ice machine, triple filter housing on wall. No brand."
+ },
+ {
+  "page": "wq-ph.dc.html",
+  "url": "/water-quality/water-ph",
+  "after": "Treatment options",
+  "kind": "diagram",
+  "name": "water-ph-scale-effects-on-plumbing",
+  "alt": "Water pH scale and effects: low pH corrosion of copper, neutral range, high pH scale and bitter taste",
+  "brief": "Horizontal pH scale with EPA 6.5–8.5 band highlighted; icons for corroded pipe (low) and scale (high). Mobile."
+ },
+ {
+  "page": "wq-ph.dc.html",
+  "url": "/water-quality/water-ph",
+  "after": "Acid neutralizer basics",
+  "kind": "image",
+  "name": "blue-green-copper-stains-low-ph-water",
+  "alt": "Blue-green stains in a sink from corrosive low-pH water on copper plumbing",
+  "brief": "Real-looking photo: white sink with blue-green staining under faucet. No brand."
+ },
+ {
+  "page": "home-small-water-heaters.dc.html",
+  "url": "/maintenance/small-and-mobile-home-water-heaters",
+  "after": "Types",
+  "kind": "diagram",
+  "name": "point-of-use-water-heater-under-sink",
+  "alt": "Point-of-use water heater under a sink: cold supply, mini tank or tankless unit, hot outlet to faucet, outlet and T&P valve",
+  "brief": "Under-sink sketch with mini tank, supply lines, electrical outlet, T&P discharge line. Mobile."
+ },
+ {
+  "page": "home-small-water-heaters.dc.html",
+  "url": "/maintenance/small-and-mobile-home-water-heaters",
+  "after": "Installation notes",
+  "kind": "image",
+  "name": "mini-tank-water-heater-under-sink",
+  "alt": "Small point-of-use tank water heater installed under a bathroom sink",
+  "brief": "Real-looking photo: compact white tank heater in vanity cabinet with plumbing. No brand."
+ },
+ {
+  "page": "home-plumbing-vents.dc.html",
+  "url": "/maintenance/plumbing-vents",
+  "after": "Common causes",
+  "kind": "diagram",
+  "name": "plumbing-drain-waste-vent-system",
+  "alt": "Drain-waste-vent (DWV) system: fixture traps, vent pipes connecting to vent stack, stack exiting the roof, drains to building sewer",
+  "brief": "House section with fixtures, traps, vent lines (dashed) up to roof, drains (solid) down. Mobile."
+ },
+ {
+  "page": "home-plumbing-vents.dc.html",
+  "url": "/maintenance/plumbing-vents",
+  "after": "Air admittance valves",
+  "kind": "image",
+  "name": "plumbing-vent-pipe-on-roof",
+  "alt": "PVC plumbing vent pipe sticking through a shingled roof with flashing boot",
+  "brief": "Real-looking photo: vent stack with rubber boot flashing on asphalt shingles. No people."
+ },
+ {
+  "page": "sep-holding-tanks.dc.html",
+  "url": "/septic/holding-tanks-and-above-ground-septic-tanks",
+  "after": "Alarms",
+  "kind": "diagram",
+  "name": "holding-tank-vs-septic-tank",
+  "alt": "Holding tank vs septic tank: sealed tank pumped by truck only versus septic tank that drains to a field",
+  "brief": "Two cross-sections side by side (mobile stacked); holding tank with high-level alarm float and no outlet; septic tank with outlet to field. Labels."
+ },
+ {
+  "page": "sep-holding-tanks.dc.html",
+  "url": "/septic/holding-tanks-and-above-ground-septic-tanks",
+  "after": "Lowering pumping costs",
+  "kind": "image",
+  "name": "holding-tank-high-level-alarm-panel",
+  "alt": "Holding tank high-level alarm panel mounted on a post near tank lids",
+  "brief": "Real-looking photo: small alarm box with red light on a post beside green lids. No logos."
  }
 ]

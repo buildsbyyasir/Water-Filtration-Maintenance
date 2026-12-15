@@ -807,5 +807,84 @@
  "well-poly-tanks.dc.html": [],
  "sep-buying-a-tank.dc.html": [],
  "soft-benefits.dc.html": [],
- "home-drain-cleaners.dc.html": []
+ "home-drain-cleaners.dc.html": [],
+ "home-gas-water-heaters.dc.html": [],
+ "home-sewage-pumps.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/sewage-ejector-pump-basin-diagram.webp",
+   "alt": "Sewage ejector pump in a sealed basin: ejector pump, float switch, check valve, discharge line and vent pipe",
+   "caption": "A basement sewage ejector pump lifts wastewater from a sealed basin up to the house sewer through a check valve.",
+   "w": 1069,
+   "h": 601
+  }
+ ],
+ "soft-rent-vs-buy.dc.html": [],
+ "brand-canopy.dc.html": [],
+ "home-sewer-backup.dc.html": [],
+ "brand-pur.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+   "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+   "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+   "w": 1161,
+   "h": 653
+  }
+ ],
+ "wq-distilled-di-ro.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+   "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+   "caption": "How DI resin works."
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "A typical under-sink RO system."
+  }
+ ],
+ "tr-iron-sulfur-removal.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "Oxidation filtration usually sits after sediment filtration and before a softener and UV."
+  },
+  {
+   "t": "image",
+   "src": "/images/iron-staining-and-iron-filter.webp",
+   "alt": "Iron staining in a fixture next to a whole-house iron filter",
+   "caption": "Iron staining in a fixture next to a whole-house iron filter.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-float-valves.dc.html": [],
+ "wq-ccr.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/is-tap-water-safe-annual-water-quality-report.webp",
+   "alt": "Annual water quality report beside a kitchen tap and a glass of tap water",
+   "caption": "Your utility’s annual water quality report shows what was found in your tap water and how it compares with EPA limits.",
+   "w": 1375,
+   "h": 773
+  }
+ ],
+ "filt-commercial.dc.html": [],
+ "wq-ph.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/corrosive-vs-scale-forming-water-pipes-langelier-index.webp",
+   "alt": "Corrosive water pits pipes, balanced water leaves them clean, scale-forming water builds scale",
+   "caption": "What the Langelier index predicts: corrosive, balanced or scale-forming water and its effect on pipes.",
+   "w": 1515,
+   "h": 851
+  }
+ ],
+ "home-small-water-heaters.dc.html": [],
+ "home-plumbing-vents.dc.html": [],
+ "sep-holding-tanks.dc.html": []
 }

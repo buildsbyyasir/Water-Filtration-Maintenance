@@ -13503,5 +13503,1798 @@
   ],
   "proTitle": "Find a licensed plumber",
   "proCta": "Get plumbing quotes"
+ },
+ "home-gas-water-heaters.dc.html": {
+  "h1": "Gas Water Heaters: 30, 40 and 50 Gallon Sizes, Venting and Efficiency",
+  "lead": "Size a gas water heater by its first-hour rating (how much hot water it delivers in a busy hour), not just by gallons.",
+  "answer": "DOE recommends matching the first-hour rating to your peak-hour demand. Efficiency is shown as a Uniform Energy Factor (UEF). ENERGY STAR’s gas storage criteria are much higher than a basic tank, which usually means a condensing or advanced model. Natural gas and propane (LP) models are not interchangeable without a manufacturer conversion kit.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Venting type",
+     "How",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Atmospheric",
+      "Natural draft up a chimney or B-vent",
+      "Lowest cost; needs a proper flue and combustion air"
+     ],
+     [
+      "Power vent",
+      "Fan pushes exhaust through a side wall",
+      "Needs an outlet; more install options"
+     ],
+     [
+      "Direct vent",
+      "Sealed combustion through the wall",
+      "Good for tight spaces"
+     ],
+     [
+      "Condensing",
+      "Captures more heat; PVC vent and condensate drain",
+      "Highest efficiency; higher price"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Typical sizes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "30–40 gallons: 1–3 people (check first-hour rating).",
+     "40–50 gallons: 3–5 people.",
+     "50+ gallons or high-input models: large families or big tubs."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Efficiency label:",
+    "text": "compare the UEF and first-hour rating on the yellow EnergyGuide label for models of the same draw pattern."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Carbon monoxide:",
+    "text": "gas water heaters must vent correctly. Install CO alarms, keep combustion air openings clear, and leave gas and vent work to licensed installers."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a gas water heater last?",
+    "a": "It varies with water quality and maintenance; anode rod checks and flushing help."
+   },
+   {
+    "q": "Is a 40 or 50 gallon gas heater better?",
+    "a": "Choose by first-hour rating for your peak use."
+   },
+   {
+    "q": "Can I use propane in a natural gas heater?",
+    "a": "Only with the manufacturer’s conversion kit installed by a qualified technician."
+   }
+  ],
+  "sources": [
+   "US DOE Energy Saver — Sizing a New Water Heater (first-hour rating; tankless flow rate and temperature rise)",
+   "ENERGY STAR — Residential water heater key product criteria",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water heater size guide",
+    "href": "home-wh-sizes.dc.html"
+   },
+   {
+    "label": "High-efficiency water heaters",
+    "href": "home-high-efficiency-water-heaters.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-sewage-pumps.dc.html": {
+  "h1": "Sewage Ejector vs Effluent vs Grinder Pumps: Which Does What",
+  "lead": "All three move wastewater uphill, but they handle different solids: ejectors pass raw sewage solids, grinders chop them, and effluent pumps move only settled, clarified effluent.",
+  "answer": "Septic Solutions notes ejector pumps typically pass solids up to 2 inches and must be used instead of grinders when pumping to a septic tank, so solids can settle. Effluent pumps belong after the septic tank in a pump chamber. Grinder pumps are used for pressure sewers and long or high lifts to a sewer main.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Pump",
+     "Handles",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Sewage ejector",
+      "Raw sewage, solids up to about 2 in.",
+      "Basement bathroom to gravity sewer or septic tank"
+     ],
+     [
+      "Grinder",
+      "Raw sewage, chopped fine",
+      "Pressure sewer, long or high lifts to a main"
+     ],
+     [
+      "Effluent",
+      "Clarified effluent, small solids only",
+      "Septic pump chamber to a mound or pressure field"
+     ],
+     [
+      "Sump",
+      "Clear groundwater",
+      "Basement pit — never sewage"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/sewage-ejector-pump-basin-diagram.webp",
+    "alt": "Sewage ejector pump in a sealed basin: ejector pump, float switch, check valve, discharge line and vent pipe",
+    "caption": "A basement sewage ejector pump lifts wastewater from a sealed basin up to the house sewer through a check valve.",
+    "w": 1069,
+    "h": 601
+   },
+   {
+    "t": "h2",
+    "text": "Alarms"
+   },
+   {
+    "t": "p",
+    "text": "Pump chambers usually have a high-water alarm float. Treat an alarm as a reason to stop using water and call for service."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "pumps, controls and water heaters run on line voltage (and gas heaters on fuel). Leave wiring, gas and pressure-relief work to licensed professionals."
+   },
+   {
+    "t": "h2",
+    "text": "Related costs"
+   },
+   {
+    "t": "cta",
+    "title": "Pricing a pump job?",
+    "text": "See published installation ranges, backup options and what a quote should list.",
+    "links": [
+     {
+      "label": "Sump pump installation cost",
+      "href": "cost-sump-pump.dc.html"
+     },
+     {
+      "label": "All cost guides",
+      "href": "hub-costs.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use a grinder pump with a septic tank?",
+    "a": "Septic suppliers generally advise against it, because finely ground solids may pass to the field."
+   },
+   {
+    "q": "Why is my ejector pump running constantly?",
+    "a": "A stuck float, failed check valve or leak — call a pro."
+   }
+  ],
+  "sources": [
+   "Zoeller and Septic Solutions — sewage ejector vs grinder pump guidance",
+   "Texas A&M AgriLife OSSF — Pump tanks and high-water alarms"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Alternative septic systems",
+    "href": "sep-alternative-systems.dc.html"
+   },
+   {
+    "label": "Sump pumps",
+    "href": "home-sump-pumps.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "soft-rent-vs-buy.dc.html": {
+  "h1": "Renting vs Buying a Water Softener: Monthly Costs and Break-Even",
+  "lead": "Renting avoids the upfront cost and usually includes service; buying costs more on day one but less over time.",
+  "answer": "Angi reports water softener rentals of about $20–$50 a month, or $240–$600 a year. Divide your installed purchase price by the monthly rental fee to see how many months until buying would have been cheaper — then add salt and service for both options.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Rent",
+     "Buy"
+    ],
+    "rows": [
+     [
+      "Upfront",
+      "Low (install fee may apply)",
+      "Equipment + installation"
+     ],
+     [
+      "Monthly",
+      "About $20–$50 (Angi)",
+      "Salt and occasional service"
+     ],
+     [
+      "Service",
+      "Often included",
+      "You arrange it"
+     ],
+     [
+      "Flexibility",
+      "Easy to cancel or move",
+      "You own it"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Break-even, worked through"
+   },
+   {
+    "t": "p",
+    "text": "Worked calculation: a system that costs $1,500 installed versus a $35-a-month rental reaches break-even after about 43 months (1,500 ÷ 35). Use your own quotes — this is arithmetic, not a price claim."
+   },
+   {
+    "t": "h2",
+    "text": "Read the contract for"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Minimum term and cancellation fees",
+     "Installation and removal charges",
+     "Salt delivery costs",
+     "Price increases",
+     "Who owns upgrades"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size it first",
+    "text": "Know your hardness and the capacity you need before comparing offers.",
+    "links": [
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Hardness by ZIP code",
+      "href": "tool-zip-hardness.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Water softener rental cost"
+   },
+   {
+    "t": "p",
+    "text": "Angi reports water softener rentals at about $20 to $50 a month, or $240 to $600 a year, depending on local rates, system size and features (checked Dec 14, 2026). Ask whether salt delivery, service visits, installation and removal are included, and whether the contract has a minimum term or early-termination fee. Compare the five-year rental total with the installed price of a purchased unit."
+   },
+   {
+    "t": "cta",
+    "title": "Compare buying",
+    "text": "See installed softener prices and what a quote should list.",
+    "links": [
+     {
+      "label": "Water softener installation cost",
+      "href": "CostGuide.dc.html"
+     },
+     {
+      "label": "All cost guides",
+      "href": "hub-costs.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is renting a softener worth it?",
+    "a": "It can be for short stays or renters; long-term owners usually pay less by buying."
+   },
+   {
+    "q": "Can I rent-to-own?",
+    "a": "Some dealers offer it; compare the total payments with buying outright."
+   },
+   {
+    "q": "How much does it cost to rent a water softener?",
+    "a": "Angi reports about $20 to $50 a month, or $240 to $600 a year."
+   }
+  ],
+  "sources": [
+   "Angi — Renting vs buying a water softener (monthly rental range)",
+   "Water Quality Association — hardness and treatment technical resources",
+   "Angi — water softener rental cost, checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener cost",
+    "href": "CostGuide.dc.html"
+   },
+   {
+    "label": "Water softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "brand-canopy.dc.html": {
+  "h1": "Canopy Filtered Showerhead: Filter Media, Replacement and Claims",
+  "lead": "Canopy sells filtered showerheads, a handheld filtered showerhead and bath filters, all using replaceable cartridges.",
+  "answer": "Canopy states its showerhead filter uses granular activated carbon, copper-zinc and calcium sulfite media, should be replaced every 90 days (about 3,000 gallons), and fits all Canopy showerheads. Canopy says its showerheads were tested to NSF/ANSI 177 standards for chlorine reduction — “tested to” is not the same as a certifier listing.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Canopy: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Filter media",
+      "Granular activated carbon, copper-zinc, calcium sulfite",
+      "Canopy replacement filter page"
+     ],
+     [
+      "Replacement",
+      "Every 90 days (~3,000 gallons, ~180 showers)",
+      "Canopy help center"
+     ],
+     [
+      "Compatibility",
+      "Replacement filter fits all Canopy showerheads",
+      "Canopy replacement filter page"
+     ],
+     [
+      "Testing",
+      "Tested to NSF/ANSI 177 for chlorine reduction (company statement)",
+      "Canopy bathroom collection page"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to expect"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Chlorine reduction is the main documented function of shower filters.",
+     "Shower filters do not soften water.",
+     "Hot water and high flow use media faster."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No health claims here:",
+    "text": "we don’t evaluate skin or hair benefits; look for certifier listings for chlorine claims."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often do I change a Canopy filter?",
+    "a": "Every 90 days per Canopy."
+   },
+   {
+    "q": "Does Canopy remove hard water minerals?",
+    "a": "Shower filters are not water softeners; see our hard water guide."
+   }
+  ],
+  "sources": [
+   "Canopy — showerhead replacement filter page; help center (filter life)",
+   "Canopy — bathroom collection (NSF/ANSI 177 testing statement)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Shower filters",
+    "href": "filt-shower-filters.dc.html"
+   },
+   {
+    "label": "KDF filter media",
+    "href": "filt-kdf.dc.html"
+   },
+   {
+    "label": "Bath filters",
+    "href": "filt-bath-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "home-sewer-backup.dc.html": {
+  "h1": "Sewer Backup in the House: Safe First Steps and Cleanup",
+  "lead": "A sewage backup is a health hazard. Stop using water, keep people and pets away, and call a professional.",
+  "answer": "CDC advises wearing rubber boots, rubber gloves and goggles when sewage is involved, drying affected areas quickly, and discarding porous items that cannot be disinfected. On septic, the cause may be a full tank, failed pump or field; on city sewer, a blocked lateral or main.",
+  "chips": [
+   [
+    "danger",
+    "Emergency guide"
+   ],
+   [
+    "info",
+    "CDC sourced"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Stop all water use — no flushing, laundry or showers.",
+    "Keep children and pets away.",
+    "If water reaches outlets or appliances, do not enter; shut off power only if you can do so safely from a dry location.",
+    "Call a plumber/sewer pro (city sewer) or septic pro (septic).",
+    "Wear boots, gloves and goggles for any cleanup."
+   ],
+   "doNot": "Do not use chemical drain openers, and do not enter flooded areas with electrical hazards."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Cleanup basics (from CDC and state guidance)"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Wear rubber boots, gloves and eye protection; cover cuts.",
+     "Keep children and pets out until cleanup is done.",
+     "Remove and discard porous items that cannot be disinfected (carpet, drywall, upholstery).",
+     "Clean hard surfaces, then disinfect per product label.",
+     "Dry within 24–48 hours to limit mold.",
+     "Wash clothes worn during cleanup in hot water."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Prevent repeats"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep grease, wipes and debris out of drains",
+     "Pump septic tanks on schedule",
+     "Ask about a backwater valve (city sewer)",
+     "Have the line inspected by camera"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Find the cause",
+    "text": "Septic and sewer line guides.",
+    "links": [
+     {
+      "label": "Septic backup",
+      "href": "prob-septic-backup.dc.html"
+     },
+     {
+      "label": "Sewer line cleaning",
+      "href": "home-sewer-cleaning.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sewer backup repair and cleanup cost"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Note"
+    ],
+    "rows": [
+     [
+      "HomeGuide · minor repair and cleanup",
+      "$500 – $2,000+",
+      "Major repair and restoration $2,000–$15,000+"
+     ],
+     [
+      "Angi (via SERVPRO) · hydro jetting",
+      "$350 – $600",
+      "Video inspection $200–$1,300"
+     ],
+     [
+      "Angi (via SERVPRO) · pipe repairs",
+      "$1,000 – $4,000",
+      "Full pipe replacement $3,000–$25,000"
+     ],
+     [
+      "Angi (via SERVPRO) · cleanup and restoration",
+      "$450 – $16,000",
+      "—"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Ranges checked Dec 14, 2026. Standard homeowners insurance often excludes sewer backup unless you add a backup endorsement — check your policy before you need it."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I clean up a sewage backup myself?",
+    "a": "Small, contained spills can be cleaned with protection; large backups warrant a professional restoration company."
+   },
+   {
+    "q": "Does homeowners insurance cover sewer backups?",
+    "a": "Often only with a specific endorsement — check your policy."
+   },
+   {
+    "q": "How much does it cost to fix a sewer backup?",
+    "a": "HomeGuide lists $500 to $2,000+ for minor repair and cleanup, and $2,000 to $15,000+ for major repair and restoration."
+   }
+  ],
+  "sources": [
+   "CDC — Cleaning up safely after a disaster (sewage)",
+   "MassDEP — Flooding and sewage back-ups: home care guide",
+   "US EPA — SepticSmart: homeowner septic system care",
+   "HomeGuide — sewer backup repair cost, checked Dec 14, 2026",
+   "SERVPRO — sewer backup cost (cites Angi), checked Dec 14, 2026"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Emergency septic pumping",
+    "href": "sep-emergency-pumping.dc.html"
+   },
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-pur.dc.html": {
+  "h1": "PUR Filters: Pitcher vs Faucet-Mount, Filter Life and Lead Certification",
+  "lead": "PUR makes pitcher/dispenser filters and faucet-mount filtration systems; each has its own filter life and certified claims.",
+  "answer": "PUR lists the PUR PLUS pitcher filter (PPF951K) at up to 40 gallons or 2 months and its faucet-mount filters (RF9999) at up to 100 gallons or 3 months. PUR states faucet filters are certified by NSF and WQA to NSF/ANSI 42, 53 and 401, and that its lead-reducing pitcher filter returned to market certified for 99% lead reduction effective August 1, 2024. PUR also states its filters do not filter microbes.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/water-filter-pitcher-and-faucet-mount-filter.webp",
+    "alt": "Water filter pitcher with replacement cartridge and change indicator, and a faucet-mount filter on a kitchen tap",
+    "caption": "Pitcher and faucet-mount filters: check each replacement cartridge’s own NSF/ANSI listing.",
+    "w": 1161,
+    "h": 653
+   },
+   {
+    "t": "h2",
+    "text": "PUR: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "PUR PLUS pitcher filter (PPF951K)",
+      "Up to 40 gallons or 2 months; WQA certified for lead",
+      "PUR packaging and listings"
+     ],
+     [
+      "PUR PLUS faucet filter (RF9999)",
+      "Up to 100 gallons or 3 months",
+      "PUR packaging"
+     ],
+     [
+      "Faucet filter certification",
+      "NSF and WQA to NSF/ANSI 42, 53 and 401 in all PUR faucet systems",
+      "PUR packaging"
+     ],
+     [
+      "Compatibility",
+      "All PUR pitcher filters fit all PUR pitchers/dispensers; all PUR faucet filters fit all PUR faucet systems",
+      "PUR packaging"
+     ],
+     [
+      "Faucet fit",
+      "Standard faucets — not pull-out or hand-held faucets",
+      "PUR product listing"
+     ],
+     [
+      "Microbes",
+      "PUR states its filters do not filter microbes",
+      "PUR packaging"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Changing a PUR faucet filter"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off the water.",
+     "Open the cartridge cover and remove the old filter.",
+     "Insert the new filter and close the cover.",
+     "Run water as instructed before drinking.",
+     "Reset the indicator if your model has one."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Lead:",
+    "text": "confirm the lead claim for the exact filter model on the performance data sheet or NSF/WQA listing."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I change a PUR faucet filter?",
+    "a": "Every 100 gallons or about 3 months, or when the indicator turns red."
+   },
+   {
+    "q": "What is PUR PLUS?",
+    "a": "PUR’s current line of filters for its pitchers and faucet systems."
+   }
+  ],
+  "sources": [
+   "PUR — PUR PLUS pitcher filter (PPF951K) packaging and product statements",
+   "PUR — PUR PLUS faucet filter (RF9999) packaging and certification text",
+   "NSF / WQA certified product listings",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Faucet-mount filters",
+    "href": "filt-faucet-mount.dc.html"
+   },
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   },
+   {
+    "label": "Brita vs PUR",
+    "href": "brand-brita-vs-pur.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "wq-distilled-di-ro.dc.html": {
+  "h1": "Distilled vs Deionized vs Reverse Osmosis Water: Differences",
+  "lead": "All three make low-mineral water, but by different methods: distillation boils and condenses, deionization swaps ions on resin, and reverse osmosis pushes water through a membrane.",
+  "answer": "Distillation removes most dissolved minerals and many microbes; DI removes dissolved ions very thoroughly but not bacteria or most organics; RO removes a broad range of dissolved and some other contaminants and is the common home drinking option. Choose by use and by certified performance.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Distilled",
+     "Deionized (DI)",
+     "Reverse osmosis"
+    ],
+    "rows": [
+     [
+      "How",
+      "Boil and condense",
+      "Ion-exchange resin",
+      "Pressure through a membrane"
+     ],
+     [
+      "Dissolved minerals",
+      "Very low",
+      "Very low",
+      "Low"
+     ],
+     [
+      "Microbes",
+      "Largely removed by boiling",
+      "Not removed",
+      "Membrane reduces many; not a disinfection claim unless certified"
+     ],
+     [
+      "Common uses",
+      "Appliances, CPAP, labs",
+      "Labs, aquariums (RO/DI), spot-free rinse",
+      "Home drinking water"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/1d3577abe8e92da0821fc3d3a510d171",
+    "alt": "Two-bed deionization: cation resin then anion resin, producing water with very low dissolved ions.",
+    "caption": "How DI resin works."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "A typical under-sink RO system."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is RO water the same as distilled water?",
+    "a": "No — both are low in minerals, but the processes and what they remove differ."
+   },
+   {
+    "q": "Can I drink deionized water?",
+    "a": "DI is not designed as drinking-water treatment and does not remove microbes."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Water Quality Association — hardness and treatment technical resources",
+   "US EPA — National Primary Drinking Water Regulations"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Deionized water",
+    "href": "tr-deionization.dc.html"
+   },
+   {
+    "label": "Water distillation",
+    "href": "tr-distillation.dc.html"
+   },
+   {
+    "label": "Reverse osmosis",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "tr-iron-sulfur-removal.dc.html": {
+  "h1": "Iron and Sulfur Removal Systems: Air Injection, Catalytic Media and Chlorination",
+  "lead": "Iron, manganese and hydrogen sulfide are removed by oxidizing them into particles (or a less offensive form) and filtering them out, then backwashing the filter.",
+  "answer": "Air-injection oxidation suits many moderate iron and sulfur levels; catalytic media need the right pH and oxygen; chlorination with retention and carbon handles higher levels and iron bacteria. Design from a full lab report, including pH.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "Oxidation filtration usually sits after sediment filtration and before a softener and UV."
+   },
+   {
+    "t": "h2",
+    "text": "Options"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Method",
+     "Best for",
+     "Needs"
+    ],
+    "rows": [
+     [
+      "Air-injection oxidation",
+      "Moderate iron, manganese, H₂S",
+      "Drain for backwash; correct sizing"
+     ],
+     [
+      "Catalytic media",
+      "Iron and H₂S at suitable pH",
+      "pH and oxygen within the media’s range"
+     ],
+     [
+      "Chlorine injection + retention + carbon",
+      "High levels, iron bacteria",
+      "Chemical handling; carbon to remove residual"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/iron-staining-and-iron-filter.webp",
+    "alt": "Iron staining in a fixture next to a whole-house iron filter",
+    "caption": "Iron staining in a fixture next to a whole-house iron filter.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Lab test: iron, manganese, hydrogen sulfide, pH, hardness, tannins.",
+     "Peak flow and backwash flow your well can supply.",
+     "Drain location and local discharge rules."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can one system remove iron and sulfur?",
+    "a": "Often yes; many oxidation systems handle both within rated limits."
+   },
+   {
+    "q": "Do I still need a softener?",
+    "a": "If hardness is high, usually yes — after the iron filter."
+   }
+  ],
+  "sources": [
+   "State cooperative extension water quality fact sheets",
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   },
+   {
+    "label": "Rotten egg smell",
+    "href": "prob-rotten-egg-odor.dc.html"
+   },
+   {
+    "label": "Iron & manganese guide",
+    "href": "Guide.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-float-valves.dc.html": {
+  "h1": "Float Valves for Water Tanks, Cisterns and Troughs",
+  "lead": "A float valve opens when the water level drops and closes when a float rises, keeping a tank, cistern or trough at a set level.",
+  "answer": "On drinking-water tanks the valve must be rated for potable water and the fill must be protected from backflow — usually an air gap between the inlet and the highest water level. Pump-filled tanks often use an electric float switch to start and stop the pump instead.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Brass or bronze mechanical",
+      "Durable, higher pressure"
+     ],
+     [
+      "Plastic mechanical",
+      "Low cost, light duty"
+     ],
+     [
+      "Stainless steel",
+      "Corrosive or outdoor use"
+     ],
+     [
+      "Electric float switch",
+      "Controlling a fill or transfer pump"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Valve won’t shut off"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Float rubbing the tank wall or waterlogged — free or replace it.",
+     "Debris on the seat — flush or replace the washer.",
+     "Pressure above the valve rating — add a pressure reducer."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Potable tanks:",
+    "text": "keep an air gap on the fill, screen the overflow and vent, and use parts rated for drinking water."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between a float valve and a float switch?",
+    "a": "A valve controls water flow directly; a switch turns a pump on or off."
+   },
+   {
+    "q": "Can a float valve handle well pressure?",
+    "a": "Check the rating; some need a reducer."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF/ANSI 61 — drinking water system components"
+  ],
+  "tools": [
+   {
+    "label": "Cistern size calculator",
+    "href": "tool-storage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Plastic & steel water tanks",
+    "href": "well-poly-tanks.dc.html"
+   },
+   {
+    "label": "Water storage tanks",
+    "href": "well-storage-tanks.dc.html"
+   },
+   {
+    "label": "Low-yield wells & cisterns",
+    "href": "well-low-yield-cistern.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "wq-ccr.dc.html": {
+  "h1": "How to Read Your Water Utility’s Consumer Confidence Report",
+  "lead": "Community water systems must give customers an annual water quality report — the Consumer Confidence Report (CCR) — describing their source and the contaminants detected.",
+  "answer": "Find the CCR on your utility’s website or bill, then look at the detected contaminants table: each row shows the level found, the MCL and MCLG, whether it was a violation, and the likely source. Remember it reflects the utility’s system, not your home plumbing.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/is-tap-water-safe-annual-water-quality-report.webp",
+    "alt": "Annual water quality report beside a kitchen tap and a glass of tap water",
+    "caption": "Your utility’s annual water quality report shows what was found in your tap water and how it compares with EPA limits.",
+    "w": 1375,
+    "h": 773
+   },
+   {
+    "t": "h2",
+    "text": "Reading the table"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Column",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "MCLG",
+      "Health goal — level with no known or expected risk"
+     ],
+     [
+      "MCL",
+      "Enforceable maximum level"
+     ],
+     [
+      "Level detected",
+      "Highest or average result, as the report states"
+     ],
+     [
+      "Range",
+      "Lowest to highest result"
+     ],
+     [
+      "Violation",
+      "Whether the system exceeded a standard"
+     ],
+     [
+      "Likely source",
+      "Where the contaminant typically comes from"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What the CCR does not cover"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Lead or copper from your own pipes and fixtures.",
+     "Changes after the reporting year.",
+     "Private wells — they have no CCR."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Next step:",
+    "text": "enter values from your CCR into the report analyzer to see them against reference levels in plain language."
+   }
+  ],
+  "faq": [
+   {
+    "q": "When are CCRs published?",
+    "a": "Community water systems deliver them annually, generally by July 1."
+   },
+   {
+    "q": "My utility had a violation. What should I do?",
+    "a": "Follow the public notice instructions and contact the utility."
+   }
+  ],
+  "sources": [
+   "US EPA — Consumer Confidence Report rule and guidance",
+   "US EPA — National Primary Drinking Water Regulations"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Home water risk assessment",
+    "href": "tool-risk.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Chlorine and chloramine",
+    "href": "wq-chlorine.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "filt-commercial.dc.html": {
+  "h1": "Light Commercial Water Treatment: Restaurants, Offices and Small Businesses",
+  "lead": "Small commercial sites use the same technologies as homes — sediment, carbon, softening, RO and UV — but at higher flow and with equipment-maker requirements for ice machines, coffee and steam equipment.",
+  "answer": "Foodservice equipment makers often specify filtration to protect warranties. Products should be certified for the claims you need (NSF/ANSI 42 and 53, and 372 for lead-free), and connections need the backflow protection your local code and water utility require. Larger systems, public water systems and healthcare facilities have extra regulatory duties.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Use",
+     "Common treatment"
+    ],
+    "rows": [
+     [
+      "Ice machines",
+      "Carbon + scale inhibitor per maker"
+     ],
+     [
+      "Coffee/espresso",
+      "Carbon + scale control or blended RO"
+     ],
+     [
+      "Steam ovens/boilers",
+      "Softening or RO per maker"
+     ],
+     [
+      "Whole building",
+      "Sediment, softener, carbon as needed"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before buying"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Get a lab water test.",
+     "Collect equipment makers’ water specs.",
+     "Size by peak flow, not average.",
+     "Plan filter-change and backflow-test schedules."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Hospitals and large buildings",
+    "text": "need a building water management program (for instance for Legionella); that is beyond a homeowner guide."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do restaurants need water filters?",
+    "a": "Often required by equipment warranties; local health codes vary."
+   },
+   {
+    "q": "Is a commercial softener different?",
+    "a": "Mainly larger capacity and flow; certification works the same way."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 42 and 53 — aesthetic and health-effect claims for drinking water filters",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)",
+   "CDC — Legionella: about water management in buildings",
+   "Water Quality Association — Find a Member / Find Certified Professionals (wqa.org)"
+  ],
+  "tools": [
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Choose a treatment company",
+    "href": "filt-choose-company.dc.html"
+   },
+   {
+    "label": "Whole-house filters",
+    "href": "bg-whole-house-filters.dc.html"
+   },
+   {
+    "label": "UV disinfection",
+    "href": "tr-uv-disinfection.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-ph.dc.html": {
+  "h1": "Water pH: Why Low or High pH Matters in Your Home",
+  "lead": "pH measures how acidic or basic water is on a scale from 0 to 14, with 7 neutral. Most of its household effects come from corrosion and scale.",
+  "answer": "EPA’s secondary guideline is pH 6.5–8.5. Low pH water can corrode copper and brass, causing metallic taste, blue-green stains and higher lead or copper at the tap. High pH can taste bitter and favor scale.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/corrosive-vs-scale-forming-water-pipes-langelier-index.webp",
+    "alt": "Corrosive water pits pipes, balanced water leaves them clean, scale-forming water builds scale",
+    "caption": "What the Langelier index predicts: corrosive, balanced or scale-forming water and its effect on pipes.",
+    "w": 1515,
+    "h": 851
+   },
+   {
+    "t": "h2",
+    "text": "Effects by range"
+   },
+   {
+    "t": "table",
+    "head": [
+     "pH",
+     "Typical household effects"
+    ],
+    "rows": [
+     [
+      "Below 6.5",
+      "Corrosion, metallic taste, blue-green stains, pinhole leaks, higher lead/copper"
+     ],
+     [
+      "6.5 – 8.5",
+      "EPA secondary guideline range"
+     ],
+     [
+      "Above 8.5",
+      "Bitter or slippery feel, scale, less effective chlorination"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing pH"
+   },
+   {
+    "t": "p",
+    "text": "pH can change after a sample is collected as dissolved carbon dioxide escapes, so labs and field meters measured promptly are more reliable than strips read later. Test lead and copper as well if pH is low."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Calcite neutralizing filter",
+      "t": "Dissolves calcium carbonate to raise pH; adds some hardness."
+     },
+     {
+      "h": "Soda ash injection",
+      "t": "Chemical feed for lower pH or higher flow."
+     },
+     {
+      "h": "Fix corrosion damage",
+      "t": "Replace failed fittings; test lead and copper after correction."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Note:",
+    "text": "pH correction can change other treatment. Raising pH, for instance, affects iron removal and softener performance."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is acidic water dangerous?",
+    "a": "Acidic water is a concern mainly because it can dissolve lead and copper from plumbing. Test for those metals."
+   },
+   {
+    "q": "Will a softener fix low pH?",
+    "a": "No. Softeners do not raise pH; a neutralizing filter or chemical feed is used."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "US EPA — National Primary Drinking Water Regulations",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Home water risk assessment",
+    "href": "tool-risk.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "home-small-water-heaters.dc.html": {
+  "h1": "Small, Lowboy and Mobile Home Water Heaters",
+  "lead": "Small water heaters include point-of-use mini tanks under a sink, 20–30 gallon tanks, and short “lowboy” models for tight spaces.",
+  "answer": "Manufactured (mobile) homes have their own federal rule: 24 CFR 3280.707 requires heat-producing appliances, including water heaters, to be listed for use in manufactured homes, and HUD says tankless heaters need an Alternative Construction approval for new homes. RVs use their own appliances and a bypass valve for winterizing.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Point-of-use (2–10 gal)",
+      "One distant sink"
+     ],
+     [
+      "Small tank (20–30 gal)",
+      "Small apartment, cabin, 1–2 people"
+     ],
+     [
+      "Lowboy (short tank)",
+      "Crawl spaces, under-stair closets"
+     ],
+     [
+      "Manufactured-home models",
+      "Mobile homes (must be listed for MH use)"
+     ],
+     [
+      "RV water heater",
+      "Recreational vehicles"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "RV water heater bypass"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off the heater (gas and electric) and let it cool.",
+     "Open the pressure relief and drain plug to empty the tank.",
+     "Set the bypass valves so antifreeze skips the tank.",
+     "Follow your RV manufacturer’s manual."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Mobile homes:",
+    "text": "replacement heaters must be the right type for manufactured homes (including venting and access). Using a standard residential gas heater can be unsafe and non-compliant."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size water heater for a mobile home?",
+    "a": "Check the home’s data plate and the manufacturer; replace like-for-like with a listed manufactured-home model."
+   },
+   {
+    "q": "Is a lowboy less efficient?",
+    "a": "Compare UEF ratings; shape alone does not decide it."
+   }
+  ],
+  "sources": [
+   "24 CFR 3280.707 — heat-producing appliances in manufactured homes must be listed for manufactured-home use",
+   "HUD Office of Manufactured Housing Programs — tankless water heaters require an Alternative Construction letter",
+   "US DOE Energy Saver — Sizing a New Water Heater (first-hour rating; tankless flow rate and temperature rise)"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Water heater size guide",
+    "href": "home-wh-sizes.dc.html"
+   },
+   {
+    "label": "Gas water heaters",
+    "href": "home-gas-water-heaters.dc.html"
+   },
+   {
+    "label": "Tankless water heaters",
+    "href": "home-tankless-water-heaters.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-plumbing-vents.dc.html": {
+  "h1": "Plumbing Vents: How Drain Vents Work, Toilet Vents and Clogged Vent Signs",
+  "lead": "Plumbing vents let air into the drain system so water flows freely and the water seal in each trap is not siphoned away; they also carry sewer gas out above the roof.",
+  "answer": "Each trap must be vented within a distance set by the code. Vent pipes join a vent stack or stack vent that ends above the roof; the IPC leaves the exact roof height to the adopting jurisdiction (6 inches is common, some states require more). A blocked vent shows up as gurgling, slow drains and sewer odors.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Job"
+    ],
+    "rows": [
+     [
+      "Trap",
+      "Holds water to block sewer gas"
+     ],
+     [
+      "Trap arm",
+      "Short pipe from trap to vent connection; length limited by pipe size"
+     ],
+     [
+      "Individual / branch vent",
+      "Lets air in near the fixture"
+     ],
+     [
+      "Vent stack / stack vent",
+      "Main vertical vent through the roof"
+     ],
+     [
+      "Air admittance valve (AAV)",
+      "One-way valve where the local code permits it"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs of a clogged vent"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Gurgling sinks or toilets when another fixture drains",
+     "Slow drains with no clog found in the drain",
+     "Sewer smell indoors",
+     "Toilet water level dropping between uses"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Leaves, nests or debris in the roof terminal",
+     "Frost closure in very cold climates",
+     "Improper DIY changes that removed a vent"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Roof work:",
+    "text": "checking a roof vent means working at height. Hire a plumber rather than climbing onto the roof."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a toilet need a vent?",
+    "a": "Yes — every fixture trap must be vented under the code, by an individual, wet, circuit or other approved vent."
+   },
+   {
+    "q": "How high must a vent go above the roof?",
+    "a": "It depends on your local code: the IPC leaves the number to the jurisdiction; 6 or 12 inches are common."
+   },
+   {
+    "q": "Can I use an air admittance valve instead?",
+    "a": "Only where your adopted code and inspector allow it, and not as the only vent for the whole system."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §903 — vent terminals (roof height set by each adopting jurisdiction) and IRC P3103.1",
+   "International Plumbing Code Table 709.1 / 709.2 — drainage fixture units and minimum trap sizes (as adopted by states and cities)"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Home plumbing diagrams",
+    "href": "home-plumbing-diagrams.dc.html"
+   },
+   {
+    "label": "PVC drain pipe sizes",
+    "href": "home-pvc-drain-pipe-sizes.dc.html"
+   },
+   {
+    "label": "Unclog a sink (septic-safe)",
+    "href": "home-unclog-sink.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "sep-holding-tanks.dc.html": {
+  "h1": "Holding Tanks, Above-Ground Tanks and RV Septic: How They Differ",
+  "lead": "A holding tank stores all wastewater until it is pumped out; it has no drain field. A septic tank treats wastewater and sends effluent to a drain field.",
+  "answer": "Because nothing leaves a holding tank except by truck, it is pumped far more often — Angi reports every one to four weeks, versus every three to five years for a typical septic tank — and it should have a high-water alarm. Holding tanks are usually allowed only where a drain field is not possible, under a local permit.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Holding tank",
+     "Septic tank"
+    ],
+    "rows": [
+     [
+      "Drain field",
+      "None",
+      "Yes"
+     ],
+     [
+      "Pumping",
+      "Often every 1–4 weeks",
+      "Typically every 3–5 years"
+     ],
+     [
+      "High-water alarm",
+      "Required in many codes",
+      "On pump systems"
+     ],
+     [
+      "Typical use",
+      "Sites that cannot have a field",
+      "Most rural homes"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "RVs and seasonal cabins"
+   },
+   {
+    "t": "p",
+    "text": "RV black and gray tanks are holding tanks: empty them only at permitted dump stations or into a system designed and permitted to accept RV waste. RV waste can be more concentrated and contain chemicals that upset a home septic tank."
+   },
+   {
+    "t": "h2",
+    "text": "Alarms"
+   },
+   {
+    "t": "p",
+    "text": "Texas A&M AgriLife explains that a high-water float signals when the tank has filled past its normal level — treat any alarm as a reason to cut water use and call for service."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Costs:",
+    "text": "Angi lists holding tank installation at about $500–$4,000 (checked Dec 13, 2026); your permit and site decide the real figure."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I put a septic tank above ground?",
+    "a": "Only as a permitted design for your site; most conventional tanks are buried."
+   },
+   {
+    "q": "Can I dump an RV into my septic tank?",
+    "a": "Ask your septic professional and local rules first; occasional, small loads may be tolerated by some systems but not all."
+   }
+  ],
+  "sources": [
+   "Angi — Holding tank vs septic tank (cost and pumping frequency)",
+   "Texas A&M AgriLife OSSF — Pump tanks and high-water alarms",
+   "State and county onsite wastewater (septic) program rules"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank sizes",
+    "href": "sep-tank-sizes.dc.html"
+   },
+   {
+    "label": "Alternative septic systems",
+    "href": "sep-alternative-systems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
  }
 }
