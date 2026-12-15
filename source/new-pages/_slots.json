@@ -2446,5 +2446,275 @@
   "name": "plumber-sewer-cable-machine-at-cleanout",
   "alt": "Sewer cable machine set up at an outdoor cleanout to clear a main line",
   "brief": "Real-looking photo: drum machine with cable feeding into PVC cleanout. No company logos, face not visible."
+ },
+ {
+  "page": "wq-hardness.dc.html",
+  "url": "/water-quality/water-hardness",
+  "after": "Options to treat it",
+  "kind": "diagram",
+  "name": "water-hardness-scale-gpg-mg-l",
+  "alt": "Water hardness scale in grains per gallon and mg/L: soft, moderately hard, hard, very hard",
+  "brief": "Horizontal color bar with USGS class boundaries (0–60, 61–120, 121–180, >180 mg/L) and gpg equivalents. Mobile."
+ },
+ {
+  "page": "wq-hardness.dc.html",
+  "url": "/water-quality/water-hardness",
+  "after": "Where hardness comes from",
+  "kind": "image",
+  "name": "limestone-rock-formation-hard-water-source",
+  "alt": "Limestone rock formation, a common geologic source of calcium hardness in water",
+  "brief": "Real-looking landscape photo: limestone outcrop or quarry face. No people."
+ },
+ {
+  "page": "wq-manganese.dc.html",
+  "url": "/water-quality/manganese-in-water",
+  "after": "Signs at the tap",
+  "kind": "diagram",
+  "name": "manganese-treatment-options-by-level",
+  "alt": "Manganese treatment options: softener for low levels, oxidation plus filtration, greensand or catalytic media, RO at the tap",
+  "brief": "Flow from test result to treatment choices with notes on pH needs. Mobile vertical."
+ },
+ {
+  "page": "wq-manganese.dc.html",
+  "url": "/water-quality/manganese-in-water",
+  "after": "Testing",
+  "kind": "image",
+  "name": "black-manganese-stains-sink",
+  "alt": "Black manganese stains in a white porcelain sink from well water",
+  "brief": "Real-looking photo: dark brown-black staining around drain. No brand."
+ },
+ {
+  "page": "well-cap-wellhead.dc.html",
+  "url": "/well-water/well-cap-and-wellhead-protection",
+  "after": "Well cap types",
+  "kind": "diagram",
+  "name": "wellhead-protection-zone-and-sanitary-cap",
+  "alt": "Wellhead protection: sanitary cap, casing above grade, ground sloping away, setback distances to septic, livestock and fuel",
+  "brief": "Plan view circle zones around well with icons for hazards at distance (labels “check state setback”, no invented numbers); inset cap cross-section. Mobile."
+ },
+ {
+  "page": "well-cap-wellhead.dc.html",
+  "url": "/well-water/well-cap-and-wellhead-protection",
+  "after": "Replacing a cap",
+  "kind": "image",
+  "name": "sanitary-well-cap-on-steel-casing",
+  "alt": "Sanitary well cap with screened vent on a steel well casing above grade",
+  "brief": "Real-looking close-up: aluminum or plastic cap bolted to steel casing, conduit entering. No brand."
+ },
+ {
+  "page": "tr-sediment-filtration.dc.html",
+  "url": "/treatment/sediment-filtration",
+  "after": "Sizing tips",
+  "kind": "diagram",
+  "name": "sediment-filter-staging-coarse-to-fine",
+  "alt": "Sediment filter staging from coarse to fine: spin-down screen, 50 micron, 20 micron, 5 micron cartridges in series",
+  "brief": "Left-to-right (mobile vertical) filter housings with decreasing micron labels and particle size icons. Labels."
+ },
+ {
+  "page": "tr-sediment-filtration.dc.html",
+  "url": "/treatment/sediment-filtration",
+  "after": "Cartridge types",
+  "kind": "image",
+  "name": "clear-sediment-filter-housing-dirty-cartridge",
+  "alt": "Clear sediment filter housing with a brown, sediment-loaded cartridge on a well water line",
+  "brief": "Real-looking photo: transparent housing showing dirty cartridge, pressure gauge. No brand."
+ },
+ {
+  "page": "sep-drain-field-failure.dc.html",
+  "url": "/septic/drain-field-failure",
+  "after": "Possible remedies",
+  "kind": "diagram",
+  "name": "failing-drain-field-signs-cross-section",
+  "alt": "Failing drain field signs: thick biomat, saturated soil, effluent surfacing, lush grass strips, backups in the house",
+  "brief": "Cross-section of field with ponded effluent rising to surface; surface icons for odor, soggy ground. Mobile."
+ },
+ {
+  "page": "sep-drain-field-failure.dc.html",
+  "url": "/septic/drain-field-failure",
+  "after": "How it is diagnosed",
+  "kind": "image",
+  "name": "soggy-lawn-over-failing-septic-field",
+  "alt": "Soggy lawn with standing water and lush grass over a failing septic drain field",
+  "brief": "Real-looking photo: wet patch in backyard lawn, darker green stripes. No people."
+ },
+ {
+  "page": "filt-cartridge-replacement.dc.html",
+  "url": "/water-filtration/replace-filter-cartridges",
+  "after": "Record it",
+  "kind": "diagram",
+  "name": "whole-house-filter-cartridge-replacement-steps",
+  "alt": "Whole house filter cartridge replacement: close valves, press pressure release, unscrew housing, swap cartridge, lube O-ring, reassemble, open slowly",
+  "brief": "Six numbered mini-illustrations in a grid (mobile 2-column). Labels."
+ },
+ {
+  "page": "filt-cartridge-replacement.dc.html",
+  "url": "/water-filtration/replace-filter-cartridges",
+  "after": "Troubleshooting after a change",
+  "kind": "image",
+  "name": "filter-housing-wrench-whole-house-filter",
+  "alt": "Using a filter housing wrench to loosen a whole-house water filter housing",
+  "brief": "Real-looking photo: plastic wrench on blue housing, bucket below. No brand."
+ },
+ {
+  "page": "filt-countertop-ro.dc.html",
+  "url": "/water-filtration/countertop-reverse-osmosis",
+  "after": "Before you buy",
+  "kind": "diagram",
+  "name": "countertop-reverse-osmosis-how-it-works",
+  "alt": "Countertop reverse osmosis purifier: tap-water reservoir, pump, pre-filters, membrane, clean tank and waste tank",
+  "brief": "Cutaway of a countertop RO box with two reservoirs and flow arrows. Mobile."
+ },
+ {
+  "page": "filt-countertop-ro.dc.html",
+  "url": "/water-filtration/countertop-reverse-osmosis",
+  "after": "Daily use and upkeep",
+  "kind": "image",
+  "name": "countertop-ro-purifier-kitchen",
+  "alt": "Countertop reverse osmosis water purifier on a kitchen counter dispensing water",
+  "brief": "Real-looking photo: white countertop unit with glass under spout. No brand."
+ },
+ {
+  "page": "filt-birm.dc.html",
+  "url": "/water-filtration/birm-filter-media",
+  "after": "If your water doesn’t fit",
+  "kind": "diagram",
+  "name": "birm-iron-filter-oxidation-process",
+  "alt": "Birm filter process: dissolved iron and oxygen react on Birm granules, iron particles trapped in bed, backwash removes them",
+  "brief": "Magnified Birm granule with Fe2+ + O2 → Fe3+ particle; tank cutaway with backwash arrows. Mobile."
+ },
+ {
+  "page": "filt-birm.dc.html",
+  "url": "/water-filtration/birm-filter-media",
+  "after": "Backwashing",
+  "kind": "image",
+  "name": "birm-iron-filter-tank-well-system",
+  "alt": "Iron filter tank with backwashing control valve on a well water system",
+  "brief": "Real-looking photo: tall mineral tank with control head and drain line. No brand."
+ },
+ {
+  "page": "home-recirculation-pumps.dc.html",
+  "url": "/maintenance/hot-water-recirculation-pumps",
+  "after": "Install types",
+  "kind": "diagram",
+  "name": "hot-water-recirculation-dedicated-vs-crossover",
+  "alt": "Hot water recirculation: dedicated return line to the water heater vs under-sink crossover valve using the cold line",
+  "brief": "Two house plumbing sketches (mobile stacked) showing pump location, loop, crossover valve. Labels."
+ },
+ {
+  "page": "home-recirculation-pumps.dc.html",
+  "url": "/maintenance/hot-water-recirculation-pumps",
+  "after": "Controls compared",
+  "kind": "image",
+  "name": "recirculation-pump-on-water-heater",
+  "alt": "Hot water recirculation pump installed on piping above a water heater",
+  "brief": "Real-looking photo: small circulator pump with timer on copper pipe above tank heater. No brand."
+ },
+ {
+  "page": "sep-rv-septic.dc.html",
+  "url": "/septic/rv-septic-systems",
+  "after": "Long-term RV living",
+  "kind": "diagram",
+  "name": "rv-black-and-gray-tank-dumping-order",
+  "alt": "RV tank dumping order: black tank first, then gray tank to rinse the hose, with sewer hose to dump station inlet",
+  "brief": "RV underside with black and gray tanks, valves labeled 1 and 2, hose to station. Mobile."
+ },
+ {
+  "page": "sep-rv-septic.dc.html",
+  "url": "/septic/rv-septic-systems",
+  "after": "Dump station steps",
+  "kind": "image",
+  "name": "rv-at-dump-station-sewer-hose",
+  "alt": "RV connected to a dump station with a sewer hose",
+  "brief": "Real-looking photo: RV side, gray sewer hose to ground inlet, rinse hose labeled non-potable. No people faces."
+ },
+ {
+  "page": "home-water-heater-brands.dc.html",
+  "url": "/maintenance/water-heater-brands",
+  "after": "Compare models, not logos",
+  "kind": "diagram",
+  "name": "water-heater-comparison-checklist",
+  "alt": "Water heater comparison checklist: type, fuel, capacity, first-hour rating, UEF, warranty, venting, service availability",
+  "brief": "Checklist card with icons for each comparison point. No brands. Mobile."
+ },
+ {
+  "page": "home-water-heater-brands.dc.html",
+  "url": "/maintenance/water-heater-brands",
+  "after": "Questions for the installer",
+  "kind": "image",
+  "name": "new-water-heater-installed-utility-closet",
+  "alt": "New tank water heater installed in a utility closet with new connections",
+  "brief": "Real-looking photo: tank heater with flex connectors, expansion tank, drain pan. No brand."
+ },
+ {
+  "page": "well-submersible-vs-jet.dc.html",
+  "url": "/well-water/submersible-vs-jet-pumps",
+  "after": "How to tell",
+  "kind": "diagram",
+  "name": "submersible-vs-jet-well-pump-setup",
+  "alt": "Submersible well pump in the well vs above-ground jet pump with suction pipe, showing depth limits",
+  "brief": "Two well cross-sections: submersible with drop pipe; shallow jet with single suction line; deep jet with two pipes and ejector. Mobile stacked."
+ },
+ {
+  "page": "well-submersible-vs-jet.dc.html",
+  "url": "/well-water/submersible-vs-jet-pumps",
+  "after": "How to tell",
+  "kind": "image",
+  "name": "shallow-well-jet-pump-pump-house",
+  "alt": "Shallow well jet pump with pressure tank in a small pump house",
+  "brief": "Real-looking photo: cast iron jet pump on concrete, pipe, small tank. No brand."
+ },
+ {
+  "page": "filt-kdf.dc.html",
+  "url": "/water-filtration/kdf-filter-media",
+  "after": "Reading a KDF shower filter",
+  "kind": "diagram",
+  "name": "kdf-copper-zinc-redox-chlorine",
+  "alt": "KDF copper-zinc media: redox reaction converts free chlorine to chloride as water flows through granules",
+  "brief": "Magnified granules with electron-transfer arrows Cl2 → Cl−; context of shower filter. Mobile."
+ },
+ {
+  "page": "filt-kdf.dc.html",
+  "url": "/water-filtration/kdf-filter-media",
+  "after": "What KDF does not do",
+  "kind": "image",
+  "name": "kdf-copper-zinc-granules-closeup",
+  "alt": "Close-up of copper-zinc KDF filter media granules",
+  "brief": "Real-looking macro: brassy gold granules in a dish. No text."
+ },
+ {
+  "page": "well-pump-restart.dc.html",
+  "url": "/well-water/well-pump-lifespan-and-restart",
+  "after": "Lifespan and warning signs",
+  "kind": "diagram",
+  "name": "pressure-switch-low-pressure-cutoff-lever",
+  "alt": "Well pressure switch with low-pressure cutoff lever: lever position, contacts, gauge reading and restart sequence",
+  "brief": "Cover-off sketch of a generic switch with lever arrow; safety icons (power live). Mobile."
+ },
+ {
+  "page": "well-pump-restart.dc.html",
+  "url": "/well-water/well-pump-lifespan-and-restart",
+  "after": "Why a pump loses pressure",
+  "kind": "image",
+  "name": "well-pressure-switch-and-gauge-tank-tee",
+  "alt": "Well pressure switch and pressure gauge on a tank tee beside a pressure tank",
+  "brief": "Real-looking photo: gray switch with cover on, gauge reading low. No brand."
+ },
+ {
+  "page": "filt-ro-membranes-tanks.dc.html",
+  "url": "/water-filtration/ro-membrane-and-tank-replacement",
+  "after": "Sanitize",
+  "kind": "diagram",
+  "name": "ro-membrane-spiral-wound-cross-section",
+  "alt": "Reverse osmosis membrane cross-section: spiral-wound sheets, feed spacer, permeate tube, concentrate out",
+  "brief": "Cutaway of membrane element with flow arrows feed/permeate/reject. Mobile."
+ },
+ {
+  "page": "filt-ro-membranes-tanks.dc.html",
+  "url": "/water-filtration/ro-membrane-and-tank-replacement",
+  "after": "Signs the membrane is due",
+  "kind": "image",
+  "name": "replacing-ro-membrane-housing-under-sink",
+  "alt": "Replacing a reverse osmosis membrane in its housing under a sink",
+  "brief": "Real-looking photo: hands sliding membrane element into housing, towel below. No brand."
  }
 ]

@@ -1025,5 +1025,98 @@
    "w": 970,
    "h": 545
   }
+ ],
+ "wq-hardness.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "How ion exchange removes calcium and magnesium."
+  }
+ ],
+ "wq-manganese.dc.html": [],
+ "well-cap-wellhead.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/a34a8c4e0ae843aec327a68d706e184f",
+   "alt": "Steel well casing with a vented sanitary well cap in a grassy yard. Labels: Sanitary well cap, Well casing, Buried water line to house.",
+   "caption": "Steel well casing with a vented sanitary well cap in a grassy yard. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "image",
+   "src": "/images/wellhead-pitless-adapter-cutaway.webp",
+   "alt": "Wellhead cutaway: sanitary cap, casing and pitless adapter below the frost line",
+   "caption": "Wellhead cutaway: sanitary cap, casing and pitless adapter below the frost line.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "tr-sediment-filtration.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/spin-down-sediment-filter.webp",
+   "alt": "Spin-down sediment filter collecting sand ahead of the cartridge filters",
+   "caption": "Spin-down sediment filter collecting sand ahead of the cartridge filters.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · spin-down sediment filter with visible sand · /images/water-filtration/spin-down-sediment-filter.webp"
+  }
+ ],
+ "sep-drain-field-failure.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/drain-field-failure-cutaway.webp",
+   "alt": "Cutaway of a failing drain field: saturated soil and effluent surfacing over the trenches",
+   "caption": "Cutaway of a failing drain field: saturated soil and effluent surfacing over the trenches.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "filt-cartridge-replacement.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/how-to-change-water-filter-cartridge-steps.webp",
+   "alt": "How to change a water filter cartridge: shut off water, press the relief button, unscrew the housing, fit a new cartridge and O-ring, flush and check for leaks",
+   "caption": "Five steps to change a filter cartridge safely and without leaks.",
+   "w": 1308,
+   "h": 401
+  }
+ ],
+ "filt-countertop-ro.dc.html": [],
+ "filt-birm.dc.html": [],
+ "home-recirculation-pumps.dc.html": [],
+ "sep-rv-septic.dc.html": [],
+ "home-water-heater-brands.dc.html": [],
+ "well-submersible-vs-jet.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/submersible-vs-jet-well-pump-diagram.webp",
+   "alt": "Jet pump vs submersible pump: a jet pump with a shallow well beside a submersible pump in a deep well, each with a pressure tank",
+   "caption": "Jet pumps pull water from shallow wells; submersible pumps sit below the water in deeper wells and push it up.",
+   "w": 1122,
+   "h": 631
+  }
+ ],
+ "filt-kdf.dc.html": [],
+ "well-pump-restart.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "The pressure switch and gauge sit on the tank tee."
+  }
+ ],
+ "filt-ro-membranes-tanks.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Stages: sediment, carbon, membrane, storage tank, post-carbon."
+  }
  ]
 }

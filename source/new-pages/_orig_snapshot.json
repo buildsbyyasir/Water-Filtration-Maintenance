@@ -17073,5 +17073,1685 @@
   ],
   "proTitle": "Find a licensed plumber",
   "proCta": "Get plumbing quotes"
+ },
+ "wq-hardness.dc.html": {
+  "h1": "Water Hardness: What It Is, How It Is Measured and What Levels Mean",
+  "lead": "Hardness is the amount of dissolved calcium and magnesium in water. It is reported as calcium carbonate equivalents, in grains per gallon or mg/L.",
+  "answer": "Hardness is not a health concern under federal drinking-water rules, but above roughly 7 gpg (120 mg/L) it commonly causes scale, spotting and higher soap use. Measure it before choosing a softener or conditioner.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Units"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Unit",
+     "Equals"
+    ],
+    "rows": [
+     [
+      "1 grain per gallon (gpg)",
+      "17.1 mg/L as CaCO₃"
+     ],
+     [
+      "1 mg/L",
+      "1 ppm in drinking water"
+     ],
+     [
+      "1 mmol/L",
+      "100.09 mg/L as CaCO₃"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What the levels mean"
+   },
+   {
+    "t": "table",
+    "head": [
+     "WQA class",
+     "gpg",
+     "mg/L"
+    ],
+    "rows": [
+     [
+      "Soft",
+      "< 1.0",
+      "< 17.1"
+     ],
+     [
+      "Slightly hard",
+      "1.0 – 3.5",
+      "17.1 – 60"
+     ],
+     [
+      "Moderately hard",
+      "3.5 – 7.0",
+      "60 – 120"
+     ],
+     [
+      "Hard",
+      "7.0 – 10.5",
+      "120 – 180"
+     ],
+     [
+      "Very hard",
+      "> 10.5",
+      "> 180"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "USGS uses a different four-class scale: soft up to 60 mg/L, moderately hard 61–120, hard 121–180 and very hard above 180 mg/L."
+   },
+   {
+    "t": "h2",
+    "text": "How to test"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hardness test strips give a quick range.",
+     "A certified lab reports total hardness precisely, often with iron and manganese that affect softener sizing.",
+     "Utility customers can find hardness in many Consumer Confidence Reports or by asking the utility."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Ion-exchange softening",
+      "t": "Removes hardness; the established whole-house option."
+     },
+     {
+      "h": "Salt-free conditioning",
+      "t": "Aims to reduce scale without removing hardness; judge on independent test data."
+     },
+     {
+      "h": "Reverse osmosis",
+      "t": "Removes hardness at one tap."
+     }
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "How ion exchange removes calcium and magnesium."
+   },
+   {
+    "t": "h2",
+    "text": "Hardness scales and conversions"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Classification (USGS)",
+     "mg/L as CaCO₃",
+     "Grains per gallon (approx.)"
+    ],
+    "rows": [
+     [
+      "Soft",
+      "0–60",
+      "0–3.5"
+     ],
+     [
+      "Moderately hard",
+      "61–120",
+      "3.6–7.0"
+     ],
+     [
+      "Hard",
+      "121–180",
+      "7.1–10.5"
+     ],
+     [
+      "Very hard",
+      "More than 180",
+      "More than 10.5"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "1 grain per gallon = 17.1 mg/L (ppm) as calcium carbonate. Water-treatment dealers usually talk in gpg; city water reports and labs usually report mg/L. Use the hardness converter to switch between them before sizing a softener."
+   },
+   {
+    "t": "h2",
+    "text": "What hardness costs you"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Scale in water heaters reduces heat transfer and shortens tank life; tankless heaters need regular descaling in hard-water areas.",
+     "Spots and film on glassware and shower doors.",
+     "More soap and detergent needed to lather.",
+     "Scale on faucet aerators and showerheads that reduces flow."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Is hard water a health problem?"
+   },
+   {
+    "t": "p",
+    "text": "No federal health limit applies to hardness. Calcium and magnesium are nutrients, and EPA treats hardness as an aesthetic issue. Treatment decisions are about plumbing, appliances and comfort — and about sodium if you choose a salt-based softener."
+   },
+   {
+    "t": "h2",
+    "text": "Options to treat it"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Ion-exchange softener",
+      "t": "Removes hardness; size it with our calculator and look for NSF/ANSI 44."
+     },
+     {
+      "h": "Salt-free conditioner",
+      "t": "Reduces scale formation without removing minerals."
+     },
+     {
+      "h": "Point-of-use only",
+      "t": "RO at the kitchen sink for drinking water; descale fixtures periodically."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hard water safe to drink?",
+    "a": "Yes — there is no federal limit for hardness. It mainly affects scale and soap."
+   },
+   {
+    "q": "Why do labs report hardness as calcium carbonate?",
+    "a": "It expresses calcium and magnesium together on one common scale."
+   },
+   {
+    "q": "What hardness level needs a softener?",
+    "a": "Many households consider softening above about 7 gpg (120 mg/L), where scale and soap problems become noticeable. It is a comfort and appliance decision, not a health requirement."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "USGS — Hardness of Water",
+   "US EPA — Secondary Drinking Water Standards"
+  ],
+  "tools": [
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hard water deposits",
+    "href": "prob-hard-water-deposits.dc.html"
+   },
+   {
+    "label": "Ion exchange & softening",
+    "href": "tr-ion-exchange-softening.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-manganese.dc.html": {
+  "h1": "Manganese in Drinking Water: Black Stains, Health Advisories and Treatment",
+  "lead": "Manganese is a naturally occurring metal in some groundwater. At low levels it causes black or brown staining and a bitter taste.",
+  "answer": "EPA’s secondary guideline is 0.05 mg/L for staining and taste. EPA also publishes a lifetime health advisory for manganese at a higher level, with additional caution for infants. Oxidation filtration and some softeners and RO systems can reduce it.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Reference",
+     "Level / note"
+    ],
+    "rows": [
+     [
+      "EPA SMCL",
+      "0.05 mg/L (aesthetic)"
+     ],
+     [
+      "EPA health advisory",
+      "Higher level; see EPA advisory for current values and infant guidance"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Oxidation filtration",
+      "t": "Greensand-type, catalytic or air-injection media."
+     },
+     {
+      "h": "Softener",
+      "t": "Low levels within the manufacturer’s rating."
+     },
+     {
+      "h": "Reverse osmosis",
+      "t": "Point-of-use reduction."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Infants:",
+    "text": "if manganese is elevated, ask your health department about water for formula."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is manganese harmful?",
+    "a": "At high levels over time, possibly; EPA’s health advisory gives guidance. Black staining starts much lower."
+   },
+   {
+    "q": "Does iron treatment remove manganese?",
+    "a": "Often, but manganese can need higher pH or different media."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "US EPA — Drinking Water Health Advisory for Manganese",
+   "CDC — Private Ground Water Wells: testing and treatment"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Iron & manganese guide",
+    "href": "Guide.dc.html"
+   },
+   {
+    "label": "Greensand filters",
+    "href": "filt-greensand.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-cap-wellhead.dc.html": {
+  "h1": "Well Caps, Sanitary Seals and Wellhead Flood Protection",
+  "lead": "The wellhead is where contamination most often enters a private well — through damaged caps, cracked casing or water pooling around the top.",
+  "answer": "A vented, gasketed, insect-proof sanitary cap, casing above ground to your state’s required height, and ground sloping away from the well are the basics. After flooding, assume contamination until tested.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/a34a8c4e0ae843aec327a68d706e184f",
+    "alt": "Steel well casing with a vented sanitary well cap in a grassy yard. Labels: Sanitary well cap, Well casing, Buried water line to house.",
+    "caption": "Steel well casing with a vented sanitary well cap in a grassy yard. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Wellhead checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Cap secure, gasketed and screened vent",
+     "No cracks in casing",
+     "Casing extends above ground as required",
+     "Ground slopes away; no pooling",
+     "No fuel, fertilizer, manure or chemicals nearby"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/wellhead-pitless-adapter-cutaway.webp",
+    "alt": "Wellhead cutaway: sanitary cap, casing and pitless adapter below the frost line",
+    "caption": "Wellhead cutaway: sanitary cap, casing and pitless adapter below the frost line.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "After a flood"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Do not drink well water until tested.",
+     "Have the well inspected and disinfected by a professional.",
+     "Check electrical components only through an electrician."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I replace my well cap?",
+    "a": "Often a simple job, but the well is opened — consider a professional and test afterwards."
+   },
+   {
+    "q": "Are buried wellheads allowed?",
+    "a": "Many states require casing above grade; check your state."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — Private Drinking Water Wells",
+   "State well construction standards"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well anatomy",
+    "href": "well-anatomy.dc.html"
+   },
+   {
+    "label": "Shock chlorination",
+    "href": "well-shock-chlorination.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "tr-sediment-filtration.dc.html": {
+  "h1": "Sediment Filtration: Micron Ratings, Spin-Down Screens and Cartridges",
+  "lead": "Sediment filters physically strain out particles — sand, silt, rust and scale — to protect fixtures and downstream equipment.",
+  "answer": "Choose by particle type and flow, not just the finest micron rating. Staging from coarse to fine, a spin-down screen for sand, and larger housings extend cartridge life. Sediment filters do not remove dissolved iron, minerals, chemicals or microbes.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Micron ratings"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Term",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "Nominal rating",
+      "Captures a stated percentage of particles of that size"
+     ],
+     [
+      "Absolute rating",
+      "Captures essentially all particles at or above that size under test conditions"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/spin-down-sediment-filter.webp",
+    "alt": "Spin-down sediment filter collecting sand ahead of the cartridge filters",
+    "caption": "Spin-down sediment filter collecting sand ahead of the cartridge filters.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Spin-down screen",
+      "t": "Washable; for sand and grit."
+     },
+     {
+      "h": "Pleated cartridge",
+      "t": "Washable in some cases; high surface area."
+     },
+     {
+      "h": "Melt-blown / string-wound",
+      "t": "Depth filtration; disposable."
+     },
+     {
+      "h": "Backwashing media filter",
+      "t": "Tank system for heavy sediment."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sizing tips"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Match housing size and flow rating to your peak GPM.",
+     "Fit pressure gauges before and after to know when to change.",
+     "Use a coarser pre-filter ahead of a fine one."
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · spin-down sediment filter with visible sand · /images/water-filtration/spin-down-sediment-filter.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What micron sediment filter do I need?",
+    "a": "It depends on the particles and the equipment you are protecting. Check downstream equipment requirements, such as UV pre-filtration."
+   },
+   {
+    "q": "Why does my filter clog so fast?",
+    "a": "See the clogging guide — iron or heavy sand often explain it."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water filter clogging",
+    "href": "prob-water-filter-clogging.dc.html"
+   },
+   {
+    "label": "Water turbidity",
+    "href": "wq-turbidity.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-drain-field-failure.dc.html": {
+  "h1": "Septic Drain Field Failure: Signs, Biomats and Repair Options",
+  "lead": "Over time a biological layer called a biomat forms where effluent meets soil. Some biomat is normal; when solids, grease or overloading thicken it, effluent can no longer soak in.",
+  "answer": "Surfacing effluent, soggy ground, lush strips, odors and backups are signs of a failing field. Professionals first confirm the cause, then options range from reducing load and resting the field to repairs or replacement under a permit.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Solids carry-over",
+      "t": "Overdue pumping or a missing filter lets solids clog soil."
+     },
+     {
+      "h": "Hydraulic overload",
+      "t": "Leaks, large water surges or roof water."
+     },
+     {
+      "h": "Compaction",
+      "t": "Vehicles or construction over the field."
+     },
+     {
+      "h": "Roots",
+      "t": "Trees and shrubs near lines."
+     }
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/drain-field-failure-cutaway.webp",
+    "alt": "Cutaway of a failing drain field: saturated soil and effluent surfacing over the trenches",
+    "caption": "Cutaway of a failing drain field: saturated soil and effluent surfacing over the trenches.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Possible remedies"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Fix leaks and spread out water use.",
+     "Pump and add an effluent filter.",
+     "Divert surface water.",
+     "Rest or alternate fields where designed for it.",
+     "Replacement or a new design under permit."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Health:",
+    "text": "surfacing sewage is a health hazard. Keep people and pets away and contact your septic professional or health department."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a drain field be rejuvenated?",
+    "a": "Some approaches are used under professional guidance; success depends on the cause."
+   },
+   {
+    "q": "Do I need a permit to repair?",
+    "a": "Usually yes. Check with your county health department."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   },
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Drain field anatomy",
+    "href": "sep-drain-field-anatomy.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-cartridge-replacement.dc.html": {
+  "h1": "How to Bypass, Sanitize and Replace Whole-House Filter Cartridges",
+  "lead": "Changing a cartridge is routine maintenance most homeowners can do with the right wrench and a few precautions.",
+  "answer": "Shut off or bypass water, relieve pressure, swap the cartridge, clean the housing, lubricate and seat the O-ring, then restore water slowly and check for leaks. Follow your housing’s manual for sanitizing steps and torque.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/how-to-change-water-filter-cartridge-steps.webp",
+    "alt": "How to change a water filter cartridge: shut off water, press the relief button, unscrew the housing, fit a new cartridge and O-ring, flush and check for leaks",
+    "caption": "Five steps to change a filter cartridge safely and without leaks.",
+    "w": 1308,
+    "h": 401
+   },
+   {
+    "t": "h2",
+    "text": "Steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn the bypass to bypass, or close the valves before and after the filter.",
+     "Press the pressure-relief button or open a tap downstream.",
+     "Unscrew the housing with the correct filter wrench; have a bucket ready.",
+     "Discard the old cartridge; wash the housing with mild soap.",
+     "Sanitize if the manual recommends, using its stated method.",
+     "Inspect, clean and lightly lubricate the O-ring.",
+     "Insert the new cartridge, refit hand-tight as instructed.",
+     "Open water slowly, purge air and check for drips."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Record it"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Date and cartridge part number",
+     "Pressure before and after"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Next reminder",
+    "text": "Set the next change date in one step.",
+    "links": [
+     {
+      "label": "Replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     },
+     {
+      "label": "My Water Records",
+      "href": "Dashboard.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How tight should the housing be?",
+    "a": "Per the manual — over-tightening cracks housings."
+   },
+   {
+    "q": "Do I need to sanitize every time?",
+    "a": "Follow the manufacturer; many suggest it periodically or when slime appears."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Leaking filter housing",
+    "href": "prob-water-filter-leak.dc.html"
+   },
+   {
+    "label": "Housing sizes",
+    "href": "filt-housing-sizes.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-countertop-ro.dc.html": {
+  "h1": "Countertop Reverse Osmosis Systems: No-Install RO Explained",
+  "lead": "A countertop reverse osmosis system holds tap water in a reservoir and pumps it through RO filters into a clean-water tank — no plumbing or drilling needed.",
+  "answer": "They suit renters and small kitchens. Trade-offs are counter space, refilling by hand, emptying a waste-water container, and smaller batch sizes. Look for certification of the exact model to NSF/ANSI 58 (RO) and, for specific claims, NSF/ANSI 53 or 401.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Countertop RO",
+     "Under-sink RO"
+    ],
+    "rows": [
+     [
+      "Install",
+      "Plug in, fill",
+      "Plumbed, drain needed"
+     ],
+     [
+      "Water supply",
+      "Manual refill",
+      "Automatic"
+     ],
+     [
+      "Waste water",
+      "Collected in a tank you empty",
+      "To drain"
+     ],
+     [
+      "Space",
+      "Counter",
+      "Cabinet"
+     ],
+     [
+      "Best for",
+      "Renters, small households",
+      "Owners, larger use"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Exact model listed for NSF/ANSI 58 (and 53/401 claims you care about).",
+     "Filter life and replacement cost per year.",
+     "Clean-water tank size vs your daily drinking needs.",
+     "Cleaning and sanitizing instructions."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do countertop RO units remove fluoride?",
+    "a": "RO can reduce fluoride; check the certified claim for the model."
+   },
+   {
+    "q": "Do they need power?",
+    "a": "Most do, to run the pump."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems",
+   "NSF/ANSI 401 — Emerging compounds/incidental contaminants (microplastics claim tested with 0.5–1 µm particles)",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Countertop filters",
+    "href": "filt-countertop.dc.html"
+   },
+   {
+    "label": "Water filters for apartments",
+    "href": "filt-apartment.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-birm.dc.html": {
+  "h1": "Birm Filter Media for Iron: Requirements and Limits",
+  "lead": "Birm is a granular catalytic media (made by Clack Corporation) that helps dissolved oxygen oxidize iron so it can be filtered out; it needs only backwashing, not chemical regeneration.",
+  "answer": "Clack states Birm needs water with no oil or hydrogen sulfide, organic matter under about 4–5 ppm, dissolved oxygen equal to at least 15% of the iron content, and a pH of 6.8 or more; free chlorine should stay below 0.5 ppm. Outside those conditions, another iron filter type is a better fit.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Clack requirement",
+     "Value"
+    ],
+    "rows": [
+     [
+      "pH",
+      "6.8 or higher (manganese removal needs higher pH)"
+     ],
+     [
+      "Dissolved oxygen",
+      "≥ 15% of iron (or iron + manganese)"
+     ],
+     [
+      "Hydrogen sulfide",
+      "None — remove first"
+     ],
+     [
+      "Oil / polyphosphates",
+      "None present"
+     ],
+     [
+      "Free chlorine",
+      "< 0.5 ppm"
+     ],
+     [
+      "Organic matter",
+      "Not above about 4–5 ppm"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If your water doesn’t fit"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Low pH: raise it with a calcite or other neutralizer first.",
+     "Low oxygen: add aeration.",
+     "Sulfur smell or iron bacteria: consider air-injection, greensand or chlorination systems."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Test first:",
+    "text": "iron, manganese, pH, hydrogen sulfide and dissolved oxygen tests decide whether Birm will work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much iron can Birm remove?",
+    "a": "It depends on water chemistry and design; follow the system maker’s rating for your water."
+   },
+   {
+    "q": "Does Birm need salt?",
+    "a": "No, only periodic backwashing."
+   }
+  ],
+  "sources": [
+   "Clack Corporation — Birm® media specifications (pH ≥ 6.8, D.O. ≥ 15% of iron, no H2S or oil, free chlorine < 0.5 ppm)",
+   "US EPA — Secondary drinking water standards (iron 0.3 mg/L; manganese 0.05 mg/L; TDS 500 mg/L)"
+  ],
+  "tools": [
+   {
+    "label": "Iron filter calculator",
+    "href": "tool-iron-filter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Greensand filters",
+    "href": "filt-greensand.dc.html"
+   },
+   {
+    "label": "Acid neutralizers",
+    "href": "filt-acid-neutralizer.dc.html"
+   },
+   {
+    "label": "Iron & sulfur removal",
+    "href": "tr-iron-sulfur-removal.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-recirculation-pumps.dc.html": {
+  "h1": "Hot Water Recirculation Pumps: Demand vs Continuous Systems",
+  "lead": "A hot water recirculation pump moves hot water to distant fixtures quickly so you waste less cold water waiting.",
+  "answer": "ENERGY STAR says demand-controlled recirculation — started by a button, timer or sensor — can save water and energy, while continuously running pumps can use more energy than they save. Brands such as Grundfos, Taco and others sell both under-sink and dedicated-loop pumps.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "How it works",
+     "Energy use"
+    ],
+    "rows": [
+     [
+      "Continuous",
+      "Runs all the time",
+      "Highest — heat lost from pipes"
+     ],
+     [
+      "Timer",
+      "Runs on a schedule",
+      "Medium"
+     ],
+     [
+      "Temperature-controlled",
+      "Cycles when the loop cools",
+      "Medium"
+     ],
+     [
+      "Demand (button/sensor)",
+      "Runs only when someone needs hot water",
+      "Lowest"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Install types"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Dedicated return loop: best performance; new construction or open walls.",
+     "Under-sink “comfort” valve: uses the cold line as the return; may warm the cold tap briefly."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Heat pump water heaters:",
+    "text": "continuous recirculation can push hybrid heaters into less efficient electric-resistance mode; demand control is the better match."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are recirculation pumps worth it?",
+    "a": "With demand control and long pipe runs, often yes for water savings."
+   },
+   {
+    "q": "Do they work with tankless heaters?",
+    "a": "Many tankless units have built-in recirculation or approved accessory kits."
+   }
+  ],
+  "sources": [
+   "ENERGY STAR — Demand hot water recirculating systems",
+   "PNNL Building America Solution Center — demand plumbing and gas tankless water heaters",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Tankless water heaters",
+    "href": "home-tankless-water-heaters.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   },
+   {
+    "label": "Booster pumps",
+    "href": "home-booster-pumps.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "sep-rv-septic.dc.html": {
+  "h1": "RV Septic: Dumping an RV Holding Tank Into a Home Septic System",
+  "lead": "Emptying an RV holding tank into a working home septic system can be acceptable in small amounts, but chemical tank treatments can harm the system.",
+  "answer": "University of Arizona Extension and EPA warn that some RV holding-tank treatments contain chemicals such as formaldehyde that can kill the bacteria a septic system relies on. Dump into a sewer cleanout upstream of the tank — never into the drain field side — and check local rules first.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Safer practice"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use enzyme or no treatments if you plan to dump at home.",
+     "Dump into the house sewer upstream of the septic tank, not directly into the tank hatch.",
+     "Dump small volumes and spread them out.",
+     "Keep the septic tank on its pumping schedule."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Never",
+    "text": "dump into a downstream pipe between the tank and drain field, onto the ground, or into a storm drain."
+   },
+   {
+    "t": "h2",
+    "text": "Long-term RV living"
+   },
+   {
+    "t": "p",
+    "text": "An RV used as a dwelling may need its own permitted connection or system; contact your county health department."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can RV chemicals ruin a septic system?",
+    "a": "Large or repeated doses of some chemicals can harm the bacteria and treatment."
+   },
+   {
+    "q": "Do I need a permit for an RV dump at home?",
+    "a": "Rules vary by county; ask your health department."
+   }
+  ],
+  "sources": [
+   "University of Arizona Cooperative Extension AZ1233 — RV holding-tank treatments and deodorizers in septic systems",
+   "US EPA — RV wastewater fact sheet (chemicals such as formaldehyde can kill septic bacteria)",
+   "State and county onsite wastewater (septic) program rules"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic-safe products",
+    "href": "sep-safe-products.dc.html"
+   },
+   {
+    "label": "Holding tanks",
+    "href": "sep-holding-tanks.dc.html"
+   },
+   {
+    "label": "RV water filters",
+    "href": "filt-rv.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "home-water-heater-brands.dc.html": {
+  "h1": "Water Heater Brands: Who Makes What (A. O. Smith, Rheem, Bradford White and More)",
+  "lead": "A handful of manufacturers make most US tank water heaters, often under several brand names.",
+  "answer": "A. O. Smith’s family includes State, American, Reliance and Lochinvar; Rheem’s includes Ruud and Richmond; Bradford White is employee-owned and sells mainly through professional installers. Tankless specialists include Rinnai, Navien and Noritz. Brand matters less than the specific model’s first-hour rating, UEF, warranty and installation quality.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Parent manufacturer",
+     "Brands you may see"
+    ],
+    "rows": [
+     [
+      "A. O. Smith",
+      "A. O. Smith, State, American, Reliance, Lochinvar"
+     ],
+     [
+      "Rheem (Paloma)",
+      "Rheem, Ruud, Richmond"
+     ],
+     [
+      "Bradford White (employee-owned)",
+      "Bradford White and related brands"
+     ],
+     [
+      "Tankless specialists",
+      "Rinnai, Navien, Noritz and others"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Compare models, not logos"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "First-hour rating (tank) or flow at your temperature rise (tankless)",
+     "UEF on the EnergyGuide label",
+     "Tank and parts warranty years",
+     "Fuel, venting and space requirements",
+     "Local service and parts availability"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No rankings here:",
+    "text": "we do not test water heaters, so we do not rank brands. Compare spec sheets and warranties."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who makes State water heaters?",
+    "a": "State is part of A. O. Smith Corporation."
+   },
+   {
+    "q": "Who makes Richmond water heaters?",
+    "a": "Richmond is a Rheem brand."
+   },
+   {
+    "q": "Are 60-gallon electric heaters common?",
+    "a": "Yes, for larger households; size by first-hour rating."
+   }
+  ],
+  "sources": [
+   "Manufacturer pages: A. O. Smith (State, American, Reliance, Lochinvar), Rheem (Ruud, Richmond), Bradford White",
+   "US DOE Energy Saver — Sizing a New Water Heater (first-hour rating; tankless flow rate and temperature rise)",
+   "ENERGY STAR — Residential water heater key product criteria"
+  ],
+  "tools": [
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Gas water heaters",
+    "href": "home-gas-water-heaters.dc.html"
+   },
+   {
+    "label": "Water heater size guide",
+    "href": "home-wh-sizes.dc.html"
+   },
+   {
+    "label": "High-efficiency water heaters",
+    "href": "home-high-efficiency-water-heaters.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "well-submersible-vs-jet.dc.html": {
+  "h1": "Submersible Well Pumps vs Shallow and Deep Well Jet Pumps",
+  "lead": "Submersible pumps sit down in the well and push water up; jet pumps sit above ground and pull water up by suction, assisted by a jet (ejector).",
+  "answer": "Shallow-well jet pumps are generally limited to about 25 feet of lift; deep-well jet pumps reach further using two pipes; submersible pumps are the usual choice for deeper wells and higher flows. Pump choice should follow a pump curve and a professional’s assessment.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Submersible",
+     "Shallow-well jet",
+     "Deep-well jet"
+    ],
+    "rows": [
+     [
+      "Location",
+      "In the well",
+      "Above ground",
+      "Above ground"
+     ],
+     [
+      "Typical depth range",
+      "Shallow to very deep",
+      "About 25 ft lift or less",
+      "Deeper, with two pipes"
+     ],
+     [
+      "Noise",
+      "Quiet (underground)",
+      "Audible",
+      "Audible"
+     ],
+     [
+      "Priming",
+      "No",
+      "Yes",
+      "Yes"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/submersible-vs-jet-well-pump-diagram.webp",
+    "alt": "Jet pump vs submersible pump: a jet pump with a shallow well beside a submersible pump in a deep well, each with a pressure tank",
+    "caption": "Jet pumps pull water from shallow wells; submersible pumps sit below the water in deeper wells and push it up.",
+    "w": 1122,
+    "h": 631
+   },
+   {
+    "t": "h2",
+    "text": "How to tell"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "A pump motor you can see near the tank, with one or two pipes into the well = jet pump.",
+     "No pump visible, only wires and a pipe at the wellhead or pitless = submersible.",
+     "A control box on the wall often accompanies 3-wire submersibles."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "pumps run on 115 or 230 volts. Leave wiring and controls to licensed professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which lasts longer?",
+    "a": "Both can last many years; short-cycling, sand and dry running shorten life."
+   },
+   {
+    "q": "Can I switch from jet to submersible?",
+    "a": "Often, depending on the well diameter and depth — ask a well professional."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   },
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "2-wire vs 3-wire motors",
+    "href": "well-2wire-3wire.dc.html"
+   },
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-kdf.dc.html": {
+  "h1": "KDF Filter Media (KDF-55 and KDF-85): What It Does and Doesn’t Do",
+  "lead": "KDF is a high-purity copper-zinc granule media that works by redox (oxidation-reduction); it is common in shower filters and in front of carbon filters.",
+  "answer": "The maker, KDF Fluid Treatment, says KDF-55 reduces free chlorine and water-soluble heavy metals and KDF-85 is used to reduce iron and hydrogen sulfide. For a specific product, the claim that matters is the one certified for that model — for shower filters, NSF/ANSI 177 covers free chlorine reduction.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Media",
+     "Manufacturer-stated use"
+    ],
+    "rows": [
+     [
+      "KDF-55",
+      "Free chlorine and soluble heavy metals; often paired with carbon"
+     ],
+     [
+      "KDF-85",
+      "Iron and hydrogen sulfide in point-of-entry systems"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Reading a KDF shower filter"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Look for an NSF/ANSI 177 listing for the exact model.",
+     "Note the rated gallons or months.",
+     "Hot water and high flow shorten media life.",
+     "KDF does not soften water or remove hardness."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Copper filters",
+    "text": "sold as “copper water filters” are often KDF or copper-zinc media; claims should still be certified."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is KDF 55 safe?",
+    "a": "It is used in certified products; check the listing for your model."
+   },
+   {
+    "q": "Does a KDF shower head remove chloramine?",
+    "a": "KDF mainly targets free chlorine; chloramine needs specialized catalytic carbon."
+   }
+  ],
+  "sources": [
+   "KDF Fluid Treatment (Kymera International) — KDF-55 and KDF-85 process media literature",
+   "NSF/ANSI 177 — Shower filtration systems (free available chlorine reduction)",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Shower filters",
+    "href": "filt-shower-filters.dc.html"
+   },
+   {
+    "label": "Chlorine & chloramine",
+    "href": "wq-chlorine.dc.html"
+   },
+   {
+    "label": "Activated carbon",
+    "href": "tr-activated-carbon.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "well-pump-restart.dc.html": {
+  "h1": "Well Pump Lifespan and How to Get Water Back After a Power Outage",
+  "lead": "After a power outage most well pumps restart on their own when power returns. If yours does not, a few safe checks can narrow it down.",
+  "answer": "Check the pump’s breaker and the pressure gauge. Some pressure switches have a low-pressure cutoff lever that must be held to restart — follow the switch maker’s instructions, keep hands clear of terminals, and call a well professional if unsure. Repeated breaker trips mean stop and call.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Safe checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Confirm power is restored to the house and the pump breaker is on (reset once if tripped).",
+     "Read the pressure gauge: near zero means the pump is not running or cannot keep up.",
+     "If your switch has a low-pressure cutoff lever, follow its printed instructions — do not touch wiring.",
+     "If the breaker trips again or nothing changes, call a well professional."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Lifespan and warning signs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Short cycling (pump turning on and off rapidly)",
+     "Pressure that takes longer to recover",
+     "Air or sputtering at taps",
+     "Rising electric bills or a tripping breaker"
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Angi cites roughly 15 years as a common well pump lifespan; frequent cycling, sand and undersized tanks shorten it."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "The pressure switch and gauge sit on the tank tee."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "pumps, controls and water heaters run on line voltage (and gas heaters on fuel). Leave wiring, gas and pressure-relief work to licensed professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need to prime a well pump after an outage?",
+    "a": "Submersible pumps do not; some jet pumps can lose prime and need a technician or the manufacturer’s priming steps."
+   },
+   {
+    "q": "Should I run a generator for my well pump?",
+    "a": "A licensed electrician should connect it through a transfer switch."
+   }
+  ],
+  "sources": [
+   "Angi — Well pump replacement cost",
+   "Water Systems Council — wellcare® well owner information",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   },
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "Pressure switch settings",
+    "href": "well-pressure-switch.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-ro-membranes-tanks.dc.html": {
+  "h1": "RO Membrane, Filter and Tank Replacement: A Maintenance Schedule",
+  "lead": "Reverse osmosis maintenance means changing pre-filters and post-filters on schedule, replacing the membrane when performance drops, and keeping the storage tank’s air charge right.",
+  "answer": "Manufacturers set the intervals; pre-filters usually come first because they protect the membrane from chlorine and sediment. A rising TDS reading at the RO faucet compared with the tap, slow production, or a tank that holds little water are the main signs something needs service.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Stages: sediment, carbon, membrane, storage tank, post-carbon."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "What signals replacement",
+     "Typical approach"
+    ],
+    "rows": [
+     [
+      "Sediment & carbon pre-filters",
+      "Schedule in manual; lower flow",
+      "Replace on time — they protect the membrane"
+     ],
+     [
+      "RO membrane",
+      "RO-water TDS rising vs tap",
+      "Replace when rejection falls below the maker’s spec"
+     ],
+     [
+      "Post-carbon filter",
+      "Taste/odor returns",
+      "Per manual"
+     ],
+     [
+      "Storage tank",
+      "Low output, water in air valve",
+      "Check/adjust air pressure empty; replace if bladder fails"
+     ],
+     [
+      "Tubing, faucet, air gap",
+      "Leaks or drips",
+      "Replace parts as needed"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Check the tank"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Shut off feed water and open the RO faucet to empty the tank.",
+     "Check air pressure at the tank valve with a low-pressure gauge.",
+     "Set to the manufacturer’s value (often a few psi) and refill."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sanitize"
+   },
+   {
+    "t": "p",
+    "text": "When changing filters, many manuals call for sanitizing the housings and tank; follow the product instructions."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does an RO membrane last?",
+    "a": "It depends on feed water and pre-filter care; use TDS readings and the manufacturer’s guidance."
+   },
+   {
+    "q": "What does GPD mean on a membrane?",
+    "a": "Gallons per day of rated output under test conditions; real output is lower with low pressure or cold water."
+   }
+  ],
+  "sources": [
+   "Manufacturer RO service schedules for pre-filters, membranes and storage tanks",
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "RO problems",
+    "href": "prob-ro-system-problems.dc.html"
+   },
+   {
+    "label": "Slow RO output",
+    "href": "prob-slow-ro-output.dc.html"
+   },
+   {
+    "label": "Tankless RO",
+    "href": "filt-tankless-ro.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
  }
 }

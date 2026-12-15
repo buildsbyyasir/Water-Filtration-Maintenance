@@ -766,7 +766,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/water-hardness",
   "cpc": 1.39
@@ -1006,7 +1006,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/sediment-filtration",
   "cpc": null
@@ -1574,7 +1574,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/drain-field-failure",
   "cpc": null
@@ -1677,8 +1677,8 @@
  },
  "well-submersible-vs-jet.dc.html": {
   "url": "/well-water/submersible-vs-jet-pumps",
-  "meta_title": "Submersible vs Jet Well Pumps: Which Do You Have?",
-  "meta_description": "How submersible pumps and shallow or deep-well jet pumps work, how to tell which you have, and where each fits by water depth.",
+  "meta_title": "Submersible vs Jet Pump for Wells: Differences",
+  "meta_description": "Submersible vs jet well pumps: depth limits, efficiency, noise, service access, shallow vs deep-well jets, how to tell which you have, and replacement.",
   "h1": "Submersible Well Pumps vs Shallow and Deep Well Jet Pumps",
   "primary_keyword": "jet pump",
   "volume": 1900,
@@ -1686,7 +1686,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/submersible-vs-jet-pumps",
   "cpc": null
@@ -1805,8 +1805,8 @@
  },
  "well-cap-wellhead.dc.html": {
   "url": "/well-water/well-cap-and-wellhead-protection",
-  "meta_title": "Well Cap & Wellhead Protection: Keep Contamination Out",
-  "meta_description": "How a sanitary well cap and proper grading protect your well, what to check, and what to do after a flood.",
+  "meta_title": "Well Caps and Wellhead Protection: What Homeowners Check",
+  "meta_description": "Well cap types (sanitary, vented, locking), casing height, grading and setbacks, protecting the wellhead from floods and chemicals, and when to replace a cap.",
   "h1": "Well Caps, Sanitary Seals and Wellhead Flood Protection",
   "primary_keyword": "well cap",
   "volume": 1900,
@@ -1814,7 +1814,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/well-cap-and-wellhead-protection",
   "cpc": null
@@ -2013,8 +2013,8 @@
  },
  "filt-cartridge-replacement.dc.html": {
   "url": "/water-filtration/replace-filter-cartridges",
-  "meta_title": "How to Replace a Whole-House Filter Cartridge",
-  "meta_description": "Step-by-step: bypass or shut off water, relieve pressure, change the cartridge, clean or sanitize the housing, reseat the O-ring and check for leaks.",
+  "meta_title": "How to Replace Whole House Water Filter Cartridges",
+  "meta_description": "Replace whole-house filter cartridges step by step: shut off and depressurize, use the housing wrench, clean and lubricate the O-ring, flush, check for leaks.",
   "h1": "How to Bypass, Sanitize and Replace Whole-House Filter Cartridges",
   "primary_keyword": "whole house water filter replacement",
   "volume": 1900,
@@ -2022,7 +2022,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/replace-filter-cartridges",
   "cpc": null
@@ -2076,8 +2076,8 @@
  },
  "wq-manganese.dc.html": {
   "url": "/water-quality/manganese-in-water",
-  "meta_title": "Manganese in Water: Black Stains, Limits & Treatment",
-  "meta_description": "Manganese causes black staining at low levels. EPA’s secondary guideline and health advisory, testing and treatment options explained.",
+  "meta_title": "Manganese in Water: Health Advisory, Stains, Treatment",
+  "meta_description": "Manganese in drinking water: EPA secondary guideline and health advisory, black stains and taste, who is at higher risk, testing, and treatment options.",
   "h1": "Manganese in Drinking Water: Black Stains, Health Advisories and Treatment",
   "primary_keyword": "manganese in water",
   "volume": 1900,
@@ -2085,7 +2085,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/manganese-in-water",
   "cpc": 0.73
@@ -3951,7 +3951,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/well-pump-lifespan-and-restart"
  },
@@ -4806,14 +4806,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-heater-brands"
  },
  "home-recirculation-pumps.dc.html": {
   "url": "/maintenance/hot-water-recirculation-pumps",
-  "meta_title": "Hot Water Recirculation Pump Guide (Demand vs Timer)",
-  "meta_description": "How hot water recirculation and circulator pumps cut the wait for hot water, why ENERGY STAR favors demand-controlled systems, install types and what to check.",
+  "meta_title": "Hot Water Recirculation Pumps: Types, Install, Savings",
+  "meta_description": "How hot water recirculation pumps work: dedicated return line vs under-sink crossover, demand vs timer controls, energy trade-offs and installation notes.",
   "h1": "Hot Water Recirculation Pumps: Demand vs Continuous Systems",
   "primary_keyword": "grundfos recirculation pump",
   "volume": 1900,
@@ -4821,7 +4821,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/hot-water-recirculation-pumps"
  },
@@ -4947,8 +4947,8 @@
  },
  "sep-rv-septic.dc.html": {
   "url": "/septic/rv-septic-systems",
-  "meta_title": "RV Septic System: Can You Dump at Home?",
-  "meta_description": "Whether you can empty an RV holding tank into a home septic system, why formaldehyde treatments can harm it, safer practices and local rules.",
+  "meta_title": "RV Septic Systems: Dumping, Tank Care, Hookups",
+  "meta_description": "RV septic basics: black and gray tanks, dump station steps, hooking up to a home septic or cleanout, safer tank treatments, and long-term RV living rules.",
   "h1": "RV Septic: Dumping an RV Holding Tank Into a Home Septic System",
   "primary_keyword": "rv septic system",
   "volume": 1900,
@@ -4956,7 +4956,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/rv-septic-systems"
  },
@@ -5121,7 +5121,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/ro-membrane-and-tank-replacement"
  },
@@ -5151,7 +5151,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/countertop-reverse-osmosis"
  },
@@ -5247,8 +5247,8 @@
  },
  "filt-kdf.dc.html": {
   "url": "/water-filtration/kdf-filter-media",
-  "meta_title": "KDF 55 Shower Filter Media & Copper-Zinc Filters",
-  "meta_description": "What KDF copper-zinc media does per its maker — chlorine and metals (KDF-55), iron and H2S (KDF-85) — and how to read shower filter claims.",
+  "meta_title": "KDF Filter Media: KDF-55 vs KDF-85 Explained",
+  "meta_description": "What KDF filter media is, how copper-zinc redox works, KDF-55 vs KDF-85 uses, KDF in shower filters and whole-house systems, and what it does not remove.",
   "h1": "KDF Filter Media (KDF-55 and KDF-85): What It Does and Doesn’t Do",
   "primary_keyword": "kdf 55 shower head",
   "volume": 1900,
@@ -5256,14 +5256,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/kdf-filter-media"
  },
  "filt-birm.dc.html": {
   "url": "/water-filtration/birm-filter-media",
-  "meta_title": "Birm Iron Filter Media: When It Works",
-  "meta_description": "How Birm iron media works, Clack’s requirements (pH 6.8+, dissolved oxygen, no H2S, low chlorine), and when another iron filter fits better.",
+  "meta_title": "Birm Filter Media: How It Removes Iron and Limits",
+  "meta_description": "How Birm filter media removes iron and manganese, the water conditions it needs (pH, oxygen, no H2S), backwashing, and alternatives that fit better.",
   "h1": "Birm Filter Media for Iron: Requirements and Limits",
   "primary_keyword": "birm",
   "volume": 1900,
@@ -5271,7 +5271,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/birm-filter-media"
  },
