@@ -176,7 +176,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/cloudy-water",
   "cpc": null
@@ -192,7 +192,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/brown-water",
   "cpc": 2.73
@@ -2029,8 +2029,8 @@
  },
  "filt-brine-tank.dc.html": {
   "url": "/water-filtration/brine-tank-maintenance",
-  "meta_title": "Brine Tank Maintenance: Fixing Salt Bridges & Mush",
-  "meta_description": "How to spot and safely break salt bridges, clear salt mush, clean a brine tank and choose salt that reduces problems.",
+  "meta_title": "Brine Tank Maintenance: Salt Bridges, Mush and Cleaning",
+  "meta_description": "Brine tank maintenance: salt and water levels, breaking salt bridges, clearing salt mush, cleaning the tank, the float and safety valve, overflows.",
   "h1": "Water Softener Brine Tank Maintenance: Salt Bridges and Salt Mush",
   "primary_keyword": "brine tank",
   "volume": 1300,
@@ -2038,7 +2038,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/brine-tank-maintenance",
   "cpc": null
@@ -3090,7 +3090,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/ispring",
   "cpc": 0.85
@@ -3876,7 +3876,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/how-long-does-a-septic-system-last"
  },
@@ -4791,7 +4791,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/tankless-water-heaters"
  },
@@ -4827,8 +4827,8 @@
  },
  "home-booster-pumps.dc.html": {
   "url": "/maintenance/water-pressure-booster-pumps",
-  "meta_title": "Booster Pumps for Home Water Pressure",
-  "meta_description": "When a booster pump fixes low water pressure, inline and constant-pressure types, sizing by flow, code points, and checks to make first.",
+  "meta_title": "Water Pressure Booster Pumps for Homes: When and How",
+  "meta_description": "When a home booster pump makes sense, checking the real cause of low pressure, constant-pressure vs tank systems, sizing and install notes.",
   "h1": "Water Pressure Booster Pumps for Homes",
   "primary_keyword": "booster pumps for home",
   "volume": 1300,
@@ -4836,7 +4836,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-pressure-booster-pumps"
  },
@@ -4926,7 +4926,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/is-my-septic-tank-full"
  },
@@ -4971,7 +4971,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-aerators-and-aerobic-units"
  },
@@ -5226,7 +5226,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-maintenance-and-service"
  },
@@ -5277,8 +5277,8 @@
  },
  "filt-sand-filters.dc.html": {
   "url": "/water-filtration/sand-filters",
-  "meta_title": "Sand Filtration Explained for Home Water",
-  "meta_description": "Slow sand filters vs backwashing sand and sediment filters: how they work, what they remove, and why disinfection is still needed.",
+  "meta_title": "Sand Filters for Water: Slow Sand and Rapid Sand",
+  "meta_description": "How sand filtration works: slow sand vs rapid sand filters, the biological schmutzdecke layer, household biosand filters, pool and well uses, and limits.",
   "h1": "Sand Filtration for Home Water: Slow Sand, Rapid Sand and Sediment Filters",
   "primary_keyword": "sand filtration",
   "volume": 1300,
@@ -5286,7 +5286,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/sand-filters"
  },
@@ -5397,8 +5397,8 @@
  },
  "wq-purified-vs-tap.dc.html": {
   "url": "/water-quality/purified-vs-tap-water",
-  "meta_title": "Purified Water vs Tap Water: FDA & EPA Rules",
-  "meta_description": "What “purified water” means under FDA rules, how bottled water is regulated vs tap water (EPA), spring vs purified vs distilled, and how to compare.",
+  "meta_title": "Purified Water vs Tap Water: What Is the Difference?",
+  "meta_description": "Purified vs tap vs spring vs distilled water: who regulates each, how purified water is made, taste and minerals, cost, and purifying at home.",
   "h1": "Purified Water vs Tap Water: What the Labels Mean",
   "primary_keyword": "purified water vs tap water",
   "volume": 1300,
@@ -5406,7 +5406,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/purified-vs-tap-water"
  },
@@ -5427,8 +5427,8 @@
  },
  "wq-test-chlorine.dc.html": {
   "url": "/water-quality/how-to-test-chlorine-in-water",
-  "meta_title": "How to Test Chlorine in Water at Home",
-  "meta_description": "Test free and total chlorine with DPD kits or strips, read results against EPA’s 4 mg/L limit, and check after shock chlorination.",
+  "meta_title": "How to Test Chlorine in Water: Free vs Total",
+  "meta_description": "Test chlorine in tap water: free vs total chlorine, DPD kits, strips and meters, what results mean, chloramine, and testing after well shock chlorination.",
   "h1": "How to Test Chlorine in Water (Free vs Total Chlorine)",
   "primary_keyword": "how to test chlorine in water",
   "volume": 1300,
@@ -5436,14 +5436,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/how-to-test-chlorine-in-water"
  },
  "wq-test-iron.dc.html": {
   "url": "/water-quality/how-to-test-iron-in-water",
-  "meta_title": "How to Check Iron Levels in Water at Home",
-  "meta_description": "How to test for iron with home kits or a lab, ferrous vs ferric iron, EPA’s 0.3 mg/L secondary standard, and what results mean for choosing treatment.",
+  "meta_title": "How to Test Iron in Water at Home and by Lab",
+  "meta_description": "Test for iron in water: home strips and color kits, ferrous vs ferric iron, sampling tips, when to use a certified lab, and what results mean.",
   "h1": "How to Test Iron in Water at Home",
   "primary_keyword": "how to check iron levels at home",
   "volume": 1300,
@@ -5451,7 +5451,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/how-to-test-iron-in-water"
  },
@@ -5691,7 +5691,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/puronics"
  },

@@ -1210,5 +1210,64 @@
    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
    "caption": "The tank sits between the house sewer and the drain field."
   }
- ]
+ ],
+ "home-tankless-water-heaters.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/tank-vs-tankless-water-heater.webp",
+   "alt": "Tank water heater beside a tankless water heater, with cold water in, hot water out and vent",
+   "caption": "Tank and tankless water heaters side by side.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "sep-lifespan.dc.html": [],
+ "brand-ispring.dc.html": [],
+ "brand-puronics.dc.html": [],
+ "prob-brown-water.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/aa2546b05504912946c6542f220bf337",
+   "alt": "Orange iron staining in a white porcelain sink basin. Labels: Orange-brown staining.",
+   "caption": "Orange iron staining in a white porcelain sink basin. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "Where an iron/sulfur oxidation filter usually sits in a well treatment train — before the softener."
+  }
+ ],
+ "prob-cloudy-water.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/cloudy-water-glass-test.webp",
+   "alt": "Glass test for cloudy water: air bubbles clear from the bottom up, sediment settles to the bottom",
+   "caption": "Glass test for cloudy water: air bubbles clear from the bottom up, sediment settles to the bottom.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · two glasses side by side: air bubbles clearing vs settled sediment · /images/troubleshooting/cloudy-water-glass-test.webp"
+  }
+ ],
+ "filt-brine-tank.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "The brine draw step depends on a healthy brine tank."
+  }
+ ],
+ "filt-sand-filters.dc.html": [],
+ "wq-test-iron.dc.html": [],
+ "wq-purified-vs-tap.dc.html": [],
+ "sep-is-tank-full.dc.html": [],
+ "home-booster-pumps.dc.html": [],
+ "wq-test-chlorine.dc.html": [],
+ "soft-service.dc.html": [],
+ "sep-aerators.dc.html": []
 }

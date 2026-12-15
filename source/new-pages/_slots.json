@@ -2986,5 +2986,275 @@
   "name": "probing-soil-to-locate-septic-tank-lid",
   "alt": "Using a metal soil probe in a lawn to locate a buried septic tank lid",
   "brief": "Real-looking photo: T-handle probe in grass, flag markers. No faces."
+ },
+ {
+  "page": "home-tankless-water-heaters.dc.html",
+  "url": "/maintenance/tankless-water-heaters",
+  "after": "Descaling",
+  "kind": "diagram",
+  "name": "tankless-water-heater-sizing-flow-and-rise",
+  "alt": "Tankless water heater sizing: add fixture flow rates (GPM) and find temperature rise from incoming water to set point",
+  "brief": "Two-part graphic: fixtures adding up to GPM; thermometer from cold inlet to set point showing rise. Use variables, not invented values. Mobile."
+ },
+ {
+  "page": "home-tankless-water-heaters.dc.html",
+  "url": "/maintenance/tankless-water-heaters",
+  "after": "Gas vs electric tankless",
+  "kind": "image",
+  "name": "wall-mounted-tankless-water-heater",
+  "alt": "Wall-mounted tankless water heater with isolation valves for descaling",
+  "brief": "Real-looking photo: white tankless unit on wall, service valves with hose ports below. No brand."
+ },
+ {
+  "page": "sep-lifespan.dc.html",
+  "url": "/septic/how-long-does-a-septic-system-last",
+  "after": "Planning a replacement",
+  "kind": "diagram",
+  "name": "septic-component-lifespan-overview",
+  "alt": "Septic component lifespan overview: tank, baffles, filter, pump and controls, drain field — what wears and what extends life",
+  "brief": "System cutaway with each component labeled and a “wear factor” icon; uses only ranges stated on the page. Mobile."
+ },
+ {
+  "page": "sep-lifespan.dc.html",
+  "url": "/septic/how-long-does-a-septic-system-last",
+  "after": "What extends system life",
+  "kind": "image",
+  "name": "well-kept-septic-lids-and-lawn",
+  "alt": "Septic riser lids in a well-kept lawn with no trees or traffic over the drain field",
+  "brief": "Real-looking photo: two green lids in neat grass, open space beyond. No people."
+ },
+ {
+  "page": "brand-ispring.dc.html",
+  "url": "/products/brands/ispring",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "six-stage-ro-with-remineralization",
+  "alt": "Multi-stage under-sink RO with remineralization: sediment, two carbon stages, membrane, post carbon, mineral stage",
+  "brief": "Under-sink schematic with numbered housings and flow arrows; no brand. Mobile."
+ },
+ {
+  "page": "brand-ispring.dc.html",
+  "url": "/products/brands/ispring",
+  "after": "Before buying any under-sink RO",
+  "kind": "image",
+  "name": "multi-stage-ro-system-clear-housings",
+  "alt": "Multi-stage reverse osmosis system with clear filter housings under a sink",
+  "brief": "Real-looking photo: RO system with blue and clear housings, tank. No brand."
+ },
+ {
+  "page": "brand-puronics.dc.html",
+  "url": "/products/brands/puronics",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "dealer-water-treatment-quote-checklist",
+  "alt": "Dealer water treatment quote checklist: water test results, model numbers, sizing, installation scope, warranty, service plan, financing",
+  "brief": "Checklist card with seven items. No brand. Mobile."
+ },
+ {
+  "page": "brand-puronics.dc.html",
+  "url": "/products/brands/puronics",
+  "after": "Get a second opinion on the water test",
+  "kind": "image",
+  "name": "in-home-water-test-kitchen-table",
+  "alt": "Water test kit and sample glass on a kitchen table during an in-home consultation",
+  "brief": "Real-looking photo: test tubes, strips, glass of water on table; hands only. No brand."
+ },
+ {
+  "page": "prob-brown-water.dc.html",
+  "url": "/problems/brown-water",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "brown-water-source-decision-tree",
+  "alt": "Brown water troubleshooting: city or well, hot only or all taps, sudden or constant, leading to main work, water heater, iron or pipes",
+  "brief": "Decision tree with four branches and likely causes. Mobile vertical."
+ },
+ {
+  "page": "prob-brown-water.dc.html",
+  "url": "/problems/brown-water",
+  "after": "DIY or professional?",
+  "kind": "image",
+  "name": "brown-tinted-tap-water-glass",
+  "alt": "Glass of brown-tinted tap water next to a clear glass for comparison",
+  "brief": "Real-looking photo: two glasses on counter, one rusty brown. No brand."
+ },
+ {
+  "page": "prob-cloudy-water.dc.html",
+  "url": "/problems/cloudy-water",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "cloudy-water-glass-test-air-vs-particles",
+  "alt": "Cloudy water glass test: air bubbles clear from bottom up; particles settle to the bottom or stay suspended",
+  "brief": "Three glasses over time: air clearing upward, sediment settling, persistent haze. Mobile."
+ },
+ {
+  "page": "prob-cloudy-water.dc.html",
+  "url": "/problems/cloudy-water",
+  "after": "DIY or professional?",
+  "kind": "image",
+  "name": "cloudy-white-tap-water-in-glass",
+  "alt": "Glass of cloudy white tap water from trapped air bubbles",
+  "brief": "Real-looking photo: milky water in clear glass beside faucet. No brand."
+ },
+ {
+  "page": "filt-brine-tank.dc.html",
+  "url": "/water-filtration/brine-tank-maintenance",
+  "after": "Prevention",
+  "kind": "diagram",
+  "name": "brine-tank-salt-bridge-vs-mush",
+  "alt": "Brine tank problems: salt bridge crust with empty space below vs salt mush sludge at the bottom, plus normal brine level",
+  "brief": "Three brine tank cutaways side by side (mobile stacked) with brine well, float, salt and water levels. Labels."
+ },
+ {
+  "page": "filt-brine-tank.dc.html",
+  "url": "/water-filtration/brine-tank-maintenance",
+  "after": "Cleaning the brine tank",
+  "kind": "image",
+  "name": "breaking-salt-bridge-brine-tank-broom-handle",
+  "alt": "Breaking a salt bridge in a water softener brine tank with a broom handle",
+  "brief": "Real-looking photo: wooden handle pushing into crusted salt in open tank. No brand."
+ },
+ {
+  "page": "filt-sand-filters.dc.html",
+  "url": "/water-filtration/sand-filters",
+  "after": "Limits",
+  "kind": "diagram",
+  "name": "slow-sand-filter-layers-schmutzdecke",
+  "alt": "Slow sand filter layers: supernatant water, biological schmutzdecke layer, fine sand, gravel support, underdrain",
+  "brief": "Tank cutaway with labeled layers and flow arrow down. Mobile."
+ },
+ {
+  "page": "filt-sand-filters.dc.html",
+  "url": "/water-filtration/sand-filters",
+  "after": "After a sand filter",
+  "kind": "image",
+  "name": "layers-of-sand-and-gravel-filter-media",
+  "alt": "Layers of fine sand and gravel filter media in a clear column",
+  "brief": "Real-looking photo: clear cylinder with graded gravel and sand layers. No text."
+ },
+ {
+  "page": "wq-test-iron.dc.html",
+  "url": "/water-quality/how-to-test-iron-in-water",
+  "after": "Home test steps",
+  "kind": "diagram",
+  "name": "iron-test-results-to-treatment",
+  "alt": "Iron test result to treatment: low iron softener, moderate oxidizing filter, high or bacterial iron chlorination plus filtration",
+  "brief": "Scale bar of iron mg/L with treatment zones labeled “typical” and note to confirm with dealer/lab; EPA 0.3 mg/L marker. Mobile."
+ },
+ {
+  "page": "wq-test-iron.dc.html",
+  "url": "/water-quality/how-to-test-iron-in-water",
+  "after": "Sampling tips",
+  "kind": "image",
+  "name": "iron-test-strip-orange-water-sample",
+  "alt": "Iron test strip next to a cup of slightly orange well water",
+  "brief": "Real-looking photo: strip with color pads beside cup and chart. No brand."
+ },
+ {
+  "page": "wq-purified-vs-tap.dc.html",
+  "url": "/water-quality/purified-vs-tap-water",
+  "after": "Make your tap water “purified” at home",
+  "kind": "diagram",
+  "name": "tap-vs-purified-vs-spring-water-sources",
+  "alt": "Tap, purified, spring and distilled water: source, treatment steps and regulator for each",
+  "brief": "Four-column flow from source to bottle/tap with icons. Mobile stacked."
+ },
+ {
+  "page": "wq-purified-vs-tap.dc.html",
+  "url": "/water-quality/purified-vs-tap-water",
+  "after": "Make your tap water “purified” at home",
+  "kind": "image",
+  "name": "tap-water-glass-and-bottled-water-comparison",
+  "alt": "Glass of tap water next to a bottle of purified water on a counter",
+  "brief": "Real-looking photo: glass under faucet and unlabeled plastic bottle. No brand."
+ },
+ {
+  "page": "sep-is-tank-full.dc.html",
+  "url": "/septic/is-my-septic-tank-full",
+  "after": "What sets your pumping interval",
+  "kind": "diagram",
+  "name": "septic-tank-sludge-scum-levels-when-to-pump",
+  "alt": "When to pump a septic tank: sludge and scum layer depths compared with outlet baffle, showing a normal and an overdue tank",
+  "brief": "Two tank cutaways with measured layers; overdue tank with solids near outlet. Mobile stacked."
+ },
+ {
+  "page": "sep-is-tank-full.dc.html",
+  "url": "/septic/is-my-septic-tank-full",
+  "after": "How a pro measures",
+  "kind": "image",
+  "name": "septic-sludge-judge-sample-tube",
+  "alt": "Clear sludge judge tube showing sludge and liquid layers from a septic tank",
+  "brief": "Real-looking photo: clear tube held vertically, dark layer at bottom. No faces."
+ },
+ {
+  "page": "home-booster-pumps.dc.html",
+  "url": "/maintenance/water-pressure-booster-pumps",
+  "after": "Check these before buying",
+  "kind": "diagram",
+  "name": "home-water-booster-pump-installation",
+  "alt": "Home booster pump installation after the meter: shutoffs, check valve, booster pump, small pressure tank, bypass line",
+  "brief": "Plumbing schematic with bypass loop, pump, tank, valves; arrow flow to house. Mobile."
+ },
+ {
+  "page": "home-booster-pumps.dc.html",
+  "url": "/maintenance/water-pressure-booster-pumps",
+  "after": "Sizing basics",
+  "kind": "image",
+  "name": "constant-pressure-booster-pump-utility-room",
+  "alt": "Constant-pressure water booster pump installed in a utility room with bypass valves",
+  "brief": "Real-looking photo: compact pump unit on main line with unions and valves. No brand."
+ },
+ {
+  "page": "wq-test-chlorine.dc.html",
+  "url": "/water-quality/how-to-test-chlorine-in-water",
+  "after": "Steps (DPD kit)",
+  "kind": "diagram",
+  "name": "free-vs-total-chlorine-explained",
+  "alt": "Free vs combined vs total chlorine: free chlorine plus chloramines equals total chlorine",
+  "brief": "Simple stacked bar: free + combined = total; utility method icons (chlorine vs chloramine). Mobile."
+ },
+ {
+  "page": "wq-test-chlorine.dc.html",
+  "url": "/water-quality/how-to-test-chlorine-in-water",
+  "after": "After shocking a well",
+  "kind": "image",
+  "name": "dpd-chlorine-test-kit-pink-sample",
+  "alt": "DPD chlorine test kit with a pink water sample in a comparator",
+  "brief": "Real-looking photo: small vial with pink tint and color comparator. No brand."
+ },
+ {
+  "page": "soft-service.dc.html",
+  "url": "/water-filtration/water-softener-maintenance-and-service",
+  "after": "Call for service when",
+  "kind": "diagram",
+  "name": "water-softener-maintenance-calendar",
+  "alt": "Water softener maintenance calendar: monthly salt check, periodic brine tank cleaning, resin cleaner for iron, annual settings review",
+  "brief": "Calendar-style grid with icons by frequency. No specific dates. Mobile."
+ },
+ {
+  "page": "soft-service.dc.html",
+  "url": "/water-filtration/water-softener-maintenance-and-service",
+  "after": "Owner tasks",
+  "kind": "image",
+  "name": "checking-water-softener-settings-display",
+  "alt": "Homeowner checking settings on a water softener control display",
+  "brief": "Real-looking photo: finger pressing button on softener head LCD. No brand."
+ },
+ {
+  "page": "sep-aerators.dc.html",
+  "url": "/septic/septic-aerators-and-aerobic-units",
+  "after": "If the alarm sounds",
+  "kind": "diagram",
+  "name": "aerobic-treatment-unit-chambers",
+  "alt": "Aerobic treatment unit chambers: pretreatment, aeration chamber with air diffuser, clarifier, optional disinfection, to dispersal",
+  "brief": "Tank cutaway with three chambers, air bubbles, compressor outside, alarm panel. Mobile."
+ },
+ {
+  "page": "sep-aerators.dc.html",
+  "url": "/septic/septic-aerators-and-aerobic-units",
+  "after": "Maintenance contract basics",
+  "kind": "image",
+  "name": "septic-aerator-compressor-housing-yard",
+  "alt": "Septic aerator compressor housing beside aerobic unit lids in a yard",
+  "brief": "Real-looking photo: small vented compressor box on ground, lids nearby. No logos."
  }
 ]

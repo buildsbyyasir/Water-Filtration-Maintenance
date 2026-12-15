@@ -20441,5 +20441,1759 @@
   ],
   "proTitle": "Find a licensed septic professional",
   "proCta": "Get septic service quotes"
+ },
+ "home-tankless-water-heaters.dc.html": {
+  "h1": "Tankless Water Heaters: Gas vs Electric Whole-House Sizing",
+  "lead": "Size a tankless (on-demand) water heater by the hot-water flow you need at once and the temperature rise from your incoming water.",
+  "answer": "DOE explains that demand heaters are rated by temperature rise at a given flow; it has noted gas units typically manage about a 70 °F rise at around 5 gallons per minute and electric units around 2 gpm. Whole-house electric tankless heaters draw very high current and often need a service upgrade; cold climates need more capacity.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/tank-vs-tankless-water-heater.webp",
+    "alt": "Tank water heater beside a tankless water heater, with cold water in, hot water out and vent",
+    "caption": "Tank and tankless water heaters side by side.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Size it in three steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Add up fixtures that run at once (for instance two showers and a sink).",
+     "Find the coldest incoming water temperature in winter.",
+     "Temperature rise = desired outlet (often 120 °F) minus incoming; pick a unit whose flow at that rise meets your total."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Gas tankless",
+     "Electric tankless"
+    ],
+    "rows": [
+     [
+      "Typical output",
+      "Higher flow at the same rise",
+      "Lower flow; strong in warm climates or point-of-use"
+     ],
+     [
+      "Install needs",
+      "Gas line sizing, venting, condensate (condensing)",
+      "Large breakers and wire; possible panel upgrade"
+     ],
+     [
+      "Maintenance",
+      "Annual descaling in hard water, inlet screen",
+      "Descaling, inlet screen"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Minimum flow:",
+    "text": "tankless units need a minimum flow to fire; very low-flow fixtures may not trigger them."
+   },
+   {
+    "t": "h2",
+    "text": "Descaling"
+   },
+   {
+    "t": "p",
+    "text": "In hard water, flush the heat exchanger with the manufacturer’s descaling kit on the schedule in the manual; scale lowers output and can void warranties."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is whole-house electric tankless practical?",
+    "a": "In warm-water regions with enough electrical capacity it can be; in cold climates it may need very large service."
+   },
+   {
+    "q": "Do tankless heaters run out of hot water?",
+    "a": "Not if sized right, but flow drops if demand exceeds capacity."
+   }
+  ],
+  "sources": [
+   "US DOE Energy Saver — Sizing a New Water Heater (first-hour rating; tankless flow rate and temperature rise)",
+   "PNNL Building America Solution Center — demand plumbing and gas tankless water heaters",
+   "ENERGY STAR — Residential water heater key product criteria"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "High-efficiency water heaters",
+    "href": "home-high-efficiency-water-heaters.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   },
+   {
+    "label": "Hard water treatment",
+    "href": "filt-hard-water-treatment.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "sep-lifespan.dc.html": {
+  "h1": "How Long Does a Septic System Last? Tank, Pumps and Drain Field",
+  "lead": "Septic parts wear out on different schedules: the tank, the pumps and controls, and the drain field.",
+  "answer": "EPA says a concrete tank may last 50 years or more, many pumps and controls need replacement every 10 to 20 years, and a system more than 25 to 30 years old is likely close to its useful lifespan because the drain field’s ability to accept effluent declines. EPA puts repair or replacement of a conventional system at roughly $5,000 to $15,000.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ],
+   [
+    "ok",
+    "EPA figures, dated"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Component",
+     "EPA guidance"
+    ],
+    "rows": [
+     [
+      "Concrete tank",
+      "May last 50 years or more"
+     ],
+     [
+      "Pumps and controls",
+      "Often replaced every 10–20 years"
+     ],
+     [
+      "Whole system / drain field",
+      "Plan an upgrade past 25–30 years"
+     ],
+     [
+      "Conventional repair or replacement",
+      "About $5,000–$15,000; alternative systems can cost more"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs it is wearing out"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Slow drains and gurgling despite recent pumping",
+     "Wet, spongy or bright-green areas over the field",
+     "Sewage odors outdoors",
+     "Backups after heavy water use"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Planning a replacement"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Get an inspection to see which part has failed.",
+     "Ask whether repair (D-box, baffle, pump) is possible.",
+     "If the field has failed, a soil evaluation and new permit are usually required.",
+     "Compare itemized quotes."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Costs and options",
+    "text": "Sourced installation ranges and system types.",
+    "links": [
+     {
+      "label": "Installation cost",
+      "href": "cost-septic-installation.dc.html"
+     },
+     {
+      "label": "Alternative systems",
+      "href": "sep-alternative-systems.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a drain field be restored?",
+    "a": "Sometimes resting or rejuvenating a field helps; often it must be replaced."
+   },
+   {
+    "q": "Does pumping extend septic life?",
+    "a": "Regular pumping keeps solids out of the field, which is the most important factor you control."
+   }
+  ],
+  "sources": [
+   "US EPA — Why Maintain Your Septic System (lifespan and cost figures)",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Drain field failure",
+    "href": "sep-drain-field-failure.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "brand-ispring.dc.html": {
+  "h1": "iSpring Reverse Osmosis Systems: RCC7 Certification and Filter Care",
+  "lead": "iSpring sells under-sink reverse osmosis systems and whole-house filters; the RCC7 family is its best-known RO line.",
+  "answer": "NSF’s official listing includes iSpring RCC7-series models under NSF/ANSI 58 (reverse osmosis). iSpring’s manual describes WQA certification to NSF/ANSI 58 for TDS reduction. Check the listing for the exact claims and rated daily production, which can differ from marketing figures.",
+  "chips": [
+   [
+    "info",
+    "Brand guide · RO"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "iSpring: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "RO certification",
+      "RCC7 models listed under NSF/ANSI 58",
+      "NSF listings (info.nsf.org)"
+     ],
+     [
+      "Certified claim noted in manual",
+      "TDS reduction (NSF/ANSI 58)",
+      "iSpring RCC7 owner’s manual"
+     ],
+     [
+      "Layout",
+      "5 stages: sediment, two carbon stages, RO membrane, post-carbon; AK/UV variants add stages",
+      "iSpring RCC7 documentation"
+     ],
+     [
+      "Daily production",
+      "Compare the NSF-listed rate with the marketed GPD",
+      "NSF listing"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Owner tasks"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Change pre- and post-filters on the manual’s schedule.",
+     "Check TDS rejection with a meter to judge membrane health.",
+     "Sanitize the system when changing filters if the manual directs.",
+     "Check the tank air pressure if flow drops."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is iSpring NSF certified?",
+    "a": "Specific RCC7 models appear on NSF’s NSF/ANSI 58 listing; check your exact model."
+   },
+   {
+    "q": "Can I use it on well water?",
+    "a": "Test first; RO is not a substitute for disinfection and may need pretreatment."
+   }
+  ],
+  "sources": [
+   "NSF — Drinking water treatment unit listings: iSpring Water Systems",
+   "iSpring — RCC7 installation instructions and owner’s manual",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Under-sink RO: 4 vs 5 stages",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "Slow RO output",
+    "href": "prob-slow-ro-output.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-puronics.dc.html": {
+  "h1": "Puronics Water Softeners and Systems: Company Facts and Buying Checks",
+  "lead": "Puronics is a water treatment equipment manufacturer headquartered in Livermore, California, that sells softeners, no-salt systems and drinking water systems through authorized dealers.",
+  "answer": "Puronics says it has made whole-house water treatment systems since 1947. Its product categories include water softeners, no-salt filtration systems, reverse osmosis drinking water systems and well water treatment. Puronics was acquired by Franklin Electric on April 1, 2021. Because sales go through dealers, pricing and service vary by dealer.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Puronics: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Headquarters",
+      "Livermore, California",
+      "Puronics About Us"
+     ],
+     [
+      "Founded",
+      "1947 (company statement)",
+      "Puronics company profile"
+     ],
+     [
+      "Product lines",
+      "Water softeners, no-salt systems, RO drinking water, well treatment",
+      "Puronics website"
+     ],
+     [
+      "Ownership",
+      "Acquired by Franklin Electric (April 1, 2021)",
+      "Company database records"
+     ],
+     [
+      "Sales",
+      "Authorized dealers; dealer locator on website",
+      "Puronics website"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Evaluating a dealer quote"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Get an independent lab test before the in-home demo.",
+     "Ask for the exact model numbers and any NSF/WQA certifications.",
+     "Get an itemized price: equipment, installation, permits, service.",
+     "Read the warranty — who honors it, the dealer or the manufacturer."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No price data here:",
+    "text": "Puronics doesn’t publish national prices; compare written quotes."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who owns Puronics?",
+    "a": "Franklin Electric acquired Puronics in 2021."
+   },
+   {
+    "q": "Where are Puronics systems made?",
+    "a": "Puronics states its whole-house systems are manufactured at its Livermore, California headquarters."
+   }
+  ],
+  "sources": [
+   "Puronics — About Us and product pages",
+   "Company records — Franklin Electric acquisition of Puronics (April 1, 2021)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener buying guide",
+    "href": "bg-water-softeners.dc.html"
+   },
+   {
+    "label": "Choosing a treatment company",
+    "href": "filt-choose-company.dc.html"
+   },
+   {
+    "label": "Water softener cost",
+    "href": "CostGuide.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "prob-brown-water.dc.html": {
+  "h1": "Brown, Orange or Rusty Water: Causes and What to Do",
+  "lead": "Discoloured water usually comes from iron or manganese in the source water, rust from pipes or a water heater, or sediment stirred up by utility work.",
+  "answer": "If you are on city water and it started suddenly, run cold water for a few minutes and call the utility — main breaks and hydrant flushing are common causes. On a private well, ongoing brown or orange water usually means iron or manganese and calls for a lab test before choosing treatment.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/aa2546b05504912946c6542f220bf337",
+    "alt": "Orange iron staining in a white porcelain sink basin. Labels: Orange-brown staining.",
+    "caption": "Orange iron staining in a white porcelain sink basin. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Find the source"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Clue",
+     "Likely source"
+    ],
+    "rows": [
+     [
+      "Sudden, city water, neighbours affected",
+      "Utility main work or hydrant flushing"
+     ],
+     [
+      "Hot water only",
+      "Water heater tank corrosion or sediment"
+     ],
+     [
+      "First draw only, older home",
+      "Rusting galvanized pipes"
+     ],
+     [
+      "Always present, private well, orange stains",
+      "Dissolved iron in groundwater"
+     ],
+     [
+      "Black or dark brown stains",
+      "Manganese"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to do now"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Avoid running hot water or laundry until it clears — stains set in fabric.",
+     "Run a cold tap for a few minutes; on city water, check the utility’s notices.",
+     "On a well, collect a sample for iron, manganese, pH and hardness at a certified lab."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Reference levels:",
+    "text": "EPA secondary (aesthetic) guidelines are 0.3 mg/L for iron and 0.05 mg/L for manganese. EPA also publishes a separate health advisory for manganese."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Oxidation filtration",
+      "t": "Air injection or catalytic media oxidize iron and manganese, then filter and backwash them."
+     },
+     {
+      "h": "Water softener",
+      "t": "Removes low levels of dissolved iron within its rating; oxidized iron fouls resin."
+     },
+     {
+      "h": "Sediment filtration",
+      "t": "Catches particles that are already oxidized; does not remove dissolved iron."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Flush cold lines, sample for testing",
+      "Homeowner",
+      "Low risk"
+     ],
+     [
+      "Flush a water heater",
+      "Manual-guided",
+      "Scald and pressure hazards"
+     ],
+     [
+      "Design iron/manganese treatment",
+      "Licensed pro",
+      "Sizing depends on full water chemistry"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "Where an iron/sulfur oxidation filter usually sits in a well treatment train — before the softener."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is brown water dangerous?",
+    "a": "Iron itself is mainly an aesthetic issue, but discolouration can hide other problems. Test a private well; on city water, follow utility notices."
+   },
+   {
+    "q": "Will a softener fix orange water?",
+    "a": "Only for low levels of dissolved iron within the softener’s rating. Higher levels usually need an oxidation filter first."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "US EPA — Drinking Water Health Advisory for Manganese",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Iron & manganese in well water",
+    "href": "Guide.dc.html"
+   },
+   {
+    "label": "Yellow water",
+    "href": "prob-yellow-water.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "prob-cloudy-water.dc.html": {
+  "h1": "Cloudy or Milky Tap Water: Air Bubbles, Sediment or Something Else?",
+  "lead": "White, milky water that clears in a minute is usually dissolved air. Cloudiness that settles, returns after rain or appears suddenly in a private well deserves a closer look.",
+  "answer": "Fill a clear glass and watch it. If it clears from the bottom up within a few minutes, it is air bubbles. If particles settle to the bottom, it is sediment. If the water stays hazy, or the change followed flooding or well work, test it before drinking.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "The glass test"
+   },
+   {
+    "t": "table",
+    "head": [
+     "What you see",
+     "Likely cause",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "Clears from the bottom up in 1–3 minutes",
+      "Dissolved air",
+      "Usually harmless; no treatment needed"
+     ],
+     [
+      "Particles settle to the bottom",
+      "Sediment, sand or scale",
+      "Check pre-filters; test turbidity"
+     ],
+     [
+      "Only hot water is cloudy",
+      "Air or calcium precipitate",
+      "Flush the water heater per its manual"
+     ],
+     [
+      "Stays hazy; changed suddenly",
+      "Turbidity — possible contamination",
+      "Test for coliform bacteria; use bottled water"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Private well after flooding or heavy rain:",
+    "text": "sudden cloudiness can mean surface water is reaching the well. Use bottled water and have the water tested for total coliform bacteria at a state-certified laboratory."
+   },
+   {
+    "t": "image",
+    "src": "/images/cloudy-water-glass-test.webp",
+    "alt": "Glass test for cloudy water: air bubbles clear from the bottom up, sediment settles to the bottom",
+    "caption": "Glass test for cloudy water: air bubbles clear from the bottom up, sediment settles to the bottom.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Dissolved air",
+      "t": "Cold water under pressure holds air that comes out as tiny bubbles at the tap."
+     },
+     {
+      "h": "Sediment or sand",
+      "t": "Wells can pull fine sand, especially as water levels drop or a screen wears."
+     },
+     {
+      "h": "Turbidity from surface water",
+      "t": "A damaged well cap or casing can let surface water in after rain."
+     },
+     {
+      "h": "Calcium carbonate",
+      "t": "Hard water heated in a water heater can form white particles."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Tests to request"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Turbidity and total coliform bacteria (private wells)",
+     "Hardness and TDS if particles are white and crunchy",
+     "Iron and manganese if particles are dark or orange"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Glass test, rinse aerators",
+      "Homeowner",
+      "No risk"
+     ],
+     [
+      "Flush a water heater",
+      "Manual-guided",
+      "Hot water and pressure hazards"
+     ],
+     [
+      "Well cap, casing or screen inspection",
+      "Licensed pro",
+      "Contamination and equipment risk"
+     ]
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · two glasses side by side: air bubbles clearing vs settled sediment · /images/troubleshooting/cloudy-water-glass-test.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is cloudy water safe to drink?",
+    "a": "Air bubbles are harmless. Persistent turbidity, especially in a private well after rain, should be tested before drinking."
+   },
+   {
+    "q": "Why is my water cloudy only in the morning?",
+    "a": "Water standing in pipes overnight can release dissolved air when you first open the tap."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — Private Drinking Water Wells",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   },
+   {
+    "label": "Coliform or E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   },
+   {
+    "label": "Water filter clogging",
+    "href": "prob-water-filter-clogging.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "filt-brine-tank.dc.html": {
+  "h1": "Water Softener Brine Tank Maintenance: Salt Bridges and Salt Mush",
+  "lead": "The brine tank holds salt and water that make the brine for regeneration. Two common problems are salt bridges and salt mush.",
+  "answer": "A salt bridge is a hard crust above the water with empty space below; salt mush is a sludge layer at the bottom. Both stop brine forming, so hardness returns. Break bridges gently, clean out mush, and use the salt type the manufacturer recommends.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Problem",
+     "Sign",
+     "Fix"
+    ],
+    "rows": [
+     [
+      "Salt bridge",
+      "Salt level never drops; hard water returns",
+      "Gently break with a broom handle"
+     ],
+     [
+      "Salt mush",
+      "Sludge at the bottom; brine not forming",
+      "Empty and clean the tank"
+     ],
+     [
+      "Dirty tank",
+      "Sediment, residue",
+      "Clean per the manual"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Prevention"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep salt topped up but not overfilled.",
+     "Use the salt type the manual recommends.",
+     "Avoid storing the tank in humid, hot areas where possible."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "The brine draw step depends on a healthy brine tank."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I clean the brine tank?",
+    "a": "Follow the manual; many suggest periodic cleaning."
+   },
+   {
+    "q": "Does salt type matter?",
+    "a": "Higher-purity salts tend to leave less residue."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Resin cleaning & replacement",
+    "href": "filt-resin.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-sand-filters.dc.html": {
+  "h1": "Sand Filtration for Home Water: Slow Sand, Rapid Sand and Sediment Filters",
+  "lead": "Sand filters strain water through a deep bed of sand; slow sand filters also grow a thin biological layer that helps remove germs.",
+  "answer": "CDC describes slow sand filtration as a household and small-system treatment that improves microbiological quality when operated well, but it does not reliably remove all germs or chemicals, so disinfection is still recommended. Backwashing sand and multimedia filters are mainly for sediment and turbidity ahead of other treatment.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Main job",
+     "Upkeep"
+    ],
+    "rows": [
+     [
+      "Slow sand filter",
+      "Particles + biological treatment",
+      "Scrape top layer; steady low flow"
+     ],
+     [
+      "Backwashing sand / multimedia",
+      "Sediment, turbidity",
+      "Automatic backwash"
+     ],
+     [
+      "Spin-down sediment filter",
+      "Sand grit from wells",
+      "Flush the bowl"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Limits"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Do not rely on sand alone for drinking water safety — disinfect after.",
+     "Does not remove dissolved chemicals like nitrate or arsenic.",
+     "Poorly operated filters can let germs through."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Sand in your well water?",
+    "text": "see our guide — it is often a well problem, not a filter problem."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a sand filter enough for drinking water?",
+    "a": "CDC recommends disinfection after household sand filtration."
+   },
+   {
+    "q": "What size sand filter do I need?",
+    "a": "It depends on flow and turbidity; follow the manufacturer’s sizing."
+   }
+  ],
+  "sources": [
+   "CDC — Slow sand filtration (household water treatment)",
+   "US EPA — National Primary Drinking Water Regulations (chlorine MRDL 4.0 mg/L; total coliform; E. coli)"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   },
+   {
+    "label": "Sand in well water",
+    "href": "well-sand-silt.dc.html"
+   },
+   {
+    "label": "Turbidity",
+    "href": "wq-turbidity.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-test-iron.dc.html": {
+  "h1": "How to Test Iron in Water at Home",
+  "lead": "Home iron test kits use a reagent that changes color with iron; a lab test gives a more precise number and often manganese too.",
+  "answer": "EPA’s secondary (aesthetic) standard for iron is 0.3 mg/L — above that, water can stain and taste metallic. To choose treatment you also need to know whether iron is dissolved (clear water that turns orange when it stands) or already oxidized (orange from the tap), plus pH, manganese and hydrogen sulfide.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Home test steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Collect cold water after running the tap briefly.",
+     "Follow the kit’s reagent and timing exactly.",
+     "Read against the color chart.",
+     "Repeat after a sample stands 24 hours to see if more iron oxidizes."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Iron (mg/L)",
+     "Typical meaning"
+    ],
+    "rows": [
+     [
+      "< 0.3",
+      "Below EPA aesthetic standard"
+     ],
+     [
+      "0.3–1",
+      "Staining likely; softener may handle small amounts if rated"
+     ],
+     [
+      "> 1–3+",
+      "Dedicated iron filter usually needed"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Get a full panel",
+    "text": "from a certified lab before buying an iron filter: iron, manganese, pH, hardness, H2S and, for some media, dissolved oxygen."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a TDS meter measure iron?",
+    "a": "No — it measures total dissolved solids, not iron specifically."
+   },
+   {
+    "q": "Is iron in water harmful?",
+    "a": "At typical levels it is an aesthetic issue; iron bacteria and staining are the main problems."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary drinking water standards (iron 0.3 mg/L; manganese 0.05 mg/L; TDS 500 mg/L)",
+   "University of Nebraska–Lincoln Extension G1491 — Water softening (may remove 5–10 ppm iron and manganese; check ratings)"
+  ],
+  "tools": [
+   {
+    "label": "Iron filter calculator",
+    "href": "tool-iron-filter.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Iron & manganese",
+    "href": "Guide.dc.html"
+   },
+   {
+    "label": "Water softeners for iron",
+    "href": "soft-iron-manganese.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "wq-find-lab.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-purified-vs-tap.dc.html": {
+  "h1": "Purified Water vs Tap Water: What the Labels Mean",
+  "lead": "“Purified water” is a bottled water term: FDA allows it for water produced by distillation, deionization, reverse osmosis or similar processes that meets the US Pharmacopeia definition.",
+  "answer": "Tap water from public systems is regulated by EPA under the Safe Drinking Water Act; bottled water is regulated by FDA as a food. FDA notes some bottled water comes from municipal sources and is then treated. Neither label alone tells you what is in your glass — your utility’s Consumer Confidence Report and certified filters are the tools for tap water.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Label",
+     "Meaning (FDA)"
+    ],
+    "rows": [
+     [
+      "Purified water",
+      "Distilled, deionized, RO or similar; meets USP definition"
+     ],
+     [
+      "Distilled water",
+      "Produced by distillation"
+     ],
+     [
+      "Spring water",
+      "From an underground formation flowing naturally to the surface"
+     ],
+     [
+      "Artesian water",
+      "From a well tapping a confined aquifer"
+     ],
+     [
+      "Mineral water",
+      "Naturally contains dissolved solids; none added"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Make your tap water “purified” at home"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Reverse osmosis or distillation at one tap.",
+     "Certified carbon filters for taste and specific contaminants.",
+     "Check certification for each claim."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Water ionizers and “Kangen” water",
+    "text": "are covered in our alkaline water guide."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is purified water better than tap water?",
+    "a": "It has fewer dissolved solids; whether it is “better” depends on your tap water quality and preference."
+   },
+   {
+    "q": "Is bottled water filtered tap water?",
+    "a": "Some is; the label must say if it comes from a municipal source in certain cases."
+   }
+  ],
+  "sources": [
+   "21 CFR 165.110 — Bottled water identity (“purified water” by distillation, deionization, reverse osmosis or other processes)",
+   "FDA — Bottled water everywhere: keeping it safe (some bottled water is municipal water)",
+   "US EPA — National Primary Drinking Water Regulations (chlorine MRDL 4.0 mg/L; total coliform; E. coli)"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Distilled vs DI vs RO water",
+    "href": "wq-distilled-di-ro.dc.html"
+   },
+   {
+    "label": "Is tap water safe?",
+    "href": "wq-tap-water-safety.dc.html"
+   },
+   {
+    "label": "Alkaline & ionized water",
+    "href": "wq-alkaline.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "sep-is-tank-full.dc.html": {
+  "h1": "Is My Septic Tank Full? Signs and How Often It Needs Pumping",
+  "lead": "A septic tank is “full” when sludge and scum take up too much of its volume — before you notice anything inside the house.",
+  "answer": "EPA recommends inspection at least every three years and pumping typically every three to five years. A professional measures the sludge and scum layers to decide; by the time drains slow or odors appear, solids may already be reaching the drain field.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Warning signs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Slow drains or gurgling in several fixtures",
+     "Sewage odor near the tank or field",
+     "Water pooling or very green grass over the field",
+     "Backups into the lowest drains",
+     "Pump-chamber alarm (if you have one)"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What sets your pumping interval"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Tank size and number of people",
+     "Garbage disposal use",
+     "Water use and leaks",
+     "Effluent filter and baffle condition"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Plan it:",
+    "text": "use our pumping planner for an estimate, then confirm with your septic professional’s sludge measurements."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should a septic tank be pumped?",
+    "a": "Typically every 3–5 years per EPA, adjusted to your household and the measured sludge level."
+   },
+   {
+    "q": "Can I check the sludge level myself?",
+    "a": "Some programs train homeowners, but opening tanks is dangerous; most people use a professional."
+   }
+  ],
+  "sources": [
+   "US EPA SepticSmart — inspect at least every 3 years; pump typically every 3–5 years",
+   "US EPA — Why Maintain Your Septic System (repair/replacement $5,000–$15,000; maintenance $250–$500)"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank pumping",
+    "href": "sep-pumping.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Septic tank cleaning",
+    "href": "sep-cleaning-service.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "home-booster-pumps.dc.html": {
+  "h1": "Water Pressure Booster Pumps for Homes",
+  "lead": "A booster pump raises water pressure when the supply itself is low — for instance at the end of a long city main, on a hill, or fed from a storage tank.",
+  "answer": "Check the cause first: clogged filters, a failing PRV, old galvanized pipe or a small service line can all cause low pressure and a booster won’t fix them. Boosters are sized by the flow you need and how much pressure to add, and the plumbing code covers booster installations.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Check these before buying"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pressure at the street side vs inside the house",
+     "Clogged whole-house filter cartridges",
+     "A partly closed main valve or failing PRV",
+     "Undersized or corroded pipes"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Use"
+    ],
+    "rows": [
+     [
+      "Inline constant-pressure booster",
+      "City water with low pressure"
+     ],
+     [
+      "Booster with pressure tank",
+      "Tank or cistern supply"
+     ],
+     [
+      "Variable-speed (VFD) booster",
+      "Steady pressure across flow rates"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Water utilities:",
+    "text": "some utilities restrict pumping directly from the main. Ask before installing on a municipal service."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical and gas safety:",
+    "text": "pumps and water heaters run on line voltage, and gas heaters on fuel. Wiring, gas lines, venting and relief valves are licensed work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much pressure can a booster add?",
+    "a": "It depends on the model; check its pump curve at your flow."
+   },
+   {
+    "q": "Do I need a booster on a well?",
+    "a": "Usually not — adjust the pressure switch or check the tank first."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §604.8 and IRC P2903.3.1 — pressure-reducing valve required above 80 psi static (ASSE 1003)",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "PNNL Building America Solution Center — demand plumbing and gas tankless water heaters"
+  ],
+  "tools": [
+   {
+    "label": "Booster pump calculator",
+    "href": "tool-booster-pump.dc.html"
+   },
+   {
+    "label": "Pressure loss calculator",
+    "href": "tool-head-loss.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   },
+   {
+    "label": "Pressure reducing valves",
+    "href": "home-pressure-reducing-valves.dc.html"
+   },
+   {
+    "label": "Constant-pressure well systems",
+    "href": "well-vfd.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "wq-test-chlorine.dc.html": {
+  "h1": "How to Test Chlorine in Water (Free vs Total Chlorine)",
+  "lead": "Use a DPD test kit or chlorine test strips: free chlorine shows the active disinfectant, and total chlorine also includes chloramine.",
+  "answer": "Public water systems keep a disinfectant residual; EPA’s maximum residual disinfectant level for chlorine and chloramine is 4.0 mg/L. Well owners test chlorine mainly after shock chlorination, to confirm it has been flushed before drinking and before running water into the septic system in large amounts.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Steps (DPD kit)"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Run the tap 1–2 minutes.",
+     "Fill the sample vial to the line.",
+     "Add the DPD reagent; mix.",
+     "Read free chlorine within the time on the instructions; use the total reagent for total chlorine.",
+     "Compare to the color chart or meter."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Reading",
+     "What it suggests"
+    ],
+    "rows": [
+     [
+      "Free and total similar",
+      "Water treated with free chlorine"
+     ],
+     [
+      "Total much higher than free",
+      "Chloramine present (common in cities)"
+     ],
+     [
+      "0 at the tap on city water",
+      "Ask your utility"
+     ],
+     [
+      "Above 4.0 mg/L",
+      "Above EPA’s residual limit for public systems"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "After shock chlorination:",
+    "text": "flush until chlorine is gone (or as your guide directs), then test for bacteria in a certified lab."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is residual chlorine?",
+    "a": "The disinfectant left in water after treatment."
+   },
+   {
+    "q": "Do test strips work for chlorine?",
+    "a": "They give a range; DPD colorimeters are more precise."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (chlorine MRDL 4.0 mg/L; total coliform; E. coli)",
+   "US EPA — Chlorine and chloramine in drinking water (residual disinfectant)",
+   "Standard DPD method for free and total chlorine (EPA-approved colorimetric method)"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Chlorine & chloramine",
+    "href": "wq-chlorine.dc.html"
+   },
+   {
+    "label": "Shock chlorination",
+    "href": "well-shock-chlorination.dc.html"
+   },
+   {
+    "label": "Home water testers",
+    "href": "wq-home-testers.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "soft-service.dc.html": {
+  "h1": "Water Softener Maintenance and Service: A Yearly Checklist",
+  "lead": "Most softener problems are prevented by keeping salt topped up, breaking salt bridges, checking settings, and keeping the drain line and brine tank clean.",
+  "answer": "The softener’s control valve and brine system need occasional attention: salt bridges stop brine from forming, a kinked or clogged drain line stops regeneration, and wrong hardness settings waste salt or let hard water through. A professional can service valve seals, injectors and resin.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Task",
+     "How often (typical)"
+    ],
+    "rows": [
+     [
+      "Check salt level; keep above water line",
+      "Monthly"
+     ],
+     [
+      "Break any salt bridge",
+      "When salt is high but water is hard"
+     ],
+     [
+      "Clean brine tank",
+      "About yearly, or if sludge builds"
+     ],
+     [
+      "Check hardness setting vs test",
+      "Yearly or after water changes"
+     ],
+     [
+      "Inspect drain line and air gap",
+      "Yearly"
+     ],
+     [
+      "Resin cleaner (iron water)",
+      "Per product label"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Settings to confirm"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hardness in grains per gallon (add iron compensation if the manual says so)",
+     "Regeneration time (when water is not used)",
+     "Salt dose and capacity"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Call for service when"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Water stays hard after manual regeneration",
+     "Brine tank overfills",
+     "Constant water flow to drain",
+     "Error codes on the valve"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Drain line:",
+    "text": "the softener drain must discharge through an air gap; do not let it kink or rise above the valve’s rated height."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should a softener be serviced?",
+    "a": "Owner checks monthly; professional service as the manual recommends or when problems appear."
+   },
+   {
+    "q": "How often do I add salt?",
+    "a": "Keep it topped up; use the salt calculator to estimate monthly use."
+   }
+  ],
+  "sources": [
+   "Penn State Extension — Water softening",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "US EPA WaterSense — Water softeners technical sheet (demand-initiated regeneration, efficiency rating)"
+  ],
+  "tools": [
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brine tank maintenance",
+    "href": "filt-brine-tank.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Regeneration settings",
+    "href": "soft-regeneration.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-aerators.dc.html": {
+  "h1": "Septic Aerators and Aerobic Treatment Units (ATUs): Upkeep and Contracts",
+  "lead": "An aerobic treatment unit (ATU) pumps air into wastewater so oxygen-loving bacteria treat it more completely than a standard septic tank.",
+  "answer": "EPA notes ATUs need regular lifetime maintenance. Many states require ATUs certified to NSF/ANSI 40 and a maintenance contract — Iowa requires one for the life of the system, and Florida requires an operating and maintenance contract. The aerator (air compressor) and its filter are common service items.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Main parts"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Trash or pretreatment tank",
+     "Aeration chamber with aerator/compressor and diffusers",
+     "Clarifier",
+     "Disinfection (chlorinator or UV) where required",
+     "Pump tank and spray heads or drip, depending on design",
+     "Alarm panel"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Service item (Oregon approved contract)",
+     "Estimated interval"
+    ],
+    "rows": [
+     [
+      "Air filter cleaning/replacement",
+      "about 6 months"
+     ],
+     [
+      "Compressor diaphragm replacement",
+      "2–3 years"
+     ],
+     [
+      "Compressor replacement",
+      "6–8 years"
+     ],
+     [
+      "Residuals pumping",
+      "2–5 years"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Estimates only:",
+    "text": "intervals depend on use and the manufacturer; follow your unit’s manual and contract."
+   },
+   {
+    "t": "h2",
+    "text": "If the alarm sounds"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Reduce water use.",
+     "Check the breaker for the aerator and pump.",
+     "Call your service provider — do not open the tanks."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I maintain my own aerobic system?",
+    "a": "Some states allow trained owners; many require a certified provider."
+   },
+   {
+    "q": "Is an aerator the same as an ATU?",
+    "a": "The aerator is the air pump inside an ATU."
+   }
+  ],
+  "sources": [
+   "US EPA — Types of Septic Systems (conventional, chamber, drip, ATU, mound, sand filter, ET, wetland, cluster)",
+   "Texas A&M AgriLife OSSF — Aerobic treatment units (L-5302) and service contracts (B-6171)",
+   "Iowa Admin. Code 567—69.14 — ATUs certified to NSF/ANSI 40; maintenance contract for the life of the system",
+   "Florida DEP / Fla. Admin. Code 62-6 — ATU approval and required operating and maintenance contracts",
+   "Oklahoma DEQ — Residential aerobic treatment systems fact sheet (2025)",
+   "Oregon DEQ-approved ATU service contract (component replacement intervals, estimates)"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Alternative septic systems",
+    "href": "sep-alternative-systems.dc.html"
+   },
+   {
+    "label": "Types of septic systems",
+    "href": "sep-types-of-systems.dc.html"
+   },
+   {
+    "label": "Choose a septic company",
+    "href": "sep-choosing-company.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
  }
 }
