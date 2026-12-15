@@ -965,8 +965,8 @@
  },
  "tr-ion-exchange-softening.dc.html": {
   "url": "/treatment/water-softening-ion-exchange",
-  "meta_title": "How Water Softeners Work: Ion Exchange Explained",
-  "meta_description": "How ion-exchange softeners swap hardness for sodium or potassium, regeneration, salt and sodium, NSF/ANSI 44, and how salt-free conditioners differ.",
+  "meta_title": "How Does a Water Softener Work? Ion Exchange Explained",
+  "meta_description": "How ion-exchange water softeners work: resin beads swap sodium for calcium and magnesium, the regeneration cycle, capacity in grains, upkeep.",
   "h1": "Water Softening and Ion Exchange: How Softeners Work",
   "primary_keyword": "how does a water softener work",
   "volume": 5400,
@@ -974,7 +974,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/water-softening-ion-exchange",
   "cpc": null
@@ -1533,8 +1533,8 @@
  },
  "sep-perc-tests.dc.html": {
   "url": "/septic/percolation-perc-test",
-  "meta_title": "Perc Tests & Soil Loading Rates Explained",
-  "meta_description": "What a perc test measures, how results become a soil loading rate in your local code, and why site evaluations also check groundwater and soil layers.",
+  "meta_title": "Perc Test: What It Is, How It Works, Results & Cost",
+  "meta_description": "What a perc test measures, how a site evaluation for a septic system works, what slow or fast results mean, who performs it, failing results and next steps.",
   "h1": "Soil Percolation (Perc) Tests and Loading Rates Explained",
   "primary_keyword": "perc test",
   "volume": 6600,
@@ -1542,7 +1542,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/percolation-perc-test",
   "cpc": 9.48
@@ -1933,8 +1933,8 @@
  },
  "filt-under-sink-ro.dc.html": {
   "url": "/water-filtration/under-sink-reverse-osmosis",
-  "meta_title": "Under-Sink RO: 4 vs 5 Stages & Remineralization",
-  "meta_description": "What each stage of an under-sink RO system does, whether 5 stages beat 4, remineralization filters, tankless designs and certification checks.",
+  "meta_title": "Under-Sink Reverse Osmosis Systems: How to Choose",
+  "meta_description": "Choosing an under-sink RO system: NSF/ANSI 58 claims, tank vs tankless, waste ratio, pressure needs, remineralization, filter changes and cost.",
   "h1": "Under-Sink Reverse Osmosis: 4-Stage vs 5-Stage and Remineralization",
   "primary_keyword": "under sink ro system",
   "volume": 5400,
@@ -1942,7 +1942,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/under-sink-reverse-osmosis",
   "cpc": null
@@ -3017,8 +3017,8 @@
  },
  "brand-kinetico.dc.html": {
   "url": "/products/brands/kinetico",
-  "meta_title": "Kinetico Softeners: Non-Electric Twin-Tank Design Explained",
-  "meta_description": "How Kinetico’s non-electric, twin-tank softeners work — water-powered metering, demand regeneration and continuous soft water — and what to ask before buying.",
+  "meta_title": "Kinetico Water Softeners: How They Work, What to Ask",
+  "meta_description": "How Kinetico non-electric twin-tank softeners work, how they compare with single-tank metered softeners, quote questions and certification checks.",
   "h1": "Kinetico Water Softeners: How Non-Electric Twin-Tank Systems Work",
   "primary_keyword": "kinetico water softener",
   "volume": 6600,
@@ -3026,7 +3026,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/kinetico",
   "cpc": 3.99
@@ -3360,8 +3360,8 @@
  },
  "bg-pressure-tanks.dc.html": {
   "url": "/products/pressure-tanks",
-  "meta_title": "Pressure Tank Buying Guide: Drawdown & Run Time",
-  "meta_description": "Size a well pressure tank by drawdown at your switch setting and the pump manufacturer’s minimum run time — not by total tank volume.",
+  "meta_title": "Well Pressure Tanks: Types, Sizing, Pre-Charge (2026)",
+  "meta_description": "Choose a well pressure tank: diaphragm vs bladder vs air-over-water, drawdown and minimum run time, setting pre-charge 2 psi below cut-in, and replacement cost.",
   "h1": "Pressure Tank Buying Guide: Drawdown, Minimum Run Time and Pre-Charge",
   "primary_keyword": "pressure tank",
   "volume": 5400,
@@ -3369,7 +3369,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Buying guide",
   "parent": "/products",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/pressure-tanks",
   "cpc": "0.54"
@@ -3728,8 +3728,8 @@
  },
  "filt-softener-salt.dc.html": {
   "url": "/water-filtration/water-softener-salt",
-  "meta_title": "Water Softener Salt: Pellets, Crystals or Potassium?",
-  "meta_description": "How evaporated pellets, solar crystals, rock salt and potassium chloride compare for water softeners — purity, bridging, cost and what your manual allows.",
+  "meta_title": "Water Softener Salt: Pellets vs Crystals vs Potassium",
+  "meta_description": "Water softener salt compared: evaporated pellets, solar crystals, rock salt and potassium chloride, how much to add, salt bridges and mushing.",
   "h1": "Water Softener Salt: Pellets vs Crystals vs Potassium Chloride",
   "primary_keyword": "water softener salt pellets",
   "volume": 5400,
@@ -3737,7 +3737,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-salt",
   "cpc": null
@@ -3897,8 +3897,8 @@
  },
  "sep-choosing-company.dc.html": {
   "url": "/septic/how-to-choose-a-septic-company",
-  "meta_title": "How to Choose a Septic Service Company",
-  "meta_description": "How to vet septic pumping, inspection and installation companies: licensing checks, questions to ask, what a written report should include and sales red flags.",
+  "meta_title": "How to Choose a Septic Company: Questions and Red Flags",
+  "meta_description": "Hiring a septic pumping or repair company: licensing checks, what a proper pump-out includes, questions to ask, written reports, quote comparison and red flags.",
   "h1": "How to Choose a Septic Company: Licensing, Questions and Red Flags",
   "primary_keyword": "septic services near me",
   "volume": 5400,
@@ -3906,7 +3906,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/how-to-choose-a-septic-company"
  },
@@ -4002,8 +4002,8 @@
  },
  "soft-portable.dc.html": {
   "url": "/water-filtration/portable-water-softeners",
-  "meta_title": "Portable Water Softeners: How They Work",
-  "meta_description": "How portable (RV-style) water softeners work, how to regenerate them, capacity versus your hardness, and when they make sense.",
+  "meta_title": "Portable Water Softeners for RVs and Boats: Guide",
+  "meta_description": "How portable water softeners for RVs, boats and small homes work, capacity in grains, gallons between regenerations, regenerating with table salt, and setup.",
   "h1": "Portable Water Softeners for RVs, Boats and Small Spaces",
   "primary_keyword": "portable water softener",
   "volume": 5400,
@@ -4011,7 +4011,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/portable-water-softeners"
  },
@@ -4347,8 +4347,8 @@
  },
  "home-wh-expansion.dc.html": {
   "url": "/maintenance/water-heater-expansion-tanks",
-  "meta_title": "Water Heater Expansion Tank: Do You Need One?",
-  "meta_description": "What a thermal expansion tank does, when plumbing codes require it (closed systems with check valves, PRVs or backflow preventers), and well-system notes.",
+  "meta_title": "Water Heater Expansion Tanks: Why, Sizing, Pre-Charge",
+  "meta_description": "Why closed plumbing systems need a thermal expansion tank, how it works, sizing factors, setting pre-charge to house pressure, and failure signs.",
   "h1": "Water Heater Expansion Tanks: When They Are Required and Why",
   "primary_keyword": "water heater expansion tanks",
   "volume": 6600,
@@ -4356,7 +4356,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-heater-expansion-tanks"
  },
@@ -4842,8 +4842,8 @@
  },
  "home-portable-water-pumps.dc.html": {
   "url": "/maintenance/portable-and-small-water-pumps",
-  "meta_title": "Portable Water Pump & Small Water Pump Guide",
-  "meta_description": "Submersible utility, transfer, gas-engine and drill-powered pumps for draining and transferring water, with carbon monoxide safety rules.",
+  "meta_title": "Small & Portable Water Pumps: Types, Uses, Safety",
+  "meta_description": "Small water pump types — submersible utility, transfer, gas trash pumps — choosing by flow and lift, hoses and fittings, electrical and carbon monoxide safety.",
   "h1": "Small and Portable Water Pumps: Electric, Gas and Drill-Powered",
   "primary_keyword": "small water pump",
   "volume": 5400,
@@ -4851,14 +4851,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/portable-and-small-water-pumps"
  },
  "home-sump-pump-sizing.dc.html": {
   "url": "/maintenance/sump-pump-types-and-sizing",
-  "meta_title": "Sump Pump Submersible vs Pedestal & HP Sizing",
-  "meta_description": "Submersible vs pedestal sump pumps, horsepower and flow sizing, and battery vs water-powered backups with their backflow requirements.",
+  "meta_title": "Sump Pump Types and Sizing: GPH, Head, Horsepower",
+  "meta_description": "Size a sump pump: measure pit inflow, calculate total head, read pump curves for gallons per hour, choose switch type and horsepower, and plan a backup.",
   "h1": "Sump Pump Types and Sizing: Submersible vs Pedestal, HP and Backups",
   "primary_keyword": "sump pump submersible",
   "volume": 5400,
@@ -4866,7 +4866,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/sump-pump-types-and-sizing"
  },
@@ -4887,8 +4887,8 @@
  },
  "sep-repair-replacement.dc.html": {
   "url": "/septic/septic-repair-and-replacement",
-  "meta_title": "Fixing a Septic Tank: Repairs vs Replacement Cost",
-  "meta_description": "Common septic repairs — baffles, filters, pumps, D-boxes, lines and drain fields — with sourced cost ranges, and when replacing the system makes more sense.",
+  "meta_title": "Septic Repair vs Replacement: Common Fixes and Costs",
+  "meta_description": "Common septic system repairs — baffles, filters, pumps, lines, lids — signs of each failure, when the drain field means replacement, permits, and cost guides.",
   "h1": "Septic Repair or Replacement: Common Fixes and What They Cost",
   "primary_keyword": "fixing a septic tank",
   "volume": 5400,
@@ -4896,7 +4896,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-repair-and-replacement"
  },
@@ -5172,8 +5172,8 @@
  },
  "soft-high-efficiency.dc.html": {
   "url": "/water-filtration/high-efficiency-water-softeners",
-  "meta_title": "High Efficiency Water Softener: NSF 44 Explained",
-  "meta_description": "What makes a softener high-efficiency: demand-initiated regeneration and the NSF/ANSI 44 efficiency rating (3,350+ grains per pound of salt).",
+  "meta_title": "High-Efficiency Water Softeners: Salt and Water Savings",
+  "meta_description": "What makes a water softener high efficiency: NSF/ANSI 44 efficiency rating, demand-initiated and upflow regeneration, salt dose settings and lifetime cost.",
   "h1": "High-Efficiency Water Softeners: What “Efficiency Rated” Means",
   "primary_keyword": "high efficiency water softener",
   "volume": 5400,
@@ -5181,7 +5181,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/high-efficiency-water-softeners"
  },
@@ -5352,8 +5352,8 @@
  },
  "filt-rainwater-harvesting.dc.html": {
   "url": "/water-filtration/rainwater-harvesting-systems",
-  "meta_title": "Rainwater Collection System Basics & Laws",
-  "meta_description": "How a home rainwater collection system works — gutters, first-flush, tank, pump, filters — how much water a roof yields, CDC safety advice and state rules.",
+  "meta_title": "Rainwater Harvesting Systems: Parts, Sizing, Safety",
+  "meta_description": "How rainwater collection systems work: gutters, first-flush diverter, tank, overflow and pump, sizing from roof area, treatment and local rules.",
   "h1": "Rainwater Harvesting Systems: Collection, Storage and State Rules",
   "primary_keyword": "rainwater collection system",
   "volume": 5400,
@@ -5361,7 +5361,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/rainwater-harvesting-systems"
  },
@@ -5562,8 +5562,8 @@
  },
  "brand-everydrop.dc.html": {
   "url": "/products/brands/everydrop-whirlpool-kitchenaid",
-  "meta_title": "everydrop Filter 1, 2, 4: Whirlpool Fridge Filters",
-  "meta_description": "everydrop by Whirlpool fridge filters: Filter 1, 2, 4 numbering, 6-month/200-gallon life, NSF/ANSI 42, 53, 401 claims, and finding yours.",
+  "meta_title": "everydrop Water Filters: Fit, Certification, Replacement",
+  "meta_description": "everydrop by Whirlpool fridge filters: finding the right filter number, NSF certifications, 6-month replacement, flushing and indicator reset.",
   "h1": "everydrop Refrigerator Filters for Whirlpool, KitchenAid and Maytag",
   "primary_keyword": "everydrop water filter",
   "volume": 5400,
@@ -5571,7 +5571,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/everydrop-whirlpool-kitchenaid"
  },

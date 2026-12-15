@@ -499,5 +499,93 @@
    "caption": "A complete treatment train; most wells need only some stages."
   }
  ],
- "home-dry-wells.dc.html": []
+ "home-dry-wells.dc.html": [],
+ "home-wh-expansion.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/36d55cb73fd313351bd3dfda72159645",
+   "alt": "Tank water heater with a thermal expansion tank on the cold supply line in a utility closet. Labels: Water heater, Expansion tank, T&P relief valve, Cold-water shutoff.",
+   "caption": "Tank water heater with a thermal expansion tank on the cold supply line in a utility closet. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5542506be5a6b57ff757e0c3cb3f8358",
+   "alt": "Storage water heater on a closed system with a thermal expansion tank on the cold supply, a check valve or pressure-reducing valve upstream, and a temperature and pressure relief valve with a drain line.",
+   "caption": "Expansion tank on the cold supply to a storage water heater."
+  }
+ ],
+ "sep-perc-tests.dc.html": [],
+ "brand-kinetico.dc.html": [],
+ "filt-softener-salt.dc.html": [],
+ "filt-under-sink-ro.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/7c57d6166b2810677fee11171b8c173d",
+   "alt": "Under-sink reverse osmosis system with pre-filters, membrane housing, storage tank and dedicated faucet inside a kitchen cabinet. Labels: Pre-filters, RO membrane, Storage tank, Drain line.",
+   "caption": "Under-sink reverse osmosis system with pre-filters, membrane housing, storage tank and dedicated faucet inside a kitchen cabinet. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Five-stage layout; four-stage systems typically drop one pre- or post-filter."
+  }
+ ],
+ "tr-ion-exchange-softening.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "The five steps of a downflow-brine regeneration cycle."
+  }
+ ],
+ "home-portable-water-pumps.dc.html": [],
+ "soft-portable.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/6dfb37edad07d0d0702a70dc7cb9e232",
+   "alt": "Portable blue water softener tank with hose fittings next to an RV water connection. Labels: Portable softener, From the spigot, To RV water inlet.",
+   "caption": "Portable blue water softener tank with hose fittings next to an RV water connection. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "Same ion-exchange cycle as a whole-house unit, done by hand."
+  }
+ ],
+ "soft-high-efficiency.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "Regeneration cycle: backwash, brine draw, rinse, refill."
+  }
+ ],
+ "filt-rainwater-harvesting.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/a814bdd3a60026be945aff4225f803a1",
+   "alt": "Rainwater collection: roof and gutters, first-flush diverter, covered storage tank, then sediment and carbon filters and UV disinfection.",
+   "caption": "Roof, first-flush diverter, covered tank, then filters and UV for potable use."
+  }
+ ],
+ "bg-pressure-tanks.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "Pressure tank cutaway."
+  }
+ ],
+ "home-sump-pump-sizing.dc.html": [],
+ "sep-repair-replacement.dc.html": [],
+ "sep-choosing-company.dc.html": [],
+ "brand-everydrop.dc.html": []
 }

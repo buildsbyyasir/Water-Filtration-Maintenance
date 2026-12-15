@@ -1096,5 +1096,275 @@
   "name": "dry-well-installation-gravel-chamber-yard",
   "alt": "Plastic dry well chamber set in a gravel-filled hole wrapped in landscape fabric with a downspout pipe",
   "brief": "Real-looking photo: open excavation with perforated plastic dry well, fabric, gravel, PVC pipe from house. No logos."
+ },
+ {
+  "page": "home-wh-expansion.dc.html",
+  "url": "/maintenance/water-heater-expansion-tanks",
+  "after": "How an expansion tank works",
+  "kind": "diagram",
+  "name": "thermal-expansion-tank-how-it-works",
+  "alt": "Thermal expansion tank on a water heater cold line: diaphragm, air pre-charge side and water side as water heats and expands",
+  "brief": "Two-state cutaway: cold (small water side) vs heating (diaphragm pushed into air side); arrows from heater, check valve/PRV at supply. Mobile stacked."
+ },
+ {
+  "page": "home-wh-expansion.dc.html",
+  "url": "/maintenance/water-heater-expansion-tanks",
+  "after": "Checking and setting pre-charge",
+  "kind": "image",
+  "name": "expansion-tank-on-water-heater-cold-supply",
+  "alt": "Small thermal expansion tank installed on the cold water supply line above a residential water heater",
+  "brief": "Real-looking photo: tank heater, small white or blue expansion tank on copper/PEX cold line, strap support. No logos."
+ },
+ {
+  "page": "sep-perc-tests.dc.html",
+  "url": "/septic/percolation-perc-test",
+  "after": "How the test is done",
+  "kind": "diagram",
+  "name": "perc-test-hole-measuring-water-drop",
+  "alt": "Perc test: test hole with measuring stick showing water level drop over time and minutes-per-inch result",
+  "brief": "Cross-section of test hole with gravel bottom, water level at t0 and t30, ruler; small chart of minutes per inch. Mobile."
+ },
+ {
+  "page": "sep-perc-tests.dc.html",
+  "url": "/septic/percolation-perc-test",
+  "after": "If the land fails",
+  "kind": "image",
+  "name": "percolation-test-holes-building-lot",
+  "alt": "Several percolation test holes dug on a vacant building lot with stakes and a measuring stick",
+  "brief": "Real-looking outdoor photo: bare lot, three small test holes, wooden stakes, ruler. No people faces, no logos."
+ },
+ {
+  "page": "brand-kinetico.dc.html",
+  "url": "/products/brands/kinetico",
+  "after": "Twin-tank vs single-tank",
+  "kind": "diagram",
+  "name": "twin-tank-softener-alternating-regeneration",
+  "alt": "Twin-tank water softener: one tank in service while the other regenerates, switching by a mechanical meter",
+  "brief": "Two resin tanks and brine tank with valve; state A/B arrows showing service and regeneration swapping. Mobile stacked."
+ },
+ {
+  "page": "brand-kinetico.dc.html",
+  "url": "/products/brands/kinetico",
+  "after": "Dealer quote checklist",
+  "kind": "image",
+  "name": "twin-tank-water-softener-basement",
+  "alt": "Twin-tank water softener with brine tank installed in a basement",
+  "brief": "Real-looking photo: two slim resin tanks with a shared head and a brine tank. No brand marks."
+ },
+ {
+  "page": "filt-softener-salt.dc.html",
+  "url": "/water-filtration/water-softener-salt",
+  "after": "Salt types compared",
+  "kind": "diagram",
+  "name": "water-softener-salt-types-comparison",
+  "alt": "Water softener salt types compared: evaporated pellets, solar crystals, rock salt and potassium chloride with purity and residue",
+  "brief": "Four cards with salt shape icons, purity bar and residue icon. Mobile 2×2."
+ },
+ {
+  "page": "filt-softener-salt.dc.html",
+  "url": "/water-filtration/water-softener-salt",
+  "after": "Salt bridges and mushing",
+  "kind": "image",
+  "name": "adding-salt-pellets-to-brine-tank",
+  "alt": "Adding water softener salt pellets from a bag into a brine tank",
+  "brief": "Real-looking photo: hands pouring white pellets into an open brine tank. No brand logos on bag."
+ },
+ {
+  "page": "filt-under-sink-ro.dc.html",
+  "url": "/water-filtration/under-sink-reverse-osmosis",
+  "after": "Tank vs tankless",
+  "kind": "diagram",
+  "name": "under-sink-reverse-osmosis-system-stages",
+  "alt": "Under-sink reverse osmosis system: sediment and carbon pre-filters, RO membrane, storage tank, post-filter, dedicated faucet and drain line",
+  "brief": "Plumbing diagram under a sink: cold line → pre-filters → membrane → tank → post filter → RO faucet; reject line to drain saddle. Labels."
+ },
+ {
+  "page": "filt-under-sink-ro.dc.html",
+  "url": "/water-filtration/under-sink-reverse-osmosis",
+  "after": "Maintenance schedule",
+  "kind": "image",
+  "name": "under-sink-ro-system-installed-cabinet",
+  "alt": "Under-sink reverse osmosis system installed in a kitchen cabinet with filter housings and storage tank",
+  "brief": "Real-looking photo: open sink cabinet with RO housings, tank, tubing neatly routed. No brand marks."
+ },
+ {
+  "page": "tr-ion-exchange-softening.dc.html",
+  "url": "/treatment/water-softening-ion-exchange",
+  "after": "Ion exchange step by step",
+  "kind": "diagram",
+  "name": "ion-exchange-resin-bead-water-softening",
+  "alt": "Ion exchange water softening: resin bead swapping sodium ions for calcium and magnesium, then brine regeneration",
+  "brief": "Two-panel: (1) service — bead releasing Na+ and capturing Ca2+/Mg2+; (2) regeneration — brine pushes hardness off to drain. Mobile stacked."
+ },
+ {
+  "page": "tr-ion-exchange-softening.dc.html",
+  "url": "/treatment/water-softening-ion-exchange",
+  "after": "Capacity in grains",
+  "kind": "image",
+  "name": "water-softener-resin-beads-closeup",
+  "alt": "Close-up of amber ion-exchange resin beads used in water softeners",
+  "brief": "Real-looking macro photo: small translucent amber beads in a glass dish. No text."
+ },
+ {
+  "page": "home-portable-water-pumps.dc.html",
+  "url": "/maintenance/portable-and-small-water-pumps",
+  "after": "Pump types and uses",
+  "kind": "diagram",
+  "name": "portable-water-pump-types-uses",
+  "alt": "Small water pump types and uses: submersible utility pump in flooded area, transfer pump between containers, gas pump outdoors",
+  "brief": "Three scene icons with hose paths and labels; safety icons (GFCI, CO). Mobile stacked."
+ },
+ {
+  "page": "home-portable-water-pumps.dc.html",
+  "url": "/maintenance/portable-and-small-water-pumps",
+  "after": "Safety checklist",
+  "kind": "image",
+  "name": "submersible-utility-pump-draining-window-well",
+  "alt": "Small submersible utility pump draining water from a window well through a garden hose",
+  "brief": "Real-looking photo: compact pump in shallow water with hose leading away. No logos."
+ },
+ {
+  "page": "soft-portable.dc.html",
+  "url": "/water-filtration/portable-water-softeners",
+  "after": "Example: gallons between regenerations",
+  "kind": "diagram",
+  "name": "portable-rv-water-softener-hookup",
+  "alt": "Portable RV water softener hookup: spigot, pressure regulator, pre-filter, portable softener, RV inlet",
+  "brief": "Inline diagram of campground spigot → regulator → sediment filter → portable softener tank → hose → RV. Mobile vertical."
+ },
+ {
+  "page": "soft-portable.dc.html",
+  "url": "/water-filtration/portable-water-softeners",
+  "after": "Setup tips",
+  "kind": "image",
+  "name": "portable-water-softener-next-to-rv",
+  "alt": "Portable water softener tank connected to an RV at a campsite",
+  "brief": "Real-looking photo: blue or gray portable softener cylinder beside RV wheel with hoses. No brand."
+ },
+ {
+  "page": "soft-high-efficiency.dc.html",
+  "url": "/water-filtration/high-efficiency-water-softeners",
+  "after": "What drives efficiency",
+  "kind": "diagram",
+  "name": "timer-vs-metered-softener-regeneration",
+  "alt": "Timer-based vs metered (demand-initiated) softener regeneration: fixed schedule vs regenerating only when capacity is used",
+  "brief": "Two timelines over 14 days: timer regenerates on fixed days regardless of use; metered regenerates when a capacity bar reaches zero. Mobile stacked."
+ },
+ {
+  "page": "soft-high-efficiency.dc.html",
+  "url": "/water-filtration/high-efficiency-water-softeners",
+  "after": "Lifetime cost",
+  "kind": "image",
+  "name": "metered-water-softener-control-valve-display",
+  "alt": "Digital control valve display on a metered water softener showing capacity remaining",
+  "brief": "Real-looking close-up of a generic softener control head with LCD screen. No brand."
+ },
+ {
+  "page": "filt-rainwater-harvesting.dc.html",
+  "url": "/water-filtration/rainwater-harvesting-systems",
+  "after": "System parts",
+  "kind": "diagram",
+  "name": "rainwater-harvesting-system-components",
+  "alt": "Rainwater harvesting system: roof, gutter screen, first-flush diverter, storage tank, overflow, pump and filter to garden or house",
+  "brief": "Side view of house with downspout → first flush → tank with screened inlet and overflow to rain garden; pump to irrigation. Mobile."
+ },
+ {
+  "page": "filt-rainwater-harvesting.dc.html",
+  "url": "/water-filtration/rainwater-harvesting-systems",
+  "after": "Uses by treatment level",
+  "kind": "image",
+  "name": "rain-barrel-downspout-first-flush-diverter",
+  "alt": "Rain barrel connected to a downspout with a first-flush diverter and screened lid",
+  "brief": "Real-looking photo: dark rain barrel on stand by a house, diverter pipe, mesh lid. No logos."
+ },
+ {
+  "page": "bg-pressure-tanks.dc.html",
+  "url": "/products/pressure-tanks",
+  "after": "Tank types",
+  "kind": "diagram",
+  "name": "well-pressure-tank-drawdown-cycle",
+  "alt": "Well pressure tank cycle: pump fills tank to cut-out, household use draws down to cut-in, showing drawdown volume",
+  "brief": "Three tank cutaways (empty at cut-in, filling, full at cut-out) with pressure gauge readings and drawdown label. Mobile stacked."
+ },
+ {
+  "page": "bg-pressure-tanks.dc.html",
+  "url": "/products/pressure-tanks",
+  "after": "Setting pre-charge",
+  "kind": "image",
+  "name": "blue-well-pressure-tank-with-switch-gauge",
+  "alt": "Blue well pressure tank with tank tee, pressure switch and gauge in a basement",
+  "brief": "Real-looking photo: upright blue diaphragm tank, tee fitting with switch, gauge, drain and relief valve. No logos."
+ },
+ {
+  "page": "home-sump-pump-sizing.dc.html",
+  "url": "/maintenance/sump-pump-types-and-sizing",
+  "after": "Measure your inflow",
+  "kind": "diagram",
+  "name": "sump-pump-total-head-and-pump-curve",
+  "alt": "Sump pump sizing: vertical lift from pit to discharge plus pipe friction equals total head, read against a pump curve for gallons per hour",
+  "brief": "Left: house section with vertical lift dimension and horizontal run; right: generic pump curve (GPH vs feet of head) with operating point. Mobile stacked."
+ },
+ {
+  "page": "home-sump-pump-sizing.dc.html",
+  "url": "/maintenance/sump-pump-types-and-sizing",
+  "after": "Switch types",
+  "kind": "image",
+  "name": "sump-pit-measuring-water-rise",
+  "alt": "Measuring the water rise in a sump pit with a tape measure to estimate inflow rate",
+  "brief": "Real-looking photo: open sump basin with tape measure against the wall, pump visible. No logos."
+ },
+ {
+  "page": "sep-repair-replacement.dc.html",
+  "url": "/septic/septic-repair-and-replacement",
+  "after": "Common repairs",
+  "kind": "diagram",
+  "name": "septic-system-common-failure-points",
+  "alt": "Septic system common failure points: inlet baffle, outlet baffle and filter, pump, distribution box, drain field laterals",
+  "brief": "Cross-section of house → tank → D-box → laterals with numbered failure callouts. Mobile vertical."
+ },
+ {
+  "page": "sep-repair-replacement.dc.html",
+  "url": "/septic/septic-repair-and-replacement",
+  "after": "Permits",
+  "kind": "image",
+  "name": "septic-tank-outlet-baffle-replacement",
+  "alt": "Septic professional replacing an outlet baffle tee in an opened septic tank",
+  "brief": "Real-looking photo: tank opening with new PVC tee, technician in gloves from outside the tank (never inside). No logos."
+ },
+ {
+  "page": "sep-choosing-company.dc.html",
+  "url": "/septic/how-to-choose-a-septic-company",
+  "after": "Questions to ask on the phone",
+  "kind": "diagram",
+  "name": "septic-company-hiring-checklist",
+  "alt": "Septic company hiring checklist: license, pump-out method, written report, pricing, insurance",
+  "brief": "Checklist graphic with five icons and checkmarks. Mobile vertical."
+ },
+ {
+  "page": "sep-choosing-company.dc.html",
+  "url": "/septic/how-to-choose-a-septic-company",
+  "after": "Compare quotes",
+  "kind": "image",
+  "name": "septic-pump-truck-residential-driveway",
+  "alt": "Septic pumping truck with hose parked at a home",
+  "brief": "Real-looking photo: unmarked tank truck in a driveway, hose to lawn riser. No company name, no people faces."
+ },
+ {
+  "page": "brand-everydrop.dc.html",
+  "url": "/products/brands/everydrop-whirlpool-kitchenaid",
+  "after": "Finding your filter number",
+  "kind": "diagram",
+  "name": "refrigerator-water-filter-locations",
+  "alt": "Common refrigerator water filter locations: inside top right, base grille, back interior, in-door",
+  "brief": "Simple fridge outline with four numbered locations and filter shapes. Mobile 2×2."
+ },
+ {
+  "page": "brand-everydrop.dc.html",
+  "url": "/products/brands/everydrop-whirlpool-kitchenaid",
+  "after": "After installing",
+  "kind": "image",
+  "name": "replacing-refrigerator-water-filter-inside",
+  "alt": "Replacing a refrigerator water filter cartridge inside the fridge compartment",
+  "brief": "Real-looking photo: hand twisting a generic cartridge into the upper right housing. No brand marks."
  }
 ]
