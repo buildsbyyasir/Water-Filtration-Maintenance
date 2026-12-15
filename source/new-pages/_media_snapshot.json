@@ -718,5 +718,94 @@
    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
    "caption": "Faucet-mount vs other point-of-use types."
   }
- ]
+ ],
+ "filt-softener-bypass.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-softener-bypass-valve-service-bypass-positions.webp",
+   "alt": "Water softener bypass valve in service position and bypass position, from the main line to the house",
+   "caption": "Service position sends water through the softener; bypass position sends it straight to the house.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "wq-alkaline.dc.html": [],
+ "wq-home-testers.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/home-water-test-kit-tds-ph-meter-test-strips.webp",
+   "alt": "Home water testers: TDS meter, pH meter, test strips, color chart and chlorine test kit",
+   "caption": "Home testers screen for basics; a certified lab is needed for health contaminants.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "filt-gravity.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/a35f1e355f2b33e8a3dc2816ac154c63",
+   "alt": "Stainless steel gravity water filter on a kitchen counter with a glass being filled from its spigot. Labels: Upper chamber, Filter elements, Lower chamber, Spigot.",
+   "caption": "Stainless steel gravity water filter on a kitchen counter with a glass being filled from its spigot. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "filt-hard-water-treatment.dc.html": [],
+ "sep-alternative-systems.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/mound-septic-system-diagram-pump-chamber-sand-mound.webp",
+   "alt": "Mound septic system diagram: septic tank, pump chamber, pressure laterals in a sand mound above native soil",
+   "caption": "A mound system pumps effluent into pressurized laterals in a sand mound where native soil is too shallow or too wet for a conventional drain field.",
+   "w": 1058,
+   "h": 595
+  }
+ ],
+ "soft-shower.dc.html": [],
+ "wq-signs-hard-water.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/7f518584e10fd1e2f4b91d85ccbb43d1",
+   "alt": "Close-up of white limescale deposits on a chrome faucet aerator. Labels: Limescale buildup.",
+   "caption": "Close-up of white limescale deposits on a chrome faucet aerator. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "sep-system-diagram.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Labeled cross-section of a conventional system. Original schematic."
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+   "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+   "caption": "Two common drain-field trench types."
+  }
+ ],
+ "filt-emergency-storage.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/emergency-water-storage-food-grade-containers.webp",
+   "alt": "Emergency water storage: food-grade containers with date labels on a cool, dark shelf beside unscented bleach",
+   "caption": "Store emergency water in food-grade containers, label them with the date and keep them cool and dark.",
+   "w": 1133,
+   "h": 637
+  }
+ ],
+ "prob-hard-water-deposits.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "How an ion-exchange softener removes hardness and regenerates."
+  }
+ ],
+ "well-poly-tanks.dc.html": [],
+ "sep-buying-a-tank.dc.html": [],
+ "soft-benefits.dc.html": [],
+ "home-drain-cleaners.dc.html": []
 }

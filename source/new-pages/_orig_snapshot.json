@@ -11853,5 +11853,1655 @@
   ],
   "proTitle": "Find a water treatment installer",
   "proCta": "Get local quotes"
+ },
+ "filt-softener-bypass.dc.html": {
+  "h1": "Water Softener Bypass Valve: How to Use It and When",
+  "lead": "A bypass valve routes water around the softener so the house still has water while the softener is off-line.",
+  "answer": "Use bypass for leaks, maintenance, adding a resin cleaner or long outdoor watering. Single-handle or push-button bypasses sit on the valve; older installs use a three-valve loop. Return to service slowly to purge air.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/water-softener-bypass-valve-service-bypass-positions.webp",
+    "alt": "Water softener bypass valve in service position and bypass position, from the main line to the house",
+    "caption": "Service position sends water through the softener; bypass position sends it straight to the house.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the bypass on or beside the control valve.",
+     "Switch to bypass (follow the arrows or label).",
+     "Do the maintenance or stop the leak.",
+     "Return slowly to service; open a cold tap to purge air."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Three-valve loop:",
+    "text": "close inlet and outlet valves and open the middle bypass valve; reverse to return to service."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "If water keeps leaking",
+    "text": "in bypass, close the main water valve and call a plumber or the softener service."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does bypass stop all water?",
+    "a": "No — it sends untreated water to the house."
+   },
+   {
+    "q": "Should I bypass for watering the lawn?",
+    "a": "Many owners do to save salt, if the outdoor taps are not already plumbed before the softener."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Clack WS1",
+    "href": "brand-clack-ws1.dc.html"
+   },
+   {
+    "label": "Fleck valves",
+    "href": "brand-fleck.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-alkaline.dc.html": {
+  "h1": "Alkaline and Ionized Water: What the Evidence Says",
+  "lead": "Alkaline water has a pH above 7, either naturally or from minerals or electrolysis (ionizer) machines.",
+  "answer": "A 2022 systematic review of alkaline electrolyzed water concluded that the available evidence is not sufficient to recommend it to the general public or as a therapy. Cleveland Clinic notes the body regulates its own pH. For drinking water, contaminants and treatment matter far more than pH.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Points to know"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Water pH in a normal range is a quality and corrosion issue, not a health treatment.",
+     "Ionizers do not remove contaminants unless paired with certified filtration.",
+     "Very low pH water can corrode plumbing and release lead and copper — test and treat that instead."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "No health claims here:",
+    "text": "we do not repeat product health claims that are not supported by evidence or regulators."
+   },
+   {
+    "t": "cta",
+    "title": "Check what is in your water",
+    "text": "Upload or enter a lab report.",
+    "links": [
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     },
+     {
+      "label": "Water pH explained",
+      "href": "wq-ph.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is alkaline water harmful?",
+    "a": "Generally not for healthy people, but evidence of benefit is lacking."
+   },
+   {
+    "q": "Do I need an alkaline filter?",
+    "a": "Only if your water is acidic enough to cause corrosion — use an acid neutralizer then."
+   }
+  ],
+  "sources": [
+   "Anantharamu et al. (2022) — systematic review of alkaline electrolyzed water",
+   "Cleveland Clinic — Alkaline water and marketing claims",
+   "US EPA — Secondary Drinking Water Standards"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   },
+   {
+    "label": "Acid neutralizers",
+    "href": "filt-acid-neutralizer.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-home-testers.dc.html": {
+  "h1": "Home Water Testers: TDS Meters, Test Strips and Digital Kits",
+  "lead": "Home water testers give quick screening numbers; they don’t replace a state-certified laboratory for health-related contaminants.",
+  "answer": "A TDS meter measures dissolved solids by conductivity but cannot identify what they are; test strips give ranges for hardness, chlorine, pH, iron or nitrate. For bacteria, lead, arsenic, PFAS and other health concerns, EPA and CDC point well owners to state-certified labs.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Tester",
+     "Measures",
+     "Can’t tell you"
+    ],
+    "rows": [
+     [
+      "TDS meter",
+      "Total dissolved solids (ppm)",
+      "Which substances; lead, bacteria, PFAS"
+     ],
+     [
+      "Test strips",
+      "Hardness, chlorine, pH, iron, nitrate (ranges)",
+      "Precise values; many contaminants"
+     ],
+     [
+      "Digital colorimeter kits",
+      "Chlorine, iron and others more precisely",
+      "Bacteria and many chemicals"
+     ],
+     [
+      "Bacteria presence kits",
+      "Coliform presence screening",
+      "Certified results for real estate or compliance"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/home-water-test-kit-tds-ph-meter-test-strips.webp",
+    "alt": "Home water testers: TDS meter, pH meter, test strips, color chart and chlorine test kit",
+    "caption": "Home testers screen for basics; a certified lab is needed for health contaminants.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "Good uses"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Checking RO performance (TDS before/after).",
+     "Setting softener hardness.",
+     "Spotting changes over time."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "For health decisions",
+    "text": "use a state-certified lab, especially for wells, infants and older homes with possible lead."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a TDS meter accurate?",
+    "a": "It is a useful screening tool; calibrate it and remember it measures total, not specific, solids."
+   },
+   {
+    "q": "What is the best water quality tester?",
+    "a": "For health concerns, a certified lab test; for quick checks, a calibrated meter or quality strips."
+   }
+  ],
+  "sources": [
+   "US EPA — EPA does not test residential water; contact a state-certified laboratory",
+   "CDC — Private ground water wells: testing (test at least once a year for total coliform bacteria)",
+   "US EPA — Secondary drinking water standards (iron 0.3 mg/L; manganese 0.05 mg/L; TDS 500 mg/L)"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Total dissolved solids",
+    "href": "wq-tds.dc.html"
+   },
+   {
+    "label": "Test kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "wq-find-lab.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "filt-gravity.dc.html": {
+  "h1": "Gravity Water Filters: How They Work and Which Certifications Matter",
+  "lead": "A gravity filter pours water from an upper chamber through filter elements into a lower chamber — no plumbing or power needed.",
+  "answer": "Some gravity systems have elements certified to NSF/ANSI 42, 53 and 401 for specific claims; others rely on the seller’s own testing. Check the certifier’s database for the exact element model before trusting a contaminant claim.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/a35f1e355f2b33e8a3dc2816ac154c63",
+    "alt": "Stainless steel gravity water filter on a kitchen counter with a glass being filled from its spigot. Labels: Upper chamber, Filter elements, Lower chamber, Spigot.",
+    "caption": "Stainless steel gravity water filter on a kitchen counter with a glass being filled from its spigot. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Strengths and limits"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "No installation; useful off-grid and in emergencies",
+     "Slow flow and limited capacity per element",
+     "Elements must be primed and cleaned per instructions",
+     "Water in the upper chamber is untreated — keep it covered"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Not a substitute for disinfection:",
+    "text": "unless an element is certified for the microbes in question, treat suspect water (for instance, by boiling) per CDC guidance."
+   },
+   {
+    "t": "cta",
+    "title": "Look it up",
+    "text": "How to verify a certification listing.",
+    "links": [
+     {
+      "label": "Filter comparison tool",
+      "href": "tool-compare.dc.html"
+     },
+     {
+      "label": "Bottled water vs filter cost",
+      "href": "tool-tco.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are “lab tested” and “certified” the same?",
+    "a": "No — certification means an accredited body tested to a standard and lists the model."
+   },
+   {
+    "q": "Do gravity filters remove bacteria?",
+    "a": "Only if certified for that; otherwise disinfect."
+   }
+  ],
+  "sources": [
+   "NSF certified drinking water treatment unit listings (info.nsf.org)",
+   "US EPA — How to identify filters certified to reduce lead (June 2024)",
+   "CDC — Water treatment options when hiking, camping or traveling"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Countertop filters",
+    "href": "filt-countertop.dc.html"
+   },
+   {
+    "label": "Portable filters",
+    "href": "filt-portable.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-hard-water-treatment.dc.html": {
+  "h1": "How to Treat Hard Water: Softeners, Conditioners, RO and Shower Filters",
+  "lead": "The only common home method that actually removes hardness minerals from all the water is an ion-exchange water softener.",
+  "answer": "Salt-free conditioners (for instance template-assisted crystallization) aim to reduce scale without removing minerals; reverse osmosis removes hardness at one tap; and most carbon shower or pitcher filters are certified for chlorine, not hardness. Start with a hardness test so you know the level.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Option",
+     "Removes hardness?",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Ion-exchange softener",
+      "Yes",
+      "Whole house"
+     ],
+     [
+      "Salt-free conditioner (TAC)",
+      "No — changes scaling behavior",
+      "Scale reduction where softeners are restricted"
+     ],
+     [
+      "Reverse osmosis",
+      "Yes, at one tap",
+      "Drinking and cooking"
+     ],
+     [
+      "Shower filter (NSF 177)",
+      "No — chlorine claim",
+      "Chlorine taste/odor"
+     ],
+     [
+      "Portable/shower softener",
+      "Small amounts until exhausted",
+      "RVs, rentals"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Test hardness (gpg or mg/L).",
+     "Decide whole-house vs point-of-use.",
+     "Size a softener or check conditioner limits.",
+     "Descale fixtures and heaters once treatment is in place."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Limestone scale",
+    "text": "on fixtures can be removed with vinegar or manufacturer-approved descalers; treatment prevents it coming back."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the best water filter for hard water?",
+    "a": "No ordinary filter removes hardness; use a softener or RO."
+   },
+   {
+    "q": "Do shower heads for hard water work?",
+    "a": "Most reduce chlorine; check whether any hardness claim is certified."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 44 — Residential cation exchange water softeners (efficiency rating: ≥3,350 grains/lb salt and ≤5 gal water per 1,000 grains)",
+   "NSF/ANSI 177 — Shower filtration systems (free available chlorine reduction)",
+   "Penn State Extension — Water softening",
+   "Water Quality Association — Find a Member / Find Certified Professionals (wqa.org)"
+  ],
+  "tools": [
+   {
+    "label": "Hardness by ZIP code",
+    "href": "tool-zip-hardness.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Signs of hard water",
+    "href": "wq-signs-hard-water.dc.html"
+   },
+   {
+    "label": "Salt-free vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   },
+   {
+    "label": "Shower water softeners",
+    "href": "soft-shower.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-alternative-systems.dc.html": {
+  "h1": "Alternative Septic Systems: Mounds, Aerobic Treatment Units and Drip",
+  "lead": "Where soil, groundwater or lot size rule out a conventional drain field, alternative systems add treatment or move dispersal into engineered sand fill or shallow drip lines.",
+  "answer": "Alternative systems can work well but usually have pumps, controls and alarms, and many require a maintenance contract or regular inspections under the permit.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "System",
+     "How it works",
+     "Typical upkeep"
+    ],
+    "rows": [
+     [
+      "Mound",
+      "Pumped dosing into a raised sand mound",
+      "Pump, floats, alarm checks"
+     ],
+     [
+      "Aerobic treatment unit (ATU)",
+      "Air pumped into treatment chamber",
+      "Aerator service; contract often required"
+     ],
+     [
+      "Drip dispersal",
+      "Pressurized emitters in shallow soil",
+      "Filters, flushing, controls"
+     ],
+     [
+      "Sand / media filter",
+      "Extra treatment before dispersal",
+      "Media and pump care"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/mound-septic-system-diagram-pump-chamber-sand-mound.webp",
+    "alt": "Mound septic system diagram: septic tank, pump chamber, pressure laterals in a sand mound above native soil",
+    "caption": "A mound system pumps effluent into pressurized laterals in a sand mound where native soil is too shallow or too wet for a conventional drain field.",
+    "w": 1058,
+    "h": 595
+   },
+   {
+    "t": "h2",
+    "text": "Living with an alternative system"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Never turn off the aerator or alarm.",
+     "Keep maintenance records — many permits require them.",
+     "Respond quickly to alarms."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank or pump chamber. Gases inside can kill within minutes, and lids can collapse. Inspections and pumping are professional work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are aerobic systems better?",
+    "a": "They provide more treatment but need power and more maintenance."
+   },
+   {
+    "q": "What does a septic alarm mean?",
+    "a": "Usually high water in a pump chamber or an aerator fault. Reduce water use and call your service provider."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "State onsite rules for alternative systems"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Perc tests",
+    "href": "sep-perc-tests.dc.html"
+   },
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "soft-shower.dc.html": {
+  "h1": "Shower Water Softeners and Shower Filters: What They Can and Cannot Do",
+  "lead": "Most “shower softener” heads and sticks are filters (often KDF, carbon or vitamin C) that reduce chlorine; they do not remove calcium and magnesium the way an ion-exchange softener does.",
+  "answer": "True softening needs ion exchange with regeneration, which a small shower cartridge cannot provide for long. For chlorine, look for certification to NSF/ANSI 177. For scale on glass and fixtures and for skin and hair concerns tied to hardness, a whole-house softener is the proven option.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Product",
+     "Reduces hardness?",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "KDF / carbon shower filter",
+      "No (may reduce chlorine)",
+      "NSF/ANSI 177 listing"
+     ],
+     [
+      "Vitamin C shower filter",
+      "No (neutralizes chlorine/chloramine)",
+      "Manufacturer data"
+     ],
+     [
+      "Small ion-exchange shower cartridge",
+      "Briefly, until exhausted",
+      "Rated capacity in gallons"
+     ],
+     [
+      "Whole-house softener",
+      "Yes",
+      "NSF/ANSI 44 and sizing"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Product claims:",
+    "text": "we only state what a certification listing or manufacturer documentation supports. Check the certifier’s database for the exact model."
+   },
+   {
+    "t": "cta",
+    "title": "Fix hardness at the source",
+    "text": "Size a whole-house softener to your water.",
+    "links": [
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Will a shower filter help dry skin?",
+    "a": "It may reduce chlorine; if hardness is the cause, it will not soften water."
+   },
+   {
+    "q": "What is NSF/ANSI 177?",
+    "a": "The standard for shower filters’ free-chlorine reduction claims."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 177 — Shower filtration systems",
+   "Water Quality Association — hardness and treatment technical resources",
+   "USGS — Hardness of Water"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Shower filters",
+    "href": "filt-shower-filters.dc.html"
+   },
+   {
+    "label": "Hard vs soft water",
+    "href": "wq-hard-vs-soft.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-signs-hard-water.dc.html": {
+  "h1": "How to Tell If You Have Hard Water: Signs and Simple Tests",
+  "lead": "Scale on faucets and showerheads, spots on dishes and glass, and soap that does not lather well are the usual signs of hard water.",
+  "answer": "Signs only suggest it — a test confirms it. Use a hardness test strip, a certified lab test, or your utility’s Consumer Confidence Report. USGS classifies 0–60 mg/L as soft, 61–120 moderately hard, 121–180 hard and over 180 very hard (as calcium carbonate).",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/7f518584e10fd1e2f4b91d85ccbb43d1",
+    "alt": "Close-up of white limescale deposits on a chrome faucet aerator. Labels: Limescale buildup.",
+    "caption": "Close-up of white limescale deposits on a chrome faucet aerator. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "ul",
+    "items": [
+     "White crust on faucets, kettles and showerheads",
+     "Spots and film on glassware and shower doors",
+     "Soap scum and poor lather",
+     "Reduced flow from scaled aerators and showerheads",
+     "Scale in water heaters"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "USGS class",
+     "mg/L as CaCO₃",
+     "Approx. gpg"
+    ],
+    "rows": [
+     [
+      "Soft",
+      "0–60",
+      "0–3.5"
+     ],
+     [
+      "Moderately hard",
+      "61–120",
+      "3.6–7.0"
+     ],
+     [
+      "Hard",
+      "121–180",
+      "7.1–10.5"
+     ],
+     [
+      "Very hard",
+      "over 180",
+      "over 10.5"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Confirm it",
+    "text": "Measured results near you and a ppm↔gpg converter.",
+    "links": [
+     {
+      "label": "Hardness by ZIP code",
+      "href": "tool-zip-hardness.dc.html"
+     },
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hard water unsafe to drink?",
+    "a": "Hardness minerals are not a health hazard at typical levels; the issues are scale and soap."
+   },
+   {
+    "q": "Do I need a lab test?",
+    "a": "A strip is fine for hardness; test wells for bacteria, nitrate and other risks too."
+   }
+  ],
+  "sources": [
+   "USGS — Hardness of Water",
+   "US EPA — Secondary Drinking Water Standards",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Hardness by ZIP code",
+    "href": "tool-zip-hardness.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water hardness explained",
+    "href": "wq-hardness.dc.html"
+   },
+   {
+    "label": "Hardness test kits",
+    "href": "wq-hardness-test-kits.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "sep-system-diagram.dc.html": {
+  "h1": "Septic System Diagram: Every Part From House Sewer to Drain Field",
+  "lead": "A conventional septic system has a building sewer, a watertight tank, an outlet with an effluent filter, a distribution box and a drain field of trenches or chambers.",
+  "answer": "Wastewater flows from the house into the tank, where solids settle and scum floats. Clarified effluent leaves through the outlet baffle, is split by the distribution box and soaks into the soil of the drain field, where most treatment happens.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Labeled cross-section of a conventional system. Original schematic."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Where",
+     "Job"
+    ],
+    "rows": [
+     [
+      "Building sewer",
+      "House to tank",
+      "Carries all wastewater"
+     ],
+     [
+      "Inlet baffle",
+      "Tank inlet",
+      "Directs flow down, protects scum layer"
+     ],
+     [
+      "Tank compartments",
+      "Underground",
+      "Settling and digestion"
+     ],
+     [
+      "Outlet baffle / effluent filter",
+      "Tank outlet",
+      "Holds back solids"
+     ],
+     [
+      "Risers and lids",
+      "Above the access openings",
+      "Safe access for pumping"
+     ],
+     [
+      "Distribution box",
+      "Between tank and field",
+      "Splits flow evenly"
+     ],
+     [
+      "Drain field",
+      "Trenches or chambers",
+      "Soil treatment"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+    "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+    "caption": "Two common drain-field trench types."
+   },
+   {
+    "t": "h2",
+    "text": "Other designs"
+   },
+   {
+    "t": "p",
+    "text": "Mound, aerobic treatment unit, pressure-dosed and drip systems add pumps, controls or treatment stages. See alternative septic systems for those diagrams and maintenance needs."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the main parts of a septic system?",
+    "a": "The tank and the drain field, connected by pipes and usually a distribution box."
+   },
+   {
+    "q": "Where is the effluent filter?",
+    "a": "In the outlet baffle of the tank, when one is installed."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "Penn State Extension — Septic System Basics",
+   "Purdue Extension HENV-2-W — Increasing the Longevity of Your Septic System"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   },
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "How a septic system works",
+    "href": "sep-how-it-works.dc.html"
+   },
+   {
+    "label": "Distribution box",
+    "href": "sep-distribution-box.dc.html"
+   },
+   {
+    "label": "Alternative systems",
+    "href": "sep-alternative-systems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "filt-emergency-storage.dc.html": {
+  "h1": "Emergency Water Storage: How Much to Store and Which Containers to Use",
+  "lead": "CDC recommends storing at least 1 gallon of water per person per day for at least 3 days, and a 2-week supply if possible.",
+  "answer": "Store more for hot climates, pregnancy, illness and pets. Unopened commercial bottled water is the simplest emergency supply; if you fill your own, use food-grade water containers that have never held chemicals, clean and sanitize them first, and label them with the fill date.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Household",
+     "3 days",
+     "2 weeks"
+    ],
+    "rows": [
+     [
+      "1 person",
+      "3 gal",
+      "14 gal"
+     ],
+     [
+      "2 people",
+      "6 gal",
+      "28 gal"
+     ],
+     [
+      "4 people",
+      "12 gal",
+      "56 gal"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/emergency-water-storage-food-grade-containers.webp",
+    "alt": "Emergency water storage: food-grade containers with date labels on a cool, dark shelf beside unscented bleach",
+    "caption": "Store emergency water in food-grade containers, label them with the date and keep them cool and dark.",
+    "w": 1133,
+    "h": 637
+   },
+   {
+    "t": "h2",
+    "text": "Filling your own containers"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Use food-grade containers (often labeled HDPE #2) never used for chemicals.",
+     "Wash, rinse, sanitize with a weak unscented bleach solution as CDC describes, and rinse.",
+     "Fill with safe tap water; seal tightly.",
+     "Label “Drinking water” with the date; store cool and dark.",
+     "Rotate every 6 months unless commercially bottled."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Bigger storage"
+   },
+   {
+    "t": "p",
+    "text": "Larger tanks (55-gallon drums, poly tanks) need a pump or spigot and periodic sanitizing; see our water tank guide."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Never use",
+    "text": "milk jugs for long-term storage (they degrade) or containers that held bleach, pesticides or fuel."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long can stored water last?",
+    "a": "CDC suggests replacing self-filled water every 6 months; follow dates on bottled water."
+   },
+   {
+    "q": "Can I store well water?",
+    "a": "Only if it has tested safe; otherwise disinfect it per CDC first."
+   }
+  ],
+  "sources": [
+   "CDC — How to create and store an emergency water supply (1 gallon/person/day, 3 days; 2 weeks if possible)",
+   "CDC — Making water safe in an emergency"
+  ],
+  "tools": [
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   },
+   {
+    "label": "Cistern & storage calculator",
+    "href": "tool-storage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Emergency & backcountry purification",
+    "href": "filt-emergency-purification.dc.html"
+   },
+   {
+    "label": "Plastic & steel water tanks",
+    "href": "well-poly-tanks.dc.html"
+   },
+   {
+    "label": "Boil water advisory",
+    "href": "wq-boil-water.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "prob-hard-water-deposits.dc.html": {
+  "h1": "Hard Water Deposits: White Scale, Spots and Soap Scum",
+  "lead": "White crust on faucets, spots on dishes and stiff laundry come from calcium and magnesium — water hardness. It is an aesthetic and scaling problem rather than a health one.",
+  "answer": "Measure hardness first (test strip or lab, in gpg or mg/L). If it is above about 7 gpg (120 mg/L), scale is likely and an ion-exchange softener is the most established fix; other options reduce scale differently and should be judged on independent test data.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Measure your hardness"
+   },
+   {
+    "t": "table",
+    "head": [
+     "WQA class",
+     "gpg",
+     "mg/L as CaCO₃"
+    ],
+    "rows": [
+     [
+      "Soft",
+      "< 1.0",
+      "< 17.1"
+     ],
+     [
+      "Slightly hard",
+      "1.0 – 3.5",
+      "17.1 – 60"
+     ],
+     [
+      "Moderately hard",
+      "3.5 – 7.0",
+      "60 – 120"
+     ],
+     [
+      "Hard",
+      "7.0 – 10.5",
+      "120 – 180"
+     ],
+     [
+      "Very hard",
+      "> 10.5",
+      "> 180"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Ion-exchange softener",
+      "t": "Removes calcium and magnesium; needs salt and a drain. Look for NSF/ANSI 44."
+     },
+     {
+      "h": "Salt-free conditioners",
+      "t": "Template-assisted crystallization and similar media aim to reduce scale formation without removing hardness. Performance claims vary; look for independent test data."
+     },
+     {
+      "h": "Point-of-use RO",
+      "t": "Removes hardness at one tap; not a whole-house fix."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Cleaning existing deposits"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Soak aerators and showerheads in white vinegar.",
+     "Use non-abrasive cleaners on fixtures.",
+     "Follow the water heater manual for descaling or flushing."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "How an ion-exchange softener removes hardness and regenerates."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hard water bad for health?",
+    "a": "No federal limit exists for hardness; it is mainly about scale, soap use and appliance life."
+   },
+   {
+    "q": "What hardness needs a softener?",
+    "a": "There is no single cut-off, but scale problems become common above roughly 7 gpg (120 mg/L)."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "USGS — Hardness of Water",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Hardness unit converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt consumption calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "well-poly-tanks.dc.html": {
+  "h1": "Water Storage Tanks for Sale: Plastic (Poly), Steel and Underground Tanks",
+  "lead": "For drinking water, choose a tank certified for potable use (for instance to NSF/ANSI/CAN 61) and sized to your daily need and refill rate.",
+  "answer": "Polyethylene (poly) tanks are light and common above ground; dark or opaque colors limit algae. Steel and galvanized tanks are strong but can corrode; fiberglass and special poly tanks are made for burial. Storage tanks are used with low-yield wells, hauled water, rainwater and emergency supply.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Good for",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Vertical poly (above ground)",
+      "Low-yield wells, rainwater",
+      "UV exposure; needs a level pad"
+     ],
+     [
+      "Underground (cistern-rated)",
+      "Freeze protection, space",
+      "Must be rated for burial"
+     ],
+     [
+      "Stainless steel",
+      "Durable, cleanable",
+      "Higher cost"
+     ],
+     [
+      "Galvanized steel",
+      "Livestock, non-potable",
+      "Zinc and corrosion; check potable rating"
+     ],
+     [
+      "Truck-bed / transfer tank",
+      "Hauling water",
+      "Potable rating; weight"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sizing"
+   },
+   {
+    "t": "p",
+    "text": "Multiply daily household use by the days of storage you want, then check the refill rate (well yield or delivery). Our cistern calculator does this."
+   },
+   {
+    "t": "h2",
+    "text": "Keep it safe"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Screened vent and overflow; tight lid",
+     "Air-gap fill (float valve or switch)",
+     "Periodic cleaning and disinfection",
+     "Test the water if the tank feeds drinking water"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Weight:",
+    "text": "water weighs about 8.34 lb per gallon — a 1,000-gallon tank needs a solid, level base."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size water tank do I need for a house?",
+    "a": "Daily use × days of storage, adjusted for refill rate."
+   },
+   {
+    "q": "Are blue or black tanks better?",
+    "a": "Opaque, dark tanks limit light and algae; check potable certification either way."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI/CAN 61 — Drinking water system components (potable tank materials)",
+   "CDC — Creating and storing an emergency water supply",
+   "Water Systems Council — wellcare® well owner information (pressure tanks, pitless adapters, drop pipe)"
+  ],
+  "tools": [
+   {
+    "label": "Cistern & storage calculator",
+    "href": "tool-storage.dc.html"
+   },
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water storage tanks (well systems)",
+    "href": "well-storage-tanks.dc.html"
+   },
+   {
+    "label": "Float valves",
+    "href": "home-float-valves.dc.html"
+   },
+   {
+    "label": "Low-yield wells & cisterns",
+    "href": "well-low-yield-cistern.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "sep-buying-a-tank.dc.html": {
+  "h1": "Buying a Septic Tank: Sizes, Materials and Approval Rules",
+  "lead": "A septic tank must be a model approved in your state and sized for your permit — buying one is the last step after the design, not the first.",
+  "answer": "States size tanks by bedrooms and approve specific tank models and materials. Precast concrete, polyethylene and fiberglass tanks are sold by manufacturers and supply yards; chambers (such as Infiltrator products) are used in drain fields. Small tanks are usually for cabins or specific permits, not whole houses.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Get the approved design or permit, which lists tank size and type.",
+     "Confirm the tank model is on your state’s approved list.",
+     "Check compartments, effluent filter and riser requirements.",
+     "Plan delivery access and lifting (concrete tanks need heavy equipment).",
+     "Confirm who installs — many states require a licensed installer."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Material",
+     "Pros",
+     "Cons"
+    ],
+    "rows": [
+     [
+      "Precast concrete",
+      "Heavy, does not float",
+      "Needs a crane or boom truck"
+     ],
+     [
+      "Polyethylene",
+      "Light, corrosion-resistant",
+      "Must be anchored where groundwater is high"
+     ],
+     [
+      "Fiberglass",
+      "Light, strong",
+      "Anchoring; cost"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Septic parts commonly replaced"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Risers and lids",
+     "Effluent filters and baffles",
+     "Pumps, floats and alarms",
+     "Distribution boxes"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Avoid:",
+    "text": "unapproved tanks bought online, or installing before inspection — it can mean digging it up again."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size septic tank do I need?",
+    "a": "The size in your permit, based on bedrooms and state rules."
+   },
+   {
+    "q": "Can I buy a septic tank at a home center?",
+    "a": "Some sell approved models; confirm approval for your state."
+   }
+  ],
+  "sources": [
+   "Manufacturer literature for approved septic tanks and chambers (for instance Infiltrator Water Technologies) and state tank approval lists",
+   "State and county onsite wastewater (septic) program rules",
+   "US EPA — Types of Septic Systems (conventional, chamber, drip, ATU, mound, sand filter, ET, wetland, cluster)"
+  ],
+  "tools": [
+   {
+    "label": "Septic tank size planner",
+    "href": "tool-septic-size.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic tank sizes",
+    "href": "sep-tank-sizes.dc.html"
+   },
+   {
+    "label": "Concrete vs plastic tanks",
+    "href": "sep-tank-materials.dc.html"
+   },
+   {
+    "label": "Septic permits & DIY",
+    "href": "sep-permits-diy.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "soft-benefits.dc.html": {
+  "h1": "Water Softener Benefits — and the Sodium Question",
+  "lead": "Softening removes calcium and magnesium, which reduces scale on fixtures and in water heaters and helps soap lather — it is a convenience and maintenance choice, not a health treatment.",
+  "answer": "Ion-exchange softeners swap hardness for sodium. NDSU Extension estimates about 8 mg/L of sodium is added for every grain per gallon of hardness removed. People on sodium-restricted diets can leave a kitchen tap unsoftened, use potassium chloride, or add RO for drinking water.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Benefit",
+     "What to expect"
+    ],
+    "rows": [
+     [
+      "Less scale",
+      "On fixtures, glass, water heater elements"
+     ],
+     [
+      "Better soap use",
+      "Soap and detergent lather more easily"
+     ],
+     [
+      "Appliance care",
+      "Less scale in heaters and dishwashers"
+     ],
+     [
+      "Not a filter",
+      "Does not remove bacteria, lead or most chemicals"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sodium added by softening"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Hardness removed",
+     "Approx. sodium added (NDSU ~8 mg/L per gpg)"
+    ],
+    "rows": [
+     [
+      "5 gpg",
+      "~40 mg/L"
+     ],
+     [
+      "10 gpg",
+      "~80 mg/L"
+     ],
+     [
+      "20 gpg",
+      "~160 mg/L"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Health questions:",
+    "text": "if you have a sodium-restricted diet, ask your health care provider and consider unsoftened or RO water for drinking."
+   },
+   {
+    "t": "h2",
+    "text": "Dry skin and “slippery” water"
+   },
+   {
+    "t": "p",
+    "text": "Some people find softened water feels slippery because soap rinses differently. Effects on skin vary by person; evidence is limited, so we make no health claims."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Do not drink",
+    "text": "brine or softener salt solution; keep salt and brine tanks away from children."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can you drink softened water?",
+    "a": "Most people can; it contains added sodium in proportion to the hardness removed."
+   },
+   {
+    "q": "Is softened water salty?",
+    "a": "It should not taste salty; a salty taste can mean a regeneration or rinse problem."
+   }
+  ],
+  "sources": [
+   "NDSU Extension WQ1031 — Water softening (about 8 mg/L sodium added per grain of hardness removed)",
+   "GE Appliances / Water Quality Association — sodium added by a water softener (table)",
+   "Penn State Extension — Water softening"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hard vs soft water",
+    "href": "wq-hard-vs-soft.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   },
+   {
+    "label": "Salt-free conditioners",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-drain-cleaners.dc.html": {
+  "h1": "Drain Cleaners: Chemical vs Enzyme vs Mechanical (and What’s Septic-Safe)",
+  "lead": "Mechanical tools — a plunger, a zip strip or a hand drain snake — are the safest first choice for most sink and tub clogs.",
+  "answer": "Chemical drain openers contain strong acids (sulfuric or hydrochloric) or alkalis (sodium or potassium hydroxide). Poison Control warns they can cause severe burns and serious injury, and products must never be mixed. EPA advises septic owners not to rely on chemical drain openers. Enzyme products work slowly and are for maintenance, not hard clogs.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "How it works",
+     "Best for",
+     "Cautions"
+    ],
+    "rows": [
+     [
+      "Plunger / zip strip / hand snake",
+      "Pulls or breaks up the clog",
+      "Hair, soap, small objects",
+      "Wear gloves"
+     ],
+     [
+      "Caustic (lye) chemical",
+      "Dissolves grease and hair",
+      "Last resort on metal/plastic drains",
+      "Burns; heats; splashback"
+     ],
+     [
+      "Acid chemical",
+      "Strong acid reaction",
+      "Pro use",
+      "Severe burns, fumes"
+     ],
+     [
+      "Enzyme / bacterial",
+      "Digests organic film slowly",
+      "Monthly maintenance",
+      "Slow; not for full clogs"
+     ],
+     [
+      "Boiling water",
+      "Melts soft grease",
+      "Metal pipes, kitchen grease",
+      "Can soften PVC joints and crack porcelain"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Never:",
+    "text": "mix drain products, plunge or snake after pouring a chemical, or look into the drain while it works. If a chemical gets on skin or eyes, rinse with water and call Poison Help at 1-800-222-1222."
+   },
+   {
+    "t": "h2",
+    "text": "For hair clogs"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Remove the stopper and pull hair out with a zip strip.",
+     "Use a small hand snake through the drain or overflow.",
+     "Fit a hair catcher afterward."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "On septic:",
+    "text": "large doses of chemicals can harm tank bacteria; mechanical methods are the septic-friendly choice."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is baking soda and vinegar a drain cleaner?",
+    "a": "It fizzes but has little power on real clogs; use mechanical methods."
+   },
+   {
+    "q": "What is the best drain cleaner for hair?",
+    "a": "A zip strip or hand snake usually beats any chemical."
+   },
+   {
+    "q": "Are enzyme cleaners septic-safe?",
+    "a": "They are generally gentler; follow the label."
+   }
+  ],
+  "sources": [
+   "Poison Control (poison.org) — What’s in drain cleaner; MedlinePlus — drain cleaner poisoning",
+   "US EPA — How to Care for Your Septic System (avoid chemical drain openers)"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Unclog tub & bathroom sink drains",
+    "href": "home-tub-bathroom-drains.dc.html"
+   },
+   {
+    "label": "Unclog a sink (septic-safe)",
+    "href": "home-unclog-sink.dc.html"
+   },
+   {
+    "label": "Septic-safe products",
+    "href": "sep-safe-products.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
  }
 }

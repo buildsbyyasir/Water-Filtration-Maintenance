@@ -1636,5 +1636,275 @@
   "name": "faucet-mount-filter-on-kitchen-faucet",
   "alt": "Faucet-mount water filter attached to a standard kitchen faucet",
   "brief": "Real-looking photo: white filter unit on chrome faucet, water flowing into glass. No brand."
+ },
+ {
+  "page": "filt-softener-bypass.dc.html",
+  "url": "/water-filtration/water-softener-bypass-valve",
+  "after": "Bypass styles",
+  "kind": "diagram",
+  "name": "water-softener-three-valve-bypass",
+  "alt": "Water softener three-valve bypass loop: inlet and outlet valves closed, bypass valve open, hard water flows to the house",
+  "brief": "Two schematic states: service (inlet/outlet open, bypass closed) and bypass (reverse); flow arrows. Mobile stacked."
+ },
+ {
+  "page": "filt-softener-bypass.dc.html",
+  "url": "/water-filtration/water-softener-bypass-valve",
+  "after": "Stuck or leaking bypass",
+  "kind": "image",
+  "name": "water-softener-bypass-knob-closeup",
+  "alt": "Close-up of a water softener bypass valve knob with service and bypass markings",
+  "brief": "Real-looking close-up: plastic bypass valve on softener head, arrow labels. No brand."
+ },
+ {
+  "page": "wq-alkaline.dc.html",
+  "url": "/water-quality/alkaline-and-ionized-water",
+  "after": "How alkaline water is made",
+  "kind": "diagram",
+  "name": "ph-scale-drinking-water-alkaline",
+  "alt": "pH scale with common drinking water range and where alkaline water products fall",
+  "brief": "Horizontal pH scale 0–14 with color gradient, neutral 7, typical tap range bracket and alkaline product bracket; labels only, no health claims. Mobile."
+ },
+ {
+  "page": "wq-alkaline.dc.html",
+  "url": "/water-quality/alkaline-and-ionized-water",
+  "after": "Before you buy",
+  "kind": "image",
+  "name": "water-ionizer-countertop-faucet",
+  "alt": "Countertop water ionizer machine connected to a kitchen faucet",
+  "brief": "Real-looking photo: generic ionizer unit with display beside sink, glass of water. No brand."
+ },
+ {
+  "page": "wq-home-testers.dc.html",
+  "url": "/water-quality/home-water-testers-and-meters",
+  "after": "Tester types",
+  "kind": "diagram",
+  "name": "home-water-tester-types-what-they-measure",
+  "alt": "Home water tester types and what they measure: TDS meter, test strips, drop kits, digital meters, bacteria kits",
+  "brief": "Grid of five tester icons with “measures / can’t tell you” labels. Mobile stacked cards."
+ },
+ {
+  "page": "wq-home-testers.dc.html",
+  "url": "/water-quality/home-water-testers-and-meters",
+  "after": "When to use a lab instead",
+  "kind": "image",
+  "name": "water-test-strip-color-chart-comparison",
+  "alt": "Water test strip held next to its color chart to read hardness and chlorine",
+  "brief": "Real-looking photo: wet test strip beside bottle color chart, glass of water. No brand."
+ },
+ {
+  "page": "filt-gravity.dc.html",
+  "url": "/water-filtration/gravity-water-filters",
+  "after": "Inside a gravity filter",
+  "kind": "diagram",
+  "name": "gravity-water-filter-how-it-works",
+  "alt": "Gravity water filter: upper chamber with filter elements, water dripping into lower chamber, spigot",
+  "brief": "Cutaway of two-chamber stainless gravity filter with elements, flow arrows, spigot. Mobile."
+ },
+ {
+  "page": "filt-gravity.dc.html",
+  "url": "/water-filtration/gravity-water-filters",
+  "after": "Care",
+  "kind": "image",
+  "name": "stainless-gravity-water-filter-kitchen",
+  "alt": "Stainless steel gravity water filter on a kitchen counter filling a glass",
+  "brief": "Real-looking photo: tall two-chamber steel filter, spigot over glass. No brand."
+ },
+ {
+  "page": "filt-hard-water-treatment.dc.html",
+  "url": "/water-filtration/how-to-treat-hard-water",
+  "after": "Options compared",
+  "kind": "diagram",
+  "name": "hard-water-treatment-options-decision",
+  "alt": "Hard water treatment options: test hardness, then choose softener, salt-free conditioner, RO at tap or cleaning",
+  "brief": "Decision flow from test result (gpg) to options with pros/cons icons. Mobile vertical."
+ },
+ {
+  "page": "filt-hard-water-treatment.dc.html",
+  "url": "/water-filtration/how-to-treat-hard-water",
+  "after": "Choosing",
+  "kind": "image",
+  "name": "water-softener-and-brine-tank-utility-room",
+  "alt": "Water softener and brine tank installed in a utility room",
+  "brief": "Real-looking photo: single resin tank and brine tank on concrete floor with plumbing. No brand."
+ },
+ {
+  "page": "sep-alternative-systems.dc.html",
+  "url": "/septic/alternative-septic-systems",
+  "after": "System types",
+  "kind": "diagram",
+  "name": "aerobic-treatment-unit-and-mound-system",
+  "alt": "Alternative septic systems: aerobic treatment unit with aerator chamber, and a mound system with sand fill above native soil",
+  "brief": "Two cross-sections (mobile stacked): ATU chambers with air bubbles; mound with pump chamber, distribution pipes in sand, soil layers. Labels."
+ },
+ {
+  "page": "sep-alternative-systems.dc.html",
+  "url": "/septic/alternative-septic-systems",
+  "after": "If an alarm goes off",
+  "kind": "image",
+  "name": "aerobic-septic-system-lids-control-panel",
+  "alt": "Aerobic septic system lids in a yard with a control panel and alarm on a post",
+  "brief": "Real-looking photo: green lids in lawn, small panel with red alarm light on a post. No logos."
+ },
+ {
+  "page": "soft-shower.dc.html",
+  "url": "/water-filtration/shower-water-softeners",
+  "after": "Shower filter vs real softening",
+  "kind": "diagram",
+  "name": "shower-filter-vs-whole-house-softener",
+  "alt": "Shower filter vs whole-house water softener: small cartridge at the showerhead versus softener treating all water at the main line",
+  "brief": "House outline: left shows only shower treated; right shows softener at main treating all fixtures. Mobile stacked."
+ },
+ {
+  "page": "soft-shower.dc.html",
+  "url": "/water-filtration/shower-water-softeners",
+  "after": "Hard-water options for the shower",
+  "kind": "image",
+  "name": "scaled-showerhead-hard-water",
+  "alt": "Showerhead with hard water scale on the nozzles",
+  "brief": "Real-looking macro photo: chrome showerhead with white mineral crust around nozzles. No brand."
+ },
+ {
+  "page": "wq-signs-hard-water.dc.html",
+  "url": "/water-quality/how-to-tell-if-you-have-hard-water",
+  "after": "Common signs",
+  "kind": "diagram",
+  "name": "signs-of-hard-water-around-the-home",
+  "alt": "Signs of hard water around the home: faucet scale, spotted glasses, soap scum, water heater sediment, kettle scale",
+  "brief": "House cross-section with callouts in kitchen, bathroom, laundry and utility room. Mobile vertical list."
+ },
+ {
+  "page": "wq-signs-hard-water.dc.html",
+  "url": "/water-quality/how-to-tell-if-you-have-hard-water",
+  "after": "Confirm with a test",
+  "kind": "image",
+  "name": "hard-water-spots-on-drinking-glasses",
+  "alt": "Drinking glasses with cloudy white hard-water spots after the dishwasher",
+  "brief": "Real-looking photo: two glasses with spotting on a counter. No brand."
+ },
+ {
+  "page": "sep-system-diagram.dc.html",
+  "url": "/septic/septic-system-diagram",
+  "after": "Other designs",
+  "kind": "diagram",
+  "name": "labeled-septic-system-diagram-all-parts",
+  "alt": "Labeled septic system diagram: house drain, cleanout, septic tank with inlet and outlet baffles, effluent filter, risers, distribution box, drain field laterals, reserve area",
+  "brief": "Large clear labeled cutaway + top view; numbered parts matching the table. Mobile: top view then section."
+ },
+ {
+  "page": "sep-system-diagram.dc.html",
+  "url": "/septic/septic-system-diagram",
+  "after": "Find your own layout",
+  "kind": "image",
+  "name": "septic-system-layout-flags-in-yard",
+  "alt": "Marking flags showing septic tank and drain field lines in a residential yard",
+  "brief": "Real-looking photo: colored flags in lawn tracing tank and lateral lines. No people."
+ },
+ {
+  "page": "filt-emergency-storage.dc.html",
+  "url": "/water-filtration/emergency-water-storage",
+  "after": "Containers",
+  "kind": "diagram",
+  "name": "emergency-water-storage-per-person",
+  "alt": "Emergency water storage planning: gallons per person per day times days times people, plus pets",
+  "brief": "Formula graphic with person icons, jugs, calendar; note “store more for hot climates, illness, pregnancy”. No specific numbers beyond those sourced on page. Mobile."
+ },
+ {
+  "page": "filt-emergency-storage.dc.html",
+  "url": "/water-filtration/emergency-water-storage",
+  "after": "Rotation",
+  "kind": "image",
+  "name": "emergency-water-containers-storage-shelf",
+  "alt": "Food-grade water storage containers on a garage shelf away from chemicals",
+  "brief": "Real-looking photo: blue water jugs on shelf, labeled with dates. No brand."
+ },
+ {
+  "page": "prob-hard-water-deposits.dc.html",
+  "url": "/problems/hard-water-deposits",
+  "after": "Where deposits build up",
+  "kind": "diagram",
+  "name": "hard-water-deposit-prevention-cycle",
+  "alt": "Hard water deposit cycle: hard water evaporates, minerals left behind, remove with mild acid, prevent with softening and drying surfaces",
+  "brief": "Circular cycle graphic with four steps and icons. Mobile."
+ },
+ {
+  "page": "prob-hard-water-deposits.dc.html",
+  "url": "/problems/hard-water-deposits",
+  "after": "Check the label for your finish",
+  "kind": "image",
+  "name": "soaking-showerhead-in-vinegar-bag",
+  "alt": "Showerhead soaking in a bag of vinegar secured with a rubber band to remove scale",
+  "brief": "Real-looking photo: plastic bag tied around showerhead with clear liquid. No brand."
+ },
+ {
+  "page": "well-poly-tanks.dc.html",
+  "url": "/well-water/plastic-and-steel-water-tanks",
+  "after": "Materials compared",
+  "kind": "diagram",
+  "name": "water-tank-pad-and-fittings",
+  "alt": "Above-ground water tank on a level pad with inlet, screened vent, overflow, outlet and drain fittings",
+  "brief": "Side view of poly tank on compacted pad, fittings labeled, anchor straps. Mobile."
+ },
+ {
+  "page": "well-poly-tanks.dc.html",
+  "url": "/well-water/plastic-and-steel-water-tanks",
+  "after": "Pad and placement",
+  "kind": "image",
+  "name": "green-poly-water-tank-on-pad",
+  "alt": "Green polyethylene water storage tank on a gravel pad beside a building",
+  "brief": "Real-looking outdoor photo: large tank on pad with fittings. No logos."
+ },
+ {
+  "page": "sep-buying-a-tank.dc.html",
+  "url": "/septic/buying-a-septic-tank",
+  "after": "Materials compared",
+  "kind": "diagram",
+  "name": "septic-tank-materials-comparison",
+  "alt": "Septic tank materials compared: precast concrete, polyethylene and fiberglass with key pros and cautions",
+  "brief": "Three tank silhouettes with icon labels (weight, delivery, flotation risk). Mobile stacked."
+ },
+ {
+  "page": "sep-buying-a-tank.dc.html",
+  "url": "/septic/buying-a-septic-tank",
+  "after": "From purchase to installation",
+  "kind": "image",
+  "name": "polyethylene-septic-tank-delivery",
+  "alt": "Polyethylene septic tank delivered on a trailer at a home site",
+  "brief": "Real-looking photo: black or green poly tank strapped on trailer. No logos."
+ },
+ {
+  "page": "soft-benefits.dc.html",
+  "url": "/water-filtration/water-softener-benefits",
+  "after": "Benefits and trade-offs",
+  "kind": "diagram",
+  "name": "water-softener-benefits-around-home",
+  "alt": "Water softener benefits around the home: water heater, dishwasher, fixtures, laundry and showers",
+  "brief": "House cutaway with softener at main line and callouts at appliances. Mobile vertical."
+ },
+ {
+  "page": "soft-benefits.dc.html",
+  "url": "/water-filtration/water-softener-benefits",
+  "after": "Do you need one?",
+  "kind": "image",
+  "name": "soft-water-lather-hands-washing",
+  "alt": "Rich soap lather while washing hands under soft water",
+  "brief": "Real-looking photo: hands with thick lather under faucet. No faces, no brand."
+ },
+ {
+  "page": "home-drain-cleaners.dc.html",
+  "url": "/maintenance/drain-cleaners-chemical-vs-natural",
+  "after": "Types compared",
+  "kind": "diagram",
+  "name": "drain-cleaner-types-comparison",
+  "alt": "Drain cleaner types compared: caustic, acid, oxidizing, enzyme and mechanical tools with safety level",
+  "brief": "Five columns with icons and a safety meter; mechanical highlighted as first step. Mobile stacked."
+ },
+ {
+  "page": "home-drain-cleaners.dc.html",
+  "url": "/maintenance/drain-cleaners-chemical-vs-natural",
+  "after": "Types compared",
+  "kind": "image",
+  "name": "plastic-drain-snake-zip-strip-hair-clog",
+  "alt": "Plastic drain cleaning strip pulling a hair clog from a bathroom sink drain",
+  "brief": "Real-looking photo: barbed plastic strip with hair over sink. No brand."
  }
 ]

@@ -263,8 +263,8 @@
  },
  "prob-hard-water-deposits.dc.html": {
   "url": "/problems/hard-water-deposits",
-  "meta_title": "Hard Water Deposits: Causes, Tests & Treatment",
-  "meta_description": "White scale on fixtures, spotty dishes and soap scum mean hard water. Learn how to measure hardness and compare softeners and alternatives.",
+  "meta_title": "Hard Water Stains and Deposits: Remove and Prevent",
+  "meta_description": "How to remove hard water stains from faucets, glass, toilets and showerheads safely, which cleaners to avoid mixing, and how to prevent new deposits.",
   "h1": "Hard Water Deposits: White Scale, Spots and Soap Scum",
   "primary_keyword": "hard water stains",
   "volume": 3600,
@@ -272,7 +272,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/hard-water-deposits",
   "cpc": 0.3
@@ -1549,8 +1549,8 @@
  },
  "sep-alternative-systems.dc.html": {
   "url": "/septic/alternative-septic-systems",
-  "meta_title": "Alternative Septic Systems: Mound, ATU & Drip",
-  "meta_description": "When conventional septic systems will not work, mound systems, aerobic treatment units and drip dispersal may. How they work and their upkeep.",
+  "meta_title": "Alternative Septic Systems: Aerobic, Mound, Sand Filter",
+  "meta_description": "Alternative septic systems explained — aerobic treatment units, mound, sand filter, drip, chamber — when they are needed, how they work, maintenance and alarms.",
   "h1": "Alternative Septic Systems: Mounds, Aerobic Treatment Units and Drip",
   "primary_keyword": "aerobic septic system",
   "volume": 3600,
@@ -1558,7 +1558,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/alternative-septic-systems",
   "cpc": null
@@ -3744,8 +3744,8 @@
  },
  "filt-softener-bypass.dc.html": {
   "url": "/water-filtration/water-softener-bypass-valve",
-  "meta_title": "Water Softener Bypass Valve: How & When to Use It",
-  "meta_description": "Where the softener bypass valve is, how push-button, lever and three-valve bypasses work, and when to bypass — leaks, service, outdoor watering.",
+  "meta_title": "Water Softener Bypass Valve: Positions and How to Use It",
+  "meta_description": "How a water softener bypass valve works, single-handle, push-button and three-valve bypasses, when to use bypass, and fixing a stuck or leaking bypass.",
   "h1": "Water Softener Bypass Valve: How to Use It and When",
   "primary_keyword": "water softener bypass valve",
   "volume": 3600,
@@ -3753,7 +3753,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-bypass-valve",
   "cpc": null
@@ -3822,8 +3822,8 @@
  },
  "sep-system-diagram.dc.html": {
   "url": "/septic/septic-system-diagram",
-  "meta_title": "Septic System Diagram & Parts Explained",
-  "meta_description": "A labeled septic system diagram: building sewer, tank, baffles, effluent filter, risers, distribution box and drain field, and what each part does.",
+  "meta_title": "Septic System Diagram: Every Part Labeled",
+  "meta_description": "A labeled septic system diagram: building sewer, tank, baffles, effluent filter, risers, distribution box, drain field laterals, and where to find each part.",
   "h1": "Septic System Diagram: Every Part From House Sewer to Drain Field",
   "primary_keyword": "septic system diagram",
   "volume": 3600,
@@ -3831,7 +3831,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-system-diagram"
  },
@@ -3987,8 +3987,8 @@
  },
  "soft-shower.dc.html": {
   "url": "/water-filtration/shower-water-softeners",
-  "meta_title": "Do Shower Water Softeners Work?",
-  "meta_description": "Whether shower-head softeners actually remove hardness, what NSF/ANSI 177 shower filters are certified for, and when a whole-house softener is the real fix.",
+  "meta_title": "Shower Water Softeners: What They Can and Cannot Do",
+  "meta_description": "Do shower water softeners work? How small shower cartridges differ from whole-house ion exchange, chlorine filters vs softening, real options.",
   "h1": "Shower Water Softeners and Shower Filters: What They Can and Cannot Do",
   "primary_keyword": "water softener for shower",
   "volume": 3600,
@@ -3996,7 +3996,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/shower-water-softeners"
  },
@@ -4017,8 +4017,8 @@
  },
  "wq-signs-hard-water.dc.html": {
   "url": "/water-quality/how-to-tell-if-you-have-hard-water",
-  "meta_title": "How to Tell If You Have Hard Water",
-  "meta_description": "The common signs of hard water, how to confirm with a test strip, lab test or your utility’s report, and the USGS hardness scale.",
+  "meta_title": "How to Tell if You Have Hard Water: Signs and Tests",
+  "meta_description": "Signs of hard water around the home — scale, spots, soap scum, dry skin, appliance problems — and how to confirm with test strips, drop kits, a lab or your CCR.",
   "h1": "How to Tell If You Have Hard Water: Signs and Simple Tests",
   "primary_keyword": "how to tell if you have hard water",
   "volume": 3600,
@@ -4026,7 +4026,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/how-to-tell-if-you-have-hard-water"
  },
@@ -4107,8 +4107,8 @@
  },
  "filt-gravity.dc.html": {
   "url": "/water-filtration/gravity-water-filters",
-  "meta_title": "Gravity Water Filters: Certifications & Limits",
-  "meta_description": "How gravity-fed water filters work, why certification to NSF/ANSI 42, 53 and 401 matters more than marketing, slow flow and maintenance.",
+  "meta_title": "Gravity Water Filters: How They Work and What to Check",
+  "meta_description": "How gravity water filters work, certified vs self-tested claims, filter element types, flow and capacity, cleaning and priming elements, and emergency use.",
   "h1": "Gravity Water Filters: How They Work and Which Certifications Matter",
   "primary_keyword": "gravity water filter",
   "volume": 3600,
@@ -4116,7 +4116,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/gravity-water-filters"
  },
@@ -4212,8 +4212,8 @@
  },
  "wq-alkaline.dc.html": {
   "url": "/water-quality/alkaline-and-ionized-water",
-  "meta_title": "Alkaline Water & Ionizers: Evidence Review",
-  "meta_description": "What alkaline water and water ionizers are, what reviews of the research found, why marketing claims outrun evidence, and what matters more for home water.",
+  "meta_title": "Alkaline and Ionized Water: What the Evidence Says",
+  "meta_description": "Alkaline and ionized water explained: how ionizers and alkaline filters work, what pH means, what evidence reviews found, and what to ask first.",
   "h1": "Alkaline and Ionized Water: What the Evidence Says",
   "primary_keyword": "alkaline water machine",
   "volume": 3600,
@@ -4221,7 +4221,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/alkaline-and-ionized-water"
  },
@@ -4527,8 +4527,8 @@
  },
  "home-drain-cleaners.dc.html": {
   "url": "/maintenance/drain-cleaners-chemical-vs-natural",
-  "meta_title": "Natural vs Chemical Drain Cleaner: What’s Safe?",
-  "meta_description": "Chemical, enzyme and mechanical drain cleaners compared, the burn hazards Poison Control warns about, septic concerns, and safer fixes for hair clogs.",
+  "meta_title": "Drain Cleaners: Chemical vs Enzyme vs Mechanical",
+  "meta_description": "Drain cleaner types compared — caustic, acid, oxidizing, enzyme and mechanical — how each works, safety risks, septic impact, and safer ways to clear clogs.",
   "h1": "Drain Cleaners: Chemical vs Enzyme vs Mechanical (and What’s Septic-Safe)",
   "primary_keyword": "natural drain cleaner",
   "volume": 3600,
@@ -4536,7 +4536,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/drain-cleaners-chemical-vs-natural"
  },
@@ -4932,8 +4932,8 @@
  },
  "sep-buying-a-tank.dc.html": {
   "url": "/septic/buying-a-septic-tank",
-  "meta_title": "Septic Tanks for Sale: What to Check Before Buying",
-  "meta_description": "What to check before buying a septic tank: state approval, size by bedrooms, concrete vs plastic, compartments, parts and installation rules.",
+  "meta_title": "Buying a Septic Tank: Materials, Sizes, Approvals",
+  "meta_description": "What to know before buying a septic tank: state-approved models, concrete vs plastic vs fiberglass, sizing by bedrooms, permits, delivery and installation.",
   "h1": "Buying a Septic Tank: Sizes, Materials and Approval Rules",
   "primary_keyword": "septic tanks for sale",
   "volume": 3600,
@@ -4941,7 +4941,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/buying-a-septic-tank"
  },
@@ -5052,8 +5052,8 @@
  },
  "well-poly-tanks.dc.html": {
   "url": "/well-water/plastic-and-steel-water-tanks",
-  "meta_title": "Plastic & Poly Water Tanks: Sizes and Choices",
-  "meta_description": "How to choose a water storage tank — poly, steel, fiberglass or underground — sizes from 300 to 5,000+ gallons, potable certification, placement and upkeep.",
+  "meta_title": "Plastic and Steel Water Tanks: Choosing and Placing",
+  "meta_description": "Choosing a water storage tank: polyethylene vs steel vs fiberglass, NSF/ANSI 61 for drinking water, color and UV, pad and anchoring, fittings, and upkeep.",
   "h1": "Water Storage Tanks for Sale: Plastic (Poly), Steel and Underground Tanks",
   "primary_keyword": "water tanks for sale",
   "volume": 3600,
@@ -5061,7 +5061,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/plastic-and-steel-water-tanks"
  },
@@ -5082,8 +5082,8 @@
  },
  "filt-emergency-storage.dc.html": {
   "url": "/water-filtration/emergency-water-storage",
-  "meta_title": "Emergency Water Storage Containers (CDC Guide)",
-  "meta_description": "How much emergency water to store (CDC: 1 gallon per person per day), food-grade containers, how to clean and fill them, and when to rotate stored water.",
+  "meta_title": "Emergency Water Storage: How Much, Containers, Rotation",
+  "meta_description": "Emergency water storage: how much to store per person, food-grade containers, cleaning and sanitizing them, labeling and rotation, and safe storage places.",
   "h1": "Emergency Water Storage: How Much to Store and Which Containers to Use",
   "primary_keyword": "water storage containers",
   "volume": 3600,
@@ -5091,7 +5091,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/emergency-water-storage"
  },
@@ -5187,8 +5187,8 @@
  },
  "soft-benefits.dc.html": {
   "url": "/water-filtration/water-softener-benefits",
-  "meta_title": "Water Softener Benefits & Drinking Softened Water",
-  "meta_description": "What a softener does and doesn’t do: scale and soap benefits, sodium added per grain of hardness, drinking softened water, and potassium chloride.",
+  "meta_title": "Water Softener Benefits: What Soft Water Changes",
+  "meta_description": "Water softener benefits for appliances, water heaters, plumbing, cleaning and laundry, the trade-offs (sodium, salt, discharge), and who needs one.",
   "h1": "Water Softener Benefits — and the Sodium Question",
   "primary_keyword": "water softener benefits",
   "volume": 3600,
@@ -5196,7 +5196,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-benefits"
  },
@@ -5232,8 +5232,8 @@
  },
  "filt-hard-water-treatment.dc.html": {
   "url": "/water-filtration/how-to-treat-hard-water",
-  "meta_title": "How to Treat Hard Water (What Actually Works)",
-  "meta_description": "Softeners, salt-free conditioners, RO and shower filters compared — and why most “hard water” filters don’t actually remove hardness.",
+  "meta_title": "How to Treat Hard Water: Softeners, Conditioners, RO",
+  "meta_description": "Options to treat hard water compared: ion-exchange softeners, salt-free conditioners, reverse osmosis, descaling, and how to choose based on hardness and goals.",
   "h1": "How to Treat Hard Water: Softeners, Conditioners, RO and Shower Filters",
   "primary_keyword": "how to treat hard water",
   "volume": 3600,
@@ -5241,7 +5241,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/how-to-treat-hard-water"
  },
@@ -5412,8 +5412,8 @@
  },
  "wq-home-testers.dc.html": {
   "url": "/water-quality/home-water-testers-and-meters",
-  "meta_title": "Water Tester Guide: TDS Meters & Test Strips",
-  "meta_description": "What home water testers measure — TDS meters, strips, digital kits — what they cannot tell you, accuracy limits, and when to use a state-certified lab instead.",
+  "meta_title": "Home Water Testers: TDS Meters, Strips, Digital Kits",
+  "meta_description": "Home water testers compared — TDS meters, test strips, color-disc kits, digital meters — what each measures, accuracy limits, and when to use a certified lab.",
   "h1": "Home Water Testers: TDS Meters, Test Strips and Digital Kits",
   "primary_keyword": "water tester",
   "volume": 3600,
@@ -5421,7 +5421,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/home-water-testers-and-meters"
  },
