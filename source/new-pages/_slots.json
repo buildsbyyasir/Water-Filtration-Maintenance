@@ -2176,5 +2176,275 @@
   "name": "holding-tank-high-level-alarm-panel",
   "alt": "Holding tank high-level alarm panel mounted on a post near tank lids",
   "brief": "Real-looking photo: small alarm box with red light on a post beside green lids. No logos."
+ },
+ {
+  "page": "home-pvc-drain-pipe-sizes.dc.html",
+  "url": "/maintenance/pvc-drain-pipe-sizes",
+  "after": "Sizes are nominal",
+  "kind": "diagram",
+  "name": "household-drain-pipe-sizes-by-fixture",
+  "alt": "Household drain pipe sizes by fixture: lavatory, tub and shower, kitchen sink, toilet, building drain and sewer",
+  "brief": "House section with drain lines labeled by role (not inventing sizes beyond the code table on the page); arrows to building drain. Mobile vertical."
+ },
+ {
+  "page": "home-pvc-drain-pipe-sizes.dc.html",
+  "url": "/maintenance/pvc-drain-pipe-sizes",
+  "after": "Joining PVC correctly",
+  "kind": "image",
+  "name": "pvc-dwv-pipe-and-fittings-assortment",
+  "alt": "Assortment of white PVC DWV drain pipe and fittings with primer and cement",
+  "brief": "Real-looking photo: PVC pipe sections, wyes, elbows, primer and cement cans on workbench. No brand labels readable."
+ },
+ {
+  "page": "brand-samsung-filter.dc.html",
+  "url": "/products/brands/samsung-refrigerator-filters",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "samsung-fridge-filter-locations-by-style",
+  "alt": "Refrigerator filter locations by fridge style: inside upper right, inside top center, base grille",
+  "brief": "Outline of French-door and side-by-side fridges with filter positions marked. No brand. Mobile."
+ },
+ {
+  "page": "brand-samsung-filter.dc.html",
+  "url": "/products/brands/samsung-refrigerator-filters",
+  "after": "Flushing after a change",
+  "kind": "image",
+  "name": "fridge-filter-upper-right-housing",
+  "alt": "Refrigerator water filter in its housing at the upper right inside a fridge",
+  "brief": "Real-looking photo: open fresh-food compartment with filter cartridge in a corner housing. No brand."
+ },
+ {
+  "page": "brand-springwell.dc.html",
+  "url": "/products/brands/springwell",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "salt-free-conditioner-vs-salt-softener",
+  "alt": "Salt-free conditioner vs salt-based softener: conditioner changes how minerals form scale; softener removes calcium and magnesium",
+  "brief": "Two tank cutaways: TAC media forming micro-crystals vs resin beads exchanging ions. Mobile stacked."
+ },
+ {
+  "page": "brand-springwell.dc.html",
+  "url": "/products/brands/springwell",
+  "after": "Questions before buying any whole-house system",
+  "kind": "image",
+  "name": "whole-house-filter-and-conditioner-tanks-garage",
+  "alt": "Whole-house filter and salt-free conditioner tanks installed in a garage",
+  "brief": "Real-looking photo: two tall tanks on main line with bypass. No brand marks."
+ },
+ {
+  "page": "prob-low-water-pressure.dc.html",
+  "url": "/problems/low-water-pressure",
+  "after": "Repair and cost context",
+  "kind": "diagram",
+  "name": "low-water-pressure-troubleshooting-flow",
+  "alt": "Low water pressure troubleshooting: one fixture or whole house, hot or cold, city water or well, with likely causes",
+  "brief": "Decision tree: one fixture → aerator/cartridge; hot only → water heater; whole house city → PRV/main valve/utility; well → pressure switch/tank/pump. Mobile vertical."
+ },
+ {
+  "page": "prob-low-water-pressure.dc.html",
+  "url": "/problems/low-water-pressure",
+  "after": "Pressure test at home",
+  "kind": "image",
+  "name": "water-pressure-gauge-on-hose-bib",
+  "alt": "Water pressure gauge attached to an outdoor hose bib showing pressure in psi",
+  "brief": "Real-looking photo: round gauge on brass spigot, needle mid-scale. No brand."
+ },
+ {
+  "page": "filt-resin.dc.html",
+  "url": "/water-filtration/water-softener-resin",
+  "after": "What shortens resin life",
+  "kind": "diagram",
+  "name": "water-softener-resin-healthy-vs-fouled",
+  "alt": "Water softener resin: healthy beads vs iron-fouled and chlorine-damaged beads",
+  "brief": "Three magnified bead clusters (clean amber, rust-coated, cracked/mushy) with labels. Mobile."
+ },
+ {
+  "page": "filt-resin.dc.html",
+  "url": "/water-filtration/water-softener-resin",
+  "after": "Replacement outline",
+  "kind": "image",
+  "name": "new-softener-resin-being-poured-into-tank",
+  "alt": "New water softener resin beads being poured into a resin tank through a funnel",
+  "brief": "Real-looking photo: funnel in tank neck with amber beads pouring. No brand."
+ },
+ {
+  "page": "well-annual-inspection.dc.html",
+  "url": "/well-water/annual-well-inspection-checklist",
+  "after": "Annual water tests (CDC)",
+  "kind": "diagram",
+  "name": "annual-well-inspection-checklist-points",
+  "alt": "Annual well inspection points: well cap and casing, grading, setbacks, pressure tank, pressure switch, treatment equipment",
+  "brief": "Property sketch with numbered inspection points from wellhead to basement. Mobile vertical list."
+ },
+ {
+  "page": "well-annual-inspection.dc.html",
+  "url": "/well-water/annual-well-inspection-checklist",
+  "after": "Keep records",
+  "kind": "image",
+  "name": "private-well-cap-casing-lawn",
+  "alt": "Private well casing and vented well cap above grade in a lawn",
+  "brief": "Real-looking photo: steel casing with cap 1–2 feet above ground, grass sloping away. No people."
+ },
+ {
+  "page": "wq-surface-water.dc.html",
+  "url": "/water-quality/surface-water-vs-groundwater",
+  "after": "Runoff in the water cycle",
+  "kind": "diagram",
+  "name": "surface-water-and-groundwater-connection",
+  "alt": "Surface water and groundwater connection: rain, runoff to streams and lakes, infiltration to aquifers, wells, and groundwater feeding streams",
+  "brief": "Landscape cross-section: rain, runoff arrows, lake, infiltration, water table, aquifer, well, baseflow to river. Mobile."
+ },
+ {
+  "page": "wq-surface-water.dc.html",
+  "url": "/water-quality/surface-water-vs-groundwater",
+  "after": "Groundwater under the influence",
+  "kind": "image",
+  "name": "river-and-farmland-water-sources",
+  "alt": "River winding through farmland with houses, illustrating surface water and wells nearby",
+  "brief": "Real-looking aerial-style landscape photo: river, fields, homes. No people."
+ },
+ {
+  "page": "soft-lifespan.dc.html",
+  "url": "/water-filtration/how-long-does-a-water-softener-last",
+  "after": "Parts wear at different rates",
+  "kind": "diagram",
+  "name": "water-softener-parts-wear-timeline",
+  "alt": "Water softener parts wear: resin, control valve seals and motor, brine tank parts, tank shell",
+  "brief": "Labeled softener cutaway with each part and its wear sign; no year numbers. Mobile."
+ },
+ {
+  "page": "soft-lifespan.dc.html",
+  "url": "/water-filtration/how-long-does-a-water-softener-last",
+  "after": "Repair or replace?",
+  "kind": "image",
+  "name": "older-water-softener-with-salt-stains",
+  "alt": "Older water softener with salt residue on the brine tank lid in a basement",
+  "brief": "Real-looking photo: worn softener and brine tank with salt crust. No brand."
+ },
+ {
+  "page": "sep-drain-field-anatomy.dc.html",
+  "url": "/septic/drain-field-leach-field",
+  "after": "Protect your drain field",
+  "kind": "diagram",
+  "name": "drain-field-trench-cross-section-biomat",
+  "alt": "Drain field trench cross-section: perforated pipe in gravel or chamber, fabric, soil cover, biomat layer, unsaturated soil treating effluent",
+  "brief": "Trench section with labels; inset of chamber alternative; arrows of effluent through biomat into soil. Mobile."
+ },
+ {
+  "page": "sep-drain-field-anatomy.dc.html",
+  "url": "/septic/drain-field-leach-field",
+  "after": "Warning signs",
+  "kind": "image",
+  "name": "drain-field-trench-gravel-perforated-pipe",
+  "alt": "Open drain field trench with gravel and perforated pipe during installation",
+  "brief": "Real-looking photo: excavated trench, gravel bed, white perforated pipe. No people."
+ },
+ {
+  "page": "well-anatomy.dc.html",
+  "url": "/well-water/private-well-anatomy",
+  "after": "Protect your wellhead",
+  "kind": "diagram",
+  "name": "private-well-anatomy-cross-section",
+  "alt": "Private drilled well cross-section: well cap, casing, grout seal, pitless adapter, drop pipe, submersible pump, screen, water table, aquifer, pressure tank in house",
+  "brief": "Full cutaway from ground to aquifer with labeled parts and house plumbing. Mobile vertical."
+ },
+ {
+  "page": "well-anatomy.dc.html",
+  "url": "/well-water/private-well-anatomy",
+  "after": "Drilled, driven and dug wells",
+  "kind": "image",
+  "name": "submersible-well-pump-and-drop-pipe",
+  "alt": "Submersible well pump attached to drop pipe being lowered into a well casing",
+  "brief": "Real-looking photo: stainless pump on PVC drop pipe at casing top, well rig in background. No logos, no faces."
+ },
+ {
+  "page": "well-tank-replacement.dc.html",
+  "url": "/well-water/replacing-a-well-pressure-tank",
+  "after": "Replacement outline",
+  "kind": "diagram",
+  "name": "well-pressure-tank-tee-assembly",
+  "alt": "Well pressure tank tee assembly: tank, tank tee, pressure switch, gauge, relief valve, drain valve, union and shutoff",
+  "brief": "Exploded diagram of tank tee with labeled fittings in order. Mobile."
+ },
+ {
+  "page": "well-tank-replacement.dc.html",
+  "url": "/well-water/replacing-a-well-pressure-tank",
+  "after": "Tools and parts",
+  "kind": "image",
+  "name": "old-and-new-well-pressure-tanks-side-by-side",
+  "alt": "Old rusty well pressure tank next to a new blue replacement tank in a basement",
+  "brief": "Real-looking photo: corroded tank beside new tank on floor. No brand."
+ },
+ {
+  "page": "prob-ro-system-problems.dc.html",
+  "url": "/problems/reverse-osmosis-problems",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "ro-system-troubleshooting-points",
+  "alt": "Reverse osmosis troubleshooting points: pre-filters, membrane, flow restrictor, check valve, auto shut-off valve, tank air pressure, faucet",
+  "brief": "Under-sink RO diagram with numbered troubleshooting points matching the symptom table. Mobile."
+ },
+ {
+  "page": "prob-ro-system-problems.dc.html",
+  "url": "/problems/reverse-osmosis-problems",
+  "after": "Check the tank air pressure",
+  "kind": "image",
+  "name": "ro-storage-tank-air-valve-gauge",
+  "alt": "Checking air pressure on a reverse osmosis storage tank valve with a gauge",
+  "brief": "Real-looking photo: small RO tank with gauge on Schrader valve under sink. No brand."
+ },
+ {
+  "page": "wq-find-lab.dc.html",
+  "url": "/water-quality/find-a-certified-water-testing-lab",
+  "after": "Questions to ask a lab",
+  "kind": "diagram",
+  "name": "how-to-get-water-tested-certified-lab",
+  "alt": "How to get water tested: find a state-certified lab, order kit, collect sample correctly, ship or drop off, read results",
+  "brief": "Five-step horizontal (mobile vertical) process with icons. Labels."
+ },
+ {
+  "page": "wq-find-lab.dc.html",
+  "url": "/water-quality/find-a-certified-water-testing-lab",
+  "after": "Sampling tips",
+  "kind": "image",
+  "name": "water-sample-bottles-lab-kit",
+  "alt": "Water testing lab kit with sample bottles, labels and chain-of-custody form",
+  "brief": "Real-looking photo: sterile bottles, cooler, form on counter. No lab name."
+ },
+ {
+  "page": "sep-distribution-box.dc.html",
+  "url": "/septic/septic-distribution-box",
+  "after": "What a professional does",
+  "kind": "diagram",
+  "name": "septic-distribution-box-even-vs-uneven-flow",
+  "alt": "Septic distribution box: level box splitting flow evenly to laterals vs tilted box overloading one line",
+  "brief": "Top view of D-box with outlets and flow arrows; level vs tilted comparison; inset flow leveler caps. Mobile stacked."
+ },
+ {
+  "page": "sep-distribution-box.dc.html",
+  "url": "/septic/septic-distribution-box",
+  "after": "Flow levelers",
+  "kind": "image",
+  "name": "concrete-septic-distribution-box-opened",
+  "alt": "Opened concrete septic distribution box showing inlet and outlet pipes",
+  "brief": "Real-looking photo: small concrete box with lid off, pipes in walls, dirt around. No people."
+ },
+ {
+  "page": "home-main-sewer-clog.dc.html",
+  "url": "/maintenance/main-sewer-line-clog",
+  "after": "Why not DIY?",
+  "kind": "diagram",
+  "name": "main-sewer-line-clog-symptoms",
+  "alt": "Main sewer line clog: lowest drains back up first, toilet gurgles when sink drains, water at floor drain",
+  "brief": "House section showing main line blockage and water backing up into basement drain/tub; symptom callouts. Mobile."
+ },
+ {
+  "page": "home-main-sewer-clog.dc.html",
+  "url": "/maintenance/main-sewer-line-clog",
+  "after": "What the plumber does",
+  "kind": "image",
+  "name": "plumber-sewer-cable-machine-at-cleanout",
+  "alt": "Sewer cable machine set up at an outdoor cleanout to clear a main line",
+  "brief": "Real-looking photo: drum machine with cable feeding into PVC cleanout. No company logos, face not visible."
  }
 ]

@@ -15296,5 +15296,1782 @@
   ],
   "proTitle": "Find a licensed septic professional",
   "proCta": "Get septic service quotes"
+ },
+ "home-pvc-drain-pipe-sizes.dc.html": {
+  "h1": "PVC Drain Pipe Sizes: 1-1/2, 2, 3 and 4 Inch — What Each Is For",
+  "lead": "In a typical house, 1-1/4 and 1-1/2 inch pipe serves sinks and tubs, 2 inch serves showers and washing machines, and 3 inch is the minimum for a toilet drain; building drains are commonly 3 or 4 inch.",
+  "answer": "The International Plumbing Code sets minimum trap sizes per fixture (Table 709.1) and sizes the rest of the drain by drainage fixture units. Drain pipe may not get smaller in the direction of flow, except the specific closet-flange and closet-bend exceptions. Your local code version and inspector have the final word.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Fixture (IPC Table 709.1)",
+     "Minimum trap size"
+    ],
+    "rows": [
+     [
+      "Lavatory (bathroom sink)",
+      "1-1/4 in"
+     ],
+     [
+      "Bathtub (with or without shower)",
+      "1-1/2 in"
+     ],
+     [
+      "Kitchen sink",
+      "1-1/2 in"
+     ],
+     [
+      "Shower",
+      "2 in (flow-dependent)"
+     ],
+     [
+      "Residential clothes washer",
+      "2 in"
+     ],
+     [
+      "Floor drain",
+      "2 in"
+     ],
+     [
+      "Water closet (toilet)",
+      "3 in drain; building drain serving a toilet at least 3 in"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Sizing the rest:",
+    "text": "branches, stacks and the building drain are sized from total drainage fixture units in IPC Tables 710.1(1)–(2). Ask a licensed plumber or the building department for anything beyond a like-for-like repair."
+   },
+   {
+    "t": "h2",
+    "text": "PVC types you will see"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Schedule 40 solid wall — the common DWV and pressure-rated pipe.",
+     "Cellular-core (foam core) DWV — lighter, for drain-waste-vent only where allowed.",
+     "Thin-wall sewer and drain pipe — for some underground sewer and drainage uses where local code allows.",
+     "Electrical conduit is gray PVC and is not for plumbing."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sizes are nominal"
+   },
+   {
+    "t": "p",
+    "text": "PVC is sold by nominal size: a “2-inch” pipe has a larger outside diameter than 2 inches. Fittings match the nominal size and schedule."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size PVC pipe for a toilet drain?",
+    "a": "3-inch minimum; many building drains are 4-inch."
+   },
+   {
+    "q": "Can I use 1-1/2 inch pipe for a shower?",
+    "a": "The IPC minimum shower trap is 2 inches."
+   },
+   {
+    "q": "Is all PVC pipe the same?",
+    "a": "No — Schedule 40, foam core, thin-wall sewer and conduit are different products."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code Table 709.1 / 709.2 — drainage fixture units and minimum trap sizes (as adopted by states and cities)",
+   "International Plumbing Code Table 710.1(1) — building drain sizing; minimum 3-inch building drain serving a water closet"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Drain & sewer pipe types",
+    "href": "home-drain-sewer-pipe-types.dc.html"
+   },
+   {
+    "label": "Plumbing vents",
+    "href": "home-plumbing-vents.dc.html"
+   },
+   {
+    "label": "Home plumbing diagrams",
+    "href": "home-plumbing-diagrams.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-samsung-filter.dc.html": {
+  "h1": "Samsung Refrigerator Water Filters: HAF-QIN, HAF-CIN and Resetting the Light",
+  "lead": "Samsung refrigerators use several water filter types — mainly HAF-QIN, HAF-CIN and HAF-CU1 — that look different and are not interchangeable.",
+  "answer": "Samsung recommends replacing the water filter every six months. Samsung lists DA97-17376B among the part numbers for the HAF-QIN water filter, and parts retailers show DA97-17376B as replaced by HAF-QIN/EXP. To reset the indicator, Samsung says to press and hold the Filter Reset button for three seconds on standard models; some models use a Settings menu instead.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Samsung refrigerator filters: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Replacement interval",
+      "Every 6 months",
+      "Samsung US support"
+     ],
+     [
+      "Filter types",
+      "HAF-QIN (long, squarish), HAF-CIN, HAF-CU1",
+      "Samsung support (filter identification)"
+     ],
+     [
+      "HAF-QIN part numbers",
+      "HAF-QIN/EXP; DA97-08006C; DA97-17376B",
+      "Samsung HAF-QIN product page"
+     ],
+     [
+      "Reset (standard models)",
+      "Hold Filter Reset 3 seconds",
+      "Samsung US support"
+     ],
+     [
+      "Reset (RF4289, RSG309)",
+      "Settings → Water Filter → hold Reset",
+      "Samsung US support"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Which Samsung filter do I have?"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Read the model number printed on your current cartridge.",
+     "Or search your refrigerator model on Samsung’s support site.",
+     "Match the shape — HAF-QIN is long and squarish."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Other buttons:",
+    "text": "some Samsung models reset with the Alarm, Water Filter or Ice/Water button held for 3 seconds — check your manual."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do I reset the filter light on my Samsung fridge?",
+    "a": "On most models, hold Filter Reset for 3 seconds; some models use Settings."
+   },
+   {
+    "q": "Is DA97-17376B the same as HAF-QIN/EXP?",
+    "a": "Samsung lists DA97-17376B among HAF-QIN part numbers."
+   }
+  ],
+  "sources": [
+   "Samsung US — How to replace the water filter in a Samsung refrigerator",
+   "Samsung — HAF-QIN water filter product page (part numbers)",
+   "Samsung Canada — filter identification and reset guide",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   },
+   {
+    "label": "Fridge filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-springwell.dc.html": {
+  "h1": "SpringWell Water Systems: Salt-Free FutureSoft, Softeners and Whole-House Filters",
+  "lead": "SpringWell sells whole-house filters, salt-based softeners and FutureSoft salt-free conditioners directly to homeowners.",
+  "answer": "SpringWell documents its FutureSoft FS1 conditioner at 12 GPM for 1–3 bathrooms and states it will not make water feel slick or stop spotting the way salt-based softening does. Its SS1 salt-based softener is listed at 11 GPM with a 25–80 psi operating range. Whole-house filters carry a “do not use where water is microbiologically unsafe” warning.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/whole-house-water-filtration-system-sediment-carbon.webp",
+    "alt": "Whole-house water filtration system: main shut-off, sediment pre-filter, carbon filter tank, post-filter and bypass valves",
+    "caption": "A typical whole-house filtration layout where the main line enters the home.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "SpringWell: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "FutureSoft FS1 (salt-free)",
+      "12 GPM service, 1–3 bathrooms, upflow",
+      "SpringWell product page"
+     ],
+     [
+      "FutureSoft limitation",
+      "Will not make water slick or stop spotting like salt softening",
+      "SpringWell product page"
+     ],
+     [
+      "SS1 (salt-based)",
+      "11 GPM service, 1\" connection, 25–80 psi",
+      "SpringWell product page"
+     ],
+     [
+      "Lead & cyst system",
+      "8 GPM, 20–125 psi, 100,000-gallon capacity",
+      "SpringWell product page"
+     ],
+     [
+      "Whole-house filter warning",
+      "Not for microbiologically unsafe water",
+      "SpringWell product page"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Choosing between salt-free and salt-based"
+   },
+   {
+    "t": "p",
+    "text": "Salt-free conditioners do not remove hardness, so a hardness test will look the same afterwards. If you want truly soft water, use an ion-exchange softener. See our comparison guide."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Well water:",
+    "text": "test for bacteria, iron, manganese and sulfur first; carbon filters and conditioners are not disinfection."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a salt-free system remove hardness?",
+    "a": "No — it is intended to reduce scale formation, not remove calcium and magnesium."
+   },
+   {
+    "q": "Is SpringWell certified?",
+    "a": "Check each model’s certification on the certifier’s own listing; claims differ by product."
+   }
+  ],
+  "sources": [
+   "SpringWell — FutureSoft salt-free conditioner product page",
+   "SpringWell — salt-based water softener product page",
+   "SpringWell — lead & cyst removal system product page",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Salt-free vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   },
+   {
+    "label": "Whole-house treatment train",
+    "href": "filt-treatment-train.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "prob-low-water-pressure.dc.html": {
+  "h1": "Low Water Pressure in the House: Causes and Safe Checks",
+  "lead": "Weak flow can come from a single clogged aerator or from something that affects the whole house — a blocked filter, a failing pressure regulator, a well pressure switch set low, scale in old pipes or a hidden leak.",
+  "answer": "First decide whether the problem is one fixture or the whole house, hot only or hot and cold. One fixture points to an aerator, cartridge or valve; the whole house points to filters, the pressure regulator or well equipment.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/3ffc3ec585ccb9a80cd12d3cb9793d61",
+    "alt": "Weak trickle of water from a showerhead in a bathroom. Labels: Showerhead, Weak, broken spray.",
+    "caption": "Weak trickle of water from a showerhead in a bathroom. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Narrow it down first"
+   },
+   {
+    "t": "table",
+    "head": [
+     "What you notice",
+     "Most likely area",
+     "Next check"
+    ],
+    "rows": [
+     [
+      "One faucet or shower only",
+      "Aerator, showerhead or cartridge",
+      "Unscrew and rinse the aerator"
+     ],
+     [
+      "Hot water only",
+      "Water heater outlet or mixing valve",
+      "Compare hot and cold at two fixtures"
+     ],
+     [
+      "Whole house, after a filter change",
+      "Cartridge too fine or seated wrong",
+      "Check micron rating and housing"
+     ],
+     [
+      "Whole house, well system",
+      "Pressure switch, tank or pump",
+      "Read the gauge during and after use"
+     ],
+     [
+      "Whole house, city water",
+      "Pressure-reducing valve or supply",
+      "Ask neighbours; call the utility"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Clogged sediment or whole-house filter",
+      "t": "Pressure is normal before the filter and low after it. Fine-micron cartridges load quickly with sand or iron."
+     },
+     {
+      "h": "Pressure-reducing valve (PRV)",
+      "t": "On city water, a worn or mis-set PRV near the main shut-off can lower pressure throughout the house."
+     },
+     {
+      "h": "Well pressure switch or pump",
+      "t": "Low cut-in / cut-out settings, a worn pump or a waterlogged tank lower pressure on private wells."
+     },
+     {
+      "h": "Scale or corroded pipes",
+      "t": "Old galvanized steel and very hard water can narrow pipes over decades."
+     },
+     {
+      "h": "Partly closed valve",
+      "t": "A main shut-off or meter valve not fully open after work restricts flow."
+     },
+     {
+      "h": "Leak",
+      "t": "A running toilet or underground leak steals pressure and may show on the water meter."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Safe homeowner checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Make sure the main shut-off valve is fully open.",
+     "If filters have a bypass valve, bypass them briefly and compare flow.",
+     "On a well, read the pressure gauge with no water running, then while a tap runs. Compare with your switch setting (for instance 40/60).",
+     "Attach an inexpensive hose-thread pressure gauge to an outdoor spigot to read static pressure.",
+     "With all water off, watch the meter (city) or listen for the pump starting (well) — either suggests a leak."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Reference:",
+    "text": "Many plumbing codes require a pressure-reducing valve when static pressure exceeds 80 psi. Check your local code before adjusting a PRV."
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Clean aerators, change a filter cartridge",
+      "Homeowner",
+      "Low risk; follow the filter manual"
+     ],
+     [
+      "Adjust a PRV",
+      "Manual-guided",
+      "Small changes only, with a gauge"
+     ],
+     [
+      "Pressure switch, pump or wiring",
+      "Licensed pro",
+      "Energized electrical parts"
+     ],
+     [
+      "Replacing corroded pipe",
+      "Licensed pro",
+      "Permit and code requirements"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "Where the gauge and pressure switch sit on a private well system. Read the gauge; leave the switch cover closed."
+   },
+   {
+    "t": "h2",
+    "text": "Repair and cost context"
+   },
+   {
+    "t": "p",
+    "text": "Repairs range from a cartridge change to a new PRV, pressure tank, pump or repiping. A dated, sourced cost range will appear here once verified; compare itemized written quotes in the meantime."
+   },
+   {
+    "t": "cta",
+    "title": "Still low after these checks?",
+    "text": "A licensed plumber or well technician can measure pressure at several points and test the pump and tank.",
+    "links": [
+     {
+      "label": "Find a professional",
+      "href": "LocalLookup.dc.html"
+     },
+     {
+      "label": "Run the troubleshooting assistant",
+      "href": "TroubleAssistant.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is normal household water pressure?",
+    "a": "Many homes run between about 40 and 60 psi. Very high static pressure can damage fixtures, which is why codes often require a PRV above 80 psi."
+   },
+   {
+    "q": "Why did pressure drop right after I changed my filter?",
+    "a": "The new cartridge may be finer than the old one, may not be seated correctly, or the housing O-ring may be pinched."
+   }
+  ],
+  "sources": [
+   "US EPA — Private Drinking Water Wells",
+   "Water Systems Council — wellcare® well owner information",
+   "International Plumbing Code / your adopted local plumbing code — pressure provisions",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Water pressure & head loss calculator",
+    "href": "tool-head-loss.dc.html"
+   },
+   {
+    "label": "Peak flow rate calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Pressure tank drawdown calculator",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well pump problems",
+    "href": "prob-well-pump-problems.dc.html"
+   },
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   },
+   {
+    "label": "Water filter clogging",
+    "href": "prob-water-filter-clogging.dc.html"
+   },
+   {
+    "label": "Hard water deposits",
+    "href": "prob-hard-water-deposits.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber or well technician",
+  "proCta": "Get local service quotes"
+ },
+ "filt-resin.dc.html": {
+  "h1": "Water Softener Resin: Cleaning, Fouling and Replacement",
+  "lead": "Softener resin beads can lose capacity when iron, manganese or sediment coat them or when chlorine breaks them down.",
+  "answer": "Resin cleaners can restore some capacity when iron fouling is the cause; resin damaged by chlorine or worn out with age needs replacement. Use cleaners approved by the softener manufacturer and fix the cause — often missing iron pretreatment.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Signs of resin trouble"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Softened water hardness creeping up",
+     "Shorter time between regenerations",
+     "Resin beads in faucets (underdrain failure)",
+     "Mushy, broken resin (chlorine damage)"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to do"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Test soft-water hardness after regeneration.",
+     "Use a manufacturer-approved resin cleaner if iron fouling is suspected.",
+     "Add iron or chlorine pretreatment as needed.",
+     "Have resin replaced by a service technician when worn."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Note:",
+    "text": "resin life varies with water quality and use; manufacturers publish their own expectations."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I clean resin myself?",
+    "a": "Approved cleaners are added to the brine well per the manual; replacement is a service job."
+   },
+   {
+    "q": "Why are beads in my tap?",
+    "a": "A broken distributor or underdrain — call a technician."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Brine tank maintenance",
+    "href": "filt-brine-tank.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "well-annual-inspection.dc.html": {
+  "h1": "Annual Private Well Inspection Checklist and Testing Schedule",
+  "lead": "A yearly look at your well and a water test catch most problems early.",
+  "answer": "Each year, check the wellhead and cap, watch the pump cycle, check the tank pre-charge per its manual, service treatment equipment, and test for total coliform, nitrate, TDS and pH (CDC). Have a licensed well professional inspect the system periodically.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/annual-well-inspection-checklist-diagram.webp",
+    "alt": "Annual well inspection checklist: well cap sealed, casing above grade, ground slopes away, pressure tank check, yearly water test",
+    "caption": "Five things to check on a private well every year.",
+    "w": 1536,
+    "h": 440
+   },
+   {
+    "t": "h2",
+    "text": "Owner checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Cap secure; no cracks; drainage away from well",
+     "Pump runs and stops normally; no short-cycling",
+     "Pressure tank pre-charge (per manual)",
+     "Treatment equipment serviced; filters changed",
+     "No chemicals stored near the well",
+     "Records updated"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Annual water tests (CDC)"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Total coliform bacteria",
+     "Nitrate",
+     "Total dissolved solids",
+     "pH"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Build your calendar",
+    "text": "Combine well, tank, treatment and septic tasks into one calendar.",
+    "links": [
+     {
+      "label": "Maintenance planner",
+      "href": "tool-maint-planner.dc.html"
+     },
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should a professional inspect my well?",
+    "a": "Many organisations suggest periodic professional checks; follow your state guidance."
+   },
+   {
+    "q": "Should I test more often?",
+    "a": "Yes after floods, repairs or any change in taste, odor or appearance."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well cap & wellhead",
+    "href": "well-cap-wellhead.dc.html"
+   },
+   {
+    "label": "Home-buying septic checklist",
+    "href": "sep-home-buying.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "wq-surface-water.dc.html": {
+  "h1": "Surface Water vs Groundwater: Runoff, Sources and Treatment",
+  "lead": "Surface water is water in streams, rivers, lakes and reservoirs; groundwater is water stored underground in aquifers; runoff is rain or snowmelt that flows over the land instead of soaking in.",
+  "answer": "USGS reports groundwater supplies about a third of the water that public systems deliver, and almost all self-supplied household water — private wells — comes from groundwater. Surface water is more exposed to runoff and usually needs more treatment; groundwater is naturally filtered but can carry dissolved minerals and, if wells are shallow or damaged, contamination.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Surface water",
+     "Groundwater"
+    ],
+    "rows": [
+     [
+      "Where",
+      "Rivers, lakes, reservoirs",
+      "Aquifers below the water table"
+     ],
+     [
+      "Typical issues",
+      "Germs, turbidity, algae, runoff",
+      "Hardness, iron, manganese, nitrate, radon"
+     ],
+     [
+      "Public supply share (USGS)",
+      "Majority",
+      "About one-third"
+     ],
+     [
+      "Private wells",
+      "—",
+      "Almost all"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Runoff in the water cycle"
+   },
+   {
+    "t": "p",
+    "text": "When rain falls faster than soil can absorb it, or on pavement and roofs, it runs off to streams, carrying sediment and pollutants. Some water infiltrates to recharge aquifers."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Recharge, water table and aquifers."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is groundwater cleaner than surface water?",
+    "a": "Often microbiologically, but it can contain natural contaminants; test private wells."
+   },
+   {
+    "q": "Where does my tap water come from?",
+    "a": "Your utility’s Consumer Confidence Report names its sources."
+   }
+  ],
+  "sources": [
+   "USGS Water Science School — How important is groundwater (about 33% of public supply)",
+   "USGS Water Science School — Surface water use in the United States",
+   "USGS Water Science School — Watersheds and drainage basins"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "What is a watershed",
+    "href": "wq-watershed.dc.html"
+   },
+   {
+    "label": "What is an aquifer",
+    "href": "wq-aquifers.dc.html"
+   },
+   {
+    "label": "Is tap water safe?",
+    "href": "wq-tap-water-safety.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "soft-lifespan.dc.html": {
+  "h1": "How Long Does a Water Softener Last? Resin, Valve and Replacement Signs",
+  "lead": "A water softener’s life depends on hardness, iron and chlorine in the water, how it is maintained, and the quality of the valve and resin.",
+  "answer": "Angi puts the average at about 15 years and Culligan at 10–15 years or more with maintenance. Resin degraded by chlorine or iron, worn valve seals and failed controls are the usual reasons — and many can be replaced without changing the whole unit.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "What wears it out",
+     "Fix"
+    ],
+    "rows": [
+     [
+      "Resin",
+      "Chlorine/chloramine, iron fouling",
+      "Re-bed resin"
+     ],
+     [
+      "Control valve seals and pistons",
+      "Wear, sediment",
+      "Seal kit or valve service"
+     ],
+     [
+      "Brine system",
+      "Salt bridges, mushing",
+      "Clean tank, check float"
+     ],
+     [
+      "Electronics",
+      "Age, power surges",
+      "Replace control"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs it may be time"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hard water despite correct settings and salt",
+     "Resin beads in faucets or the brine tank",
+     "Constant regeneration or none at all",
+     "Repair quotes approaching a new unit’s price"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Compare options",
+    "text": "Replacement costs and sizing.",
+    "links": [
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Softener installation cost",
+      "href": "CostGuide.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can resin be replaced?",
+    "a": "Yes — re-bedding is common when the valve and tank are sound."
+   },
+   {
+    "q": "Does softener life change on well water?",
+    "a": "Iron and manganese can foul resin faster; pretreatment helps."
+   }
+  ],
+  "sources": [
+   "Angi — How long do water softeners last",
+   "Culligan — How long do water softeners last",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water softener resin",
+    "href": "filt-resin.dc.html"
+   },
+   {
+    "label": "Softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "sep-drain-field-anatomy.dc.html": {
+  "h1": "Septic Drain Field (Leach Field) Anatomy: Gravel Trenches vs Chambers",
+  "lead": "The drain field — also called a leach field or absorption field — spreads effluent into unsaturated soil, where it is filtered and treated by soil and microbes.",
+  "answer": "Traditional fields use perforated pipe in gravel-filled trenches; gravelless chamber systems use open-bottom plastic chambers. Both depend on suitable soil, enough separation from groundwater and protection from compaction and surface water.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/79b412e58050b8a93cad599edad39559",
+    "alt": "Healthy grass lawn over a septic drain field with marker flags, rural home in background. Labels: Drain field trenches, Marker flags.",
+    "caption": "Healthy grass lawn over a septic drain field with marker flags, rural home in background. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+    "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+    "caption": "Gravel trench vs gravelless chamber — original schematic, not to scale."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "How it works",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Gravel trench",
+      "Perforated pipe in gravel",
+      "Traditional; heavy material"
+     ],
+     [
+      "Chamber",
+      "Open-bottom plastic arches",
+      "Lighter; approval varies"
+     ],
+     [
+      "Bed",
+      "One wide excavation",
+      "Used where space is limited, if allowed"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/house-septic-drain-field-diagram.webp",
+    "alt": "House sewer, septic tank and drain field laid out in order of flow",
+    "caption": "House sewer, septic tank and drain field laid out in order of flow.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Protect your drain field"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "No driving, parking or building on it.",
+     "Divert roof drains and surface water away.",
+     "Plant only shallow-rooted grass.",
+     "Spread out laundry and avoid water surges."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long do drain fields last?",
+    "a": "It depends on soil, design, loading and maintenance. Overloading and solids carry-over shorten life."
+   },
+   {
+    "q": "Can I build a patio over a drain field?",
+    "a": "No — compaction and covering stop it working, and codes prohibit it."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "US EPA Onsite Wastewater Treatment Systems Manual",
+   "NOWRA — onsite wastewater homeowner resources"
+  ],
+  "tools": [
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   },
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Drain field failure & biomats",
+    "href": "sep-drain-field-failure.dc.html"
+   },
+   {
+    "label": "Perc tests",
+    "href": "sep-perc-tests.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "well-anatomy.dc.html": {
+  "h1": "Private Water Well Anatomy: Casing, Grout, Screen, Pitless Adapter and Cap",
+  "lead": "A drilled well is a lined borehole that reaches water-bearing rock or sand (an aquifer). Its parts keep surface water out and let clean groundwater in.",
+  "answer": "The casing lines the hole and is sealed with grout to block surface water; a screen (in sand and gravel wells) lets water in while holding back sediment; a pitless adapter carries water sideways below the frost line; and a sanitary cap seals the top.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+    "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+    "caption": "Original cross-section of a drilled private well, not to scale."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Part",
+     "Purpose"
+    ],
+    "rows": [
+     [
+      "Casing",
+      "Lines the borehole"
+     ],
+     [
+      "Grout / annular seal",
+      "Blocks surface water from running down the outside of the casing"
+     ],
+     [
+      "Screen",
+      "Lets water in, keeps sand out (unconsolidated aquifers)"
+     ],
+     [
+      "Pitless adapter",
+      "Watertight connection below frost line"
+     ],
+     [
+      "Sanitary well cap",
+      "Vented, sealed, insect-proof top"
+     ],
+     [
+      "Pump and drop pipe",
+      "Lift water to the house"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/private-well-system-diagram-well-cap-casing-submersible-pump.webp",
+    "alt": "Private well system diagram: well cap, steel casing, pitless adapter, water table, submersible pump and pressure tank in the basement",
+    "caption": "How a private well delivers water: the submersible pump pushes water up the casing, through the pitless adapter and into the pressure tank.",
+    "w": 756,
+    "h": 425
+   },
+   {
+    "t": "h2",
+    "text": "Protect your wellhead"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Cap at least as high above ground as your state requires.",
+     "Ground sloped away from the well.",
+     "No chemicals, fuel or manure stored nearby.",
+     "Keep the area accessible for service."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How deep are private wells?",
+    "a": "Depth varies widely with geology; your well log records yours."
+   },
+   {
+    "q": "Where do I find my well log?",
+    "a": "Many states keep well construction records; check the state page."
+   }
+  ],
+  "sources": [
+   "National Ground Water Association — well owner resources",
+   "Water Systems Council — wellcare® well owner information",
+   "US EPA — Private Drinking Water Wells",
+   "State well construction standards"
+  ],
+  "tools": [
+   {
+    "label": "Well yield calculator",
+    "href": "tool-well-yield.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well cap & wellhead protection",
+    "href": "well-cap-wellhead.dc.html"
+   },
+   {
+    "label": "Submersible vs jet pumps",
+    "href": "well-submersible-vs-jet.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "well-tank-replacement.dc.html": {
+  "h1": "Replacing a Well Pressure Tank (Bladder or Diaphragm Tank)",
+  "lead": "A failed well pressure tank usually shows up as rapid pump cycling — the pump clicks on and off every few seconds while water runs.",
+  "answer": "Diaphragm and bladder tanks hold an air charge that pushes water out between pump starts. When the bladder ruptures or the air charge is lost, the tank waterlogs and the pump short-cycles, which shortens pump life. Replacement tanks are sized by drawdown to give the pump a minimum run time.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "A working tank holds air above a diaphragm; a waterlogged tank has lost that cushion."
+   },
+   {
+    "t": "h2",
+    "text": "Confirm it is the tank"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off pump power and drain the system to 0 psi.",
+     "Check the air valve: water spraying out means a ruptured bladder.",
+     "Check precharge with a tire gauge; it should be about 2 psi below the pump cut-in.",
+     "If precharge will not hold, replace the tank."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Replacement outline"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Size by drawdown for your pump’s minimum run time.",
+     "Set precharge before filling.",
+     "Reuse or replace the tank tee, gauge and relief valve.",
+     "Disinfect the system if it was opened."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "well pumps and controls run on line voltage. Turn off the breaker and leave wiring and pump pulling to licensed well professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a well pressure tank last?",
+    "a": "It varies with water and cycling; a ruptured bladder or failing air charge means replacement."
+   },
+   {
+    "q": "Can I replace a bladder tank myself?",
+    "a": "Handy owners sometimes do; electrical and pressure risks make a pro the safer choice."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information (pressure tanks, pitless adapters, drop pipe)",
+   "National Ground Water Association — well owner resources (wellowner.org)"
+  ],
+  "tools": [
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Check pressure tank precharge",
+    "href": "well-precharge.dc.html"
+   },
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   },
+   {
+    "label": "Well pressure tanks",
+    "href": "well-pressure-tanks.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "prob-ro-system-problems.dc.html": {
+  "h1": "Reverse Osmosis System Problems: Draining, Leaks, Taste and TDS",
+  "lead": "Most RO complaints trace to a handful of parts: the automatic shut-off and check valves, the pre- and post-filters, the membrane, the tank and the drain connection.",
+  "answer": "Use the symptom table below. Many fixes are routine filter changes; valve and membrane replacements should follow the model’s manual and part numbers.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Symptom guide"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Symptom",
+     "Part to check",
+     "Typical action"
+    ],
+    "rows": [
+     [
+      "Water runs to drain constantly",
+      "Automatic shut-off or check valve",
+      "Test or replace the valve per manual"
+     ],
+     [
+      "Leak at a fitting",
+      "Push-fit connection, tubing cut",
+      "Recut tubing square and reseat"
+     ],
+     [
+      "Bad taste or odor",
+      "Post-carbon filter, sanitation",
+      "Replace filters; sanitize per manual"
+     ],
+     [
+      "TDS higher than before",
+      "Membrane, pre-filters, feed pressure",
+      "Run the RO analyzer; check pressure"
+     ],
+     [
+      "No water at the faucet",
+      "Tank valve, tank pre-charge, supply valve",
+      "Check valves and tank air pressure"
+     ],
+     [
+      "Gurgling at the drain",
+      "Drain saddle and air gap",
+      "Usually normal; check drain line slope"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Remember:",
+    "text": "TDS rejection shows membrane performance in general, not whether a specific contaminant is removed. Use a lab test for that."
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Filter and membrane changes",
+      "Manual-guided",
+      "Use correct part numbers"
+     ],
+     [
+      "Sanitizing the system",
+      "Manual-guided",
+      "Chemical handling"
+     ],
+     [
+      "Drain or supply plumbing changes",
+      "Licensed pro",
+      "Code requirements (air gap)"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Typical five-stage under-sink RO layout."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is it normal for RO to waste water?",
+    "a": "Yes — RO sends concentrate to the drain. The ratio depends on design and pressure; the RO analyzer helps you measure yours."
+   },
+   {
+    "q": "How often is the membrane replaced?",
+    "a": "Follow the manufacturer’s interval and your TDS trend; feed water quality strongly affects life."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Slow RO output",
+    "href": "prob-slow-ro-output.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "wq-find-lab.dc.html": {
+  "h1": "Find a State-Certified Water Testing Lab (Real Lab Lists by State)",
+  "lead": "For reliable results, use a laboratory certified by your state for drinking water — EPA keeps a list linking to every state’s certification program and lab lists.",
+  "answer": "EPA says it cannot test residential water and directs people to state-certified labs. Many states publish searchable lists or maps — for instance California’s interactive map of certified labs, Massachusetts’ “find a certified laboratory” page, and Alaska DEC’s lists for chemistry and microbiology. Certification is by method and analyte, so confirm the lab is certified for the tests you need.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Where to find real labs",
+     "What it is"
+    ],
+    "rows": [
+     [
+      "EPA — Contact information for certification programs and certified laboratories",
+      "PDF linking to each state’s lab certification program and lists"
+     ],
+     [
+      "Your state lab certification program",
+      "Official list of certified labs (by test)"
+     ],
+     [
+      "County or state health department",
+      "Often runs or recommends labs and sampling kits for wells"
+     ],
+     [
+      "Our state pages and local finder",
+      "Links to official programs by state and ZIP"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Questions to ask a lab"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Are you certified in my state for these exact tests (bacteria, nitrate, lead, arsenic, PFAS)?",
+     "Do you supply bottles and instructions?",
+     "What is the hold time and shipping method?",
+     "How are results reported (units and limits)?"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "We don’t sell tests",
+    "text": "and do not receive fees from labs."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does water testing cost?",
+    "a": "Prices vary by lab and test panel; ask for a written quote."
+   },
+   {
+    "q": "Can I use a home kit instead?",
+    "a": "For screening, yes; for health decisions, use a certified lab."
+   }
+  ],
+  "sources": [
+   "US EPA — Contact information for certification programs and certified laboratories for drinking water (state list)",
+   "US EPA — EPA does not test residential water; contact a state-certified laboratory",
+   "CDC — Private ground water wells: testing (test at least once a year for total coliform bacteria)"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Test kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   },
+   {
+    "label": "How to collect a sample",
+    "href": "wq-sample-collection.dc.html"
+   },
+   {
+    "label": "Read a lab report",
+    "href": "wq-read-lab-report.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "sep-distribution-box.dc.html": {
+  "h1": "Septic Distribution Box (D-Box): What It Does and Signs of Trouble",
+  "lead": "The distribution box (D-box) is a small buried box between the tank and the drain field that splits effluent evenly among the field lines.",
+  "answer": "Penn State Extension describes its job as receiving tank effluent and distributing it evenly to the drain-field pipes. If the box settles or tilts, or solids reach it, one trench can be flooded while others stay dry — Purdue Extension notes uneven outlets send more effluent to one trench.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/7867bda1d7f767ff89db9a14c3a12b63",
+    "alt": "Open concrete septic distribution box with outlet pipes in an excavated trench, dry and clean, construction site. Labels: Distribution box, From septic tank, To drain-field lines.",
+    "caption": "Open concrete septic distribution box with outlet pipes in an excavated trench, dry and clean, construction site. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "The D-box sits between the outlet pipe and the field lines."
+   },
+   {
+    "t": "h2",
+    "text": "Warning signs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "One soggy strip of lawn over part of the field",
+     "Odors near the box location",
+     "Slow drains after the tank was recently pumped",
+     "Solids found in the box during inspection (often a sign of a missing outlet baffle or overdue pumping)"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/septic-distribution-box.webp",
+    "alt": "Level concrete distribution box feeding equal flow to the drain field lines",
+    "caption": "Level concrete distribution box feeding equal flow to the drain field lines.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "What a professional does"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Locates and opens the box safely",
+     "Checks that outlets are level and clear",
+     "Re-levels or replaces the box, or fits flow-equalizer inserts",
+     "Looks upstream for the cause (baffle, filter, pumping schedule)"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "never open, enter or lean into a septic tank, pump chamber or distribution box. Sewer gases can kill within minutes and lids can collapse."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a D-box be repaired?",
+    "a": "Often it is re-leveled or replaced; the cost depends on depth and access."
+   },
+   {
+    "q": "Does every septic system have a D-box?",
+    "a": "Many gravity systems do; others use serial distribution or pressure dosing instead."
+   }
+  ],
+  "sources": [
+   "Penn State Extension — Septic System Basics",
+   "Purdue Extension HENV-2-W — Increasing the Longevity of Your Septic System",
+   "US EPA — SepticSmart: homeowner septic system care"
+  ],
+  "tools": [
+   {
+    "label": "Drain field planning tool",
+    "href": "tool-drain-field.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Drain field failure",
+    "href": "sep-drain-field-failure.dc.html"
+   },
+   {
+    "label": "Septic system diagram",
+    "href": "sep-system-diagram.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "home-main-sewer-clog.dc.html": {
+  "h1": "Main Sewer Line Clog: Signs, What to Do and Who to Call",
+  "lead": "When several drains back up at once — especially at the lowest fixture, such as a basement floor drain or a tub — the main sewer line is likely clogged.",
+  "answer": "Stop using water immediately; every flush or load of laundry adds to the backup. A plumber or sewer contractor clears the main line from a cleanout with a sewer machine or water jet, then should camera-inspect to find the cause (roots, grease, a sag or a broken pipe).",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/main-sewer-line-clog-tree-roots-diagram.webp",
+    "alt": "Main sewer line clog: house lateral from the cleanout to the street sewer main, blocked by tree roots at a pipe joint",
+    "caption": "Tree roots entering a pipe joint are a common cause of a main sewer line clog between the house and the street.",
+    "w": 970,
+    "h": 545
+   },
+   {
+    "t": "h2",
+    "text": "Main line or single drain?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Sign",
+     "Points to"
+    ],
+    "rows": [
+     [
+      "One fixture slow",
+      "That fixture’s drain"
+     ],
+     [
+      "Toilet gurgles when the sink drains",
+      "Main line or venting"
+     ],
+     [
+      "Water rises in the tub or floor drain when you flush",
+      "Main line"
+     ],
+     [
+      "Backup in several rooms",
+      "Main line"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Do this now"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Stop all water use and tell everyone in the house.",
+     "Keep people and pets away from sewage.",
+     "Find the cleanout, but do not open it if the line is full.",
+     "Call a plumber or sewer contractor; on septic, call the septic company too."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Why not DIY?"
+   },
+   {
+    "t": "p",
+    "text": "Rental sewer machines are powerful enough to injure hands and arms, and an open cleanout on a full line can release sewage under pressure. A professional can also camera the line and tell you if the clog will return."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Sewage safety:",
+    "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does main line cleaning cost?",
+    "a": "It varies by access and method; compare written quotes and ask whether a camera inspection is included."
+   },
+   {
+    "q": "Will homeowner’s insurance pay for a sewer backup?",
+    "a": "Often only with a sewer-backup endorsement; check your policy."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §708 — cleanouts (100-ft spacing, building drain/sewer junction, direction changes, access clearance)",
+   "HomeAdvisor / Angi — Sewer line replacement cost (2025 data; trenchless per-foot ranges)"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sewer backup: what to do",
+    "href": "home-sewer-backup.dc.html"
+   },
+   {
+    "label": "Sewer & main drain cleaning",
+    "href": "home-sewer-cleaning.dc.html"
+   },
+   {
+    "label": "Plumbing cleanouts",
+    "href": "home-cleanouts.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
  }
 }

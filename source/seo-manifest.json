@@ -160,7 +160,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/low-water-pressure",
   "cpc": 4.62
@@ -335,7 +335,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/reverse-osmosis-problems",
   "cpc": null
@@ -1517,8 +1517,8 @@
  },
  "sep-drain-field-anatomy.dc.html": {
   "url": "/septic/drain-field-leach-field",
-  "meta_title": "Septic Drain Field Anatomy: Gravel vs Chamber Systems",
-  "meta_description": "How a septic drain field treats effluent, gravel trenches vs gravelless chambers, beds and what keeps a leach field working.",
+  "meta_title": "Drain Field (Leach Field): How It Works and Lasts",
+  "meta_description": "How a septic drain field works: trenches, gravel and chamber systems, distribution, the biomat, soil treatment, reserve area, signs of trouble and protection.",
   "h1": "Septic Drain Field (Leach Field) Anatomy: Gravel Trenches vs Chambers",
   "primary_keyword": "drain field",
   "volume": 2400,
@@ -1526,7 +1526,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/drain-field-leach-field",
   "cpc": null
@@ -1661,8 +1661,8 @@
  },
  "well-anatomy.dc.html": {
   "url": "/well-water/private-well-anatomy",
-  "meta_title": "Private Well Anatomy: Casing, Screen, Pitless & Cap",
-  "meta_description": "The parts of a drilled private well — casing, grout seal, screen, pitless adapter, well cap and pump — and how each protects your water.",
+  "meta_title": "How Does a Well Work? Private Well Parts Explained",
+  "meta_description": "How a private well works: casing, grout seal, screen, submersible pump, pitless adapter, well cap, pressure tank and switch, with a diagram.",
   "h1": "Private Water Well Anatomy: Casing, Grout, Screen, Pitless Adapter and Cap",
   "primary_keyword": "how does a well work",
   "volume": 2400,
@@ -1670,7 +1670,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/private-well-anatomy",
   "cpc": null
@@ -1853,8 +1853,8 @@
  },
  "well-annual-inspection.dc.html": {
   "url": "/well-water/annual-well-inspection-checklist",
-  "meta_title": "Annual Private Well Inspection & Testing Checklist",
-  "meta_description": "A yearly private well checklist: wellhead, cap, pump cycling, pressure tank, treatment equipment, records and the CDC annual water tests.",
+  "meta_title": "Annual Well Inspection Checklist for Homeowners",
+  "meta_description": "A yearly private well checklist: wellhead and cap, surroundings, pump cycling, pressure tank, treatment equipment, CDC water tests and records.",
   "h1": "Annual Private Well Inspection Checklist and Testing Schedule",
   "primary_keyword": "well inspection",
   "volume": 2400,
@@ -1862,7 +1862,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/annual-well-inspection-checklist",
   "cpc": 6.96
@@ -2045,8 +2045,8 @@
  },
  "filt-resin.dc.html": {
   "url": "/water-filtration/water-softener-resin",
-  "meta_title": "Water Softener Resin: Cleaning & Replacement Guide",
-  "meta_description": "What fouls softener resin — iron, manganese, chlorine and sediment — how resin cleaners are used, and when the resin bed needs replacing.",
+  "meta_title": "Water Softener Resin: Life, Cleaning and Replacement",
+  "meta_description": "Water softener resin explained: how long it lasts, iron fouling vs chlorine damage, resin cleaners, signs of failure, and replacement steps.",
   "h1": "Water Softener Resin: Cleaning, Fouling and Replacement",
   "primary_keyword": "water softener resin",
   "volume": 2400,
@@ -2054,7 +2054,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softener-resin",
   "cpc": null
@@ -3058,7 +3058,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/springwell",
   "cpc": null
@@ -3852,8 +3852,8 @@
  },
  "sep-distribution-box.dc.html": {
   "url": "/septic/septic-distribution-box",
-  "meta_title": "Septic Distribution Box: Function & Problems",
-  "meta_description": "What a septic distribution box does, how a tilted or clogged D-box overloads part of the drain field, warning signs and what a professional checks.",
+  "meta_title": "Septic Distribution Box: Job, Problems and Repair",
+  "meta_description": "What a septic distribution box (D-box) does, how it splits effluent to drain field lines, signs of a tilted or broken box, flow levelers, inspection and repair.",
   "h1": "Septic Distribution Box (D-Box): What It Does and Signs of Trouble",
   "primary_keyword": "septic distribution box",
   "volume": 2400,
@@ -3861,7 +3861,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-distribution-box"
  },
@@ -4056,7 +4056,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/how-long-does-a-water-softener-last"
  },
@@ -4476,7 +4476,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/pvc-drain-pipe-sizes"
  },
@@ -4566,7 +4566,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/main-sewer-line-clog"
  },
@@ -5016,7 +5016,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/replacing-a-well-pressure-tank"
  },
@@ -5382,8 +5382,8 @@
  },
  "wq-surface-water.dc.html": {
   "url": "/water-quality/surface-water-vs-groundwater",
-  "meta_title": "Surface Water vs Groundwater (and What Runoff Is)",
-  "meta_description": "What surface water and runoff are, how they differ from groundwater, where US drinking water comes from (USGS), and why treatment differs by source.",
+  "meta_title": "Surface Water vs Groundwater: Differences Explained",
+  "meta_description": "Surface water vs groundwater: where each comes from, how they connect, typical quality differences, treatment needs, and why it matters for wells and utilities.",
   "h1": "Surface Water vs Groundwater: Runoff, Sources and Treatment",
   "primary_keyword": "explain surface water",
   "volume": 2400,
@@ -5391,7 +5391,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/surface-water-vs-groundwater"
  },
@@ -5466,7 +5466,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/find-a-certified-water-testing-lab"
  },
@@ -5586,7 +5586,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/samsung-refrigerator-filters"
  },

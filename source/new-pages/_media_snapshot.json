@@ -886,5 +886,144 @@
  ],
  "home-small-water-heaters.dc.html": [],
  "home-plumbing-vents.dc.html": [],
- "sep-holding-tanks.dc.html": []
+ "sep-holding-tanks.dc.html": [],
+ "home-pvc-drain-pipe-sizes.dc.html": [],
+ "brand-samsung-filter.dc.html": [],
+ "brand-springwell.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/whole-house-water-filtration-system-sediment-carbon.webp",
+   "alt": "Whole-house water filtration system: main shut-off, sediment pre-filter, carbon filter tank, post-filter and bypass valves",
+   "caption": "A typical whole-house filtration layout where the main line enters the home.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "prob-low-water-pressure.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/3ffc3ec585ccb9a80cd12d3cb9793d61",
+   "alt": "Weak trickle of water from a showerhead in a bathroom. Labels: Showerhead, Weak, broken spray.",
+   "caption": "Weak trickle of water from a showerhead in a bathroom. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "Where the gauge and pressure switch sit on a private well system. Read the gauge; leave the switch cover closed."
+  }
+ ],
+ "filt-resin.dc.html": [],
+ "well-annual-inspection.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/annual-well-inspection-checklist-diagram.webp",
+   "alt": "Annual well inspection checklist: well cap sealed, casing above grade, ground slopes away, pressure tank check, yearly water test",
+   "caption": "Five things to check on a private well every year.",
+   "w": 1536,
+   "h": 440
+  }
+ ],
+ "wq-surface-water.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Recharge, water table and aquifers."
+  }
+ ],
+ "soft-lifespan.dc.html": [],
+ "sep-drain-field-anatomy.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/79b412e58050b8a93cad599edad39559",
+   "alt": "Healthy grass lawn over a septic drain field with marker flags, rural home in background. Labels: Drain field trenches, Marker flags.",
+   "caption": "Healthy grass lawn over a septic drain field with marker flags, rural home in background. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+   "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+   "caption": "Gravel trench vs gravelless chamber — original schematic, not to scale."
+  },
+  {
+   "t": "image",
+   "src": "/images/house-septic-drain-field-diagram.webp",
+   "alt": "House sewer, septic tank and drain field laid out in order of flow",
+   "caption": "House sewer, septic tank and drain field laid out in order of flow.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "well-anatomy.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+   "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+   "caption": "Original cross-section of a drilled private well, not to scale."
+  },
+  {
+   "t": "image",
+   "src": "/images/private-well-system-diagram-well-cap-casing-submersible-pump.webp",
+   "alt": "Private well system diagram: well cap, steel casing, pitless adapter, water table, submersible pump and pressure tank in the basement",
+   "caption": "How a private well delivers water: the submersible pump pushes water up the casing, through the pitless adapter and into the pressure tank.",
+   "w": 756,
+   "h": 425
+  }
+ ],
+ "well-tank-replacement.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "A working tank holds air above a diaphragm; a waterlogged tank has lost that cushion."
+  }
+ ],
+ "prob-ro-system-problems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Typical five-stage under-sink RO layout."
+  }
+ ],
+ "wq-find-lab.dc.html": [],
+ "sep-distribution-box.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/7867bda1d7f767ff89db9a14c3a12b63",
+   "alt": "Open concrete septic distribution box with outlet pipes in an excavated trench, dry and clean, construction site. Labels: Distribution box, From septic tank, To drain-field lines.",
+   "caption": "Open concrete septic distribution box with outlet pipes in an excavated trench, dry and clean, construction site. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "The D-box sits between the outlet pipe and the field lines."
+  },
+  {
+   "t": "image",
+   "src": "/images/septic-distribution-box.webp",
+   "alt": "Level concrete distribution box feeding equal flow to the drain field lines",
+   "caption": "Level concrete distribution box feeding equal flow to the drain field lines.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-main-sewer-clog.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/main-sewer-line-clog-tree-roots-diagram.webp",
+   "alt": "Main sewer line clog: house lateral from the cleanout to the street sewer main, blocked by tree roots at a pipe joint",
+   "caption": "Tree roots entering a pipe joint are a common cause of a main sewer line clog between the house and the street.",
+   "w": 970,
+   "h": 545
+  }
+ ]
 }
