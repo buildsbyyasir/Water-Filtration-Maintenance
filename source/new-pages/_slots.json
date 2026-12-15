@@ -4606,5 +4606,221 @@
   "name": "gypsum-rock-sulfate-source",
   "alt": "Gypsum rock, a natural source of sulfate in groundwater",
   "brief": "Real-looking close-up: white gypsum crystals. No text."
+ },
+ {
+  "page": "wq-legionella.dc.html",
+  "url": "/water-quality/legionella-in-home-water",
+  "after": "Testing for Legionella",
+  "kind": "diagram",
+  "name": "legionella-growth-zones-home-plumbing",
+  "alt": "Where Legionella can grow in home plumbing: lukewarm water heater, dead legs, unused fixtures, showerheads, hot tubs",
+  "brief": "House plumbing sketch with risk zones highlighted and temperature bands. Mobile."
+ },
+ {
+  "page": "wq-legionella.dc.html",
+  "url": "/water-quality/legionella-in-home-water",
+  "after": "Higher-risk situations",
+  "kind": "image",
+  "name": "flushing-unused-shower-after-vacancy",
+  "alt": "Running an unused shower to flush stagnant water after a home has been empty",
+  "brief": "Real-looking photo: shower running in clean bathroom, door open for ventilation. No people."
+ },
+ {
+  "page": "wq-radium.dc.html",
+  "url": "/water-quality/radium-and-gross-alpha-in-water",
+  "after": "How to test for radium and gross alpha",
+  "kind": "diagram",
+  "name": "radium-removal-softener-and-ro",
+  "alt": "Radium removal options: ion-exchange softener removes radium with hardness; RO at the tap; disposal of regeneration water",
+  "brief": "Two system sketches with radium ions captured; note on brine discharge. Mobile stacked."
+ },
+ {
+  "page": "wq-radium.dc.html",
+  "url": "/water-quality/radium-and-gross-alpha-in-water",
+  "after": "How to test for radium and gross alpha",
+  "kind": "image",
+  "name": "deep-sandstone-aquifer-well-drilling",
+  "alt": "Well drilling into deep sandstone, a geology linked to naturally occurring radium",
+  "brief": "Real-looking photo: drill cuttings of reddish sandstone near rig. No people faces."
+ },
+ {
+  "page": "wq-chromium.dc.html",
+  "url": "/water-quality/chromium-6-in-drinking-water",
+  "after": "How to test for chromium-6",
+  "kind": "diagram",
+  "name": "chromium-3-vs-chromium-6",
+  "alt": "Chromium-3 vs chromium-6: forms in water, sources, and which treatments reduce each",
+  "brief": "Two-column comparison with ion icons, sources (natural vs industrial), treatment checkmarks (RO, ion exchange). Mobile."
+ },
+ {
+  "page": "wq-chromium.dc.html",
+  "url": "/water-quality/chromium-6-in-drinking-water",
+  "after": "How to test for chromium-6",
+  "kind": "image",
+  "name": "industrial-site-near-groundwater-monitoring-well",
+  "alt": "Groundwater monitoring well near an industrial site",
+  "brief": "Real-looking photo: small flush-mount monitoring well cover in grass by fence. No company names."
+ },
+ {
+  "page": "wq-pesticides.dc.html",
+  "url": "/water-quality/atrazine-and-pesticides-in-well-water",
+  "after": "How to test for pesticides",
+  "kind": "diagram",
+  "name": "pesticide-paths-to-private-wells",
+  "alt": "How pesticides reach private wells: application, runoff, infiltration through sandy soils, spills near wellhead, back-siphoning when mixing",
+  "brief": "Landscape section with arrows and a wellhead; inset of hose with backflow preventer. Mobile."
+ },
+ {
+  "page": "wq-pesticides.dc.html",
+  "url": "/water-quality/atrazine-and-pesticides-in-well-water",
+  "after": "How to test for pesticides",
+  "kind": "image",
+  "name": "farm-sprayer-near-rural-well",
+  "alt": "Agricultural sprayer in a field with a rural home and well in the background",
+  "brief": "Real-looking photo: tractor with boom sprayer, distant farmhouse. No people faces."
+ },
+ {
+  "page": "wq-fuel-solvents.dc.html",
+  "url": "/water-quality/benzene-tce-pce-solvents-in-water",
+  "after": "How to test for VOCs",
+  "kind": "diagram",
+  "name": "fuel-and-solvent-plume-to-well",
+  "alt": "Fuel and solvent contamination plume: leaking tank or spill, plume moving with groundwater toward a private well",
+  "brief": "Cross-section with underground tank, plume gradient, water table, well. Mobile."
+ },
+ {
+  "page": "wq-fuel-solvents.dc.html",
+  "url": "/water-quality/benzene-tce-pce-solvents-in-water",
+  "after": "How to test for VOCs",
+  "kind": "image",
+  "name": "gas-station-near-residential-area",
+  "alt": "Gas station near a residential neighborhood with homes on private wells",
+  "brief": "Real-looking photo: generic fuel station, houses beyond. No brand names."
+ },
+ {
+  "page": "wq-sodium.dc.html",
+  "url": "/water-quality/sodium-and-chloride-in-water",
+  "after": "How to test for sodium and chloride",
+  "kind": "diagram",
+  "name": "softener-sodium-added-by-hardness",
+  "alt": "Sodium added by a water softener rises with hardness: more grains per gallon removed means more sodium added",
+  "brief": "Simple bar graphic using the page’s stated factor; hardness levels on x-axis as variables. Mobile."
+ },
+ {
+  "page": "wq-sodium.dc.html",
+  "url": "/water-quality/sodium-and-chloride-in-water",
+  "after": "How to test for sodium and chloride",
+  "kind": "image",
+  "name": "potassium-chloride-softener-pellets-bag",
+  "alt": "Bag of potassium chloride water softener pellets as a sodium-free alternative",
+  "brief": "Real-looking photo: white pellets spilling from unbranded bag. No logos."
+ },
+ {
+  "page": "wq-heavy-metals.dc.html",
+  "url": "/water-quality/heavy-metals-in-drinking-water",
+  "after": "How to test for heavy metals",
+  "kind": "diagram",
+  "name": "heavy-metals-treatment-matrix",
+  "alt": "Heavy metals treatment matrix: lead, mercury, cadmium, barium, selenium, chromium vs RO, ion exchange, carbon block with certified claims",
+  "brief": "Grid with check marks only where typical; note “confirm certification”. Mobile stacked."
+ },
+ {
+  "page": "wq-heavy-metals.dc.html",
+  "url": "/water-quality/heavy-metals-in-drinking-water",
+  "after": "How to test for heavy metals",
+  "kind": "image",
+  "name": "lab-icp-metals-analysis-samples",
+  "alt": "Water samples in a laboratory rack ready for metals analysis",
+  "brief": "Real-looking photo: rack of small acidified sample tubes. No lab name."
+ },
+ {
+  "page": "wq-copper.dc.html",
+  "url": "/water-quality/copper-in-drinking-water",
+  "after": "How to test for copper",
+  "kind": "diagram",
+  "name": "copper-pipe-corrosion-low-ph",
+  "alt": "Copper pipe corrosion: low pH and aggressive water dissolve copper, causing pinholes and blue-green stains",
+  "brief": "Pipe cross-section with pitting, ion arrows into water, sink stain inset. Mobile."
+ },
+ {
+  "page": "wq-copper.dc.html",
+  "url": "/water-quality/copper-in-drinking-water",
+  "after": "How to test for copper",
+  "kind": "image",
+  "name": "pinhole-leak-copper-pipe-corrosion",
+  "alt": "Pinhole leak on a corroded copper water pipe with green deposits",
+  "brief": "Real-looking close-up: copper pipe with green crust and wet spot. No brand."
+ },
+ {
+  "page": "wq-uranium.dc.html",
+  "url": "/water-quality/uranium-in-well-water",
+  "after": "How to test for uranium",
+  "kind": "diagram",
+  "name": "uranium-in-granite-bedrock-wells",
+  "alt": "Uranium in private wells: granite and other bedrock release uranium into groundwater; anion exchange or RO treatment",
+  "brief": "Cross-section with granite bedrock, fractures, well; treatment icons at house. Mobile."
+ },
+ {
+  "page": "wq-uranium.dc.html",
+  "url": "/water-quality/uranium-in-well-water",
+  "after": "How to test for uranium",
+  "kind": "image",
+  "name": "granite-bedrock-outcrop",
+  "alt": "Granite bedrock outcrop, a geology linked to natural uranium in groundwater",
+  "brief": "Real-looking landscape photo: pink-gray granite boulders. No people."
+ },
+ {
+  "page": "wq-pfas-limits.dc.html",
+  "url": "/water-quality/pfas-drinking-water-limits",
+  "after": "How to test for PFAS",
+  "kind": "diagram",
+  "name": "pfas-parts-per-trillion-scale",
+  "alt": "Parts per trillion explained: how small 4 ppt is compared with ppm and ppb",
+  "brief": "Scale graphic stepping ppm → ppb → ppt with relatable analogy labels (generic). Mobile."
+ },
+ {
+  "page": "wq-pfas-limits.dc.html",
+  "url": "/water-quality/pfas-drinking-water-limits",
+  "after": "How to test for PFAS",
+  "kind": "image",
+  "name": "pfas-sample-bottles-no-teflon",
+  "alt": "PFAS water sample bottles from a lab kit on a clean counter",
+  "brief": "Real-looking photo: polypropylene bottles and nitrile gloves. No lab name."
+ },
+ {
+  "page": "wq-trihalomethanes.dc.html",
+  "url": "/water-quality/trihalomethanes-haa5-disinfection-byproducts",
+  "after": "How to test for disinfection byproducts",
+  "kind": "diagram",
+  "name": "disinfection-byproduct-formation",
+  "alt": "Disinfection byproduct formation: chlorine reacts with natural organic matter to form TTHM and HAA5",
+  "brief": "Reaction graphic: leaf/organic matter + chlorine → byproducts; utility plant to tap. Mobile."
+ },
+ {
+  "page": "wq-trihalomethanes.dc.html",
+  "url": "/water-quality/trihalomethanes-haa5-disinfection-byproducts",
+  "after": "How to test for disinfection byproducts",
+  "kind": "image",
+  "name": "water-treatment-plant-chlorine-contact-basin",
+  "alt": "Municipal water treatment plant basins",
+  "brief": "Real-looking photo: concrete treatment basins outdoors. No signage."
+ },
+ {
+  "page": "soft-best-water-softener.dc.html",
+  "url": "/water-filtration/best-water-softener",
+  "after": "Check local rules first",
+  "kind": "diagram",
+  "name": "choosing-a-water-softener-four-steps",
+  "alt": "Choosing a water softener in four steps: hardness and use, type, certification, long-term cost",
+  "brief": "Four numbered cards with icons. Mobile vertical."
+ },
+ {
+  "page": "soft-best-water-softener.dc.html",
+  "url": "/water-filtration/best-water-softener",
+  "after": "Check local rules first",
+  "kind": "image",
+  "name": "water-softener-sizing-hardness-test-and-calculator",
+  "alt": "Hardness test strip, notepad and calculator for sizing a water softener",
+  "brief": "Real-looking photo: strip, notes with “gpg” and calculator on counter. No brand."
  }
 ]

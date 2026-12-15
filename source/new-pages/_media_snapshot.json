@@ -1793,5 +1793,94 @@
    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
   }
- ]
+ ],
+ "wq-legionella.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-legionella.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-radium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-radium.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-chromium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-chromium.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-pesticides.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-pesticides.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-fuel-solvents.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-fuel-solvents.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-sodium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-sodium.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-heavy-metals.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-heavy-metals.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-copper.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-copper.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-uranium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-uranium.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-pfas-limits.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-pfas.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-trihalomethanes.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-trihalomethanes.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "soft-best-water-softener.dc.html": []
 }

@@ -30981,5 +30981,1819 @@
   ],
   "proTitle": "Find a state-certified laboratory",
   "proCta": "Find a certified lab"
+ },
+ "wq-legionella.dc.html": {
+  "h1": "Legionella in Home Water Systems: Where It Grows and How to Prevent It",
+  "lead": "Legionella is a bacterium that lives naturally in fresh water. It becomes a problem when it multiplies in building plumbing and people breathe in small droplets — from showers, hot tubs or humidifiers — that contain it.",
+  "answer": "EPA sets a treatment-technique standard for Legionella in public water with a health goal of zero. In homes, Legionella grows best in warm water (about 77–113 °F) that sits still. Keep the water heater hot enough to limit growth, use anti-scald mixing valves where needed, flush unused taps and showerheads weekly, and clean devices that make mist.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "EPA standard for public water",
+      "Treatment technique; MCLG zero"
+     ],
+     [
+      "Disease",
+      "Legionnaires’ disease (pneumonia) and Pontiac fever"
+     ],
+     [
+      "How people are exposed",
+      "Breathing in contaminated mist or aspirating water — not by drinking it normally"
+     ],
+     [
+      "Growth range (CDC)",
+      "About 77–113 °F (25–45 °C)"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Where Legionella can grow in a home"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Water heaters set low, or with heavy sediment in the bottom of the tank",
+     "Pipes that serve guest bathrooms or fixtures that sit unused for weeks",
+     "Showerheads and faucet aerators with biofilm",
+     "Hot tubs and whirlpool baths that are not disinfected and maintained",
+     "Room humidifiers and decorative fountains filled with tap water"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-legionella.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Practical prevention"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Hot water: many guidelines advise storing hot water at 140 °F (60 °C) or higher and delivering it through thermostatic mixing valves so taps stay at a safe temperature. Water at 140 °F can scald quickly — protect children and older adults.",
+     "Flush taps and showers that have not been used for a week or more, running hot and cold water for several minutes with good ventilation.",
+     "Clean and descale showerheads and aerators; replace them if they are heavily scaled.",
+     "Drain sediment from the water heater as its manual directs.",
+     "Follow the maker’s cleaning schedule for hot tubs, humidifiers and fountains."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "When to get help:",
+    "text": "if someone in the home is diagnosed with Legionnaires’ disease, contact your local health department. Do not attempt to super-chlorinate household plumbing yourself; a licensed plumber or water-treatment professional should handle remediation."
+   },
+   {
+    "t": "h2",
+    "text": "Testing for Legionella"
+   },
+   {
+    "t": "p",
+    "text": "Routine Legionella testing is not usually recommended for single-family homes. Testing makes sense during an investigation directed by a health department or in larger buildings with a water management program. If you do test, use a laboratory accredited for Legionella culture and follow its sampling instructions exactly."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I get Legionnaires’ disease from drinking tap water?",
+    "a": "Normal drinking is not the usual route. Infection happens when contaminated droplets are breathed in, or when water goes down the wrong way into the lungs."
+   },
+   {
+    "q": "Do water filters prevent Legionella?",
+    "a": "Point-of-use filters are not a substitute for keeping hot water hot and plumbing flushed. Filters that are not changed can harbor bacteria themselves."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "CDC — Legionella (Legionnaires’ disease and Pontiac fever): Causes and prevention",
+   "CDC — Controlling Legionella in potable water systems",
+   "ASHRAE Standard 188 — Legionellosis: risk management for building water systems"
+  ],
+  "tools": [
+   {
+    "label": "Water heater maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   },
+   {
+    "label": "Anode rod checker",
+    "href": "tool-anode-rod.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Bacteria in drinking water",
+    "href": "wq-microbiology.dc.html"
+   },
+   {
+    "label": "Water heater maintenance",
+    "href": "home-wh-maintenance.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get local quotes"
+ },
+ "wq-radium.dc.html": {
+  "h1": "Radium and Gross Alpha in Drinking Water: What the Results Mean",
+  "lead": "Radionuclide tests can look confusing because they are reported in picocuries per liter rather than milligrams. This guide explains the three federal radionuclide standards and what to do if a well result is high.",
+  "answer": "EPA limits combined radium-226 and radium-228 to 5 pCi/L, gross alpha particle activity to 15 pCi/L, and beta particle and photon emitters to 4 millirem per year. Radium behaves like calcium, so a properly regenerated ion-exchange water softener and reverse osmosis both reduce it.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Radionuclide",
+     "EPA MCL"
+    ],
+    "rows": [
+     [
+      "Radium-226 + radium-228 (combined)",
+      "5 pCi/L"
+     ],
+     [
+      "Gross alpha particle activity",
+      "15 pCi/L"
+     ],
+     [
+      "Beta particles and photon emitters",
+      "4 millirem/year"
+     ],
+     [
+      "Uranium",
+      "30 µg/L"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What each number measures"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Gross alpha is a screening test: it adds up alpha radiation from all sources. A high result tells the lab which specific tests to run next.",
+     "Radium-226 and radium-228 come from the natural decay of uranium and thorium in rock. Deep sandstone aquifers in parts of the Midwest and some coastal plain aquifers are known for elevated radium.",
+     "Beta and photon emitters are mostly a concern near specific industrial or nuclear sites and rarely in household wells."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-radium.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Reducing radium at home"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Ion-exchange softener",
+      "t": "Cation resin exchanges radium along with hardness. Softeners certified to NSF/ANSI 44 can carry a radium-226/228 reduction claim; regeneration must keep up with hardness or radium breaks through."
+     },
+     {
+      "h": "Reverse osmosis",
+      "t": "Point-of-use RO certified to NSF/ANSI 58 can list radium reduction for drinking and cooking water."
+     },
+     {
+      "h": "Radon is different",
+      "t": "Radon is a gas produced by radium; it needs aeration or granular activated carbon, not a softener. Test for it separately."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Brine and media disposal:",
+    "text": "softener backwash and spent media hold the radium that was removed. Your state may have guidance for discharging softener brine from radium-treating systems; ask the installer."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for radium and gross alpha"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Collect samples exactly as the lab instructs — radionuclide samples are usually preserved with acid and have holding-time limits.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a picocurie?",
+    "a": "A picocurie (pCi) is a measure of radioactivity — about 2.2 radioactive decays per minute. The limits are set per liter of water."
+   },
+   {
+    "q": "Does a softener remove uranium too?",
+    "a": "Not reliably. Uranium in groundwater usually forms negatively charged complexes, which need anion exchange or RO."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Radionuclides Rule: A Quick Reference Guide",
+   "USGS — Radium in groundwater of the United States",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings",
+   "US EPA — Private Drinking Water Wells"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Uranium in well water",
+    "href": "wq-uranium.dc.html"
+   },
+   {
+    "label": "Radon and VOCs in well water",
+    "href": "wq-radon-voc.dc.html"
+   },
+   {
+    "label": "How ion-exchange softening works",
+    "href": "tr-ion-exchange-softening.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-chromium.dc.html": {
+  "h1": "Chromium-6 (Hexavalent Chromium) in Drinking Water",
+  "lead": "Chromium exists in water mainly in two forms. Trivalent chromium (chromium-3) is a nutrient in small amounts; hexavalent chromium (chromium-6) is the more toxic form and the one people usually mean when they worry about chromium in tap water.",
+  "answer": "The federal limit covers total chromium at 0.1 mg/L (100 µg/L); there is no separate federal limit for chromium-6. California set a state limit of 10 µg/L for hexavalent chromium in 2024. Reverse osmosis certified for chromium reduction and strong-base anion exchange reduce chromium-6.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Standard",
+     "Level"
+    ],
+    "rows": [
+     [
+      "Total chromium — EPA MCL and MCLG",
+      "0.1 mg/L (100 µg/L)"
+     ],
+     [
+      "Hexavalent chromium — California MCL",
+      "10 µg/L (0.010 mg/L)"
+     ],
+     [
+      "Health effects listed by EPA (total chromium)",
+      "Allergic dermatitis"
+     ],
+     [
+      "Common sources",
+      "Steel and pulp mill discharge; erosion of natural deposits"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Where chromium-6 comes from"
+   },
+   {
+    "t": "p",
+    "text": "Some chromium-6 is natural, released from certain volcanic and serpentine rocks into groundwater, especially in parts of the western United States. Industrial uses — chrome plating, leather tanning, wood treatment and cooling towers — have also caused local groundwater contamination. Because the federal standard counts both forms together, a utility can meet the 100 µg/L limit while still reporting measurable chromium-6 in its unregulated-contaminant data."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-chromium.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Total chromium vs chromium-6 tests"
+   },
+   {
+    "t": "p",
+    "text": "Ask the lab specifically for hexavalent chromium (EPA Method 218.7 is the method used for low-level drinking water monitoring) if that is your concern. A total chromium test alone cannot tell you how much is in the hexavalent form."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Check the NSF/ANSI 58 listing for hexavalent and trivalent chromium reduction."
+     },
+     {
+      "h": "Strong-base anion exchange",
+      "t": "Chromium-6 is present as a negatively charged chromate ion, which anion resin removes; used for whole-house treatment."
+     },
+     {
+      "h": "Not effective",
+      "t": "Standard pitcher carbon and sediment filters are not designed to remove chromium-6 unless their listing says so."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to test for chromium-6"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "City customers can also check EPA’s Unregulated Contaminant Monitoring Rule (UCMR 3) results, which included chromium-6 for large systems.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is there a federal chromium-6 limit?",
+    "a": "No. The federal standard is for total chromium. Check your state; California has a hexavalent chromium limit of 10 µg/L."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Chromium in drinking water",
+   "California State Water Resources Control Board — Hexavalent chromium MCL (2024)",
+   "US EPA — Unregulated Contaminant Monitoring Rule 3 data",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "MCL vs SMCL explained",
+    "href": "wq-mcl-vs-smcl.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-pesticides.dc.html": {
+  "h1": "Atrazine and Other Pesticides in Well Water",
+  "lead": "Wells in farm country can pick up herbicides and insecticides that are applied to nearby fields, especially shallow wells, wells with damaged casings and wells close to mixing and loading areas.",
+  "answer": "EPA limits atrazine to 0.003 mg/L (3 µg/L), simazine to 0.004 mg/L, alachlor to 0.002 mg/L, 2,4-D to 0.07 mg/L and glyphosate to 0.7 mg/L. Activated carbon certified to NSF/ANSI 53 for the specific pesticide, or reverse osmosis with carbon stages, reduces most of them.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Pesticide",
+     "EPA MCL",
+     "Health effect listed by EPA"
+    ],
+    "rows": [
+     [
+      "Atrazine",
+      "0.003 mg/L",
+      "Cardiovascular system or reproductive problems"
+     ],
+     [
+      "Simazine",
+      "0.004 mg/L",
+      "Problems with blood"
+     ],
+     [
+      "Alachlor",
+      "0.002 mg/L",
+      "Eye, liver, kidney or spleen problems; anemia; increased cancer risk"
+     ],
+     [
+      "2,4-D",
+      "0.07 mg/L",
+      "Kidney, liver or adrenal gland problems"
+     ],
+     [
+      "Glyphosate",
+      "0.7 mg/L",
+      "Kidney problems; reproductive difficulties"
+     ],
+     [
+      "Carbofuran",
+      "0.04 mg/L",
+      "Problems with blood, nervous or reproductive system"
+     ],
+     [
+      "Lindane",
+      "0.0002 mg/L",
+      "Liver or kidney problems"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Lowering the risk at the wellhead"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep pesticide mixing, loading and storage well away from the well and downhill of it.",
+     "Make sure the casing extends above grade, the cap is sealed and the ground slopes away.",
+     "Plug abandoned wells on the property — they are direct paths to the aquifer.",
+     "Install backflow prevention on any hose used to fill a sprayer."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-pesticides.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment"
+   },
+   {
+    "t": "p",
+    "text": "Granular or block activated carbon adsorbs most organic pesticides. NSF/ANSI 53 listings name the specific chemicals tested — atrazine and 2,4-D are commonly listed. Reverse osmosis systems rely on their carbon stages for these compounds. Whole-house carbon is an option when levels are high enough that you want treated water at every tap."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for pesticides"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Pesticide panels vary. Tell the lab which crops are grown nearby so it can choose the right method (EPA Method 525.3 covers many herbicides).",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need to test every year?",
+    "a": "Test after you buy the property, then when land use around the well changes, after flooding, or if nitrate results rise — nitrate often travels with farm chemicals."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Private Drinking Water Wells",
+   "USGS — Pesticides in groundwater (National Water-Quality Assessment)",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings",
+   "CDC — Private Water Systems: testing and treatment"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Nitrate in water",
+    "href": "wq-nitrate.dc.html"
+   },
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Annual well inspection",
+    "href": "well-annual-inspection.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-fuel-solvents.dc.html": {
+  "h1": "Benzene, TCE, PCE and Other Fuel and Solvent VOCs in Drinking Water",
+  "lead": "Volatile organic compounds (VOCs) from gasoline, degreasers and dry-cleaning fluids can reach groundwater from leaking underground tanks, spills and old disposal sites. Many are regulated because they raise cancer risk with long-term exposure.",
+  "answer": "EPA limits benzene, trichloroethylene (TCE), tetrachloroethylene (PCE) and carbon tetrachloride to 0.005 mg/L each and vinyl chloride to 0.002 mg/L, with health goals of zero. Activated carbon certified for VOC reduction (NSF/ANSI 53) and aeration systems remove most of them; because they evaporate from hot water, whole-house treatment protects against breathing them in during showers.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "VOC",
+     "EPA MCL",
+     "Typical source"
+    ],
+    "rows": [
+     [
+      "Benzene",
+      "0.005 mg/L",
+      "Gasoline; leaking fuel tanks; landfills"
+     ],
+     [
+      "Toluene",
+      "1 mg/L",
+      "Petroleum products"
+     ],
+     [
+      "Ethylbenzene",
+      "0.7 mg/L",
+      "Petroleum products"
+     ],
+     [
+      "Xylenes (total)",
+      "10 mg/L",
+      "Petroleum and chemical products"
+     ],
+     [
+      "Trichloroethylene (TCE)",
+      "0.005 mg/L",
+      "Metal degreasing"
+     ],
+     [
+      "Tetrachloroethylene (PCE)",
+      "0.005 mg/L",
+      "Dry cleaners; factories"
+     ],
+     [
+      "Carbon tetrachloride",
+      "0.005 mg/L",
+      "Chemical plants"
+     ],
+     [
+      "Vinyl chloride",
+      "0.002 mg/L",
+      "Breakdown of TCE and PCE; leaching from some PVC pipe"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "MTBE and other fuel additives"
+   },
+   {
+    "t": "p",
+    "text": "MTBE, once added to gasoline, has no federal MCL. EPA’s advisory sets 20–40 µg/L as the range where most people can taste or smell it. Some states have their own limits. Because MTBE moves quickly in groundwater, wells near old fuel releases are sometimes tested for it along with benzene."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-fuel-solvents.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Whole-house activated carbon",
+      "t": "Adsorbs most VOCs before water reaches showers and taps. Larger beds and slower flow give more contact time."
+     },
+     {
+      "h": "Aeration (air stripping)",
+      "t": "Bubbles air through water to move VOCs into air that is vented outside; used for higher levels and for radon."
+     },
+     {
+      "h": "Point-of-use carbon or RO",
+      "t": "Protects drinking water only; check the NSF/ANSI 53 listing for VOC reduction."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "If a spill or leaking tank is suspected:",
+    "text": "contact your state environmental agency. Many states run programs that test nearby wells and provide treatment or bottled water when a responsible party is identified."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for VOCs"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Ask for a VOC panel by EPA Method 524.2 or 524.4; samples are collected with no air bubbles in special vials.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I smell benzene in water?",
+    "a": "Sometimes, as a gasoline odor, but harmful levels can be below what you can smell. Only a lab test tells you."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Drinking Water Advisory: Consumer Acceptability Advice on MTBE",
+   "US EPA — Private Drinking Water Wells",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings",
+   "US EPA — Underground Storage Tanks program"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Radon and VOCs in well water",
+    "href": "wq-radon-voc.dc.html"
+   },
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Whole-house vs point-of-use",
+    "href": "tr-whole-house-vs-pou.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-sodium.dc.html": {
+  "h1": "Sodium and Chloride in Drinking Water: Limits and Softener Salt",
+  "lead": "Sodium and chloride reach water from road salt, sea-water intrusion, natural deposits and water softeners. Neither has an enforceable federal health limit, but both matter for taste, corrosion and people on salt-restricted diets.",
+  "answer": "EPA’s advisory guidance is 20 mg/L of sodium for people on a 500 mg/day restricted-sodium diet, and 30–60 mg/L as the range where many people start to taste it. Chloride has a secondary standard of 250 mg/L for salty taste. An ion-exchange softener adds roughly 8 mg/L of sodium for every grain per gallon of hardness it removes.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Reference",
+     "Level"
+    ],
+    "rows": [
+     [
+      "Sodium — EPA drinking water advisory",
+      "20 mg/L for people on 500 mg/day sodium-restricted diets"
+     ],
+     [
+      "Sodium — taste (EPA advisory)",
+      "30–60 mg/L"
+     ],
+     [
+      "Chloride — EPA secondary standard",
+      "250 mg/L"
+     ],
+     [
+      "Sodium added by softening (approx.)",
+      "About 7.5–8 mg/L per gpg of hardness removed"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How much sodium a softener really adds"
+   },
+   {
+    "t": "p",
+    "text": "Softening swaps calcium and magnesium for sodium. Water with 15 grains per gallon of hardness picks up about 120 mg/L of sodium after softening. Drinking two liters of that water adds about 240 mg of sodium a day — small next to typical food intake, but worth discussing with a doctor if you are on a strict low-sodium diet."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-sodium.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Ways to cut sodium from softened water"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Unsoftened drinking tap",
+      "t": "Plumb the kitchen cold tap before the softener."
+     },
+     {
+      "h": "Reverse osmosis",
+      "t": "An under-sink RO system removes most sodium from drinking water."
+     },
+     {
+      "h": "Potassium chloride",
+      "t": "Replaces sodium with potassium in the brine; costs more and may need a higher salt setting. People with kidney disease should ask their doctor about potassium."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Rising chloride and road salt"
+   },
+   {
+    "t": "p",
+    "text": "USGS studies in the northern US have found chloride rising in streams and shallow groundwater near roads where de-icing salt is used. High chloride makes water taste salty and can increase corrosion of pipes and fittings, which in turn can raise lead and copper at the tap."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for sodium and chloride"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Sodium and chloride are inexpensive tests and are often part of a basic mineral panel.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is softened water safe for babies?",
+    "a": "Many pediatric and public health sources suggest using unsoftened or RO water for infant formula because of the added sodium. Ask your pediatrician."
+   }
+  ],
+  "sources": [
+   "US EPA — Drinking Water Advisory: Consumer Acceptability Advice and Health Effects Analysis on Sodium (2003)",
+   "US EPA — Secondary Drinking Water Standards: Guidance for Nuisance Chemicals",
+   "USGS — Chloride and road salt in groundwater and streams",
+   "Water Quality Association — sodium in softened water"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Softener salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hard water explained",
+    "href": "wq-hardness.dc.html"
+   },
+   {
+    "label": "Salt-free conditioner vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-heavy-metals.dc.html": {
+  "h1": "Heavy Metals in Drinking Water: Mercury, Cadmium, Barium, Selenium and More",
+  "lead": "Lead, arsenic and copper get the most attention, but EPA also regulates several other metals. Most come from natural rock, mining, industry or corroding galvanized pipe, and most are uncommon in household water — which is why a lab test, not a guess, should decide whether you need treatment.",
+  "answer": "EPA’s limits are: mercury 0.002 mg/L, cadmium 0.005 mg/L, barium 2 mg/L, selenium 0.05 mg/L, antimony 0.006 mg/L, beryllium 0.004 mg/L and thallium 0.002 mg/L. Reverse osmosis certified to NSF/ANSI 58 reduces most dissolved metals; check each product’s listing for the specific metal.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Metal",
+     "EPA MCL",
+     "Health effect listed by EPA",
+     "Common sources"
+    ],
+    "rows": [
+     [
+      "Mercury (inorganic)",
+      "0.002 mg/L",
+      "Kidney damage",
+      "Natural erosion; refineries, factories, landfills, cropland runoff"
+     ],
+     [
+      "Cadmium",
+      "0.005 mg/L",
+      "Kidney damage",
+      "Corrosion of galvanized pipe; batteries and paints; natural erosion"
+     ],
+     [
+      "Barium",
+      "2 mg/L",
+      "Increased blood pressure",
+      "Drilling waste; metal refineries; natural erosion"
+     ],
+     [
+      "Selenium",
+      "0.05 mg/L",
+      "Hair or nail loss; numbness; circulatory problems",
+      "Refineries and mines; natural erosion"
+     ],
+     [
+      "Antimony",
+      "0.006 mg/L",
+      "Increased blood cholesterol; decreased blood sugar",
+      "Refineries; fire retardants; ceramics; solder"
+     ],
+     [
+      "Beryllium",
+      "0.004 mg/L",
+      "Intestinal lesions",
+      "Metal refineries; coal-burning; aerospace and defense industries"
+     ],
+     [
+      "Thallium",
+      "0.002 mg/L",
+      "Hair loss; blood changes; kidney, intestine or liver problems",
+      "Ore processing; electronics, glass and drug factories"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Which homes should test for these metals"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Private wells near current or former mines, smelters, coal ash sites or landfills",
+     "Wells in areas where your state survey has mapped natural selenium or barium",
+     "Older homes with galvanized steel pipe (cadmium and zinc can come from the coating)",
+     "Any home where a utility CCR shows one of these metals detected"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-heavy-metals.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment by metal"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis (NSF/ANSI 58)",
+      "t": "Listings commonly include barium, cadmium, selenium and other dissolved metals. The most broadly effective point-of-use choice."
+     },
+     {
+      "h": "Carbon block (NSF/ANSI 53)",
+      "t": "Some listings include mercury reduction; carbon is not a general metals filter."
+     },
+     {
+      "h": "Water softener (NSF/ANSI 44)",
+      "t": "Cation exchange can reduce barium; check the listing."
+     },
+     {
+      "h": "Distillation (NSF/ANSI 62)",
+      "t": "Leaves dissolved metals behind in the boiling chamber; slow but effective for drinking water."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to test for heavy metals"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Ask for an ICP-MS metals panel, which measures many metals from one sample at low levels.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do Brita-style pitchers remove heavy metals?",
+    "a": "Some pitcher filters are certified for lead, mercury or cadmium. Check the listing for each metal rather than relying on the box’s summary."
+   },
+   {
+    "q": "Does boiling remove metals?",
+    "a": "No. Boiling concentrates dissolved metals as water evaporates."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings",
+   "US EPA — Private Drinking Water Wells",
+   "USGS — Trace elements in groundwater of the United States"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Arsenic in water",
+    "href": "wq-arsenic.dc.html"
+   },
+   {
+    "label": "Copper in drinking water",
+    "href": "wq-copper.dc.html"
+   },
+   {
+    "label": "Water distillation",
+    "href": "tr-distillation.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-copper.dc.html": {
+  "h1": "Copper in Drinking Water: Sources, Limits and How to Fix It",
+  "lead": "Most copper in tap water comes from the home’s own copper pipes and brass fittings, not from the water source. Water that is acidic, soft or very warm dissolves more of it.",
+  "answer": "EPA’s action level for copper is 1.3 mg/L at the tap, and its secondary (taste and staining) standard is 1.0 mg/L. Short-term high exposure can cause stomach upset; long-term exposure above the action level can affect the liver and kidneys. Blue-green stains on fixtures are the classic sign. Fix the cause — usually low pH — and use certified RO or a filter listed for copper for drinking water meanwhile.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Standard",
+     "Level"
+    ],
+    "rows": [
+     [
+      "EPA action level (Lead and Copper Rule)",
+      "1.3 mg/L"
+     ],
+     [
+      "EPA MCLG",
+      "1.3 mg/L"
+     ],
+     [
+      "EPA secondary standard",
+      "1.0 mg/L (taste, staining)"
+     ],
+     [
+      "Health effects listed by EPA",
+      "Short-term gastrointestinal distress; liver or kidney damage with long-term exposure"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs of copper corrosion"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Blue-green stains under faucets, in tubs and around drains",
+     "A metallic or bitter taste, strongest in the first water of the morning",
+     "Pinhole leaks in copper pipe",
+     "Light-colored hair turning slightly green after washing with well water"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-copper.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Why copper dissolves"
+   },
+   {
+    "t": "p",
+    "text": "Copper corrosion speeds up when pH is below about 7, when water is very low in hardness and alkalinity, when it carries dissolved carbon dioxide, and when it sits in pipes for hours. New plumbing also releases more copper until a protective scale forms. Private wells with acidic water are the most common case; public systems adjust pH and add corrosion inhibitors under the Lead and Copper Rule."
+   },
+   {
+    "t": "h2",
+    "text": "Fixes, from cause to tap"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Raise pH (wells)",
+      "t": "An acid-neutralizing calcite filter or a soda-ash feed raises pH so water stops attacking the pipes."
+     },
+     {
+      "h": "Flush standing water",
+      "t": "Run cold water until it feels colder before drinking or cooking after water has sat overnight."
+     },
+     {
+      "h": "Point-of-use treatment",
+      "t": "Reverse osmosis certified to NSF/ANSI 58 can list copper reduction; use it for drinking water while the cause is fixed."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to test for copper"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Take a first-draw sample — the first liter from a tap that has not run for at least 6 hours — because that shows the worst-case copper from your plumbing. Many labs test copper and lead together.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is copper in water dangerous?",
+    "a": "Copper is a needed nutrient, but too much causes nausea and, over the long term, can harm the liver and kidneys — especially for people with Wilson’s disease."
+   },
+   {
+    "q": "Will a water softener cause copper corrosion?",
+    "a": "Softened water can be more corrosive than hard water in some homes. Test pH and copper if you see new blue-green staining after installing a softener."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Lead and Copper Rule",
+   "US EPA — Secondary Drinking Water Standards: Guidance for Nuisance Chemicals",
+   "CDC — Private Water Systems: testing and treatment",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   },
+   {
+    "label": "Acid neutralizer filters",
+    "href": "filt-acid-neutralizer.dc.html"
+   },
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-uranium.dc.html": {
+  "h1": "Uranium in Well Water: Health Limit, Testing and Removal",
+  "lead": "Uranium is a naturally occurring element in granite and other rocks. Groundwater that moves through those formations can dissolve it, which is why some private wells carry levels above the federal limit for public water.",
+  "answer": "EPA’s limit for uranium in public water is 30 µg/L (micrograms per liter), with a health goal of zero. Long-term exposure can damage the kidneys and raises cancer risk. Private wells in areas with uranium-bearing rock should be tested by a certified lab; reverse osmosis and strong-base anion exchange are the treatment methods used to remove it.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Standard",
+     "Level"
+    ],
+    "rows": [
+     [
+      "EPA MCL (public water)",
+      "30 µg/L"
+     ],
+     [
+      "EPA MCLG (health goal)",
+      "0"
+     ],
+     [
+      "Health effects listed by EPA",
+      "Increased cancer risk; kidney toxicity"
+     ],
+     [
+      "Common source",
+      "Erosion of natural deposits"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Why uranium shows up in private wells"
+   },
+   {
+    "t": "p",
+    "text": "Uranium is chemically toxic to the kidneys as well as weakly radioactive. It dissolves most readily in groundwater that is oxygen-rich and carries bicarbonate, and it is often found together with radium and radon. Because private wells are not regulated under the Safe Drinking Water Act, the owner is the only one who will find out whether a well is affected — the public-water limit is the benchmark to compare against."
+   },
+   {
+    "t": "p",
+    "text": "State geological surveys and health departments publish maps of areas where uranium has been found in wells. Your county health department can tell you whether neighbors’ wells have tested high, which is a strong signal to test yours."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-uranium.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis (point of use)",
+      "t": "Treats drinking and cooking water at one tap. Confirm with the maker that the membrane has performance data for uranium."
+     },
+     {
+      "h": "Strong-base anion exchange (whole house)",
+      "t": "Uranium in most well water is present as a negatively charged carbonate complex, which anion resin captures. Spent resin can concentrate radioactivity — follow the installer’s disposal guidance."
+     },
+     {
+      "h": "Not effective alone",
+      "t": "Standard carbon filters, sediment filters and boiling do not remove uranium. A water softener’s cation resin is not designed for it."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Retest after installing treatment:",
+    "text": "test treated water a few weeks after start-up and then on the schedule your installer or lab recommends, so you know the system is still working."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for uranium"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Many labs offer uranium alone or a radionuclide panel (gross alpha, radium-226/228, uranium). If gross alpha is above 15 pCi/L, follow up with uranium and radium tests.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is uranium in water radioactive enough to worry about?",
+    "a": "At typical well concentrations the main concern is kidney toxicity, with a smaller added cancer risk from radiation. Both are reasons the limit is 30 µg/L."
+   },
+   {
+    "q": "Can I shower in water with uranium?",
+    "a": "Uranium is not absorbed well through skin and does not evaporate, so drinking and cooking water are the exposure routes to treat first."
+   },
+   {
+    "q": "How often should I test?",
+    "a": "Test once to establish a baseline. If uranium is detected, retest yearly and after any treatment change."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Radionuclides Rule",
+   "US EPA — Private Drinking Water Wells",
+   "USGS — Naturally occurring radionuclides in groundwater",
+   "CDC — Private Water Systems: testing and treatment"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Radium and gross alpha",
+    "href": "wq-radium.dc.html"
+   },
+   {
+    "label": "Radon and VOCs in well water",
+    "href": "wq-radon-voc.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "wq-find-lab.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-pfas-limits.dc.html": {
+  "h1": "PFAS in Drinking Water: EPA Limits for PFOA and PFOS and What Changed in 2026",
+  "lead": "PFAS are a large family of long-lasting industrial chemicals. In 2024 EPA set the first enforceable federal limits for six of them in drinking water. In May 2026 EPA proposed changes, so it helps to know which parts are in force and which are only proposed.",
+  "answer": "The enforceable limits for PFOA and PFOS are 4.0 parts per trillion (ng/L) each, with health goals of zero. Public water systems must comply by April 26, 2029; a May 2026 EPA proposal would let qualifying systems request until April 26, 2031. EPA also proposed in May 2026 to rescind the limits for PFHxS, PFNA, HFPO-DA (GenX) and the hazard-index mixture. At home, filters certified to NSF/ANSI 53 or 58 for PFOA/PFOS reduction are the tested option.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "PFAS",
+     "2024 EPA limit",
+     "Status (December 2026)"
+    ],
+    "rows": [
+     [
+      "PFOA",
+      "4.0 ng/L (ppt); MCLG zero",
+      "In force; compliance 2029, proposed optional extension to 2031"
+     ],
+     [
+      "PFOS",
+      "4.0 ng/L (ppt); MCLG zero",
+      "In force; compliance 2029, proposed optional extension to 2031"
+     ],
+     [
+      "PFHxS",
+      "10 ng/L",
+      "Proposed for rescission (May 2026)"
+     ],
+     [
+      "PFNA",
+      "10 ng/L",
+      "Proposed for rescission (May 2026)"
+     ],
+     [
+      "HFPO-DA (GenX)",
+      "10 ng/L",
+      "Proposed for rescission (May 2026)"
+     ],
+     [
+      "Mixture of PFHxS, PFNA, HFPO-DA and PFBS",
+      "Hazard index 1 (unitless)",
+      "Proposed for rescission (May 2026)"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What this means for your tap"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Utilities had to finish initial PFAS monitoring by 2027 and report results in their Consumer Confidence Reports.",
+     "A proposed rule is not final until EPA publishes a final rule; check your state, because several states have their own PFAS limits that stay in force regardless of federal changes.",
+     "Private wells are not covered by federal limits. If you live near an airport, military base, fire-training area or manufacturing site that used PFAS, ask your state about testing programs."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-pfas.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Home treatment that is tested for PFAS"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Look for an NSF/ANSI 58 listing that names PFOA and PFOS reduction."
+     },
+     {
+      "h": "Activated carbon block",
+      "t": "NSF/ANSI 53 listings can include PFOA/PFOS reduction. Change cartridges on schedule — exhausted carbon stops removing PFAS."
+     },
+     {
+      "h": "Whole-house GAC or anion exchange",
+      "t": "Used where PFAS levels are high; designed by a treatment professional with follow-up testing."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to test for PFAS"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Use a lab accredited for EPA Method 533 or 537.1 and follow its no-PFAS sampling instructions (no waterproof clothing, sunscreen or Teflon tape near the sample).",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did EPA cancel the PFAS limits?",
+    "a": "No. The PFOA and PFOS limits of 4.0 ppt remain. EPA proposed more time for some systems and proposed removing the limits for four other PFAS; check epa.gov for the final rules."
+   },
+   {
+    "q": "What is 4 parts per trillion?",
+    "a": "Four nanograms per liter — roughly the lowest level labs can reliably measure for these two chemicals."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Proposed PFOA and PFOS Compliance Extension Rule (May 18, 2026)",
+   "Federal Register 2026-10085 — Proposed rescission of regulatory determinations for PFHxS, PFNA, HFPO-DA and the hazard-index mixture (May 20, 2026)",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "PFAS water filters",
+    "href": "filt-pfas.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "How to read a Consumer Confidence Report",
+    "href": "wq-ccr.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-trihalomethanes.dc.html": {
+  "h1": "Trihalomethanes (TTHM) and Haloacetic Acids (HAA5): Disinfection Byproducts in Tap Water",
+  "lead": "Chlorine keeps city water free of germs, but it also reacts with natural organic matter to form small amounts of byproducts. The two regulated groups are total trihalomethanes (TTHM) and five haloacetic acids (HAA5).",
+  "answer": "EPA limits TTHM to 0.080 mg/L (80 µg/L) and HAA5 to 0.060 mg/L (60 µg/L), measured as running annual averages at monitoring points in the distribution system. Activated carbon filters certified to NSF/ANSI 53 for VOC or TTHM reduction, and most reverse osmosis systems with carbon stages, reduce them at the tap.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Byproduct or disinfectant",
+     "EPA limit"
+    ],
+    "rows": [
+     [
+      "Total trihalomethanes (TTHM)",
+      "MCL 0.080 mg/L (80 µg/L)"
+     ],
+     [
+      "Haloacetic acids (HAA5)",
+      "MCL 0.060 mg/L (60 µg/L)"
+     ],
+     [
+      "Bromate (ozone byproduct)",
+      "MCL 0.010 mg/L; MCLG zero"
+     ],
+     [
+      "Chlorite (chlorine dioxide byproduct)",
+      "MCL 1.0 mg/L; MCLG 0.8 mg/L"
+     ],
+     [
+      "Chlorine and chloramines (disinfectants)",
+      "MRDL 4.0 mg/L each"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Where disinfection byproducts come from"
+   },
+   {
+    "t": "p",
+    "text": "Utilities that draw from rivers, lakes and reservoirs treat water with more organic material — leaves, algae and soil carbon — than most groundwater systems. When chlorine meets that material, trihalomethanes such as chloroform and bromodichloromethane form, along with haloacetic acids. Levels usually rise with warm water, long travel time through the pipes and higher chlorine doses, so homes at the far ends of a large system often see more than homes near the treatment plant."
+   },
+   {
+    "t": "p",
+    "text": "EPA lists the health concern for TTHM as liver, kidney or central nervous system problems and an increased cancer risk with many years of drinking water above the limit; for HAA5 it is an increased cancer risk. The limits apply to every community system that disinfects, and compliance is judged on a locational running annual average, so one high quarter does not by itself mean a violation."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-trihalomethanes.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Reading your utility’s numbers"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Your Consumer Confidence Report shows the highest locational running annual average and the range of single results — look for both TTHM and HAA5 rows.",
+     "A system that changed from chlorine to chloramine usually did so to lower byproduct formation; chloramine itself is handled differently by filters (see the chlorine and chloramine guide).",
+     "Private wells that are not chlorinated have no meaningful disinfection byproducts unless you shock-chlorinate or run a chlorinator."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Home treatment that reduces TTHM and HAA5"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Activated carbon (NSF/ANSI 53)",
+      "t": "Look for a listing that names VOC reduction or chloroform as the surrogate — that claim covers TTHM. Pitchers, faucet filters and under-sink carbon blocks can carry it."
+     },
+     {
+      "h": "Reverse osmosis (NSF/ANSI 58)",
+      "t": "RO systems include carbon pre- and post-filters; check that the system’s listing includes VOC or TTHM reduction, not only TDS."
+     },
+     {
+      "h": "Whole-house carbon",
+      "t": "Reduces byproducts at every tap, including showers. Size it by flow rate and replace media on the maker’s gallon rating."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Boiling does not help:",
+    "text": "boiling evaporates some trihalomethanes but concentrates haloacetic acids and other dissolved substances. Use certified filtration instead."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for disinfection byproducts"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Ask the lab for EPA Method 524.2 or 551.1 (TTHM) and 552.2 or 552.3 (HAA5); results are reported in µg/L.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is my water unsafe if TTHM is close to 80 µg/L?",
+    "a": "The limit is based on long-term exposure. A result near the limit is a reason to read your CCR closely and consider a certified carbon or RO filter for drinking and cooking water."
+   },
+   {
+    "q": "Do refrigerator filters remove trihalomethanes?",
+    "a": "Some do. Check the filter’s NSF/ANSI 53 listing for VOC or chloroform reduction."
+   },
+   {
+    "q": "Does a shower filter help?",
+    "a": "Carbon shower filters can reduce some volatile byproducts, but hot water and high flow shorten contact time. Look for performance data, not just a list of claims."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Stage 1 and Stage 2 Disinfectants and Disinfection Byproducts Rules",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings",
+   "Your water utility’s Consumer Confidence Report"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Chlorine and chloramine in water",
+    "href": "wq-chlorine.dc.html"
+   },
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "How to read a Consumer Confidence Report",
+    "href": "wq-ccr.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "soft-best-water-softener.dc.html": {
+  "h1": "Best Water Softener for Your Home: How to Choose the Right One",
+  "lead": "The best water softener is the one sized to your hardness and household, certified to do what it claims, efficient with salt and water, and serviceable where you live. Brand matters less than those five checks.",
+  "answer": "Start with a hardness test and our sizing calculator to find the grain capacity you need. Then choose a metered (demand-initiated) ion-exchange softener certified to NSF/ANSI 44 — ideally with the standard’s high-efficiency rating — with a control valve your local installers can service. Add iron pre-treatment if iron is above what the softener’s listing allows, and check local rules before installing a brine-discharging unit.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Uses our sizing calculator"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Step 1 — Know your hardness and water use"
+   },
+   {
+    "t": "p",
+    "text": "Test hardness in grains per gallon (gpg) or mg/L — a city water report, a test strip or a lab test works. Also note iron and manganese, which use up softener capacity. Multiply hardness by daily household water use to get the grains removed per day; a softener should regenerate no more often than every few days at that load."
+   },
+   {
+    "t": "cta",
+    "title": "Size it before you shop",
+    "text": "Enter hardness, iron and household size to get a grain capacity and regeneration setting.",
+    "links": [
+     {
+      "label": "Water softener sizing calculator",
+      "href": "SoftenerCalc.dc.html"
+     },
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 2 — Pick the type"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "What it does",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Single-tank ion exchange (salt)",
+      "Removes calcium and magnesium; regenerates with brine at night",
+      "Most homes"
+     ],
+     [
+      "Twin-tank ion exchange",
+      "One tank serves while the other regenerates — soft water 24/7",
+      "Large families, very hard water, homes with no quiet regeneration window"
+     ],
+     [
+      "Salt-free conditioner (TAC/NAC)",
+      "Changes how minerals form scale; does not remove hardness",
+      "Scale reduction where brine discharge is restricted; does not give soft-water feel"
+     ],
+     [
+      "Magnetic or electronic devices",
+      "No removal; performance evidence is limited",
+      "Not a replacement for softening"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 3 — Check certification, not marketing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "NSF/ANSI 44 is the standard for residential cation-exchange softeners. A listed softener has been tested for hardness reduction capacity, structural integrity and materials safety.",
+     "The NSF/ANSI 44 efficiency rating applies to demand-initiated softeners that deliver at least 3,350 grains of hardness removed per pound of salt and use no more than 5 gallons of water per 1,000 grains removed.",
+     "If you want reduction of barium or radium, the listing must name those contaminants.",
+     "WQA’s Gold Seal program also certifies softeners to NSF/ANSI 44; either listing is checkable online by model number."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Step 4 — The parts that decide long-term cost"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Control valve",
+      "t": "Metered (demand) valves regenerate by gallons used, saving salt and water over timer valves. Choose a valve brand local technicians stock parts for."
+     },
+     {
+      "h": "Resin",
+      "t": "Standard 8% cross-link resin suits most city and well water; 10% cross-link resin tolerates chlorine better."
+     },
+     {
+      "h": "Brine tank and salt",
+      "t": "A larger brine tank means fewer refills; plan where 40-lb bags will be stored."
+     },
+     {
+      "h": "Bypass and drain",
+      "t": "A bypass valve lets you isolate the unit; the drain line needs an air gap under most plumbing codes."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What it costs"
+   },
+   {
+    "t": "p",
+    "text": "Angi’s 2026 data puts the national average for an installed water softener at about $1,500, with single-tank units at $500–$1,700 and twin-tank units at $1,000–$5,000. Ongoing costs are salt (use our salt calculator), occasional service and resin replacement after many years."
+   },
+   {
+    "t": "h2",
+    "text": "Check local rules first"
+   },
+   {
+    "t": "p",
+    "text": "Some communities — notably several in California — restrict or ban self-regenerating softeners that discharge brine to the sewer, because salt passes through wastewater treatment into rivers and recycled water. Homes on septic should follow the septic designer’s or health department’s guidance on where softener backwash may discharge."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What size water softener do I need?",
+    "a": "Multiply hardness (gpg, adding about 3–5 gpg per 1 mg/L of iron as many manufacturers advise) by gallons used per day, then choose a softener that covers several days between regenerations. Our calculator does this for you."
+   },
+   {
+    "q": "Is a salt-free water softener as good?",
+    "a": "It is not a softener. Salt-free conditioners can reduce scale formation but leave hardness in the water, so soap and stain behavior do not change the way they do with ion exchange."
+   },
+   {
+    "q": "How long do water softeners last?",
+    "a": "Control valves and resin commonly last 10–15 years or more with maintenance; chlorine and iron shorten resin life."
+   }
+  ],
+  "sources": [
+   "NSF International — NSF/ANSI 42, 44, 53, 55, 58 and 61 standards and certified product listings",
+   "Water Quality Association — Gold Seal product certification listings",
+   "Angi — How much does water softener installation cost (2026 data)",
+   "Local wastewater agency rules on self-regenerating softeners"
+  ],
+  "tools": [
+   {
+    "label": "Water softener sizing calculator",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Softener salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "How ion-exchange softening works",
+    "href": "tr-ion-exchange-softening.dc.html"
+   },
+   {
+    "label": "Salt-free conditioner vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   },
+   {
+    "label": "High-efficiency water softeners",
+    "href": "soft-high-efficiency.dc.html"
+   },
+   {
+    "label": "Softener installation cost",
+    "href": "CostGuide.dc.html"
+   }
+  ],
+  "proTitle": "Get softener installation quotes",
+  "proCta": "Get local quotes"
  }
 }
