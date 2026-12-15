@@ -41962,5 +41962,297 @@
   ],
   "proTitle": "Find a licensed professional in District of Columbia",
   "proCta": "Search by ZIP code"
+ },
+ "FilterFinder.dc.html": {
+  "h1": "Replacement Water Filter Cartridges: Sizes, Part Numbers and Compatibility",
+  "lead": "Most whole-house and under-sink housings take standard-size cartridges, so you are rarely locked into one brand. Matching the size is the first step; matching the job and the certification is what makes the replacement actually work.",
+  "answer": "Measure the old cartridge’s length and diameter (or read the housing label), then match the size class — 2.5″ × 10″ “slim”, 4.5″ × 10″ or 4.5″ × 20″ “Big Blue” are the most common. Then match the media type, micron rating and flow rate, and check the NSF/ANSI listing of the replacement for the contaminants you need reduced. Refrigerator and pitcher filters use the maker’s OEM part number instead.",
+  "chips": [
+   [
+    "info",
+    "Compatibility guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Size class",
+     "Nominal size",
+     "Typical use",
+     "Typical flow"
+    ],
+    "rows": [
+     [
+      "Standard (slim)",
+      "2.5″ × 9.75″",
+      "Under-sink and RO pre-filters",
+      "Low — single fixture"
+     ],
+     [
+      "Slim 20″",
+      "2.5″ × 20″",
+      "Light-duty whole-house, small homes",
+      "Moderate"
+     ],
+     [
+      "Big Blue 10″",
+      "4.5″ × 10″",
+      "Whole-house sediment or carbon",
+      "Higher; more dirt capacity"
+     ],
+     [
+      "Big Blue 20″",
+      "4.5″ × 20″",
+      "Whole-house, well water",
+      "Highest of the standard sizes"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Length tip:",
+    "text": "“10-inch” cartridges usually measure about 9.75 inches. Measure the old cartridge, including end caps, before ordering."
+   },
+   {
+    "t": "h2",
+    "text": "Five things to match"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Size class — diameter and length, plus the center hole and end-cap style (open/flat ends vs a fin or gasket).",
+     "Media — sediment (spun or pleated polypropylene), carbon block, granular carbon, KDF, phosphate or specialty media.",
+     "Micron rating — sediment filters are often staged from coarse (20–50 micron) to fine (5 micron or less). A rating marked “absolute” is stricter than “nominal”.",
+     "Flow rate — the cartridge’s rated gallons per minute should meet your peak demand, or pressure will drop.",
+     "Certification — the replacement needs its own NSF/ANSI 42, 53, 58 or 401 listing; certification of the housing or the original cartridge does not carry over."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Brand-specific filters"
+   },
+   {
+    "t": "p",
+    "text": "Refrigerator, pitcher, faucet-mount and many RO systems use proprietary shapes. Use the original equipment manufacturer (OEM) part number printed on the filter or in the manual. Third-party “compatible” filters can fit but may not carry the same certification; look up the replacement’s own listing on NSF’s website before buying."
+   },
+   {
+    "t": "h2",
+    "text": "When to change it"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "At the maker’s gallon or month rating, whichever comes first",
+     "When pressure drops noticeably across a sediment filter",
+     "When taste or odor returns through a carbon filter",
+     "After a well or plumbing repair that stirred up sediment"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Plan your change schedule",
+    "text": "Estimate cartridge life from your water use and the cartridge’s rating.",
+    "links": [
+     {
+      "label": "Filter change interval calculator",
+      "href": "tool-filter-interval.dc.html"
+     },
+     {
+      "label": "How to change a filter cartridge",
+      "href": "filt-cartridge-replacement.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use a different brand cartridge in my housing?",
+    "a": "Usually yes, if the size class and end caps match. Check that the replacement is certified for what you need."
+   },
+   {
+    "q": "What does 5 micron mean?",
+    "a": "The filter is rated to capture particles of about 5 micrometers. Smaller numbers catch finer particles but clog faster."
+   }
+  ],
+  "sources": [
+   "NSF International — NSF/ANSI 42, 44, 53, 55, 58 and 61 standards and certified product listings",
+   "Manufacturer housing and cartridge specification sheets",
+   "Water Quality Association — filter terminology"
+  ],
+  "tools": [
+   {
+    "label": "Filter change interval calculator",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   },
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   },
+   {
+    "label": "Whole-house water filters",
+    "href": "bg-whole-house-filters.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "tool-zip-hardness.dc.html": {
+  "h1": "Water Hardness by ZIP Code: Measured Results Near You",
+  "lead": "Enter a 5-digit ZIP code to see measured hardness and groundwater results from official monitoring stations near it.",
+  "answer": "Results come from the Water Quality Portal (EPA and USGS), located using Census ZIP Code Tabulation Areas. Each result shows the station, its distance from the ZIP center, the sample date and a source link. Station data describes area groundwater — not the water at your address — and results are never averaged into a single ZIP number.",
+  "chips": [
+   [
+    "info",
+    "Tool · ZIP lookup"
+   ],
+   [
+    "ok",
+    "Official data only"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "cta",
+    "title": "Look up a ZIP code",
+    "text": "The live lookup runs on the site’s data service.",
+    "links": [
+     {
+      "label": "Open the ZIP lookup",
+      "href": "LocalLookup.dc.html"
+     },
+     {
+      "label": "State hardness lookup",
+      "href": "tool-hardness-map.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What you will see"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Section",
+     "What it is",
+     "What it is not"
+    ],
+    "rows": [
+     [
+      "Groundwater monitoring results",
+      "Measured at monitoring wells and springs near the ZIP code",
+      "Your well or tap water"
+     ],
+     [
+      "Surface water results",
+      "Streams and lakes",
+      "Drinking water"
+     ],
+     [
+      "Public water systems",
+      "Systems that EPA SDWIS lists for the ZIP code",
+      "A hardness value — see the utility’s CCR"
+     ],
+     [
+      "Private wells",
+      "Official state program and certified labs",
+      "Test results for any home"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+    "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+    "caption": "Hardness varies with geology and well depth, so nearby stations can differ."
+   },
+   {
+    "t": "h2",
+    "text": "How results are checked"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Hardness is shown in mg/L as CaCO₃ and gpg (1 gpg = 17.1 mg/L).",
+     "Calculated hardness (2.497 × Ca + 4.118 × Mg) is used only for calcium and magnesium from the same sample, and labelled.",
+     "Results older than 5 or 10 years, single samples and non-detects are flagged.",
+     "Units that cannot be converted exactly are excluded, never guessed.",
+     "When nearby stations disagree, the range is shown."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Coverage:",
+    "text": "monitoring stations are uneven. Many ZIP codes have no hardness measurement within 15 miles — the lookup says so rather than estimating."
+   },
+   {
+    "t": "cta",
+    "title": "Know your own water",
+    "text": "Only a test of your water tells you your hardness.",
+    "links": [
+     {
+      "label": "Hardness test kits",
+      "href": "wq-hardness-test-kits.dc.html"
+     },
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why not one hardness number per ZIP code?",
+    "a": "No official dataset measures hardness per ZIP code; a single number would require averaging or estimating between stations."
+   },
+   {
+    "q": "Is the nearest station my water?",
+    "a": "No — it describes groundwater at that station on that date."
+   }
+  ],
+  "sources": [
+   "Water Quality Portal (EPA/USGS) — WQX 3.0 services",
+   "US Census Bureau — ZCTA Gazetteer and relationship files",
+   "US EPA — SDWIS / Envirofacts",
+   "USGS — Hardness of Water"
+  ],
+  "tools": [
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water hardness explained",
+    "href": "wq-hardness.dc.html"
+   },
+   {
+    "label": "What is an aquifer?",
+    "href": "wq-aquifers.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
  }
 }

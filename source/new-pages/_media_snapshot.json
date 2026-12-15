@@ -2188,5 +2188,14 @@
    "t": "photo",
    "text": "Map slot · District of Columbia outline from public-domain boundaries · /images/states/state-district-of-columbia.svg"
   }
+ ],
+ "FilterFinder.dc.html": [],
+ "tool-zip-hardness.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/eb1ad3a350da616dd0e740e4ca28122d",
+   "alt": "Groundwater cross-section: recharge through the unsaturated zone to the water table, an unconfined aquifer, a confining layer, a confined aquifer below, and shallow and deeper wells.",
+   "caption": "Hardness varies with geology and well depth, so nearby stations can differ."
+  }
  ]
 }

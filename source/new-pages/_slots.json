@@ -5722,5 +5722,41 @@
   "name": "wyoming-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Wyoming landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Wyoming. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "FilterFinder.dc.html",
+  "url": "/tools/filter-compatibility-finder",
+  "after": "Reading a housing or cartridge label",
+  "kind": "diagram",
+  "name": "filter-cartridge-measurement-guide",
+  "alt": "How to measure a filter cartridge: overall length, outside diameter, inner core and end caps",
+  "brief": "Cartridge drawing with dimension arrows for length, OD, core ID; end cap styles (open, flat, gasket). Mobile."
+ },
+ {
+  "page": "FilterFinder.dc.html",
+  "url": "/tools/filter-compatibility-finder",
+  "after": "Compatible vs original cartridges",
+  "kind": "image",
+  "name": "assorted-replacement-filter-cartridges",
+  "alt": "Assorted replacement water filter cartridges of different sizes on a workbench",
+  "brief": "Real-looking photo: slim and big cartridges, pleated and carbon, tape measure. No brand."
+ },
+ {
+  "page": "tool-zip-hardness.dc.html",
+  "url": "/tools/water-hardness-by-zip",
+  "after": "Turning a result into a decision",
+  "kind": "diagram",
+  "name": "zip-hardness-lookup-to-decision",
+  "alt": "From ZIP hardness lookup to decision: nearby measurements, utility report or own well test, convert units, decide on treatment",
+  "brief": "Simple flow with four steps and icons. Mobile vertical."
+ },
+ {
+  "page": "tool-zip-hardness.dc.html",
+  "url": "/tools/water-hardness-by-zip",
+  "after": "Turning a result into a decision",
+  "kind": "image",
+  "name": "hardness-test-strip-and-map",
+  "alt": "Hardness test strip beside a printed regional map",
+  "brief": "Real-looking photo: test strip next to generic map print on a table. No brand, no real data."
  }
 ]
