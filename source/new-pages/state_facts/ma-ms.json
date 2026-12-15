@@ -1,0 +1,37 @@
+{
+"massachusetts": {
+ "testing": [["Who regulates private wells", "Local Boards of Health have primary jurisdiction over private wells under MGL Ch. 111 § 122; check your town’s private well regulation for required tests.", "MassDEP — FAQs: Private Wells", "https://www.mass.gov/service-details/faqs-private-wells"],
+             ["State requirement", "There are no statewide private well testing requirements in Massachusetts, only those set by local Boards of Health.", "MassDEP — Drinking water testing parameters (Feb 2023)", "https://www.mass.gov/doc/drinking-water-testing-parameters-for-public-water-supplies/download"],
+             ["Recommended tests", "MassDEP says well owners should, at a minimum, test annually for bacteria and nitrates, using a MassDEP-certified lab.", "MassDEP — FAQs: Standards & Testing", "https://www.mass.gov/info-details/faqs-standards-testing"]],
+ "records": [["Guidance documents", "MassDEP publishes Private Well Guidelines and Model Board of Health Regulations for Private Wells (revised Feb 27, 2023).", "MassDEP — Model BOH Regulations for Private Wells", "https://www.mass.gov/doc/model-board-of-health-regulations-for-private-wells-0/download"]],
+ "local": ["If your local Board of Health requires results from a MassDEP-certified laboratory, a report from a non-certified lab may be rejected.",
+           "MassDEP’s testing guide recommends testing for volatile organic compounds initially and then at least once every ten years, or as your Board of Health requires."],
+ "local_src": [["MassDEP — Private drinking water testing and certified labs", "https://www.mass.gov/info-details/private-drinking-water-testing-and-the-use-of-massdep-certified-laboratories"], ["MassDEP — Protect Your Family: water testing guide", "https://www.mass.gov/info-details/protect-your-family-a-guide-to-water-quality-testing-for-private-wells"]]
+},
+"michigan": {
+ "testing": [["Recommended tests", "EGLE recommends inspecting your well and testing for coliform bacteria and nitrates every year.", "EGLE — Drinking Water Testing", "https://www.michigan.gov/egle/public/services/drinking-water-testing"],
+             ["State lab", "The EGLE drinking water lab offers microbiology, inorganic, organic and metals tests; call the lab to request kits.", "EGLE — Drinking Water Testing", "https://www.michigan.gov/egle/public/services/drinking-water-testing"],
+             ["Required test", "Michigan homeowners must test drinking water for coliform bacteria when a well is installed.", "EGLE — Drinking water well maintenance", "https://www.michigan.gov/documents/egle/egle-dwehd-swpu-wcp-drinking-water-well-maintenance_666505_7.pdf"]],
+ "records": [["Wellogic", "Well records from January 2000 on are in EGLE’s Wellogic system; older wells may be in EGLE’s scanned water well records.", "EGLE — Wellogic FAQ", "https://www.michigan.gov/egle/faqs/drinking-water/wellogic"]],
+ "local": ["MDHHS says Michigan has over one million private residential wells serving more than 2.6 million people — nearly 30% of residents.",
+           "In September 2023 EGLE launched a $5 million program offering no-cost water testing kits to private well owners through local health departments."],
+ "local_src": [["MDHHS — Care for MI Drinking Water", "https://www.michigan.gov/mdhhs/safety-injury-prev/environmental-health/topics/care-for-mi-drinking-water/learn"], ["EGLE — Free well water testing (Sept 5, 2023)", "https://michigan.gov/egle/newsroom/press-releases/2023/09/05/free-well"]]
+},
+"minnesota": {
+ "testing": [["Recommended tests", "MDH recommends testing for nitrate and coliform bacteria every year, and for arsenic, lead and manganese at least once.", "MDH — Groundwater Awareness Week release (Mar 12, 2025)", "https://health.state.mn.us/news/pressrel/2025/watertesting031225.html"],
+             ["Where to test", "Contact an MDH-accredited laboratory for containers and instructions, or ask your county; MDH publishes a map of accredited labs that accept private well samples.", "MDH — Well Testing, Results, and Options", "https://health.state.mn.us/communities/environment/water/wells/waterquality/tips.html"]],
+ "records": [["Minnesota Well Index", "MDH maintains the Minnesota Well Index of well records, and also handles well licensing, permits, sealing and well disclosure.", "MDH — Wells and Borings", "https://health.state.mn.us/communities/environment/water/wells/partners"]],
+ "local": ["About one in five Minnesotans — 1.2 million people — get drinking water from a private well.",
+           "MDH says about 40 percent of Minnesota wells have arsenic in the water."],
+ "local_src": [["MDH — Well Partners", "https://www.health.state.mn.us/communities/environment/water/wells/partners/index.html"], ["MDH — Bacteria and well water", "https://health.state.mn.us/communities/environment/water/wells/waterquality/bacteria.html"]]
+},
+"mississippi": {
+ "testing": [["State testing", "The Mississippi State Department of Health tests private wells for bacteriological contamination only; minerals and chemicals require a private lab.", "MSDH — Private Well Water Testing", "https://msdh.ms.gov/Page/30,0,76,762.html"],
+             ["Three options", "Well owners can use a private laboratory, the MSDH Division of On-Site Wastewater, or MSU Extension’s Mississippi Well Owner Network.", "MSU Extension — Testing Residential Private Well Drinking Water (P3813)", "https://accessibility.extension.msstate.edu/publications/testing-residential-private-well-drinking-water-and-understanding-bacteriological-analyses"],
+             ["Drop-off", "Samples can be dropped at a county health department the same day they are collected for overnight shipment to the Public Health Laboratory.", "MSDH — Private Well Disinfection", "https://msdh.ms.gov/wells"]],
+ "records": [["Licensed drillers", "MSU Extension advises hiring a well driller licensed by the Mississippi Department of Environmental Quality.", "MSU Extension — Protecting Your Private Well", "https://extension.msstate.edu/publications/protecting-your-private-well"]],
+ "local": ["MSU Extension, using 2018 data, estimates about 382,000 Mississippians get water from private wells.",
+           "MSDH recommends an annual checkup by a qualified water well contractor."],
+ "local_src": [["MSU Extension — Mississippi Private Well Populations", "https://extension.msstate.edu/publications/mississippi-private-well-populations"], ["MSDH — Groundwater Protection", "https://www.msdh.ms.gov/page/30,13605,76.html"]]
+}
+}

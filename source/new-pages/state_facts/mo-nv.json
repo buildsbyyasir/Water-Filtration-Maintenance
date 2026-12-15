@@ -1,0 +1,173 @@
+{
+ "missouri": {
+  "testing": [
+   [
+    "Bacteria test",
+    "The Missouri State Public Health Laboratory tests private water for total coliform and E. coli; kits come from local public health agencies or State District Health Offices, with a $10 handling fee.",
+    "Missouri DHSS — Coliform & E. coli detection",
+    "https://health.mo.gov/state-public-health-laboratory/coliform-e-coli-bacteria-detection-drinking-water"
+   ],
+   [
+    "Chemical testing",
+    "The State Public Health Laboratory offers both bacteria and chemical private drinking water testing.",
+    "Missouri DHSS — Request a Well Water Test Kit",
+    "https://health.mo.gov/living/environment/privatedrinkingwater/request-a-kit.php"
+   ],
+   [
+    "Timing",
+    "Samples must reach the lab within 48 hours of collection; DHSS recommends its free contract courier for overnight delivery.",
+    "Missouri DHSS — Lab 34A Private Water instructions",
+    "https://Health.MO.Gov/lab/pdf/Lab34.pdf"
+   ],
+   [
+    "Not for real estate",
+    "DHSS offers private well testing as a public health service, not specifically for real estate transactions; use a certified private lab for those.",
+    "Missouri DHSS — Private Drinking Water",
+    "https://health.mo.gov/lab/privatedrinkingwater.php"
+   ]
+  ],
+  "records": [],
+  "local": [
+   "DHSS recommends testing private well water at least once a year and anytime the well is serviced or the water changes in look, smell or taste.",
+   "The state lab tests about 7,000 private water samples for bacteria each year."
+  ],
+  "local_src": [
+   [
+    "Missouri DHSS — Private Drinking Water",
+    "https://health.mo.gov/lab/privatedrinkingwater.php"
+   ],
+   [
+    "Missouri DHSS — Private Drinking Water Bacteriological Testing",
+    "https://health.mo.gov/state-public-health-laboratory/state-public-health-laboratory/private-drinking-water-bacteriological-testing"
+   ]
+  ]
+ },
+ "montana": {
+  "testing": [
+   [
+    "Who tests",
+    "Testing private well water is the homeowner’s responsibility; contact a certified lab for bottles and instructions.",
+    "Montana State University — Well Educated: Testing Your Well Water",
+    "https://waterquality.montana.edu/well-ed/testing/"
+   ],
+   [
+    "State lab",
+    "The Montana State Environmental Laboratory offers private well chemistry packages (metals, nutrients, anions, organics) and microbiology tests.",
+    "DPHHS — Montana State Environmental Laboratory",
+    "https://dphhs.mt.gov/PUBLICHEALTH/LaboratoryServices/EnvironmentalLaboratory/"
+   ]
+  ],
+  "records": [
+   [
+    "Well logs (GWIC)",
+    "The Montana Bureau of Mines and Geology runs the Ground Water Information Center (GWIC), where you can usually find your well log and GWIC ID.",
+    "MSU Well Educated — Find your well log in GWIC",
+    "https://waterquality.montana.edu/well-ed/testing/gwic_guide.html"
+   ],
+   [
+    "Driller filing",
+    "State law requires the driller to submit a copy of the well log to MBMG within 60 days after completing the well.",
+    "Montana DNRC — Water Well Drilling for the Prospective Well Owner",
+    "https://www.dnrc.mt.gov/_docs/water/waterwelldrillowner.pdf"
+   ]
+  ],
+  "local": [
+   "Montana DEQ notes that federal drinking water standards are used as guidance for private wells but do not apply to them.",
+   "DPHHS runs a free well water testing program for childcare centers on private wells."
+  ],
+  "local_src": [
+   [
+    "Montana DEQ — Individual Drinking Water Wells fact sheet (SWP-111)",
+    "https://deq.mt.gov/files/Water/WPB/NRISReports/Fact%20Sheets/Factsheet_111_IndividualDrinkingWaterWells_WaterQualityMonitoring&Treatment.docx"
+   ],
+   [
+    "DPHHS — Montana State Environmental Laboratory",
+    "https://dphhs.mt.gov/PUBLICHEALTH/LaboratoryServices/EnvironmentalLaboratory/"
+   ]
+  ]
+ },
+ "nebraska": {
+  "testing": [
+   [
+    "Kits",
+    "Request bacteria and nitrate kits from the Nebraska DHHS Public Health Environmental Lab; DWEE lists $17 for a bacteria kit and $16 for nitrate.",
+    "Nebraska DWEE — Testing your private well",
+    "https://dwee.nebraska.gov/node/5495"
+   ],
+   [
+    "Recommended testing",
+    "DWEE recommends private drinking water well owners sample their wells every year.",
+    "Nebraska DWEE — Private well sampling",
+    "https://dwee.nebraska.gov/node/355"
+   ]
+  ],
+  "records": [
+   [
+    "Registered wells",
+    "Nebraska keeps a well registration program and registered wells database; NDEE reports 33,754 registered domestic wells.",
+    "NDEE — Nitrate in drinking water report",
+    "https://dee.nebraska.gov/sites/default/files/publications/48031544.pdf"
+   ]
+  ],
+  "local": [
+   "Of 4,627 private wells tested statewide in 2010–2022 data, 1,108 (24%) showed nitrate above 10 mg/L, according to NDEE.",
+   "NDEE notes that in most cases Nebraska has no statutory authority to require private well owners to test."
+  ],
+  "local_src": [
+   [
+    "NDEE — Nitrate in drinking water report",
+    "https://dee.nebraska.gov/sites/default/files/publications/48031544.pdf"
+   ]
+  ]
+ },
+ "nevada": {
+  "testing": [
+   [
+    "Who regulates private wells",
+    "NDEP says it does not regulate private well water; it certifies the labs that test drinking water.",
+    "NDEP — Private wells",
+    "https://ndep.nv.gov/water/drinking-water/information-for-consumers/private-wells"
+   ],
+   [
+    "Recommended testing",
+    "NDEP guidance suggests testing yearly for nitrate, pH, total dissolved solids and more, with a full routine domestic analysis every 5 to 10 years.",
+    "NDEP — Well Water Testing",
+    "https://www.ndep.nv.gov/uploads/water-labcert-dwtesting-docs/WellWaterTesting.pdf"
+   ],
+   [
+    "Real estate testing",
+    "When a lender requires testing for a property transfer, a lab certified by the State of Nevada must do it.",
+    "NDEP — Get Your Drinking Water Tested",
+    "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+   ]
+  ],
+  "records": [
+   [
+    "Well logs",
+    "The Nevada Division of Water Resources records and tracks well logs.",
+    "Southern Nevada Health District — Well log information",
+    "https://www.southernnevadahealthdistrict.org/faq-items/well-log-information/"
+   ],
+   [
+    "Permits",
+    "Domestic wells are exempt from DWR’s water-right permitting under NRS 534.080 and 534.180; a licensed Nevada driller files a Notice of Intent to drill.",
+    "Nevada DWR — Domestic Wells FAQ",
+    "https://water.nv.gov/uploads/well-drilling-docs/Domestic_Wells_FAQ.pdf"
+   ]
+  ],
+  "local": [
+   "NDEP lists nitrate among the most common chemical contaminants of Nevada well water that may affect health.",
+   "In Washoe County, Northern Nevada Public Health issues domestic well construction permits."
+  ],
+  "local_src": [
+   [
+    "NDEP — Common problems in well water",
+    "https://ndep.nv.gov/uploads/water-labcert-dwtesting-docs/common_probs.pdf"
+   ],
+   [
+    "Northern Nevada Public Health — Domestic Well Program",
+    "https://nnph.org/programs-and-services/environmental-health/land-development/well-program.php"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+"kentucky": {
+ "testing": [["State testing program", "Kentucky law directs the Department for Public Health to run a program for testing private water supplies for bacterial and chemical contamination when the owner or user requests it.", "Kentucky Revised Statutes § 211.345", "https://law.justia.com/codes/kentucky/chapter-211/section-211-345/"],
+             ["Recommended test", "The Division of Water’s guidance recommends testing a domestic well every year for total coliform and E. coli and contacting your local health department for help.", "Kentucky DOW — Groundwater protection plan for a domestic water well", "https://eec.ky.gov/Environmental-Protection/Water/GW/GPPDocs/GenericGPP-DomesticWaterWell.pdf"],
+             ["Certified labs", "Request a list of certified drinking water labs from the Division of Water at DOWLabCertification@ky.gov, or ask your local health department.", "Kentucky DOW — Groundwater Protection: Wells", "https://eec.ky.gov/Environmental-Protection/Water/Reports/FactSheets/DOW-GroundwaterProtectionWells.pdf"]],
+ "records": [["Water well records", "The Kentucky Geological Survey’s Groundwater Data Repository lets you search and download water well and spring records.", "Kentucky Geological Survey — Groundwater Data Repository", "https://kgs.uky.edu/kgsweb/DataSearching/watersearch.asp"],
+             ["Driller records", "Certified water well drillers must keep a record of each well they construct, alter or seal; a copy goes to the Kentucky Geological Survey.", "Kentucky Revised Statutes § 223.440", "https://codes.findlaw.com/ky/title-xviii-public-health/ky-rev-st-sect-223-440/"]],
+ "local": ["The Division of Water notes water quality testing of private wells is voluntary in Kentucky.",
+           "Kentucky’s Division of Water advises using a Kentucky-certified water well driller for any new well or modification."],
+ "local_src": [["Kentucky DOW — Groundwater Protection: Wells", "https://eec.ky.gov/Environmental-Protection/Water/Reports/factsheets/Documents/Groundwater%20Protection%20--%20Wells.pdf"], ["Kentucky DOW — Domestic water well GPP", "https://eec.ky.gov/Environmental-Protection/Water/GW/GPPDocs/GenericGPP-DomesticWaterWell.pdf"]]
+},
+"louisiana": {
+ "testing": [["Bacteria testing", "Start with your parish health unit sanitarian. Self-collected samples taken to a parish health unit or LDH lab cost $40 per sample; sanitarian-collected testing is also offered for a fee.", "LDH — Private Well Testing Information", "https://ldh.la.gov/page/2416"],
+             ["Kits by mail", "LDH sells bacteriological sampling kits online with shipping to your home; you return the sample to a parish health unit or lab.", "LDH — Bacteriological Private Water Well Sampling Instructions", "https://ldh.la.gov/page/2908"],
+             ["Yearly testing", "LDH recommends yearly bacteriological testing of private wells.", "LDH — Test Your Private Water Well", "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Test-Your-Private--Water-Well.pdf"]],
+ "records": [["Licensed contractors", "Licensed well professionals can be found through the Louisiana Department of Energy and Natural Resources.", "LDH — Private Well Testing Information", "https://ldh.la.gov/page/2416"]],
+ "local": ["LDH’s Private Well Owner Network collects sampling instructions, disinfection steps, lender testing requirements and a drop-off site map in one place.",
+           "After floods, LDH advises private well owners to assume flooded wells are contaminated until tested."],
+ "local_src": [["LDH — Louisiana Private Well Owner Network", "https://ldh.la.gov/page/louisiana-well-owner-network"], ["LDH — Advice after Hurricanes Laura and Delta (Oct 20, 2020)", "https://ldh.la.gov/index.cfm/newsroom/detail/5842"]]
+},
+"maine": {
+ "testing": [["Recommended tests", "Maine CDC says to test yearly for coliform bacteria, E. coli and nitrate/nitrite, and every 3–5 years for arsenic, radon, uranium, manganese, lead and other metals and minerals.", "Maine CDC — Private Well Water", "https://www.maine.gov/dhhs/mecdc/environmental-health/eohp/wells/mewellwater.htm"],
+             ["State lab", "Maine’s Health and Environmental Testing Laboratory in Augusta tests private well water.", "Maine CDC — Testing well water", "https://www.maine.gov/dhhs/mecdc/services/maine-public-health-laboratory/environmental-chemistry/organics-and-metals/water"],
+             ["Free kits for low-income residents", "Residents eligible for MaineCare, SNAP, TANF or other benefit programs can request a free well water test kit.", "Maine CDC — Well water information request", "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water/well-water-information-request"]],
+ "records": [["Free expert help", "Maine CDC’s toxicology team gives free technical help on what to test for and what results mean.", "Maine CDC — Private Well Water", "https://www.maine.gov/dhhs/mecdc/environmental-health/eohp/wells/mewellwater.htm"]],
+ "local": ["Maine CDC says about 40% of Maine residents use a private well, compared with a US average of about 15%.",
+           "Maine CDC states that 1 in 10 Maine wells has too much arsenic, uranium, radon or other harmful chemicals; the Maine Tracking Network maps results by town and county."],
+ "local_src": [["Maine CDC — Organics and metals", "https://www.maine.gov/dhhs/mecdc/services/maine-public-health-laboratory/environmental-chemistry/organics-and-metals"], ["Maine CDC — wellwater.maine.gov", "https://wellwater.maine.gov"]]
+},
+"maryland": {
+ "testing": [["Local testing", "Some county health departments collect private well samples for bacteria and nitrate (tested by the Maryland Department of Health lab); services vary by county.", "Howard County Health Department — Well Water Testing", "https://www.howardcountymd.gov/well-water-testing"],
+             ["Certified labs", "For broader testing, use a lab on Maryland’s list of approved certified drinking water laboratories.", "Howard County Health Department — Well Water Testing", "https://www.howardcountymd.gov/health/well-water-testing"],
+             ["Rental properties", "When a test shows a private well serving a residential rental property is contaminated, the owner must notify MDE and the local health department.", "Maryland Code, Environment § 9-4A-04", "https://mgaleg.maryland.gov/2026RS/Statute_Web/gen/9-4A-04.pdf"]],
+ "records": [["Well permits", "Local health departments and other approving authorities enforce Maryland’s well construction regulations (COMAR 26.04.04) under delegation from MDE.", "MDE — Water Well Construction", "https://mde.maryland.gov/programs/water/BayRestorationFund/OnsiteDisposalSystems/Pages/WellConstruction.aspx"],
+             ["Licensed drillers", "Wells must be built by a Maryland-licensed driller; the State Board of Well Drillers keeps the roster.", "MDE — Water Well Construction", "https://mde.maryland.gov/programs/Water/BayRestorationFund/OnsiteDisposalSystems/Pages/WellConstruction.aspx"]],
+ "local": ["MDE says about 350,000 Maryland households rely on their own private wells.",
+           "Maryland law created a Private Well Safety Program in MDE in 2023."],
+ "local_src": [["MDE — Be Well Wise", "https://mde.maryland.gov/programs/Water/Water_Supply/Pages/Be_Well_Wise.aspx"], ["Laws of Maryland 2023, Ch. 587", "https://mgaleg.maryland.gov/2023rs/Chapters_noln/CH_587_hb0011e.pdf"]]
+}
+}
