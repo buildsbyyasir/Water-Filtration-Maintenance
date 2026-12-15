@@ -1467,5 +1467,109 @@
    "w": 1536,
    "h": 690
   }
- ]
+ ],
+ "prob-rotten-egg-odor.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/sulfur-removal-system.webp",
+   "alt": "Whole-house sulfur removal system in a utility room",
+   "caption": "Whole-house sulfur removal system in a utility room.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "An iron/sulfur oxidation filter sits after the sediment pre-filter in a typical well treatment train."
+  }
+ ],
+ "well-vfd.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/constant-pressure-well-pump-vfd-system-diagram.webp",
+   "alt": "Constant-pressure well system: VFD controller, pressure sensor, small pressure tank, submersible pump and steady pressure at the taps",
+   "caption": "A variable-speed drive changes pump speed to hold steady pressure, so a small pressure tank is enough.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "filt-apartment.dc.html": [],
+ "wq-radon-voc.dc.html": [],
+ "soft-iron-manganese.dc.html": [],
+ "wq-alkalinity-lsi.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/corrosive-vs-scale-forming-water-pipes-langelier-index.webp",
+   "alt": "Corrosive water pits pipes, balanced water leaves them clean, scale-forming water builds scale",
+   "caption": "What the Langelier index predicts: corrosive, balanced or scale-forming water and its effect on pipes.",
+   "w": 1515,
+   "h": 851
+  }
+ ],
+ "prob-septic-backup.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Where blockages can occur: house sewer, inlet baffle, outlet and effluent filter, distribution box."
+  }
+ ],
+ "wq-nitrate.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/nitrate-in-well-water-sources-fertilizer-septic-diagram.webp",
+   "alt": "How nitrate reaches a private well: plumes from a fertilized field and a septic drain field moving through soil into the aquifer",
+   "caption": "Nitrate from fertilizer and septic systems can travel down through the soil into the aquifer that a private well draws from.",
+   "w": 872,
+   "h": 490
+  }
+ ],
+ "wq-turbidity.dc.html": [],
+ "bg-uv-systems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+   "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+   "caption": "Whole-house UV layout."
+  }
+ ],
+ "filt-housing-sizes.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/big-blue-whole-house-filter-housing-cartridge.webp",
+   "alt": "Large-diameter whole-house filter housings: filter head, pressure relief button, housing sump, filter cartridge and housing wrench",
+   "caption": "Large-diameter filter housings take 4.5-inch cartridges; the housing wrench and relief button make changes easier.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "prob-well-pump-problems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "Where the pump, pitless adapter and pressure tank sit in a well system."
+  },
+  {
+   "t": "image",
+   "src": "/images/well-pump-control-box.webp",
+   "alt": "Well pump control box, pressure switch, gauge and disconnect beside the pressure tank",
+   "caption": "Well pump control box, pressure switch, gauge and disconnect beside the pressure tank.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "filt-greensand.dc.html": [],
+ "prob-water-odor.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-smells-rotten-eggs-hot-water-heater-anode-rod.webp",
+   "alt": "Water odor check: cold tap glass and hot tap glass beside a water heater and its anode rod",
+   "caption": "If only the hot water smells, the water heater’s anode rod is a common cause.",
+   "w": 1441,
+   "h": 810
+  }
+ ],
+ "sep-safe-products.dc.html": []
 }

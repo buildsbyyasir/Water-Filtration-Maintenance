@@ -240,7 +240,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/water-odor",
   "cpc": 1.23
@@ -256,7 +256,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/rotten-egg-smell",
   "cpc": 0.68
@@ -367,7 +367,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/well-pump-problems",
   "cpc": 2.76
@@ -431,7 +431,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/septic-backup",
   "cpc": 10.02
@@ -805,8 +805,8 @@
  },
  "wq-turbidity.dc.html": {
   "url": "/water-quality/turbidity",
-  "meta_title": "Water Turbidity: Causes, NTU Levels & Treatment",
-  "meta_description": "Turbidity is cloudiness from suspended particles, measured in NTU. Learn why sudden turbidity in a well matters and how it affects UV and other treatment.",
+  "meta_title": "Turbidity in Water: Causes, Risks and Fixes",
+  "meta_description": "What water turbidity is, how it is measured in NTU, why it matters for disinfection, causes in wells and utilities, and treatment options.",
   "h1": "Water Turbidity: Cloudiness, NTU and What It Means for a Well",
   "primary_keyword": "water turbidity",
   "volume": 390,
@@ -814,7 +814,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/turbidity",
   "cpc": 0.25
@@ -846,7 +846,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/nitrates-in-water",
   "cpc": 0.3
@@ -1581,8 +1581,8 @@
  },
  "sep-safe-products.dc.html": {
   "url": "/septic/septic-safe-products",
-  "meta_title": "Septic-Safe Products & What Not to Flush",
-  "meta_description": "What can go down drains on a septic system, which cleaners are fine in normal amounts, and the items that clog tanks and drain fields.",
+  "meta_title": "Septic-Safe Products: What to Flush and What to Avoid",
+  "meta_description": "What is safe for septic systems: toilet paper, cleaners and detergents in normal amounts, what never goes down drains, wipes labeled flushable, and medicines.",
   "h1": "Septic-Safe Habits: Products, Cleaners and What Not to Flush",
   "primary_keyword": "septic safe products",
   "volume": 210,
@@ -1590,7 +1590,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-safe-products",
   "cpc": 0.41
@@ -1773,8 +1773,8 @@
  },
  "well-vfd.dc.html": {
   "url": "/well-water/constant-pressure-vfd-systems",
-  "meta_title": "Constant Pressure VFD Well Systems: Pros & Cons",
-  "meta_description": "How variable frequency drive well systems keep pressure steady by changing pump speed, their pros, cons and requirements.",
+  "meta_title": "Constant Pressure Well Pump Systems (VFD) Explained",
+  "meta_description": "How constant-pressure well systems work: variable frequency drives, pressure transducers, smaller tanks, benefits and trade-offs, surge protection and service.",
   "h1": "Constant Pressure (Variable Speed) Well Pump Systems",
   "primary_keyword": "constant pressure well pump",
   "volume": 590,
@@ -1782,7 +1782,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/constant-pressure-vfd-systems",
   "cpc": 1.57
@@ -1917,8 +1917,8 @@
  },
  "filt-greensand.dc.html": {
   "url": "/water-filtration/greensand-iron-filters",
-  "meta_title": "Greensand Filters for Iron & Manganese Explained",
-  "meta_description": "How manganese greensand-type filters remove iron, manganese and hydrogen sulfide, regeneration with potassium permanganate or chlorine, and safety.",
+  "meta_title": "Greensand Iron Filters: How They Work and Upkeep",
+  "meta_description": "How greensand filters remove iron, manganese and hydrogen sulfide, permanganate vs chlorine regeneration, safety and maintenance.",
   "h1": "Greensand and Potassium Permanganate Iron and Manganese Filters",
   "primary_keyword": "greensand filter",
   "volume": 260,
@@ -1926,7 +1926,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/greensand-iron-filters",
   "cpc": 2.2
@@ -1997,8 +1997,8 @@
  },
  "filt-housing-sizes.dc.html": {
   "url": "/water-filtration/filter-housing-sizes",
-  "meta_title": "Filter Housing Sizes: 10\" vs 20\" & Big Blue Explained",
-  "meta_description": "Standard (2.5\") vs Big Blue (4.5\") and 10\" vs 20\" filter housings — flow, dirt-holding capacity, pressure drop and cartridge compatibility.",
+  "meta_title": "Water Filter Housing Sizes: Standard vs Big Blue",
+  "meta_description": "Water filter housing sizes explained: standard 2.5 inch vs big 4.5 inch diameter, 10 and 20 inch lengths, port sizes, flow and pressure drop, and choosing one.",
   "h1": "Whole-House Filter Housing Sizes: 10\" vs 20\" and Standard vs Big Blue",
   "primary_keyword": "big blue filter housing",
   "volume": 320,
@@ -2006,7 +2006,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/filter-housing-sizes",
   "cpc": 0.88
@@ -2108,8 +2108,8 @@
  },
  "wq-radon-voc.dc.html": {
   "url": "/water-quality/radon-and-vocs-in-well-water",
-  "meta_title": "Radon & VOCs in Well Water: Testing & Treatment",
-  "meta_description": "Radon in well water comes from geology; VOCs from fuels, solvents and industry. When to test, how labs measure them and treatment options.",
+  "meta_title": "Radon and VOCs in Well Water: Testing and Treatment",
+  "meta_description": "Radon and volatile organic compounds in private wells: sources, how they reach indoor air, testing, aeration vs carbon treatment, retesting.",
   "h1": "Radon and Volatile Organic Compounds (VOCs) in Private Well Water",
   "primary_keyword": "radon in water",
   "volume": 590,
@@ -2117,7 +2117,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/radon-and-vocs-in-well-water",
   "cpc": 1.35
@@ -2140,8 +2140,8 @@
  },
  "wq-alkalinity-lsi.dc.html": {
   "url": "/water-quality/ph-alkalinity-langelier-index",
-  "meta_title": "pH, Alkalinity & LSI: Corrosive vs Scaling Water",
-  "meta_description": "How pH, alkalinity, hardness, TDS and temperature combine in the Langelier Saturation Index to show whether water tends to corrode or scale.",
+  "meta_title": "pH, Alkalinity and the Langelier Saturation Index",
+  "meta_description": "Water pH vs alkalinity explained, the Langelier Saturation Index for corrosive or scaling water, its inputs, and how to read the result.",
   "h1": "pH, Alkalinity and the Langelier Saturation Index (LSI)",
   "primary_keyword": "langelier saturation index",
   "volume": 480,
@@ -2149,7 +2149,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/ph-alkalinity-langelier-index",
   "cpc": 0.0
@@ -3328,8 +3328,8 @@
  },
  "bg-uv-systems.dc.html": {
   "url": "/products/uv-water-systems",
-  "meta_title": "UV Water System Buying Guide: Class A, Flow & Pretreatment",
-  "meta_description": "How to choose a whole-house UV system for well water: NSF/ANSI 55 Class A, flow rating at 70% UVT, sensors, alarms, pretreatment limits and lamp costs.",
+  "meta_title": "UV Water Purification Systems: How to Choose",
+  "meta_description": "Choose a UV water system: NSF/ANSI 55 Class A vs B, sizing by flow rate, UV transmittance and pretreatment, lamp and sleeve maintenance, and power-loss alarms.",
   "h1": "UV Water Disinfection System Buying Guide: Class A, Flow Rating and Pretreatment",
   "primary_keyword": "uv water purification system",
   "volume": 390,
@@ -3337,7 +3337,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Buying guide",
   "parent": "/products",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/uv-water-systems",
   "cpc": 1.95
@@ -5202,8 +5202,8 @@
  },
  "soft-iron-manganese.dc.html": {
   "url": "/water-filtration/water-softeners-for-iron-and-manganese",
-  "meta_title": "Water Softener for Iron & Manganese: What Works",
-  "meta_description": "When a water softener can remove dissolved iron and manganese, limits by type and amount, iron-out salts, and when you need an iron filter instead.",
+  "meta_title": "Water Softeners for Iron and Manganese: Limits",
+  "meta_description": "Can a water softener remove iron? Limits for clear-water iron and manganese, iron settings, resin cleaners, when to add an iron filter, and order of equipment.",
   "h1": "Can a Water Softener Remove Iron and Manganese?",
   "primary_keyword": "water softener for iron",
   "volume": 590,
@@ -5211,7 +5211,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-softeners-for-iron-and-manganese"
  },
@@ -5322,8 +5322,8 @@
  },
  "filt-apartment.dc.html": {
   "url": "/water-filtration/water-filters-for-apartments",
-  "meta_title": "Water Filter for Apartment Renters: Options",
-  "meta_description": "Renter-friendly water filters — pitchers, faucet-mount, countertop and countertop RO — plus lease and certification checks.",
+  "meta_title": "Water Filters for Apartments and Renters",
+  "meta_description": "Renter-friendly water filters: pitchers, faucet mounts, countertop and countertop RO, shower filters, lease checks and certification.",
   "h1": "Best Water Filter Types for Apartments and Renters",
   "primary_keyword": "water filter for apartment",
   "volume": 590,
@@ -5331,7 +5331,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-filters-for-apartments"
  },

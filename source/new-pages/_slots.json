@@ -3796,5 +3796,275 @@
   "name": "glass-of-tap-water-chlorine-test-strip",
   "alt": "Glass of tap water with a chlorine test strip beside it",
   "brief": "Real-looking photo: strip with color pad next to glass and chart. No brand."
+ },
+ {
+  "page": "prob-rotten-egg-odor.dc.html",
+  "url": "/problems/rotten-egg-smell",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "rotten-egg-smell-hot-vs-cold-source",
+  "alt": "Rotten egg smell troubleshooting: hot water only points to water heater anode reaction; hot and cold points to hydrogen sulfide in the well or sulfate-reducing bacteria",
+  "brief": "Decision diagram with water heater cutaway (anode) and well cutaway (H2S). Mobile stacked."
+ },
+ {
+  "page": "prob-rotten-egg-odor.dc.html",
+  "url": "/problems/rotten-egg-smell",
+  "after": "Water heater smell: common fixes",
+  "kind": "image",
+  "name": "water-heater-anode-rod-removed-corroded",
+  "alt": "Corroded water heater anode rod removed from a tank",
+  "brief": "Real-looking photo: pitted anode rod on rag next to heater. No brand."
+ },
+ {
+  "page": "well-vfd.dc.html",
+  "url": "/well-water/constant-pressure-vfd-systems",
+  "after": "How it works",
+  "kind": "diagram",
+  "name": "constant-pressure-vfd-well-system",
+  "alt": "Constant pressure well system: submersible pump, VFD controller, pressure transducer, small pressure tank, house supply",
+  "brief": "Schematic with well, cable to VFD box, sensor on tee, small tank; graph inset of pressure flat vs conventional sawtooth. Mobile."
+ },
+ {
+  "page": "well-vfd.dc.html",
+  "url": "/well-water/constant-pressure-vfd-systems",
+  "after": "Protecting the drive",
+  "kind": "image",
+  "name": "vfd-controller-well-pump-wall",
+  "alt": "Variable frequency drive controller for a well pump mounted on a basement wall next to a small pressure tank",
+  "brief": "Real-looking photo: gray drive box with display, conduit, small tank on tee. No brand."
+ },
+ {
+  "page": "filt-apartment.dc.html",
+  "url": "/water-filtration/water-filters-for-apartments",
+  "after": "Steps",
+  "kind": "diagram",
+  "name": "renter-friendly-water-filter-options",
+  "alt": "Renter-friendly water filter options in an apartment kitchen and bathroom: pitcher, faucet mount, countertop, countertop RO, shower filter",
+  "brief": "Apartment floor sketch with five option icons placed. Mobile stacked."
+ },
+ {
+  "page": "filt-apartment.dc.html",
+  "url": "/water-filtration/water-filters-for-apartments",
+  "after": "Before you install anything",
+  "kind": "image",
+  "name": "apartment-kitchen-faucet-mount-filter",
+  "alt": "Small apartment kitchen with a faucet-mount water filter and pitcher",
+  "brief": "Real-looking photo: compact kitchen sink, faucet filter, pitcher on counter. No brand."
+ },
+ {
+  "page": "wq-radon-voc.dc.html",
+  "url": "/water-quality/radon-and-vocs-in-well-water",
+  "after": "Radon vs VOCs",
+  "kind": "diagram",
+  "name": "radon-from-well-water-to-indoor-air",
+  "alt": "Radon from well water to indoor air: radon in groundwater released during showers and laundry, aeration system venting outside",
+  "brief": "House section with well, shower steam arrows, aeration tank venting through roof. Mobile."
+ },
+ {
+  "page": "wq-radon-voc.dc.html",
+  "url": "/water-quality/radon-and-vocs-in-well-water",
+  "after": "Testing tips",
+  "kind": "image",
+  "name": "radon-aeration-system-well-water",
+  "alt": "Radon aeration system for well water with vent fan in a basement",
+  "brief": "Real-looking photo: plastic aeration tank with fan and vent pipe. No brand."
+ },
+ {
+  "page": "soft-iron-manganese.dc.html",
+  "url": "/water-filtration/water-softeners-for-iron-and-manganese",
+  "after": "If you soften iron water",
+  "kind": "diagram",
+  "name": "softener-vs-iron-filter-by-iron-type",
+  "alt": "Softener vs iron filter: softener handles low clear-water iron; oxidized iron, iron bacteria or higher levels need an iron filter first",
+  "brief": "Decision diagram with iron type and level → equipment order. Mobile vertical."
+ },
+ {
+  "page": "soft-iron-manganese.dc.html",
+  "url": "/water-filtration/water-softeners-for-iron-and-manganese",
+  "after": "Equipment order",
+  "kind": "image",
+  "name": "iron-fouled-softener-resin-sample",
+  "alt": "Sample of iron-fouled water softener resin with orange-brown coating",
+  "brief": "Real-looking macro: resin beads with rusty coating in a cup. No brand."
+ },
+ {
+  "page": "wq-alkalinity-lsi.dc.html",
+  "url": "/water-quality/ph-alkalinity-langelier-index",
+  "after": "Inputs",
+  "kind": "diagram",
+  "name": "langelier-saturation-index-scale",
+  "alt": "Langelier Saturation Index scale: negative is corrosive, near zero is balanced, positive is scale-forming",
+  "brief": "Horizontal scale with pipe icons (pitted vs scaled) at each end. Mobile."
+ },
+ {
+  "page": "wq-alkalinity-lsi.dc.html",
+  "url": "/water-quality/ph-alkalinity-langelier-index",
+  "after": "Reading your LSI",
+  "kind": "image",
+  "name": "water-test-kit-ph-alkalinity-hardness",
+  "alt": "Water test kit vials for pH, alkalinity and hardness on a counter",
+  "brief": "Real-looking photo: test vials with colored samples and reagent bottles. No brand."
+ },
+ {
+  "page": "prob-septic-backup.dc.html",
+  "url": "/problems/septic-backup",
+  "after": "Clean-up precautions",
+  "kind": "diagram",
+  "name": "septic-backup-where-blockage-is",
+  "alt": "Septic backup: blockage in building drain vs full tank vs failed drain field, and which fixtures back up first",
+  "brief": "System cutaway with three blockage points and symptoms list. Mobile vertical."
+ },
+ {
+  "page": "prob-septic-backup.dc.html",
+  "url": "/problems/septic-backup",
+  "after": "What the septic pro checks",
+  "kind": "image",
+  "name": "septic-backup-basement-floor-drain",
+  "alt": "Basement floor drain with wastewater backing up from a septic system",
+  "brief": "Real-looking photo: dark water pooling around floor drain, boots nearby. No faces."
+ },
+ {
+  "page": "wq-nitrate.dc.html",
+  "url": "/water-quality/nitrates-in-water",
+  "after": "Lowering nitrate at the source",
+  "kind": "diagram",
+  "name": "nitrate-sources-to-private-well",
+  "alt": "Nitrate sources reaching a private well: fertilizer, manure, septic systems, moving through soil to groundwater",
+  "brief": "Landscape section with farm field, septic, livestock and arrows to aquifer and well. Mobile."
+ },
+ {
+  "page": "wq-nitrate.dc.html",
+  "url": "/water-quality/nitrates-in-water",
+  "after": "Lowering nitrate at the source",
+  "kind": "image",
+  "name": "farm-field-near-rural-home-well",
+  "alt": "Rural home with a private well near a fertilized farm field",
+  "brief": "Real-looking photo: farmhouse, wellhead in yard, crop field beyond. No people."
+ },
+ {
+  "page": "wq-turbidity.dc.html",
+  "url": "/water-quality/turbidity",
+  "after": "What to do",
+  "kind": "diagram",
+  "name": "turbidity-shields-microbes-from-disinfection",
+  "alt": "Turbidity shields microbes: particles block UV light and chlorine from reaching bacteria, so filtration comes first",
+  "brief": "Magnified view of particles with microbes hidden behind them, UV rays blocked; then filtered clear water with UV reaching microbes. Mobile stacked."
+ },
+ {
+  "page": "wq-turbidity.dc.html",
+  "url": "/water-quality/turbidity",
+  "after": "Treatment options",
+  "kind": "image",
+  "name": "turbid-vs-clear-water-samples",
+  "alt": "Two water samples side by side: cloudy turbid water and clear water",
+  "brief": "Real-looking photo: two lab bottles, one hazy tan, one clear. No labels."
+ },
+ {
+  "page": "bg-uv-systems.dc.html",
+  "url": "/products/uv-water-systems",
+  "after": "Class A vs Class B",
+  "kind": "diagram",
+  "name": "uv-system-sizing-and-pretreatment",
+  "alt": "UV system sizing and pretreatment: sediment, iron and hardness removal before UV, flow rate rating and UV transmittance",
+  "brief": "Pipeline with pretreatment icons → UV chamber; inset gauge for flow rating ≥ peak flow. Mobile."
+ },
+ {
+  "page": "bg-uv-systems.dc.html",
+  "url": "/products/uv-water-systems",
+  "after": "Sizing",
+  "kind": "image",
+  "name": "uv-system-with-sediment-filter-on-well",
+  "alt": "UV water purification system with sediment filter on a well water line",
+  "brief": "Real-looking photo: steel UV chamber, filter housing, controller on wall. No brand."
+ },
+ {
+  "page": "filt-housing-sizes.dc.html",
+  "url": "/water-filtration/filter-housing-sizes",
+  "after": "Before you buy",
+  "kind": "diagram",
+  "name": "filter-housing-size-comparison",
+  "alt": "Water filter housing sizes compared: standard 2.5 inch and big 4.5 inch diameters in 10 and 20 inch lengths",
+  "brief": "Four housing silhouettes to scale with labels and port size notes. Mobile 2×2."
+ },
+ {
+  "page": "filt-housing-sizes.dc.html",
+  "url": "/water-filtration/filter-housing-sizes",
+  "after": "Measuring an old cartridge",
+  "kind": "image",
+  "name": "measuring-filter-cartridge-with-tape",
+  "alt": "Measuring a water filter cartridge with a tape measure to find the right size",
+  "brief": "Real-looking photo: cartridge on bench with tape measure along length. No brand."
+ },
+ {
+  "page": "prob-well-pump-problems.dc.html",
+  "url": "/problems/well-pump-problems",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "well-pump-symptom-to-component-map",
+  "alt": "Well pump problems: symptom map to components — pressure switch, pressure tank, control box, pump, drop pipe, wiring",
+  "brief": "Well system diagram with symptom callouts linked to components. Mobile vertical."
+ },
+ {
+  "page": "prob-well-pump-problems.dc.html",
+  "url": "/problems/well-pump-problems",
+  "after": "Information to give the contractor",
+  "kind": "image",
+  "name": "well-pump-control-box-basement-wall",
+  "alt": "Well pump control box mounted on a basement wall near the pressure tank",
+  "brief": "Real-looking photo: gray control box with conduit, pressure tank in background. No brand."
+ },
+ {
+  "page": "filt-greensand.dc.html",
+  "url": "/water-filtration/greensand-iron-filters",
+  "after": "Considerations",
+  "kind": "diagram",
+  "name": "greensand-filter-oxidation-and-regeneration",
+  "alt": "Greensand filter: manganese dioxide coating oxidizes iron and manganese, particles trapped, regenerant restores coating",
+  "brief": "Tank cutaway with media coating inset, service and regeneration arrows, regenerant tank. Mobile."
+ },
+ {
+  "page": "filt-greensand.dc.html",
+  "url": "/water-filtration/greensand-iron-filters",
+  "after": "Handling regenerant safely",
+  "kind": "image",
+  "name": "greensand-iron-filter-tank-regenerant-tank",
+  "alt": "Greensand iron filter with regenerant solution tank in a basement",
+  "brief": "Real-looking photo: mineral tank with control head and small solution tank. No brand."
+ },
+ {
+  "page": "prob-water-odor.dc.html",
+  "url": "/problems/water-odor",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "water-odor-glass-test-sink-vs-water",
+  "alt": "Water odor glass test: smell the glass away from the sink to tell if the water or the drain is the source",
+  "brief": "Two-step illustration: fill glass, walk away, smell; branch outcomes. Mobile."
+ },
+ {
+  "page": "prob-water-odor.dc.html",
+  "url": "/problems/water-odor",
+  "after": "Odor and likely cause",
+  "kind": "image",
+  "name": "person-smelling-glass-of-water-away-from-sink",
+  "alt": "Person smelling a glass of water away from the kitchen sink",
+  "brief": "Real-looking photo: hand holding glass near nose, sink in background; face not identifiable. No brand."
+ },
+ {
+  "page": "sep-safe-products.dc.html",
+  "url": "/septic/septic-safe-products",
+  "after": "Use in moderation",
+  "kind": "diagram",
+  "name": "septic-safe-vs-avoid-chart",
+  "alt": "Septic safe vs avoid chart: toilet paper and normal cleaning yes; wipes, grease, chemicals, medicines no",
+  "brief": "Two-column check/cross chart with icons. Mobile stacked."
+ },
+ {
+  "page": "sep-safe-products.dc.html",
+  "url": "/septic/septic-safe-products",
+  "after": "Garbage disposals and septic",
+  "kind": "image",
+  "name": "septic-safe-toilet-paper-bathroom",
+  "alt": "Roll of toilet paper and trash can for wipes in a bathroom on a septic system",
+  "brief": "Real-looking photo: toilet paper holder, small lidded bin labeled for wipes. No brand."
  }
 ]

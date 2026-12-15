@@ -25832,5 +25832,1747 @@
   ],
   "proTitle": "Find a water treatment installer",
   "proCta": "Get local quotes"
+ },
+ "prob-rotten-egg-odor.dc.html": {
+  "h1": "Rotten Egg Smell in Water: Hydrogen Sulfide and the Water Heater",
+  "lead": "The sulfur smell is hydrogen sulfide gas. It either comes from the groundwater itself or forms inside a water heater when the anode rod reacts with sulfate in the water.",
+  "answer": "If only hot water smells, the water heater is the likely source. If hot and cold both smell, hydrogen sulfide or sulfur bacteria are in the water supply, usually a private well, and treatment such as aeration or oxidation filtration may be needed.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Hot only, or hot and cold?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Where you smell it",
+     "Likely cause",
+     "Typical response"
+    ],
+    "rows": [
+     [
+      "Hot water only",
+      "Anode rod reacting with sulfate",
+      "Ask the heater maker about an alternative anode"
+     ],
+     [
+      "Hot and cold",
+      "Hydrogen sulfide in groundwater",
+      "Test; aeration or oxidation filtration"
+     ],
+     [
+      "Strong at first, fades",
+      "Sulfur bacteria in the well or plumbing",
+      "Professional disinfection, then retest"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Safety:",
+    "text": "hydrogen sulfide gas can build up in enclosed spaces such as well pits. Never enter a well pit or confined space to investigate."
+   },
+   {
+    "t": "image",
+    "src": "/images/sulfur-removal-system.webp",
+    "alt": "Whole-house sulfur removal system in a utility room",
+    "caption": "Whole-house sulfur removal system in a utility room.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Air-injection oxidation",
+      "t": "Air oxidizes sulfide to a filterable form; often combined with iron removal."
+     },
+     {
+      "h": "Catalytic carbon",
+      "t": "Media designed to break down hydrogen sulfide at moderate levels."
+     },
+     {
+      "h": "Chlorination + filtration",
+      "t": "For higher levels; needs contact time and carbon to remove excess chlorine."
+     },
+     {
+      "h": "Anode change",
+      "t": "For hot-water-only odor; check the water heater warranty first."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Hot vs cold smell test",
+      "Homeowner",
+      "No risk"
+     ],
+     [
+      "Anode replacement",
+      "Manual-guided",
+      "Warranty and scald risk"
+     ],
+     [
+      "Well disinfection, treatment design",
+      "Licensed pro",
+      "Chemical and confined-space hazards"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "An iron/sulfur oxidation filter sits after the sediment pre-filter in a typical well treatment train."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is hydrogen sulfide in water dangerous to drink?",
+    "a": "At levels that cause odor it is mainly a nuisance, but it is corrosive and can indicate sulfur bacteria. Test and treat based on results."
+   },
+   {
+    "q": "Will a softener remove sulfur smell?",
+    "a": "No. Softeners remove hardness; hydrogen sulfide needs oxidation or other dedicated treatment."
+   }
+  ],
+  "sources": [
+   "US EPA — Private Drinking Water Wells",
+   "State cooperative extension water quality fact sheets",
+   "Water Quality Association — hardness and treatment technical resources",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water odor",
+    "href": "prob-water-odor.dc.html"
+   },
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "well-vfd.dc.html": {
+  "h1": "Constant Pressure (Variable Speed) Well Pump Systems",
+  "lead": "A constant-pressure system uses a variable frequency drive (VFD) to speed the pump up or down so pressure stays nearly steady as demand changes.",
+  "answer": "Benefits include even shower pressure and smaller tanks; trade-offs include electronics that need protection, specific compatible motors, and professional setup. A small pressure tank is still used.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/constant-pressure-well-pump-vfd-system-diagram.webp",
+    "alt": "Constant-pressure well system: VFD controller, pressure sensor, small pressure tank, submersible pump and steady pressure at the taps",
+    "caption": "A variable-speed drive changes pump speed to hold steady pressure, so a small pressure tank is enough.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "table",
+    "head": [
+     "Pros",
+     "Cons"
+    ],
+    "rows": [
+     [
+      "Steady pressure",
+      "Electronics sensitive to heat, surges"
+     ],
+     [
+      "Fewer hard starts",
+      "Must match compatible motor"
+     ],
+     [
+      "Smaller tank",
+      "Professional installation and setup"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical work:",
+    "text": "VFD installation and programming is licensed electrical work."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do VFD systems save energy?",
+    "a": "Savings depend on use patterns; manufacturers publish their own claims."
+   },
+   {
+    "q": "Can I add a VFD to my existing pump?",
+    "a": "Only with a compatible motor and setup by a professional."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Well pump sizing",
+    "href": "tool-well-pump.dc.html"
+   },
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Pressure tanks",
+    "href": "well-pressure-tanks.dc.html"
+   },
+   {
+    "label": "Low-yield wells",
+    "href": "well-low-yield-cistern.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-apartment.dc.html": {
+  "h1": "Best Water Filter Types for Apartments and Renters",
+  "lead": "Renters usually choose filters that install without plumbing changes: pitchers, faucet-mount filters, countertop filters or countertop RO.",
+  "answer": "Pick based on what you want to reduce — check your utility’s Consumer Confidence Report first — and buy a model certified for those claims. Under-sink systems may need landlord permission.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Install",
+     "Good for"
+    ],
+    "rows": [
+     [
+      "Pitcher",
+      "None",
+      "Taste, chlorine; some lead/PFAS models"
+     ],
+     [
+      "Faucet-mount",
+      "Screws onto faucet",
+      "Convenient; check faucet fit"
+     ],
+     [
+      "Countertop",
+      "Diverter hose",
+      "Larger capacity"
+     ],
+     [
+      "Countertop RO",
+      "Plug in",
+      "Broadest reduction"
+     ],
+     [
+      "Under-sink",
+      "Plumbed",
+      "Ask landlord"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Read your utility’s Consumer Confidence Report.",
+     "Test for lead if the building is older.",
+     "Match certified claims (NSF 42, 53, 58, 401) to concerns.",
+     "Budget for replacement filters."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I install an under-sink filter in a rental?",
+    "a": "Ask your landlord; many leases restrict plumbing changes."
+   },
+   {
+    "q": "Which apartment filter reduces lead?",
+    "a": "One certified to NSF/ANSI 53 (or 58) for lead."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 42 and 53 — aesthetic and health-effect claims for drinking water filters",
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Consumer Confidence Report",
+    "href": "wq-ccr.dc.html"
+   },
+   {
+    "label": "Faucet-mount filters",
+    "href": "filt-faucet-mount.dc.html"
+   },
+   {
+    "label": "Countertop RO",
+    "href": "filt-countertop-ro.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-radon-voc.dc.html": {
+  "h1": "Radon and Volatile Organic Compounds (VOCs) in Private Well Water",
+  "lead": "Radon is a radioactive gas from some bedrock that can dissolve in groundwater; VOCs are chemicals such as fuel components and solvents that can reach wells from spills or industry.",
+  "answer": "Test for radon in water where your state indicates risk — most radon exposure comes from air, and radon in water adds to it, especially during showering. Test for VOCs if you are near fuel storage, industry or a known spill. Treatment includes aeration or GAC for radon and GAC or aeration for many VOCs, designed by professionals.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Contaminant",
+     "Typical source",
+     "Treatment options"
+    ],
+    "rows": [
+     [
+      "Radon",
+      "Granite and other bedrock",
+      "Aeration; GAC (with radioactive build-up considerations)"
+     ],
+     [
+      "VOCs",
+      "Fuel, solvents, industry",
+      "GAC; aeration; point-of-use certified units"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Regulation:",
+    "text": "EPA has proposed but not finalized a radon-in-water standard; follow your state’s guidance. Many VOCs have EPA MCLs for public water."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Fuel or solvent odor:",
+    "text": "stop drinking the water and contact your health department."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should I test my well for radon?",
+    "a": "If your state or local geology suggests risk, yes — and test indoor air too."
+   },
+   {
+    "q": "Does a carbon filter remove VOCs?",
+    "a": "Many, if certified for those compounds; check the listing."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "US EPA — Radon in drinking water",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "State radon programs"
+  ],
+  "tools": [
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Water odor",
+    "href": "prob-water-odor.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "soft-iron-manganese.dc.html": {
+  "h1": "Can a Water Softener Remove Iron and Manganese?",
+  "lead": "A water softener can remove small amounts of dissolved (ferrous) iron and manganese along with hardness — but not rusty, oxidized iron or iron bacteria.",
+  "answer": "University of Nebraska Extension notes softeners may remove as much as 5–10 ppm of iron and manganese, and advises checking the manufacturer’s rating. Oxidized (red) iron fouls resin; higher levels, manganese, iron bacteria or hydrogen sulfide usually call for an oxidizing iron filter ahead of the softener.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Iron form",
+     "Softener?",
+     "Better option"
+    ],
+    "rows": [
+     [
+      "Clear water that turns orange when standing (ferrous)",
+      "Small amounts, if rated",
+      "Iron filter above the rating"
+     ],
+     [
+      "Rusty/orange from the tap (ferric)",
+      "No — fouls resin",
+      "Sediment + oxidizing filter"
+     ],
+     [
+      "Slime, odor (iron bacteria)",
+      "No",
+      "Shock chlorination + treatment"
+     ],
+     [
+      "Manganese (black stains)",
+      "Limited",
+      "Oxidizing filter"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If you soften iron water"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use the manufacturer’s iron rating and settings.",
+     "Use iron-removing salt or resin cleaner as directed.",
+     "Regenerate more often.",
+     "Test raw and softened water."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Standards:",
+    "text": "EPA secondary standards are 0.3 mg/L for iron and 0.05 mg/L for manganese (aesthetic)."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the best softener for iron?",
+    "a": "One whose rating covers your iron level, sized correctly — or an iron filter plus a softener."
+   },
+   {
+    "q": "Does iron-out salt help?",
+    "a": "It contains a resin cleaner to reduce iron fouling; follow the label."
+   }
+  ],
+  "sources": [
+   "University of Nebraska–Lincoln Extension G1491 — Water softening (may remove 5–10 ppm iron and manganese; check ratings)",
+   "US EPA — Secondary drinking water standards (iron 0.3 mg/L; manganese 0.05 mg/L; TDS 500 mg/L)",
+   "Clack Corporation — Birm® media specifications (pH ≥ 6.8, D.O. ≥ 15% of iron, no H2S or oil, free chlorine < 0.5 ppm)"
+  ],
+  "tools": [
+   {
+    "label": "Iron filter calculator",
+    "href": "tool-iron-filter.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Iron & sulfur removal",
+    "href": "tr-iron-sulfur-removal.dc.html"
+   },
+   {
+    "label": "Manganese in water",
+    "href": "wq-manganese.dc.html"
+   },
+   {
+    "label": "Birm filter media",
+    "href": "filt-birm.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-alkalinity-lsi.dc.html": {
+  "h1": "pH, Alkalinity and the Langelier Saturation Index (LSI)",
+  "lead": "Alkalinity is water’s capacity to resist pH change. Together with pH, calcium hardness, TDS and temperature it determines whether water tends to dissolve or deposit calcium carbonate.",
+  "answer": "The Langelier Saturation Index (LSI) summarizes that tendency: negative values suggest corrosive water, positive values suggest scale-forming water, near zero is balanced. It is an indicator used by professionals, not a complete corrosion prediction.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "LSI",
+     "Tendency"
+    ],
+    "rows": [
+     [
+      "Below 0",
+      "Corrosive — may dissolve calcium carbonate and metals"
+     ],
+     [
+      "Around 0",
+      "Balanced"
+     ],
+     [
+      "Above 0",
+      "Scale-forming"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/corrosive-vs-scale-forming-water-pipes-langelier-index.webp",
+    "alt": "Corrosive water pits pipes, balanced water leaves them clean, scale-forming water builds scale",
+    "caption": "What the Langelier index predicts: corrosive, balanced or scale-forming water and its effect on pipes.",
+    "w": 1515,
+    "h": 851
+   },
+   {
+    "t": "h2",
+    "text": "Inputs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "pH",
+     "Calcium hardness",
+     "Total alkalinity",
+     "TDS",
+     "Temperature"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Use with care:",
+    "text": "LSI does not account for every factor in plumbing corrosion; test lead and copper directly if corrosion is suspected."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does hot water scale more?",
+    "a": "LSI rises with temperature, so heated water deposits scale more readily."
+   },
+   {
+    "q": "Can I calculate LSI myself?",
+    "a": "Yes, from lab values; interpretation is best done with a professional."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards",
+   "Water Quality Association — hardness and treatment technical resources",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   },
+   {
+    "label": "Acid neutralizers",
+    "href": "filt-acid-neutralizer.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "prob-septic-backup.dc.html": {
+  "h1": "Septic Backup: What to Do Right Now",
+  "lead": "A backup means wastewater cannot leave the house — because of a blocked line, a full tank or outlet, a failed pump in pumped systems, or a saturated drain field.",
+  "answer": "Stop using all water immediately, keep everyone away from the affected area, and call a licensed septic professional. Sewage contains pathogens, so protect yourself during any clean-up.",
+  "chips": [
+   [
+    "urgent",
+    "URGENT · SEPTIC"
+   ],
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Stop using all water — no flushing, showers, laundry or dishwasher.",
+    "Keep people and pets away from the affected area.",
+    "Turn off power to flooded areas only if you can reach the panel without standing in water.",
+    "Call a licensed septic professional; mention any alarm or pump chamber.",
+    "If you have a private well, use bottled water until a professional advises otherwise."
+   ],
+   "doNot": "open, enter or lean into a septic tank or pump chamber, use chemical drain cleaners, or touch sewage without protection."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Possible causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Blocked house sewer line",
+      "t": "Roots, grease or objects in the pipe between the house and tank."
+     },
+     {
+      "h": "Full tank or blocked outlet",
+      "t": "Overdue pumping or a clogged effluent filter."
+     },
+     {
+      "h": "Pump or alarm fault",
+      "t": "Systems with a pump chamber can back up when the pump fails."
+     },
+     {
+      "h": "Saturated drain field",
+      "t": "Heavy rain or a failing field cannot accept effluent."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Clean-up precautions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Wear waterproof gloves, boots and eye protection.",
+     "Keep children and pets out until cleaned and disinfected.",
+     "Ventilate the area.",
+     "Disinfect hard surfaces; follow your local health department’s guidance for soaked porous items.",
+     "If you have a private well, ask about testing it afterwards."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Where blockages can occur: house sewer, inlet baffle, outlet and effluent filter, distribution box."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use the toilet if I flush less?",
+    "a": "No — stop all water use until a professional has found the cause."
+   },
+   {
+    "q": "Will a backup damage my well?",
+    "a": "Surfacing sewage near a well can contaminate it. Ask your health department about testing."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "NOWRA — onsite wastewater homeowner resources"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Septic drainage problems",
+    "href": "prob-septic-drainage-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get emergency septic service"
+ },
+ "wq-nitrate.dc.html": {
+  "h1": "Nitrates in Well Water: The 10 mg/L Limit, Infants and Treatment",
+  "lead": "Nitrate is a form of nitrogen that reaches groundwater from fertilizer, manure and septic systems. It is colorless and tasteless.",
+  "answer": "EPA’s MCL is 10 mg/L as nitrate-nitrogen. Infants are particularly sensitive — high nitrate can reduce the blood’s ability to carry oxygen. Do not use high-nitrate water for infant formula, and do not boil it: boiling concentrates nitrate.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/nitrate-in-well-water-sources-fertilizer-septic-diagram.webp",
+    "alt": "How nitrate reaches a private well: plumes from a fertilized field and a septic drain field moving through soil into the aquifer",
+    "caption": "Nitrate from fertilizer and septic systems can travel down through the soil into the aquifer that a private well draws from.",
+    "w": 872,
+    "h": 490
+   },
+   {
+    "t": "h2",
+    "text": "Units matter"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Reported as",
+     "MCL equivalent"
+    ],
+    "rows": [
+     [
+      "Nitrate as N (NO₃-N)",
+      "10 mg/L"
+     ],
+     [
+      "Nitrate as NO₃",
+      "about 44 mg/L"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Check which unit your lab used before comparing with the limit. The report analyzer flags unit mismatches."
+   },
+   {
+    "t": "h2",
+    "text": "Sources"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Fertilizer on fields and lawns",
+     "Livestock and manure",
+     "Septic systems",
+     "Shallow or poorly sealed wells"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Point-of-use; check NSF/ANSI 58 listing for nitrate."
+     },
+     {
+      "h": "Nitrate-selective ion exchange",
+      "t": "Whole-house or point-of-use; needs correct resin and regeneration."
+     },
+     {
+      "h": "Distillation",
+      "t": "Point-of-use; slow and energy-intensive."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Infants and pregnancy:",
+    "text": "if nitrate is near or above 10 mg/L, use another water source for formula and follow your doctor and health department."
+   },
+   {
+    "t": "h2",
+    "text": "Nitrate as N vs nitrate as NO₃"
+   },
+   {
+    "t": "p",
+    "text": "Labs report nitrate two ways. EPA’s limit of 10 mg/L is written “as nitrogen” (nitrate-N). The same amount reported “as nitrate” (NO₃) is about 44–45 mg/L. Check the units line on your report before comparing — a result of 30 mg/L as NO₃ is under the limit, while 30 mg/L as N is three times over it. Nitrite has its own, lower limit of 1 mg/L as N."
+   },
+   {
+    "t": "h2",
+    "text": "Why infants are the main concern"
+   },
+   {
+    "t": "p",
+    "text": "EPA lists the health effect of nitrate above the limit as “blue-baby syndrome” (methemoglobinemia) in infants under six months, which can be fatal if untreated. Babies’ digestive systems convert nitrate to nitrite, which reduces the blood’s ability to carry oxygen. Formula mixed with well water is the usual exposure, so homes with an infant or a pregnant person should have the well tested before the baby arrives."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Do not boil to remove nitrate:",
+    "text": "boiling evaporates water and leaves the nitrate behind, so the level goes up. Use bottled water or certified treatment for infant formula until a test shows the water is below the limit."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment that works"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Method",
+     "Scale",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "Reverse osmosis",
+      "Kitchen tap",
+      "NSF/ANSI 58 listing that includes nitrate/nitrite reduction; RO removes less nitrate as the membrane ages"
+     ],
+     [
+      "Anion exchange",
+      "Whole house",
+      "Nitrate-selective resin is preferred where sulfate is high"
+     ],
+     [
+      "Distillation",
+      "Kitchen counter",
+      "NSF/ANSI 62 listing; slow output"
+     ],
+     [
+      "Carbon, sediment or softener",
+      "—",
+      "Do not remove nitrate"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Lowering nitrate at the source"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep fertilizer, manure and pet waste away from the wellhead.",
+     "Have the septic system inspected — a failing drain field near a shallow well is a common nitrate source.",
+     "Check that the well casing and cap are intact so surface water cannot run in.",
+     "Retest every year, and after changes in nearby land use."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I test for nitrate?",
+    "a": "CDC recommends private wells be tested at least yearly for nitrate; more often near farming or after septic problems."
+   },
+   {
+    "q": "Can I boil water to remove nitrate?",
+    "a": "No. Boiling evaporates water and increases nitrate concentration."
+   },
+   {
+    "q": "How often should I test a well for nitrate?",
+    "a": "At least once a year, and more often if an infant lives in the home or a previous result was near the limit."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-turbidity.dc.html": {
+  "h1": "Water Turbidity: Cloudiness, NTU and What It Means for a Well",
+  "lead": "Turbidity is the cloudiness caused by suspended particles such as silt, clay or organic matter, measured in nephelometric turbidity units (NTU).",
+  "answer": "Persistent or sudden turbidity in a private well — especially after heavy rain — can mean surface water is getting in, so test for bacteria. Turbidity also shields microbes from UV light, which is why UV systems need clear, pre-filtered water.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Why it matters"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Possible contamination pathway",
+      "t": "Surface water entering a well brings particles and microbes together."
+     },
+     {
+      "h": "Treatment performance",
+      "t": "Particles block UV light and load filters quickly."
+     },
+     {
+      "h": "Aesthetics",
+      "t": "Cloudy water looks and tastes poor."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to do"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Note when turbidity appears — after rain, after pump work, constantly?",
+     "Test for total coliform bacteria and turbidity at a certified lab.",
+     "Inspect the well cap and grading around the wellhead.",
+     "Add sediment filtration sized for the particles found."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "For UV systems:",
+    "text": "manufacturers specify maximum turbidity and pre-filtration for their units; follow those limits."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is cloudy water always turbidity?",
+    "a": "No — milky water that clears from the bottom up is dissolved air. Use the glass test."
+   },
+   {
+    "q": "What turbidity is acceptable?",
+    "a": "Public water systems meet treatment-technique turbidity requirements; for wells, the concern is the cause. Ask your lab and health department."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Cloudy water",
+    "href": "prob-cloudy-water.dc.html"
+   },
+   {
+    "label": "UV disinfection",
+    "href": "tr-uv-disinfection.dc.html"
+   },
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "bg-uv-systems.dc.html": {
+  "h1": "UV Water Disinfection System Buying Guide: Class A, Flow Rating and Pretreatment",
+  "lead": "UV disinfection inactivates bacteria, viruses and protozoa in clear water. It adds no chemicals and removes nothing — so pretreatment and correct sizing decide whether it works.",
+  "answer": "For microbiologically unsafe water, choose a system certified to NSF/ANSI 55 Class A, rated at or above your peak flow, with a UV intensity sensor and alarm or shut-off. Check iron, manganese, hardness and turbidity against the manufacturer’s limits and budget for annual lamps.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/14d2583f94dc101f66258806ca577bf8",
+    "alt": "Whole-house UV system: sediment prefilter, stainless reactor chamber with quartz sleeve and UV lamp, UV intensity sensor and controller with lamp-life alarms.",
+    "caption": "Whole-house UV layout."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Spec",
+     "What to look for"
+    ],
+    "rows": [
+     [
+      "Certification",
+      "NSF/ANSI 55 Class A for disinfection (Class B is supplemental only)"
+     ],
+     [
+      "Rated flow",
+      "At or above your peak flow; note the UVT basis (Class A uses 70%)"
+     ],
+     [
+      "Monitoring",
+      "UV intensity sensor; alarm or solenoid shut-off"
+     ],
+     [
+      "Lamp life",
+      "Manufacturer interval (often about one year)"
+     ],
+     [
+      "Pretreatment",
+      "Sediment prefilter; meet Fe, Mn, hardness, turbidity limits"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size and check pretreatment",
+    "text": "Enter your peak flow and lab results.",
+    "links": [
+     {
+      "label": "UV sizing & pretreatment",
+      "href": "tool-uv-sizing.dc.html"
+     },
+     {
+      "label": "Peak flow",
+      "href": "tool-peak-flow.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "UV is not a fix for a contaminated well:",
+    "text": "find and correct the contamination source, disinfect, and retest."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does UV work on cloudy water?",
+    "a": "Particles and color shield microbes; pretreat to the manufacturer’s limits."
+   },
+   {
+    "q": "Do I need UV on city water?",
+    "a": "Usually not — public water is disinfected; UV is mostly used on private wells."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "VIQUA owner’s manuals and data sheets",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "UV sizing & pretreatment",
+    "href": "tool-uv-sizing.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "UV disinfection explained",
+    "href": "tr-uv-disinfection.dc.html"
+   },
+   {
+    "label": "VIQUA",
+    "href": "brand-viqua.dc.html"
+   },
+   {
+    "label": "Coliform positive",
+    "href": "prob-bacteria-positive.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "filt-housing-sizes.dc.html": {
+  "h1": "Whole-House Filter Housing Sizes: 10\" vs 20\" and Standard vs Big Blue",
+  "lead": "Cartridge housings are described by length (10\" or 20\") and diameter class — standard slim (about 2.5\") or Big Blue style (about 4.5\").",
+  "answer": "Larger and longer housings generally allow more flow with less pressure drop and hold more dirt between changes. Physical size alone does not guarantee a cartridge fits or performs — check end caps, O-rings and the manufacturer’s flow rating.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Housing class",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "10\" × 2.5\"",
+      "Point-of-use, low flow"
+     ],
+     [
+      "20\" × 2.5\"",
+      "Light whole-house"
+     ],
+     [
+      "10\" × 4.5\"",
+      "Whole-house, moderate flow"
+     ],
+     [
+      "20\" × 4.5\"",
+      "Whole-house, higher flow and capacity"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/big-blue-whole-house-filter-housing-cartridge.webp",
+    "alt": "Large-diameter whole-house filter housings: filter head, pressure relief button, housing sump, filter cartridge and housing wrench",
+    "caption": "Large-diameter filter housings take 4.5-inch cartridges; the housing wrench and relief button make changes easier.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "Before you buy"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Peak flow vs the cartridge’s rated flow",
+     "Inlet/outlet port size",
+     "Pressure gauge ports",
+     "Wall space for changing cartridges"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Find a cartridge that fits",
+    "text": "Compatibility is shown only when documented.",
+    "links": [
+     {
+      "label": "Filter finder",
+      "href": "FilterFinder.dc.html"
+     },
+     {
+      "label": "Peak flow",
+      "href": "tool-peak-flow.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do 4.5-inch housings reduce pressure drop?",
+    "a": "Generally yes at the same flow, but check the cartridge’s rating."
+   },
+   {
+    "q": "Are cartridges interchangeable between brands?",
+    "a": "Only when dimensions and seals match and the maker documents it."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   },
+   {
+    "label": "Replace cartridges",
+    "href": "filt-cartridge-replacement.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "prob-well-pump-problems.dc.html": {
+  "h1": "Well Pump Problems: Running Nonstop, Not Starting, Cycling or Sputtering",
+  "lead": "Pump symptoms usually point to one of four areas: electrical supply and controls, the pressure switch and tank, the pump and drop pipe, or the well’s water level.",
+  "answer": "Observe without opening anything: watch the pressure gauge, note how long the pump runs, and check the breaker once. Anything electrical, inside the well or involving the pump itself is a job for a licensed well or pump professional.",
+  "chips": [
+   [
+    "urgent",
+    "URGENT · PRIVATE WELL"
+   ],
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "If you smell burning, see sparking or hear a motor humming with no water, switch the well-pump breaker off at the main panel.",
+    "If the breaker has tripped, reset it once only. If it trips again, leave it off.",
+    "Note the pressure gauge reading and what you observed.",
+    "Set aside bottled water and stop using water until the pump is checked.",
+    "Call a licensed well or pump professional."
+   ],
+   "doNot": "open the pressure switch or control box, touch wiring, pull the well cap or run the pump repeatedly to \"test\" it."
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Symptom guide"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Symptom",
+     "Possible causes"
+    ],
+    "rows": [
+     [
+      "Runs constantly",
+      "Leak, worn pump, broken drop pipe, low water level, switch fault"
+     ],
+     [
+      "Will not start",
+      "No power, tripped breaker, failed control or switch, failed motor"
+     ],
+     [
+      "Starts and stops rapidly",
+      "Waterlogged pressure tank, switch issue, stuck check valve"
+     ],
+     [
+      "Sputtering or air",
+      "Low water level, leak in drop pipe"
+     ],
+     [
+      "Trips the breaker",
+      "Electrical fault — stop resetting it"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "Where the pump, pitless adapter and pressure tank sit in a well system."
+   },
+   {
+    "t": "image",
+    "src": "/images/well-pump-control-box.webp",
+    "alt": "Well pump control box, pressure switch, gauge and disconnect beside the pressure tank",
+    "caption": "Well pump control box, pressure switch, gauge and disconnect beside the pressure tank.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Watch gauge, time pump runs, check breaker once",
+      "Homeowner",
+      "Observation only"
+     ],
+     [
+      "Check tank pre-charge (tank drained, power off)",
+      "Manual-guided",
+      "Per tank manual"
+     ],
+     [
+      "Pressure switch, control box, wiring",
+      "Licensed pro",
+      "Shock hazard"
+     ],
+     [
+      "Pulling the pump",
+      "Licensed pro",
+      "Heavy equipment, contamination risk"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long should a well pump run?",
+    "a": "It depends on tank size and use. Many pump manufacturers specify a minimum run time per start; very short cycles suggest a tank problem."
+   },
+   {
+    "q": "Should I test water after pump work?",
+    "a": "Yes. After a well is opened for repair, ask about disinfection and test for total coliform bacteria before drinking."
+   }
+  ],
+  "sources": [
+   "Water Systems Council — wellcare® well owner information",
+   "National Ground Water Association — well owner resources",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   },
+   {
+    "label": "Pressure tank drawdown calculator",
+    "href": "TankDrawdown.dc.html"
+   },
+   {
+    "label": "Well pump sizing estimator",
+    "href": "tool-well-pump.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "No water from well",
+    "href": "Troubleshoot.dc.html"
+   },
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed pump technician",
+  "proCta": "Get well service quotes"
+ },
+ "filt-greensand.dc.html": {
+  "h1": "Greensand and Potassium Permanganate Iron and Manganese Filters",
+  "lead": "Manganese greensand and similar media oxidize and filter iron, manganese and hydrogen sulfide on a coated media bed.",
+  "answer": "These filters are effective for combined iron and manganese, but the media must be regenerated — traditionally with potassium permanganate, or with continuous chlorine feed in some designs. Permanganate is a strong oxidizer that needs careful handling and correct dosing set by a professional.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "How it works"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Water passes through the coated media.",
+     "Iron, manganese and sulfide are oxidized and trapped.",
+     "Backwash removes the trapped particles.",
+     "Regeneration restores the media’s oxidizing capacity."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Considerations"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "pH and water chemistry limits per media data sheet",
+     "Backwash flow your well can supply",
+     "Chemical storage and handling",
+     "Alternatives: air injection or catalytic media"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Chemical safety:",
+    "text": "potassium permanganate can cause burns and stains, and overfeeding can tint water pink. Follow the manufacturer and keep it away from children."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is greensand better than air injection?",
+    "a": "It depends on iron, manganese, H₂S, pH and maintenance preferences."
+   },
+   {
+    "q": "Pink water after regeneration?",
+    "a": "Permanganate is getting through; stop using the water and contact the installer."
+   }
+  ],
+  "sources": [
+   "State cooperative extension water quality fact sheets",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Quality Association — hardness and treatment technical resources"
+  ],
+  "tools": [
+   {
+    "label": "Iron filter sizing",
+    "href": "tool-iron-filter.dc.html"
+   },
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Iron & sulfur removal systems",
+    "href": "tr-iron-sulfur-removal.dc.html"
+   },
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "prob-water-odor.dc.html": {
+  "h1": "Water That Smells: Identify the Odor and Its Source",
+  "lead": "Odors can come from the water itself, the water heater, or the drain under the sink. A two-minute check tells you which — and a fuel or solvent smell is a reason to stop using the water.",
+  "answer": "Fill a glass, step away from the sink and smell it. If the glass smells, the water is the source; if only the sink smells, it is the drain. Then check whether the odor is in hot water only or both hot and cold.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Gasoline, fuel or solvent smell:",
+    "text": "stop drinking and cooking with the water, use bottled water and contact your local or state health department. Do not try to treat it yourself."
+   },
+   {
+    "t": "image",
+    "src": "/images/water-smells-rotten-eggs-hot-water-heater-anode-rod.webp",
+    "alt": "Water odor check: cold tap glass and hot tap glass beside a water heater and its anode rod",
+    "caption": "If only the hot water smells, the water heater’s anode rod is a common cause.",
+    "w": 1441,
+    "h": 810
+   },
+   {
+    "t": "h2",
+    "text": "Odor guide"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Odor",
+     "Likely source",
+     "Next step"
+    ],
+    "rows": [
+     [
+      "Rotten egg — hot only",
+      "Water heater anode reaction",
+      "See rotten egg odor guide"
+     ],
+     [
+      "Rotten egg — hot and cold",
+      "Hydrogen sulfide in source water",
+      "Test; consider oxidation treatment"
+     ],
+     [
+      "Bleach / chlorine",
+      "Utility disinfection",
+      "Carbon filtration if unwanted"
+     ],
+     [
+      "Musty / earthy",
+      "Organic compounds; stagnant lines",
+      "Flush; ask the utility"
+     ],
+     [
+      "Sewage — at the drain",
+      "Dry trap or venting issue",
+      "Run water into unused drains"
+     ],
+     [
+      "Fuel / solvent",
+      "Possible contamination",
+      "Stop using; call health department"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Safe homeowner checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Smell a glass of cold water away from the sink.",
+     "Repeat with hot water.",
+     "Check whether the smell is at every tap or just one.",
+     "Pour water into rarely used drains to refill dry traps."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Glass test, refilling drain traps",
+      "Homeowner",
+      "No risk"
+     ],
+     [
+      "Water heater anode change",
+      "Manual-guided",
+      "Can affect warranty; scald risk"
+     ],
+     [
+      "Fuel or chemical odor",
+      "Licensed pro",
+      "Health department guidance needed"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does only my hot water smell?",
+    "a": "A reaction between the water heater’s anode rod and sulfate in the water often produces a rotten-egg smell in hot water only."
+   },
+   {
+    "q": "Is chlorine smell harmful?",
+    "a": "Utilities add disinfectant within regulated limits. If you dislike the taste or smell, a certified carbon filter can reduce it."
+   }
+  ],
+  "sources": [
+   "US EPA — Private Drinking Water Wells",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "US EPA — Secondary Drinking Water Standards"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Rotten egg odor",
+    "href": "prob-rotten-egg-odor.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "sep-safe-products.dc.html": {
+  "h1": "Septic-Safe Habits: Products, Cleaners and What Not to Flush",
+  "lead": "A septic tank relies on settling and bacteria. What you flush or pour can clog the system or upset that process.",
+  "answer": "Flush only human waste and toilet paper. Normal household cleaning in normal amounts is generally fine; large doses of harsh chemicals, grease, wipes and medications are the problems.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Keep out of drains"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Wipes — even “flushable” ones",
+     "Grease, fats and cooking oil",
+     "Paper towels, feminine products, dental floss",
+     "Cat litter and coffee grounds",
+     "Medications, paints and solvents"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Use in moderation"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Bleach and disinfectants",
+     "Drain cleaners — use mechanical methods instead",
+     "Antibacterial soaps in large volumes"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Additives:",
+    "text": "EPA does not recommend relying on septic additives; they are not a substitute for pumping."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is toilet paper safe?",
+    "a": "Yes. Some prefer faster-dissolving types, but regular pumping matters more."
+   },
+   {
+    "q": "Can I use a garbage disposal?",
+    "a": "It adds solids and shortens the pumping interval — see the disposal guide."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping planner",
+    "href": "tool-septic-pumping.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Garbage disposals & softeners",
+    "href": "sep-disposal-softener.dc.html"
+   },
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
  }
 }
