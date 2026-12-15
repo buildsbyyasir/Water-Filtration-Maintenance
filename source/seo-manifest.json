@@ -830,7 +830,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/arsenic-in-water",
   "cpc": null
@@ -869,8 +869,8 @@
  },
  "wq-chlorine.dc.html": {
   "url": "/water-quality/chlorine-and-chloramine",
-  "meta_title": "Chlorine & Chloramine in Tap Water: Limits & Filters",
-  "meta_description": "Utilities disinfect with chlorine or chloramine. Learn EPA’s limits, why taste varies, and which filters reduce each — chloramine needs catalytic carbon.",
+  "meta_title": "Chlorine and Chloramine in Tap Water: What to Know",
+  "meta_description": "Chlorine vs chloramine in tap water: why utilities use them, EPA limits, taste and smell, effects on fish and dialysis, and how to remove each.",
   "h1": "Chlorine and Chloramine in Tap Water: Taste, Limits and Filters",
   "primary_keyword": "chlorine in water",
   "volume": 720,
@@ -878,7 +878,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/chlorine-and-chloramine",
   "cpc": 4.45
@@ -2962,7 +2962,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/fleck",
   "cpc": null
@@ -2978,7 +2978,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/clack-ws1",
   "cpc": null
@@ -2994,7 +2994,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/pentair-big-blue",
   "cpc": null
@@ -3074,7 +3074,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/pelican",
   "cpc": null
@@ -4251,7 +4251,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/boil-water-advisory"
  },
@@ -4371,7 +4371,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/water-heater-maintenance-hard-water"
  },
@@ -4521,7 +4521,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/home-plumbing-diagrams"
  },
@@ -4551,7 +4551,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/unclog-tub-and-bathroom-sink-drains"
  },
@@ -4641,7 +4641,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/sewer-bills-and-sewer-charges"
  },
@@ -4701,7 +4701,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/leaking-pipes"
  },
@@ -4716,7 +4716,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/main-water-line-repair"
  },
@@ -5136,7 +5136,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/reverse-osmosis-installation"
  },
@@ -5616,7 +5616,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/lg-refrigerator-filters"
  },

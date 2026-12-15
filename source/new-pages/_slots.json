@@ -3526,5 +3526,275 @@
   "name": "whole-house-uv-system-on-well-line",
   "alt": "Whole-house UV disinfection system with prefilters on a well water line",
   "brief": "Real-looking photo: steel UV chamber on wall with ballast and filter housings. No brand."
+ },
+ {
+  "page": "home-leaking-pipes.dc.html",
+  "url": "/maintenance/leaking-pipes",
+  "after": "When a pipe is leaking",
+  "kind": "diagram",
+  "name": "water-meter-leak-test",
+  "alt": "Water meter leak test: turn off all water, read the meter and leak indicator, wait, read again; movement means a leak",
+  "brief": "Meter face with leak indicator triangle, two readings over time, flow chart to “inside or service line?”. Mobile."
+ },
+ {
+  "page": "home-leaking-pipes.dc.html",
+  "url": "/maintenance/leaking-pipes",
+  "after": "Temporary fixes until the plumber arrives",
+  "kind": "image",
+  "name": "pipe-repair-clamp-on-copper-pipe",
+  "alt": "Pipe repair clamp installed over a pinhole leak on a copper pipe",
+  "brief": "Real-looking photo: stainless clamp on copper pipe in basement. No brand."
+ },
+ {
+  "page": "home-sewer-bills.dc.html",
+  "url": "/maintenance/sewer-bills-and-sewer-charges",
+  "after": "No sewer charge?",
+  "kind": "diagram",
+  "name": "how-sewer-charges-are-calculated",
+  "alt": "How sewer charges are often calculated: water meter reading, winter average, sewer rate, plus fixed base charge",
+  "brief": "Formula graphic with meter, calendar (winter months), rate symbol and base fee; no specific prices. Mobile."
+ },
+ {
+  "page": "home-sewer-bills.dc.html",
+  "url": "/maintenance/sewer-bills-and-sewer-charges",
+  "after": "Irrigation meters and credits",
+  "kind": "image",
+  "name": "utility-bill-with-water-and-sewer-lines",
+  "alt": "Utility bill showing separate water and sewer charges on a table with calculator",
+  "brief": "Real-looking photo: generic bill (unreadable figures) with calculator and pen. No utility name."
+ },
+ {
+  "page": "home-tub-bathroom-drains.dc.html",
+  "url": "/maintenance/unclog-tub-and-bathroom-sink-drains",
+  "after": "Signs the clog is deep",
+  "kind": "diagram",
+  "name": "bathroom-sink-pop-up-stopper-pivot-rod",
+  "alt": "Bathroom sink pop-up stopper assembly: stopper, pivot rod, retaining nut, clevis strap, lift rod",
+  "brief": "Under-sink cutaway with labeled parts and arrow showing where hair collects. Mobile."
+ },
+ {
+  "page": "home-tub-bathroom-drains.dc.html",
+  "url": "/maintenance/unclog-tub-and-bathroom-sink-drains",
+  "after": "Prevent hair clogs",
+  "kind": "image",
+  "name": "tub-drain-hair-catcher",
+  "alt": "Tub drain hair catcher installed over a bathtub drain",
+  "brief": "Real-looking photo: silicone or steel hair catcher in tub. No brand."
+ },
+ {
+  "page": "filt-ro-installation.dc.html",
+  "url": "/water-filtration/reverse-osmosis-installation",
+  "after": "Steps (overview)",
+  "kind": "diagram",
+  "name": "ro-installation-connections-under-sink",
+  "alt": "RO installation connections: cold water feed adapter, drain saddle above trap, air-gap faucet, tank valve, faucet line",
+  "brief": "Under-sink diagram showing each connection point numbered. Mobile."
+ },
+ {
+  "page": "filt-ro-installation.dc.html",
+  "url": "/water-filtration/reverse-osmosis-installation",
+  "after": "Tools and supplies",
+  "kind": "image",
+  "name": "ro-drain-saddle-on-sink-drain",
+  "alt": "RO drain saddle clamp installed on a kitchen sink drain pipe above the trap",
+  "brief": "Real-looking close-up: saddle clamp with tubing on white PVC tailpiece. No brand."
+ },
+ {
+  "page": "home-plumbing-diagrams.dc.html",
+  "url": "/maintenance/home-plumbing-diagrams",
+  "after": "Kitchen sink",
+  "kind": "diagram",
+  "name": "whole-house-plumbing-supply-and-drain-diagram",
+  "alt": "Whole-house plumbing diagram: service line, main shutoff, water heater, hot and cold supply branches, fixture drains, vents and building sewer",
+  "brief": "Two-story house cutaway: blue cold, red hot supply; gray drains; dashed vents; labels. Mobile."
+ },
+ {
+  "page": "home-plumbing-diagrams.dc.html",
+  "url": "/maintenance/home-plumbing-diagrams",
+  "after": "Know your shutoffs",
+  "kind": "image",
+  "name": "main-water-shutoff-valve-basement",
+  "alt": "Main water shutoff valve on the incoming line in a basement",
+  "brief": "Real-looking photo: ball valve with red/yellow handle on copper line near meter. No brand."
+ },
+ {
+  "page": "wq-boil-water.dc.html",
+  "url": "/water-quality/boil-water-advisory",
+  "after": "When it is lifted",
+  "kind": "diagram",
+  "name": "boil-water-advisory-what-to-use",
+  "alt": "Boil water advisory: uses that need boiled or bottled water vs uses that are usually okay with tap water",
+  "brief": "Two columns of icons (drinking, ice, brushing teeth, formula vs handwashing guidance per notice, bathing caution). Mobile stacked."
+ },
+ {
+  "page": "wq-boil-water.dc.html",
+  "url": "/water-quality/boil-water-advisory",
+  "after": "Flushing after it is lifted",
+  "kind": "image",
+  "name": "pot-of-water-rolling-boil-stove",
+  "alt": "Pot of water at a rolling boil on a stovetop",
+  "brief": "Real-looking photo: steel pot, vigorous boil, kitchen. No brand."
+ },
+ {
+  "page": "home-water-main-line.dc.html",
+  "url": "/maintenance/main-water-line-repair",
+  "after": "Water line replacement cost",
+  "kind": "diagram",
+  "name": "water-service-line-ownership-meter-to-house",
+  "alt": "Water service line ownership: utility main and curb stop vs homeowner-owned line from meter or property line to house",
+  "brief": "Street-to-house section with ownership split marked “check your utility”. Mobile."
+ },
+ {
+  "page": "home-water-main-line.dc.html",
+  "url": "/maintenance/main-water-line-repair",
+  "after": "Questions for the contractor",
+  "kind": "image",
+  "name": "trench-for-new-water-service-line",
+  "alt": "Trench dug across a yard for a new water service line with blue PEX pipe",
+  "brief": "Real-looking photo: narrow trench, blue pipe, soil pile. No people faces."
+ },
+ {
+  "page": "brand-pelican.dc.html",
+  "url": "/products/brands/pelican",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "salt-free-system-what-it-does-and-does-not",
+  "alt": "Salt-free conditioner: reduces scale formation; does not remove hardness minerals, iron or contaminants",
+  "brief": "Two-column check/cross graphic. No brand. Mobile."
+ },
+ {
+  "page": "brand-pelican.dc.html",
+  "url": "/products/brands/pelican",
+  "after": "Questions before buying a salt-free system",
+  "kind": "image",
+  "name": "salt-free-conditioner-tank-outside-wall",
+  "alt": "Salt-free water conditioner tank installed on an exterior wall near the main line",
+  "brief": "Real-looking photo: tall tank on pad outside house with bypass. No brand."
+ },
+ {
+  "page": "brand-lg-filter.dc.html",
+  "url": "/products/brands/lg-refrigerator-filters",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "refrigerator-filter-indicator-reset",
+  "alt": "Refrigerator filter indicator reset: replace filter, hold filter reset button on display, indicator clears",
+  "brief": "Simple fridge display panel sketch with button highlighted. No brand. Mobile."
+ },
+ {
+  "page": "brand-lg-filter.dc.html",
+  "url": "/products/brands/lg-refrigerator-filters",
+  "after": "Genuine vs compatible filters",
+  "kind": "image",
+  "name": "fridge-filter-in-upper-compartment",
+  "alt": "Refrigerator water filter housing in the upper left of the fresh food compartment",
+  "brief": "Real-looking photo: filter cover opened, cartridge visible. No brand."
+ },
+ {
+  "page": "brand-clack-ws1.dc.html",
+  "url": "/products/brands/clack-ws1",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "softener-control-valve-piston-and-seals",
+  "alt": "Softener control valve internals: drive motor, piston, spacer stack and seals, injector",
+  "brief": "Exploded diagram of a generic control valve. No brand. Mobile."
+ },
+ {
+  "page": "brand-clack-ws1.dc.html",
+  "url": "/products/brands/clack-ws1",
+  "after": "Common owner checks",
+  "kind": "image",
+  "name": "softener-control-valve-on-resin-tank",
+  "alt": "Water softener control valve mounted on a resin tank with bypass attached",
+  "brief": "Real-looking photo: black control head on blue tank. No readable brand."
+ },
+ {
+  "page": "brand-fleck.dc.html",
+  "url": "/products/brands/fleck",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "meter-immediate-vs-meter-delayed-regeneration",
+  "alt": "Meter immediate vs meter delayed regeneration: regenerate as soon as capacity is used vs wait until the set time (often overnight)",
+  "brief": "Two timelines over a day with capacity bar and regeneration markers. Mobile stacked."
+ },
+ {
+  "page": "brand-fleck.dc.html",
+  "url": "/products/brands/fleck",
+  "after": "Programming checklist",
+  "kind": "image",
+  "name": "timer-style-softener-valve-dial",
+  "alt": "Timer-style water softener valve with a 12-day dial and time-of-day gear",
+  "brief": "Real-looking close-up of mechanical-style softener head with dial pins. No readable brand."
+ },
+ {
+  "page": "brand-pentair-big-blue.dc.html",
+  "url": "/products/brands/pentair-big-blue",
+  "after": "Verify a certification claim",
+  "kind": "diagram",
+  "name": "big-housing-whole-house-filter-sizes",
+  "alt": "Whole-house filter housing sizes: 10 and 20 inch big housings, port sizes, cartridge diameter, pressure release button",
+  "brief": "Two housing silhouettes with dimension labels from the page; cartridge outline. Mobile."
+ },
+ {
+  "page": "brand-pentair-big-blue.dc.html",
+  "url": "/products/brands/pentair-big-blue",
+  "after": "Choosing cartridges for big housings",
+  "kind": "image",
+  "name": "blue-whole-house-filter-housings-pair",
+  "alt": "Pair of blue whole-house filter housings installed on a main water line",
+  "brief": "Real-looking photo: two large blue housings with gauges on bracket. No readable brand."
+ },
+ {
+  "page": "wq-arsenic.dc.html",
+  "url": "/water-quality/arsenic-in-water",
+  "after": "After treatment",
+  "kind": "diagram",
+  "name": "arsenic-iii-vs-v-treatment-path",
+  "alt": "Arsenic III vs arsenic V: oxidation converts III to V, then adsorption media or RO removes it",
+  "brief": "Flow: test speciation → oxidize (if III) → adsorptive media or RO → retest. Mobile vertical."
+ },
+ {
+  "page": "wq-arsenic.dc.html",
+  "url": "/water-quality/arsenic-in-water",
+  "after": "After treatment",
+  "kind": "image",
+  "name": "arsenic-removal-adsorption-media-tank",
+  "alt": "Arsenic removal adsorption media tank on a well water system",
+  "brief": "Real-looking photo: mineral tank with control head beside pressure tank. No brand."
+ },
+ {
+  "page": "home-wh-maintenance.dc.html",
+  "url": "/maintenance/water-heater-maintenance-hard-water",
+  "after": "Flushing a tank (overview)",
+  "kind": "diagram",
+  "name": "water-heater-flush-and-tankless-descale",
+  "alt": "Water heater maintenance: tank flush via drain valve, and tankless descaling loop with pump, bucket and service valves",
+  "brief": "Two panels: tank with hose from drain valve; tankless with pump circulating vinegar/descaler through service ports. Mobile stacked."
+ },
+ {
+  "page": "home-wh-maintenance.dc.html",
+  "url": "/maintenance/water-heater-maintenance-hard-water",
+  "after": "Maintenance at a glance",
+  "kind": "image",
+  "name": "tankless-water-heater-descaling-kit",
+  "alt": "Tankless water heater descaling kit with pump, bucket and hoses connected to service valves",
+  "brief": "Real-looking photo: small pump in bucket with hoses to wall unit. No brand."
+ },
+ {
+  "page": "wq-chlorine.dc.html",
+  "url": "/water-quality/chlorine-and-chloramine",
+  "after": "Who needs to remove it",
+  "kind": "diagram",
+  "name": "chlorine-vs-chloramine-removal-methods",
+  "alt": "Chlorine vs chloramine removal: standard carbon and boiling for chlorine; catalytic carbon, vitamin C or longer contact for chloramine",
+  "brief": "Two-column chart with method icons and check marks. Mobile stacked."
+ },
+ {
+  "page": "wq-chlorine.dc.html",
+  "url": "/water-quality/chlorine-and-chloramine",
+  "after": "How to find out which your utility uses",
+  "kind": "image",
+  "name": "glass-of-tap-water-chlorine-test-strip",
+  "alt": "Glass of tap water with a chlorine test strip beside it",
+  "brief": "Real-looking photo: strip with color pad next to glass and chart. No brand."
  }
 ]

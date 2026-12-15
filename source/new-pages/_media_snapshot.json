@@ -1368,5 +1368,104 @@
    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
    "caption": "UV is usually the last stage of a whole-house train, after particles, iron and hardness are removed."
   }
+ ],
+ "home-leaking-pipes.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/leaking-copper-pipe-pinhole-leak-water-damage.webp",
+   "alt": "Leaking copper pipe: pinhole leak, corroded fitting, shut-off valve and water damage on the floor",
+   "caption": "A pinhole leak and corroded fitting on a copper line; close the nearest shut-off valve first.",
+   "w": 999,
+   "h": 562
+  }
+ ],
+ "home-sewer-bills.dc.html": [],
+ "home-tub-bathroom-drains.dc.html": [],
+ "filt-ro-installation.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/reverse-osmosis-installation-under-sink-connections.webp",
+   "alt": "Under-sink reverse osmosis installation: cold water valve, RO unit, storage tank, drain saddle and RO faucet",
+   "caption": "The five connections of an under-sink reverse osmosis installation.",
+   "w": 1536,
+   "h": 816
+  }
+ ],
+ "home-plumbing-diagrams.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "Drain side: fixtures to building drain, cleanout and building sewer."
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/5542506be5a6b57ff757e0c3cb3f8358",
+   "alt": "Storage water heater on a closed system with a thermal expansion tank on the cold supply, a check valve or pressure-reducing valve upstream, and a temperature and pressure relief valve with a drain line.",
+   "caption": "Supply side at the water heater: cold in, hot out, expansion tank and relief valve."
+  }
+ ],
+ "wq-boil-water.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/054ef535ef5dd4aae5897ec4aa2e64db",
+   "alt": "Pot of water at a rolling boil on a kitchen stove. Labels: Rolling boil, Let it cool before use.",
+   "caption": "Pot of water at a rolling boil on a kitchen stove. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-water-main-line.dc.html": [],
+ "brand-pelican.dc.html": [],
+ "brand-lg-filter.dc.html": [],
+ "brand-clack-ws1.dc.html": [],
+ "brand-fleck.dc.html": [],
+ "brand-pentair-big-blue.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/big-blue-whole-house-filter-housing-cartridge.webp",
+   "alt": "Large-diameter whole-house filter housings: filter head, pressure relief button, housing sump, filter cartridge and housing wrench",
+   "caption": "Large-diameter filter housings take 4.5-inch cartridges; the housing wrench and relief button make changes easier.",
+   "w": 1344,
+   "h": 756
+  }
+ ],
+ "wq-arsenic.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/arsenic-removal-well-water-treatment-flow.webp",
+   "alt": "Arsenic treatment flow for a private well: well water, oxidation, adsorptive media tank, treated water and RO at the kitchen tap",
+   "caption": "A typical arsenic treatment sequence: oxidize, then adsorb on media for the whole house, with reverse osmosis for drinking water.",
+   "w": 1301,
+   "h": 430
+  }
+ ],
+ "home-wh-maintenance.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/9d5a591419a95fc772344061a053794e",
+   "alt": "Wall-mounted tankless water heater with isolation valves in a garage. Labels: Tankless water heater, Service valves, Vent.",
+   "caption": "Wall-mounted tankless water heater with isolation valves in a garage. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "image",
+   "src": "/images/water-heater-flushing.webp",
+   "alt": "Flushing sediment from a tank water heater through the drain valve",
+   "caption": "Flushing sediment from a tank water heater through the drain valve.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "wq-chlorine.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/chlorine-vs-chloramine-treatment-plant-to-tap.webp",
+   "alt": "Chlorine and chloramine from the treatment plant through distribution mains to a carbon filter at home",
+   "caption": "Utilities disinfect with chlorine or chloramine; a carbon filter at home reduces it before the tap.",
+   "w": 1536,
+   "h": 690
+  }
  ]
 }

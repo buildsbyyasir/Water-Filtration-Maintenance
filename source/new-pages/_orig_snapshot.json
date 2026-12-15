@@ -23913,5 +23913,1924 @@
   ],
   "proTitle": "Find a water treatment installer",
   "proCta": "Get local quotes"
+ },
+ "home-leaking-pipes.dc.html": {
+  "h1": "Leaking Pipes: How to Find Leaks and What to Do First",
+  "lead": "For an active leak, shut off the water at the fixture valve or the main shutoff first, then deal with the damage and the repair.",
+  "answer": "EPA’s WaterSense program says the average household’s leaks can waste nearly 10,000 gallons a year and add as much as 10% to a water bill, and household leaks nationwide waste nearly 1 trillion gallons a year. Many leaks are hidden; your water meter can reveal them.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/leaking-copper-pipe-pinhole-leak-water-damage.webp",
+    "alt": "Leaking copper pipe: pinhole leak, corroded fitting, shut-off valve and water damage on the floor",
+    "caption": "A pinhole leak and corroded fitting on a copper line; close the nearest shut-off valve first.",
+    "w": 999,
+    "h": 562
+   },
+   {
+    "t": "h2",
+    "text": "Check for hidden leaks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off all water use.",
+     "Read the water meter (or watch its leak indicator).",
+     "Wait 1–2 hours without using water and read again.",
+     "Any change points to a leak — toilets are a common culprit (use a few drops of food coloring in the tank)."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "When a pipe is leaking"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Close the nearest valve or the main shutoff.",
+     "Turn off electricity to wet areas if safe to do so.",
+     "Open a low faucet to drain pressure.",
+     "Photograph damage for insurance.",
+     "Call a plumber; a clamp or tape is temporary."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Pipe sealants and tapes:",
+    "text": "epoxy putty and repair clamps can hold for a short time; they are not a permanent repair on pressurized lines."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "On a well:",
+    "text": "turn off the breaker to the well pump as well as closing valves."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where is my main water shutoff?",
+    "a": "Usually where the service line enters — basement wall, crawl space, utility room, or at the meter box."
+   },
+   {
+    "q": "Does homeowner’s insurance cover leaks?",
+    "a": "Sudden leaks often are; slow leaks and wear often are not. Check your policy."
+   }
+  ],
+  "sources": [
+   "US EPA WaterSense — Fix a Leak Week (household leak statistics)"
+  ],
+  "tools": [
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Outdoor faucets",
+    "href": "home-outdoor-faucets.dc.html"
+   },
+   {
+    "label": "Main water line repair",
+    "href": "home-water-main-line.dc.html"
+   },
+   {
+    "label": "Sewer bills explained",
+    "href": "home-sewer-bills.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-sewer-bills.dc.html": {
+  "h1": "Sewer Bills Explained: What the Sewer Charge Is and How It’s Calculated",
+  "lead": "The sewer charge pays your local utility to collect and treat the wastewater that leaves your home at a publicly owned treatment works (POTW).",
+  "answer": "Homes don’t have sewer meters, so most utilities estimate sewer use from water use. Many, including Seattle, Portland, Plano and Arlington (Texas), base residential sewer charges on winter water use — when little water goes outdoors — and cap or set the year’s sewer charge from that average. Others bill on actual monthly use. A fixed base charge is also common.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Billing method",
+     "How it works",
+     "What it means for you"
+    ],
+    "rows": [
+     [
+      "Winter average",
+      "Sewer volume set from winter water use",
+      "Fix leaks and save water in winter"
+     ],
+     [
+      "Actual use",
+      "Each month’s water use",
+      "Lawn watering raises sewer charges"
+     ],
+     [
+      "Flat/base charge",
+      "Fixed fee per account or meter size",
+      "Applies even with low use"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Ways to lower it"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Fix leaks — EPA WaterSense says household leaks can waste nearly 10,000 gallons a year.",
+     "Keep winter water use low if your utility uses winter averaging.",
+     "Ask about a separate irrigation meter if outdoor water is billed as sewer.",
+     "Request an adjustment after a documented leak repair."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "No sewer charge?"
+   },
+   {
+    "t": "p",
+    "text": "If your bill has no sewer line item, you may be on a septic system. Find out — septic systems need regular pumping and inspection."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does POTW mean?",
+    "a": "Publicly owned treatment works — the municipal wastewater plant."
+   },
+   {
+    "q": "Why is my sewer bill higher than my water bill?",
+    "a": "Wastewater treatment is often more expensive than drinking water treatment; rates are set locally."
+   }
+  ],
+  "sources": [
+   "City utility billing pages (Seattle, Portland, Plano, Arlington TX) — winter-average sewer billing",
+   "US EPA WaterSense — Fix a Leak Week (household leak statistics)"
+  ],
+  "tools": [
+   {
+    "label": "Household water usage",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Leaking pipes",
+    "href": "home-leaking-pipes.dc.html"
+   },
+   {
+    "label": "Find your septic tank",
+    "href": "sep-find-tank.dc.html"
+   },
+   {
+    "label": "Main water line repair",
+    "href": "home-water-main-line.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-tub-bathroom-drains.dc.html": {
+  "h1": "How to Unclog a Tub or Bathroom Sink: Stoppers, Snakes and Deep Clogs",
+  "lead": "Most bathroom clogs are hair and soap within a foot or two of the drain, and come out once the stopper is removed.",
+  "answer": "Pop-up sink stoppers lift out or release by loosening the pivot rod nut under the sink; tub stoppers unscrew or lift out. A hand snake then clears the trap. If several fixtures are slow or the toilet gurgles when the tub drains, the clog is likely further down the line.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Remove a bathroom sink stopper"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Clear the cabinet and put a towel under the trap.",
+     "Find the horizontal pivot rod behind the drain pipe.",
+     "Loosen its nut, pull the rod out, and lift the stopper.",
+     "Clean the stopper; reassemble in reverse and check for drips."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Snake a tub drain"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Remove the stopper (or the overflow plate on trip-lever tubs).",
+     "Feed a 1/4-inch hand snake in until it meets resistance.",
+     "Turn and push gently; pull back hair.",
+     "Flush with hot tap water and test."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs the clog is deep"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Several fixtures slow at once",
+     "Water backs up into the tub when the toilet flushes",
+     "Clogs return within days",
+     "Sewage odor or gurgling"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Don’t force it:",
+    "text": "aggressive snaking can scratch finishes or puncture old pipes. Stop and call a plumber if the snake won’t pass."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do I remove a sink stopper with no visible screw?",
+    "a": "Most pop-ups release from the pivot rod under the sink."
+   },
+   {
+    "q": "Can I use a drill-powered snake?",
+    "a": "Small drum snakes can work on tubs; follow instructions and protect the finish."
+   },
+   {
+    "q": "Why does my clog keep coming back?",
+    "a": "Remaining hair, a buildup further down, or a venting issue."
+   }
+  ],
+  "sources": [
+   "Poison Control (poison.org) — What’s in drain cleaner; MedlinePlus — drain cleaner poisoning",
+   "Manufacturer instructions for pop-up drains and hand drain augers"
+  ],
+  "tools": [
+   {
+    "label": "Troubleshooting assistant",
+    "href": "TroubleAssistant.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Drain cleaners compared",
+    "href": "home-drain-cleaners.dc.html"
+   },
+   {
+    "label": "Main sewer line clog",
+    "href": "home-main-sewer-clog.dc.html"
+   },
+   {
+    "label": "Unclog a sink (septic-safe)",
+    "href": "home-unclog-sink.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "filt-ro-installation.dc.html": {
+  "h1": "Reverse Osmosis Installation: Under-Sink, Fridge and Ice Maker Hookups",
+  "lead": "Installing an under-sink RO system means tapping the cold-water line, mounting the unit and tank, drilling for a dedicated faucet, and connecting the reject water to the drain through an air gap.",
+  "answer": "Minnesota’s health department notes the RO waste line must enter the drain through an approved air gap or air gap device, and manufacturer manuals warn against drain saddle devices where codes prohibit them. Connecting RO to a refrigerator or ice maker is common but may need a booster or a separate line, depending on fridge pressure requirements.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/reverse-osmosis-installation-under-sink-connections.webp",
+    "alt": "Under-sink reverse osmosis installation: cold water valve, RO unit, storage tank, drain saddle and RO faucet",
+    "caption": "The five connections of an under-sink reverse osmosis installation.",
+    "w": 1536,
+    "h": 816
+   },
+   {
+    "t": "h2",
+    "text": "Steps (overview)"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Shut off cold water; install the feed valve (avoid self-piercing saddle valves where codes forbid them).",
+     "Mount the RO module and set the tank.",
+     "Drill the counter or sink for the faucet (air-gap faucet if used).",
+     "Connect the drain line through an air gap to the sink drain or standpipe.",
+     "Flush filters, fill and drain the first tank as the manual directs; check for leaks."
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Add-on",
+     "Check"
+    ],
+    "rows": [
+     [
+      "Refrigerator / ice maker",
+      "Fridge minimum pressure; tank RO pressure may be low — booster or permeate pump may be needed"
+     ],
+     [
+      "Remote faucet location",
+      "Tubing length and pressure loss"
+     ],
+     [
+      "Basement install",
+      "Freeze protection and access"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "DIY or installer:",
+    "text": "many homeowners install RO themselves; hire a plumber if you need a new drain, a granite counter drilled, or local code requires it."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check the certificate:",
+    "text": "look up the exact model and claim in the NSF, IAPMO or WQA listings — a logo on the box is not enough."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need an air gap for RO?",
+    "a": "Most plumbing codes require an air gap on the RO drain; check your local code."
+   },
+   {
+    "q": "Can RO water feed my fridge?",
+    "a": "Often yes; check the fridge manual for minimum pressure."
+   }
+  ],
+  "sources": [
+   "Minnesota Department of Health — Point-of-use reverse osmosis installations (air gap required on the drain)",
+   "Manufacturer RO installation manuals (e.g., GE Appliances) — drain air gap, no drain saddles where prohibited",
+   "Plumbing & Mechanical — residential water treatment installation issues (saddle valves, air gaps)",
+   "NSF/ANSI 58 — Reverse osmosis drinking water treatment systems"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Under-sink RO",
+    "href": "filt-under-sink-ro.dc.html"
+   },
+   {
+    "label": "Countertop RO",
+    "href": "filt-countertop-ro.dc.html"
+   },
+   {
+    "label": "Choose a treatment installer",
+    "href": "filt-choose-company.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-plumbing-diagrams.dc.html": {
+  "h1": "House Plumbing Diagram: Supply, Drain, Vent and Bathroom Rough-In",
+  "lead": "Home plumbing is two separate systems: pressurized supply pipes bring clean water in, and gravity drain-waste-vent (DWV) pipes take used water out while vents let air in.",
+  "answer": "Supply water enters through the service line and main shutoff, splits into cold and hot (through the water heater) and runs to each fixture. Drains slope from each trap to branches, stacks and the building drain, then out to the sewer or septic tank. Vents connect to the drains and rise through the roof.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "Drain side: fixtures to building drain, cleanout and building sewer."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5542506be5a6b57ff757e0c3cb3f8358",
+    "alt": "Storage water heater on a closed system with a thermal expansion tank on the cold supply, a check valve or pressure-reducing valve upstream, and a temperature and pressure relief valve with a drain line.",
+    "caption": "Supply side at the water heater: cold in, hot out, expansion tank and relief valve."
+   },
+   {
+    "t": "h2",
+    "text": "Bathroom rough-in (typical, check fixture specs)"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Typical dimension"
+    ],
+    "rows": [
+     [
+      "Toilet flange center from finished back wall",
+      "12 in (10 and 14 in exist)"
+     ],
+     [
+      "Toilet center to side wall or fixture",
+      "15 in minimum"
+     ],
+     [
+      "Toilet supply stub",
+      "about 6 in left of center, 6–8 in above floor"
+     ],
+     [
+      "Lavatory supply stubs",
+      "about 19–22 in above floor"
+     ],
+     [
+      "Lavatory trap size",
+      "1-1/4 in minimum"
+     ],
+     [
+      "Shower trap size",
+      "2 in minimum"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Kitchen sink"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Each bowl drains through a tailpiece to one trap (1-1/2 in minimum).",
+     "The trap arm runs to a vented drain in the wall.",
+     "Dishwasher drain loops high or uses an air gap where required.",
+     "Disposer, if present, drains through the same trap."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Why diagrams vary:",
+    "text": "layouts depend on the code version your city adopted and the fixtures chosen. Use the manufacturer’s rough-in sheet and your permit drawings."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the three parts of a plumbing system?",
+    "a": "Water supply, drain-waste, and vent."
+   },
+   {
+    "q": "What is a rough-in?",
+    "a": "Pipes installed in walls and floors before finishes, set to the fixture’s dimensions."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code Table 709.1 / 709.2 — drainage fixture units and minimum trap sizes (as adopted by states and cities)",
+   "International Plumbing Code §903 — vent terminals (roof height set by each adopting jurisdiction) and IRC P3103.1",
+   "Fine Homebuilding — Installing a toilet (rough-in dimensions); manufacturer rough-in sheets"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Plumbing vents",
+    "href": "home-plumbing-vents.dc.html"
+   },
+   {
+    "label": "PVC drain pipe sizes",
+    "href": "home-pvc-drain-pipe-sizes.dc.html"
+   },
+   {
+    "label": "Toilet flanges",
+    "href": "home-toilet-flange.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "wq-boil-water.dc.html": {
+  "h1": "Boil Water Advisory: How Long to Boil and What Else to Do",
+  "lead": "When local officials issue a boil water advisory, CDC says to bring clear water to a rolling boil for 1 minute — 3 minutes at elevations above 6,500 feet — and let it cool before use.",
+  "answer": "Use boiled or bottled water for drinking, cooking, making ice, brushing teeth and preparing baby formula. Boiling kills germs but does not remove chemicals, so follow your water utility’s or health department’s instructions for your specific advisory.",
+  "chips": [
+   [
+    "danger",
+    "Public-health guidance"
+   ],
+   [
+    "info",
+    "CDC sourced"
+   ]
+  ],
+  "emergency": {
+   "steps": [
+    "Use bottled water or bring clear water to a rolling boil for 1 minute (3 minutes above 6,500 ft).",
+    "Let it cool; store in clean, covered containers.",
+    "Use it for drinking, cooking, ice, brushing teeth and formula.",
+    "Follow your utility’s instructions for when and how to flush lines afterward."
+   ],
+   "doNot": "Do not boil water under a “do not drink” or “do not use” order for chemicals — boiling does not remove chemicals."
+  },
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/054ef535ef5dd4aae5897ec4aa2e64db",
+    "alt": "Pot of water at a rolling boil on a kitchen stove. Labels: Rolling boil, Let it cool before use.",
+    "caption": "Pot of water at a rolling boil on a kitchen stove. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "During the advisory"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use boiled or bottled water for drinking, cooking, ice and tooth brushing.",
+     "Keep using boiled water even if you have a home filter, unless officials say otherwise.",
+     "Follow local guidance on dishwashing, bathing and handwashing."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "When it is lifted"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Flush taps and refrigerator lines as your utility instructs.",
+     "Replace refrigerator and other point-of-use filter cartridges if advised.",
+     "Discard ice made during the advisory."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Chemical contamination:",
+    "text": "boiling does NOT remove chemicals and can concentrate some. If the advisory is a “do not drink” or “do not use” order, do not boil — use another water source."
+   },
+   {
+    "t": "cta",
+    "title": "Private well owners",
+    "text": "After flooding or a positive bacteria test.",
+    "links": [
+     {
+      "label": "Shock chlorination",
+      "href": "well-shock-chlorination.dc.html"
+     },
+     {
+      "label": "E. coli / coliform positive",
+      "href": "prob-bacteria-positive.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need to boil water for showering?",
+    "a": "Usually not, but avoid swallowing it; follow local advice for infants and immune-compromised people."
+   },
+   {
+    "q": "Does a water filter make boiling unnecessary?",
+    "a": "Not unless officials say so; most home filters are not certified for all microbes."
+   }
+  ],
+  "sources": [
+   "CDC — Boil water advisory and drinking water advisories",
+   "CDC — Making water safe in an emergency (boil-water guidance)"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Portable water filters",
+    "href": "filt-portable.dc.html"
+   },
+   {
+    "label": "Is tap water safe?",
+    "href": "wq-tap-water-safety.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "home-water-main-line.dc.html": {
+  "h1": "Main Water Line Repair or Replacement: Signs, Ownership and Steps",
+  "lead": "The water service line runs from the city connection or meter to your house; in most areas the homeowner owns the private side.",
+  "answer": "Common signs of a service-line leak are a meter that moves with everything off, a wet spot or sinkhole between the street and the house, and falling pressure. Older lines may be galvanized steel or lead; EPA’s Lead and Copper Rule requires water systems to inventory service line materials, which you can usually look up.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Sign",
+     "Likely meaning"
+    ],
+    "rows": [
+     [
+      "Meter moves with all fixtures off",
+      "Leak somewhere after the meter"
+     ],
+     [
+      "Wet ground or greener strip in the yard",
+      "Service-line leak"
+     ],
+     [
+      "Low or dropping pressure",
+      "Leak, corrosion or PRV issue"
+     ],
+     [
+      "Rusty water from cold taps",
+      "Corroding galvanized pipe"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Repair or replace"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "A single leak in an otherwise sound plastic or copper line is often repaired.",
+     "Galvanized or lead lines are usually replaced.",
+     "Trenchless boring can pull a new line with less digging."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Lead service lines:",
+    "text": "ask your water utility for your service-line material from its inventory and whether replacement programs exist."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Permits:",
+    "text": "most sewer, water-service, water-heater and venting work needs a permit and inspection. The code that applies is the one your state or city adopted, sometimes with local changes."
+   },
+   {
+    "t": "h2",
+    "text": "Water line replacement cost"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Source",
+     "Published range",
+     "Note"
+    ],
+    "rows": [
+     [
+      "HomeAdvisor",
+      "$647 – $2,828",
+      "Average $1,710; $50–$250 per linear foot"
+     ],
+     [
+      "HomeGuide · trenched",
+      "$50 – $200 per foot",
+      "Main line total $2,000–$5,000"
+     ],
+     [
+      "HomeGuide · trenchless",
+      "$70 – $250 per foot",
+      "—"
+     ],
+     [
+      "Fixr · trenchless",
+      "$75 – $150 per foot",
+      "Digging and backfilling $175–$225 per foot"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Ranges checked Dec 14, 2026. Length, depth, pipe material, driveways or landscaping in the path, and permit and utility-connection fees set the final price."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who pays for a water main break?",
+    "a": "The utility owns the street main and usually the curb stop; the homeowner usually owns the line to the house. Check your utility."
+   },
+   {
+    "q": "How deep is a water service line?",
+    "a": "Below the local frost line, which varies by region."
+   },
+   {
+    "q": "How much does it cost to replace a main water line?",
+    "a": "HomeAdvisor reports $647 to $2,828, averaging $1,710, or $50 to $250 per linear foot."
+   }
+  ],
+  "sources": [
+   "US EPA WaterSense — Fix a Leak Week (household leak statistics)",
+   "US EPA — Lead and Copper Rule Improvements: service line inventories",
+   "International Plumbing Code §604.8 and IRC P2903.3.1 — pressure-reducing valve required above 80 psi static (ASSE 1003)",
+   "HomeAdvisor — main water line replacement cost, checked Dec 14, 2026",
+   "HomeGuide — water line replacement cost, checked Dec 14, 2026",
+   "Fixr — main water line installation cost, checked Dec 14, 2026"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Leaking pipes",
+    "href": "home-leaking-pipes.dc.html"
+   },
+   {
+    "label": "Lead in water",
+    "href": "wq-lead.dc.html"
+   },
+   {
+    "label": "Pressure reducing valves",
+    "href": "home-pressure-reducing-valves.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-pelican.dc.html": {
+  "h1": "Pentair Pelican Whole-House Systems: Carbon Filters and NaturSoft Salt-Free",
+  "lead": "Pelican whole-house filters and salt-free conditioners are sold under the Pentair Pelican name.",
+  "answer": "Pentair states the Pelican Salt-Free Water Softener Alternative addresses hardness scale only and does not filter chlorine or chemicals, with a maximum flow of 15 GPM. Pelican carbon systems such as the PC1000-P are documented as certified by IAPMO R&T to NSF/ANSI 42 for chlorine reduction and NSF/ANSI 61 for material safety.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Pelican (Pentair): documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Carbon series certification",
+      "IAPMO R&T: NSF/ANSI 42 chlorine reduction; NSF/ANSI 61 material safety",
+      "Pentair/Pelican certification documents"
+     ],
+     [
+      "Salt-free alternative",
+      "Hardness scale only — no chlorine or chemical filtration",
+      "Pentair salt-free product FAQ"
+     ],
+     [
+      "Salt-free max flow",
+      "15 GPM (high-flow model for larger homes)",
+      "Pentair salt-free product FAQ"
+     ],
+     [
+      "Combo systems",
+      "Carbon filter + NaturSoft (e.g. PSE1800-P, PSE2000-P)",
+      "Pentair Pelican combo manual"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What NSF/ANSI 42 covers"
+   },
+   {
+    "t": "p",
+    "text": "NSF/ANSI 42 covers aesthetic claims such as chlorine taste and odor. It is not a health-effects certification; for lead, PFAS or cysts look for NSF/ANSI 53, 58 or 401 claims on the listing."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does Pelican remove lead?",
+    "a": "Check the specific model’s listing; the carbon series certifications documented here cover chlorine reduction and material safety."
+   },
+   {
+    "q": "Is a salt-free system a softener?",
+    "a": "No — it conditions hardness to reduce scale and leaves hardness in the water."
+   }
+  ],
+  "sources": [
+   "Pentair — Salt-free water softener alternatives product page and FAQ",
+   "Pentair — IAPMO NSF/ANSI 42 and 61 certificates issued to Pelican Water Systems",
+   "Pentair Pelican — PSE1800-P/PSE2000-P installation manual",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Salt-free vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   },
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-lg-filter.dc.html": {
+  "h1": "LG Refrigerator Water Filters: Which One, How to Change and Reset",
+  "lead": "LG refrigerators use several filter models — including LT500P, LT600P, LT700P, LT800P, LT900X3 and LT1000P — and the right one depends on your refrigerator model.",
+  "answer": "LG recommends replacing the water filter about every 6 months. After installing, LG says to dispense about 2.5 gallons of water to clear air and fines, then press and hold the Water Filter button for 3 seconds to reset the indicator (some models use another button, and some only reset when the indicator reaches zero).",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "LG refrigerator filters: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Common filter models",
+      "LT500P, LT600P, LT700P, LT800P, LT900X3, LT1000P",
+      "LG help library"
+     ],
+     [
+      "Replacement interval",
+      "About every 6 months",
+      "LG help library"
+     ],
+     [
+      "After installing",
+      "Dispense about 2.5 gallons",
+      "LG LT1000P page"
+     ],
+     [
+      "Reset",
+      "Hold Water Filter (or Express Freeze / Ice Plus on some models) 3 seconds; unlock panel first",
+      "LG help library"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Close the water supply valve if your manual says to.",
+     "Remove the old filter (twist counterclockwise or pull down, depending on model).",
+     "Remove the cap from the new filter and install it.",
+     "Flush about 2.5 gallons.",
+     "Reset the indicator."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Not the air filter:",
+    "text": "LG notes the water filter and the odor (air) filter are different parts."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I change my LG water filter?",
+    "a": "About every 6 months, sooner if flow slows or taste changes."
+   },
+   {
+    "q": "Why won’t my LG filter light reset?",
+    "a": "The panel may be locked, or some models only reset when the indicator reaches zero."
+   }
+  ],
+  "sources": [
+   "LG US/CA — How to replace the water filter in your LG refrigerator (help library)",
+   "LG — LT1000P accessory page (replacement steps)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Refrigerator water filters",
+    "href": "filt-refrigerator-filters.dc.html"
+   },
+   {
+    "label": "Fridge filters by brand",
+    "href": "filt-fridge-brands.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-clack-ws1.dc.html": {
+  "h1": "Clack WS1 Control Valve: Specs, Certifications and Service Notes",
+  "lead": "Clack Corporation’s Water Specialist WS1 is a 1-inch control valve used by many softener and filter system builders.",
+  "answer": "Clack documents the WS1 as certified to NSF/ANSI 44, 61 and 372, with a service flow of 27 GPM at a 15 psi drop including meter and bypass. Clack warns to use only silicone-based lubricants and not to use its valves on water containing hydrocarbons such as gasoline.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Clack WS1: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Certification",
+      "NSF/ANSI 44, 61 and 372",
+      "Clack WS1 specification"
+     ],
+     [
+      "Service flow",
+      "27 GPM @ 15 psi drop (with meter and bypass)",
+      "Clack control valves catalog"
+     ],
+     [
+      "Variants",
+      "WS1 family includes CS, EE, SD, SP and TC versions",
+      "Clack control valves catalog"
+     ],
+     [
+      "Lubricants",
+      "Silicone-based only — no petroleum jelly or WD-40",
+      "Clack WS1 & WS1.25 service manual"
+     ],
+     [
+      "Water limits",
+      "Not for supplies containing hydrocarbons (benzene, gasoline, kerosene)",
+      "Clack WS1 & WS1.25 service manual"
+     ],
+     [
+      "Manual audience",
+      "Drawings & service manual written for system manufacturers (OEMs)",
+      "Clack WS1 manual"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Who services a Clack valve?"
+   },
+   {
+    "t": "p",
+    "text": "Clack sells valves to system builders, who program them and write the owner’s manual. Start with the seller of your complete system for programming values and warranty service."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Fuel or solvent in your well?",
+    "text": "Clack states its valves must not be used on water containing hydrocarbons. Stop using the water and contact your health department."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Clack WS1 certified?",
+    "a": "Clack lists NSF/ANSI 44, 61 and 372 for the WS1; the complete system’s certification depends on the system builder."
+   },
+   {
+    "q": "Can I use any O-ring grease?",
+    "a": "No — Clack specifies silicone-based lubricants only."
+   }
+  ],
+  "sources": [
+   "Clack Corporation — Water Specialist WS1 control specifications",
+   "Clack Corporation — Control valves, fittings and accessories catalog",
+   "Clack Corporation — WS1 & WS1.25 drawings and service manual",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Ion exchange & softening",
+    "href": "tr-ion-exchange-softening.dc.html"
+   },
+   {
+    "label": "Brine tank maintenance",
+    "href": "filt-brine-tank.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-fleck.dc.html": {
+  "h1": "Fleck Control Valves (Pentair): 5600SXT Guide, Settings and Service",
+  "lead": "Fleck is Pentair’s line of control valves used by many water softener and filter brands. The 5600SXT is one of the most widely installed residential models.",
+  "answer": "The 5600SXT is a fiber-reinforced polymer valve with an electronic SXT timer. Pentair documents a continuous flow rate of 20 GPM, backwash capacity for softener tanks up to 12 inches (10 inches for filters), four regeneration modes and a minimum of 20 psi for proper operation.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Fleck: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Continuous flow",
+      "20 GPM",
+      "Pentair 5600SXT spec sheet"
+     ],
+     [
+      "Tank size (backwash)",
+      "Softener tanks up to 12\"; filters up to 10\"",
+      "Pentair 5600SXT spec sheet"
+     ],
+     [
+      "Regeneration modes",
+      "Immediate meter, delayed meter, delayed time clock, day of week",
+      "Pentair 5600SXT spec sheet"
+     ],
+     [
+      "Power backup",
+      "48-hour capacitor keeps time during outages",
+      "Pentair 5600SXT spec sheet"
+     ],
+     [
+      "Minimum water pressure",
+      "20 psi",
+      "Fleck 5600SXT service manual"
+     ],
+     [
+      "Flow direction",
+      "Downflow or upflow versions",
+      "Pentair 5600SXT spec sheet"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Meter immediate vs meter delayed"
+   },
+   {
+    "t": "p",
+    "text": "Pentair’s SXT manual explains that a meter-immediate valve regenerates as soon as the calculated capacity is used, while a meter-delayed valve waits for the programmed regeneration time (commonly at night). Both also use a regeneration-day override."
+   },
+   {
+    "t": "h2",
+    "text": "Owner tasks"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep the job specification sheet from the manual with your settings.",
+     "Re-enter the time of day after long power outages.",
+     "Check that hardness and capacity settings match a current water test.",
+     "Leave internal seals, spacers and pistons to a trained technician."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is Fleck a brand of softener?",
+    "a": "Fleck makes the control valve. Many system sellers use Fleck valves on their own tanks."
+   },
+   {
+    "q": "Where do I find my manual?",
+    "a": "Pentair publishes Fleck manuals by valve model; match the model on the valve label."
+   }
+  ],
+  "sources": [
+   "Pentair — Fleck 5600SXT control valve specification sheet",
+   "Pentair — Fleck 5600SXT downflow service manual",
+   "Pentair — Fleck SXT timer service manual",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Ion exchange & softening",
+    "href": "tr-ion-exchange-softening.dc.html"
+   },
+   {
+    "label": "Water softener problems",
+    "href": "prob-water-softener-problems.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "brand-pentair-big-blue.dc.html": {
+  "h1": "Pentair (Pentek) Big Blue Filter Housings: Sizes, Pressure and Temperature Limits",
+  "lead": "Big Blue is Pentair’s Pentek line of heavy-duty housings for 4.5-inch-diameter cartridges, used for whole-house sediment and carbon filtration.",
+  "answer": "Pentair documents Big Blue housings in 10- and 20-inch lengths with 3/4\", 1\" or 1-1/2\" NPT ports, a pressure-relief button option, a 40–100°F temperature rating and maximum pressures of 100 psi (10-inch) and 90 psi (20-inch). Pentair warns to protect housings from freezing.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "image",
+    "src": "/images/big-blue-whole-house-filter-housing-cartridge.webp",
+    "alt": "Large-diameter whole-house filter housings: filter head, pressure relief button, housing sump, filter cartridge and housing wrench",
+    "caption": "Large-diameter filter housings take 4.5-inch cartridges; the housing wrench and relief button make changes easier.",
+    "w": 1344,
+    "h": 756
+   },
+   {
+    "t": "h2",
+    "text": "Pentair Big Blue: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Cartridge diameter",
+      "Up to 4-1/2\"",
+      "Pentair Big Blue data sheet"
+     ],
+     [
+      "Lengths",
+      "10\" and 20\"",
+      "Pentair Big Blue data sheet"
+     ],
+     [
+      "Ports",
+      "3/4\", 1\" or 1-1/2\" NPT",
+      "Pentair Big Blue Heavy Duty series page"
+     ],
+     [
+      "Max pressure",
+      "10\": 100 psi · 20\": 90 psi",
+      "Pentair Big Blue data sheet"
+     ],
+     [
+      "Temperature",
+      "40–100°F (4.4–37.8°C) — cold water only",
+      "Pentair Big Blue data sheet"
+     ],
+     [
+      "Materials",
+      "Polypropylene housing and cap; EPDM O-ring",
+      "Pentair Big Blue data sheet"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Cartridge fit"
+   },
+   {
+    "t": "p",
+    "text": "Pentair states its 20\" Big Blue housing is designed for Pentek 20\" heavy-duty filters and also accepts other 20\" × 4.5\" heavy-duty filters. Confirm the cartridge maker’s own housing compatibility and flow rating before buying."
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Pressure and freezing:",
+    "text": "install a pressure-reducing valve if supply pressure can exceed the rating, and never install where housings can freeze — a cracked sump floods quickly."
+   },
+   {
+    "t": "cta",
+    "title": "Size and change cartridges",
+    "text": "Housing size affects pressure drop and change intervals.",
+    "links": [
+     {
+      "label": "Housing sizes explained",
+      "href": "filt-housing-sizes.dc.html"
+     },
+     {
+      "label": "Replace a cartridge",
+      "href": "filt-cartridge-replacement.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do Big Blue housings work with hot water?",
+    "a": "No. The documented rating is 40–100°F."
+   },
+   {
+    "q": "What does the red button do?",
+    "a": "It relieves pressure in the housing before opening it."
+   }
+  ],
+  "sources": [
+   "Pentair — Big Blue filter housings data sheet",
+   "Pentair — Big Blue Heavy Duty series product page",
+   "Pentair — Pentek 20\" Big Blue housing (150233) product page",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Housing sizes",
+    "href": "filt-housing-sizes.dc.html"
+   },
+   {
+    "label": "Leaking filter housing",
+    "href": "prob-water-filter-leak.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "wq-arsenic.dc.html": {
+  "h1": "Arsenic in Well Water: Testing, the 10 ppb Limit and Treatment Options",
+  "lead": "Arsenic is a naturally occurring element found in some groundwater. You cannot see, smell or taste it, so testing is the only way to know.",
+  "answer": "EPA’s MCL for arsenic is 0.010 mg/L (10 ppb). Long-term exposure is linked to cancer and other health effects. Treatment options include reverse osmosis, adsorptive media and anion exchange; arsenic’s chemical form (arsenite or arsenate) affects which works.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/arsenic-removal-well-water-treatment-flow.webp",
+    "alt": "Arsenic treatment flow for a private well: well water, oxidation, adsorptive media tank, treated water and RO at the kitchen tap",
+    "caption": "A typical arsenic treatment sequence: oxidize, then adsorb on media for the whole house, with reverse osmosis for drinking water.",
+    "w": 1301,
+    "h": 430
+   },
+   {
+    "t": "h2",
+    "text": "Key facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Value / note"
+    ],
+    "rows": [
+     [
+      "EPA MCL",
+      "0.010 mg/L (10 ppb)"
+     ],
+     [
+      "Common forms",
+      "Arsenite As(III) and arsenate As(V)"
+     ],
+     [
+      "Boiling",
+      "Does not remove arsenic; concentrates it"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use a state-certified lab; ask whether speciation (As III vs As V) is available if you plan treatment.",
+     "Retest after installing treatment, then periodically."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Treatment options and limits"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis (point-of-use)",
+      "t": "Look for NSF/ANSI 58 certification listing arsenic reduction; As(III) is removed less effectively."
+     },
+     {
+      "h": "Adsorptive media",
+      "t": "Iron-based media bind arsenic; capacity depends on pH and competing ions."
+     },
+     {
+      "h": "Pre-oxidation",
+      "t": "Converting As(III) to As(V) improves removal by several methods."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Ask a professional:",
+    "text": "arsenic treatment design depends on form, pH, iron, phosphate and silica. Have a qualified professional design it and confirm with retesting."
+   },
+   {
+    "t": "h2",
+    "text": "Where arsenic is common"
+   },
+   {
+    "t": "p",
+    "text": "USGS sampling has found naturally occurring arsenic above 10 µg/L most often in wells in parts of New England, the Upper Midwest, the Southwest and the Great Basin, but high-arsenic wells occur in many other states. Levels can vary a lot between neighboring wells, so a neighbor’s result is a reason to test, not a substitute for your own test."
+   },
+   {
+    "t": "h2",
+    "text": "Arsenic III vs arsenic V matters for treatment"
+   },
+   {
+    "t": "p",
+    "text": "Groundwater can contain arsenic in two forms. Arsenic V (arsenate) is removed well by reverse osmosis and adsorptive media. Arsenic III (arsenite), common in low-oxygen wells, passes through many systems unless it is first oxidized to arsenic V — often with a chlorine feed or manganese-dioxide media. Ask the lab for speciation if you are designing whole-house treatment."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Treatment",
+     "Use",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Reverse osmosis (NSF/ANSI 58)",
+      "Drinking and cooking water",
+      "Listings state pentavalent arsenic reduction; pre-oxidize if arsenic III is present"
+     ],
+     [
+      "Adsorptive media (iron-based)",
+      "Whole house",
+      "Media capacity depends on pH, phosphate and silica; replace on schedule"
+     ],
+     [
+      "Oxidation + filtration",
+      "Whole house, with iron present",
+      "Arsenic attaches to iron particles that are then filtered out"
+     ],
+     [
+      "Distillation (NSF/ANSI 62)",
+      "Drinking water",
+      "Effective, slow"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Federal limit history:",
+    "text": "EPA lowered the arsenic MCL from 50 µg/L to 10 µg/L in 2001, with public systems required to comply by January 2006. Older well reports may compare results to the old 50 µg/L standard."
+   },
+   {
+    "t": "h2",
+    "text": "After treatment"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Test treated water a few weeks after installation and then at least yearly.",
+     "Keep a log of media or membrane changes with the date and gallons treated.",
+     "Arsenic is not absorbed through skin in meaningful amounts, so point-of-use treatment for drinking and cooking water is usually enough."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is arsenic in well water common?",
+    "a": "It depends heavily on local geology. Your state health department or USGS data may show regional patterns, but only a test shows your well."
+   },
+   {
+    "q": "Does a pitcher filter remove arsenic?",
+    "a": "Only if it is certified for arsenic reduction. Check the certifier’s listing."
+   },
+   {
+    "q": "Does boiling remove arsenic?",
+    "a": "No. Boiling concentrates arsenic as water evaporates."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "USGS — Arsenic in groundwater",
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   },
+   {
+    "label": "Specialty contaminant media",
+    "href": "tr-specialty-media.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "home-wh-maintenance.dc.html": {
+  "h1": "Water Heater Maintenance in Hard Water: Flushing, Anode Rods and Descaling",
+  "lead": "Hard water leaves scale on tank bottoms, heating elements and tankless heat exchangers, which cuts efficiency and shortens equipment life.",
+  "answer": "Manufacturers recommend regular maintenance: tank heaters need sediment flushing, anode rod inspection and relief-valve testing; tankless units need periodic descaling — Rheem suggests about every six months in hard-water areas. Follow your heater’s manual first.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/9d5a591419a95fc772344061a053794e",
+    "alt": "Wall-mounted tankless water heater with isolation valves in a garage. Labels: Tankless water heater, Service valves, Vent.",
+    "caption": "Wall-mounted tankless water heater with isolation valves in a garage. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "table",
+    "head": [
+     "Heater",
+     "Hard-water task",
+     "Who"
+    ],
+    "rows": [
+     [
+      "Tank",
+      "Flush sediment; inspect anode",
+      "Homeowner (flush) / pro (anode, valve)"
+     ],
+     [
+      "Tankless",
+      "Descale heat exchanger; clean inlet screen",
+      "Per manual — often a pro"
+     ],
+     [
+      "Both",
+      "Consider softening or scale control",
+      "Water treatment pro"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/water-heater-flushing.webp",
+    "alt": "Flushing sediment from a tank water heater through the drain valve",
+    "caption": "Flushing sediment from a tank water heater through the drain valve.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Flushing a tank (overview)"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Turn off power or set gas to “vacation”/pilot per the manual.",
+     "Close the cold inlet; connect a hose to the drain valve.",
+     "Open a hot tap, drain until clear, close and refill.",
+     "Restore power or gas only after the tank is full."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Scald and fire risk:",
+    "text": "drained water is hot; never energize an empty electric tank; leave gas controls and relief valves to professionals."
+   },
+   {
+    "t": "cta",
+    "title": "Plan it",
+    "text": "Anode and maintenance reminders.",
+    "links": [
+     {
+      "label": "Anode rod advisor",
+      "href": "tool-anode-rod.dc.html"
+     },
+     {
+      "label": "Maintenance planner",
+      "href": "tool-maint-planner.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a softener protect a tankless heater?",
+    "a": "Softening reduces scale; some makers recommend treatment above a stated hardness — see your manual."
+   },
+   {
+    "q": "Do softeners eat anode rods?",
+    "a": "Softened water can speed anode wear; inspect more often."
+   }
+  ],
+  "sources": [
+   "Rheem and A. O. Smith water heater maintenance guidance; your heater’s owner’s manual",
+   "USGS — Hardness of Water"
+  ],
+  "tools": [
+   {
+    "label": "Anode rod advisor",
+    "href": "tool-anode-rod.dc.html"
+   },
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water heater size guide",
+    "href": "home-wh-sizes.dc.html"
+   },
+   {
+    "label": "Hard water deposits",
+    "href": "prob-hard-water-deposits.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "wq-chlorine.dc.html": {
+  "h1": "Chlorine and Chloramine in Tap Water: Taste, Limits and Filters",
+  "lead": "Most public water systems add chlorine or chloramine to keep water free of harmful microbes all the way to your tap.",
+  "answer": "EPA sets maximum residual disinfectant levels of 4.0 mg/L (as Cl₂) for both chlorine and chloramine. Many people notice taste or odor below that. Activated carbon reduces chlorine; chloramine generally needs catalytic carbon or a longer contact time.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/chlorine-vs-chloramine-treatment-plant-to-tap.webp",
+    "alt": "Chlorine and chloramine from the treatment plant through distribution mains to a carbon filter at home",
+    "caption": "Utilities disinfect with chlorine or chloramine; a carbon filter at home reduces it before the tap.",
+    "w": 1536,
+    "h": 690
+   },
+   {
+    "t": "h2",
+    "text": "Chlorine vs chloramine"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Chlorine",
+     "Chloramine"
+    ],
+    "rows": [
+     [
+      "Used by",
+      "Many utilities",
+      "Some utilities for longer-lasting residual"
+     ],
+     [
+      "Taste/odor",
+      "Stronger",
+      "Milder"
+     ],
+     [
+      "Removal",
+      "Standard activated carbon",
+      "Catalytic carbon / longer contact"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Who needs to remove it"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "People who dislike the taste — certified carbon (NSF/ANSI 42).",
+     "Aquarium and pond owners — chloramine is harmful to fish.",
+     "Home dialysis — handled by the dialysis provider’s system."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Find out which one you have:",
+    "text": "your utility’s Consumer Confidence Report or customer service will tell you."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is chlorinated water safe?",
+    "a": "Disinfectant levels are regulated for safety; disinfection prevents waterborne disease."
+   },
+   {
+    "q": "Does a softener remove chlorine?",
+    "a": "No; carbon filtration does."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Activated carbon filtration",
+    "href": "tr-activated-carbon.dc.html"
+   },
+   {
+    "label": "Bad water taste",
+    "href": "prob-bad-water-taste.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
  }
 }
