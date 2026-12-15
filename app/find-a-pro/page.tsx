@@ -18,6 +18,12 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', images: ['/og/default.png'] },
 };
 
+const FAQ = [
+  { q: 'Does a violation mean my tap water is unsafe today?', a: 'Not necessarily. Violations cover a past period; the EPA ECHO report shows what happened and whether it was resolved. Your utility can tell you the current status.' },
+  { q: 'Why is my private well not listed?', a: 'Private wells are not public water systems, so EPA does not track them. Test your own well water with a state-certified lab.' },
+  { q: 'Are the businesses shown recommended by you?', a: 'No. Listings come from Google Places and are not endorsements; check each license yourself.' },
+];
+
 const FIND_A_PRO_LD = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -33,6 +39,10 @@ const FIND_A_PRO_LD = {
         { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
         { '@type': 'ListItem', position: 2, name: 'Local water lookup', item: SITE_URL + '/find-a-pro' },
       ],
+    },
+    {
+      '@type': 'FAQPage', '@id': SITE_URL + '/find-a-pro#faq',
+      mainEntity: FAQ.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     },
   ],
 };
@@ -63,6 +73,22 @@ export default function FindAPro() {
             <li>On a private well, no agency tests your water. Test at least yearly for bacteria and nitrate with a state-certified lab.</li>
             <li>Before hiring a contractor, confirm the license on your state’s official lookup — listings here are not endorsements.</li>
           </ul>
+        </section>
+        <section className="wf-card">
+          <h2>How to check a contractor</h2>
+          <ul style={{ margin: 0, paddingLeft: 20, lineHeight: 1.75 }}>
+            <li>Verify the license with the state board or agency that issues it.</li>
+            <li>Ask for proof of insurance.</li>
+            <li>Get the scope of work and the price in writing.</li>
+            <li>Ask who pulls permits and schedules inspections.</li>
+            <li>Get warranty terms in writing, including who services the equipment.</li>
+          </ul>
+        </section>
+        <section className="wf-card">
+          <h2>Frequently asked questions</h2>
+          {FAQ.map(f => (
+            <p key={f.q} style={{ margin: '0 0 12px', lineHeight: 1.65 }}><b>{f.q}</b><br />{f.a}</p>
+          ))}
         </section>
       </main>
       <div dangerouslySetInnerHTML={{ __html: part('_footer') }} />

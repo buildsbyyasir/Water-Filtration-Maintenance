@@ -42254,5 +42254,895 @@
   ],
   "proTitle": "Find a state-certified laboratory",
   "proCta": "Find a certified lab"
+ },
+ "trust-about.dc.html": {
+  "h1": "About us",
+  "lead": "A free, independent reference for US homeowners on drinking water, home filtration, private wells and septic systems — built on US government data and published standards, with working calculators for real decisions.",
+  "answer": "WaterFiltrationMaintenance.com explains household water systems in plain language and backs every page with US sources: EPA, CDC, USGS, state health and environmental agencies, NSF/ANSI and WQA certification listings, and manufacturer documentation. Our ZIP lookup shows live EPA compliance data — results from state-certified US laboratories reported by local water utilities.",
+  "chips": [
+   [
+    "info",
+    "About"
+   ],
+   [
+    "ok",
+    "US data sources"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "What we do"
+   },
+   {
+    "t": "p",
+    "text": "Homeowners make expensive decisions about water — a softener, a well pump, a septic repair, a filter for a newborn’s formula — often from sales pitches. We publish the information a careful buyer would want first: what the problem is, what the federal and state limits are, which treatment actually addresses it, how to size it, and what a fair quote includes."
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "400+ reference pages",
+      "t": "Water quality, treatment, private wells, septic systems, maintenance and all 50 states."
+     },
+     {
+      "h": "30+ working tools",
+      "t": "Softener sizing, pressure tank drawdown, septic tank size, well pump sizing, water report analysis and more — every formula is published on our methodology page."
+     },
+     {
+      "h": "Live local data",
+      "t": "Enter a ZIP code to see the public water systems that serve it, their EPA violation history and nearby USGS groundwater monitoring."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Where our data comes from"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "US EPA — drinking water regulations, the Safe Drinking Water Information System (SDWIS) and Consumer Confidence Report rules. Compliance results in SDWIS come from samples analyzed by state-certified US laboratories and reported by each water system.",
+     "USGS — groundwater, aquifer and well data, including the National Water Information System.",
+     "CDC — private well, waterborne disease and Legionella guidance.",
+     "State health and environmental agencies — well construction codes, septic rules, certified laboratory lists and contractor licensing.",
+     "NSF/ANSI and WQA — the certification standards and public listings that show which products are tested for which contaminants.",
+     "Manufacturer installation and service manuals — for equipment specifications and maintenance intervals.",
+     "Dated cost sources — published US cost surveys, cited with the month we checked them."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How every page is checked"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Facts, limits and formulas are taken from the primary source and listed at the bottom of the page.",
+     "Numbers that change — regulations, prices, deadlines — carry the date we last checked them.",
+     "Safety content follows the official guidance: we do not publish electrical, chemical, confined-space or septic-tank procedures that should be done by licensed professionals.",
+     "Readers can report an error from any page; confirmed corrections are fixed and logged."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Who publishes the site"
+   },
+   {
+    "t": "p",
+    "text": "WaterFiltrationMaintenance.com is published by CalderForge, a digital product and research studio, and written by the WaterFiltrationMaintenance.com editorial team. We do not claim credentials, field inspections, product tests or homeowner experiences that did not happen. When a licensed professional reviews a page, their name and verifiable license or certification are shown on that page."
+   },
+   {
+    "t": "h2",
+    "text": "How the site is funded"
+   },
+   {
+    "t": "p",
+    "text": "The site is free to use. It may earn money from advertising and from affiliate or referral links, which are disclosed where they appear. Partners never change technical content, safety advice or how we explain products."
+   },
+   {
+    "t": "h2",
+    "text": "What we are not"
+   },
+   {
+    "t": "p",
+    "text": "We are not a laboratory, engineering firm, regulator, health authority or contractor. Calculators give planning estimates. For design, permits, repairs and health questions, follow your local codes, your health department and a licensed professional."
+   },
+   {
+    "t": "h2",
+    "text": "Contact"
+   },
+   {
+    "t": "p",
+    "text": "Questions, corrections and partnership enquiries go through our contact page. We usually reply within 5 business days."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations and SDWIS",
+   "USGS — National Water Information System",
+   "CDC — Private water systems",
+   "NSF International and Water Quality Association certification listings",
+   "WaterFiltrationMaintenance.com editorial and corrections policies"
+  ],
+  "tools": [
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   },
+   {
+    "label": "All calculators and tools",
+    "href": "ToolsHub.dc.html"
+   },
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   },
+   {
+    "label": "Terms of use",
+    "href": "trust-terms.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-contact.dc.html": {
+  "h1": "Contact us",
+  "lead": "Corrections, questions and partner enquiries. Please do not send medical details or full lab reports by email.",
+  "answer": "Corrections, questions and partner enquiries. Please do not send medical details or full lab reports by email.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Send us a message"
+   },
+   {
+    "t": "p",
+    "text": "Use the form below for questions, correction reports or accessibility barriers. We aim to reply within 5 business days. Please do not include medical details, full lab reports or personal identification numbers."
+   },
+   {
+    "t": "form",
+    "title": "Contact form",
+    "submit": "Send message",
+    "note": "We use your email only to reply. See our privacy policy.",
+    "fields": [
+     {
+      "label": "Your name",
+      "name": "name",
+      "type": "text"
+     },
+     {
+      "label": "Email",
+      "name": "email",
+      "type": "email",
+      "required": true
+     },
+     {
+      "label": "Topic",
+      "name": "topic",
+      "type": "select",
+      "options": [
+       "General question",
+       "Correction",
+       "Accessibility barrier",
+       "Partnership"
+      ]
+     },
+     {
+      "label": "Page link (optional)",
+      "name": "page",
+      "type": "text"
+     },
+     {
+      "label": "Message",
+      "name": "message",
+      "type": "textarea",
+      "required": true,
+      "hint": "Please do not include medical details or full lab reports."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Corrections"
+   },
+   {
+    "t": "p",
+    "text": "You can also use “Report a correction” on any page — it records the page and section for us automatically."
+   },
+   {
+    "t": "h2",
+    "text": "Partners and advertising"
+   },
+   {
+    "t": "p",
+    "text": "Partnership enquiries are welcome; partnerships never change technical content, safety advice or rankings."
+   },
+   {
+    "t": "h2",
+    "text": "Emergencies"
+   },
+   {
+    "t": "p",
+    "text": "We cannot help in an emergency. For sewage backups, suspected contamination or a boil-water notice, contact your water utility, local health department or 911."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   },
+   {
+    "label": "Terms of use",
+    "href": "trust-terms.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-editorial-policy.dc.html": {
+  "h1": "Editorial policy",
+  "lead": "How pages are written, sourced, reviewed, updated and kept free from commercial influence.",
+  "answer": "How pages are written, sourced, reviewed, updated and kept free from commercial influence.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Authorship"
+   },
+   {
+    "t": "p",
+    "text": "Pages are written by the WaterFiltrationMaintenance.com editorial team. Drafts — including AI-assisted drafts — are checked line by line against the primary sources listed on the page before publishing."
+   },
+   {
+    "t": "h2",
+    "text": "Technical review"
+   },
+   {
+    "t": "p",
+    "text": "Every page is checked against primary US sources — EPA, CDC, USGS, state agencies, NSF/ANSI standards and manufacturer documentation — and lists them at the end. A named reviewer is added to a page only when that person actually reviewed it."
+   },
+   {
+    "t": "h2",
+    "text": "Independence"
+   },
+   {
+    "t": "p",
+    "text": "Affiliate status never decides what we recommend or how products rank."
+   },
+   {
+    "t": "h2",
+    "text": "Updates"
+   },
+   {
+    "t": "p",
+    "text": "Pages show a last-verified date; stale data is flagged."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Reviewer status:",
+    "text": "we never publish invented credentials, test results or reviews; every fact on a page can be traced to the sources listed on it."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   },
+   {
+    "label": "Terms of use",
+    "href": "trust-terms.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-corrections.dc.html": {
+  "h1": "Corrections policy",
+  "lead": "How to report an error, how we prioritize it and where corrections are shown.",
+  "answer": "How to report an error, how we prioritize it and where corrections are shown.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "How to report"
+   },
+   {
+    "t": "p",
+    "text": "Use “Report a correction” on any page or the contact form. Tell us the page, the statement and, if possible, a source."
+   },
+   {
+    "t": "h2",
+    "text": "How we prioritize"
+   },
+   {
+    "t": "p",
+    "text": "Safety and health errors first (for instance dosing, electrical or confined-space advice), then factual errors in figures, rules or sources, then minor wording issues."
+   },
+   {
+    "t": "h2",
+    "text": "Target review times"
+   },
+   {
+    "t": "p",
+    "text": "Safety or health-related reports: reviewed within 2 business days. Factual errors: within 7 business days. Minor issues: within 30 days. Pages with a confirmed safety error are corrected or taken down while we fix them."
+   },
+   {
+    "t": "h2",
+    "text": "Transparency"
+   },
+   {
+    "t": "p",
+    "text": "Material corrections are noted at the bottom of the page with the date and what changed, and listed in our public corrections log. We do not silently change figures."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   },
+   {
+    "label": "Terms of use",
+    "href": "trust-terms.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-privacy.dc.html": {
+  "h1": "Privacy policy",
+  "lead": "What we collect, why, for how long and how to delete it.",
+  "answer": "What we collect, why, for how long and how to delete it.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Tools"
+   },
+   {
+    "t": "p",
+    "text": "Calculators run in your browser; inputs are not stored unless you choose to save them."
+   },
+   {
+    "t": "h2",
+    "text": "My Water Records"
+   },
+   {
+    "t": "p",
+    "text": "Stored on your device by default; optional account sync; export or delete any time."
+   },
+   {
+    "t": "h2",
+    "text": "Uploads"
+   },
+   {
+    "t": "p",
+    "text": "Lab reports are processed for your session and not used for advertising or training without explicit consent."
+   },
+   {
+    "t": "h2",
+    "text": "Quote requests"
+   },
+   {
+    "t": "p",
+    "text": "Shared with a named partner only after you confirm."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Terms of use",
+    "href": "trust-terms.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-terms.dc.html": {
+  "h1": "Terms of use",
+  "lead": "Acceptable use, the nature of estimates, external links and limitations.",
+  "answer": "Acceptable use, the nature of estimates, external links and limitations.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Using this site"
+   },
+   {
+    "t": "p",
+    "text": "By using WaterFiltrationMaintenance.com you agree to these terms. If you do not agree, please do not use the site."
+   },
+   {
+    "t": "h2",
+    "text": "Information, not professional advice"
+   },
+   {
+    "t": "p",
+    "text": "Content and tool results are general information and planning estimates. They are not engineering designs, laboratory interpretations, permits, legal, medical or professional advice. Follow local codes, product instructions and licensed professionals."
+   },
+   {
+    "t": "h2",
+    "text": "Safety"
+   },
+   {
+    "t": "p",
+    "text": "Do not attempt electrical, gas, confined-space, septic-tank or other hazardous work described as professional work on this site. You are responsible for decisions you make using this information."
+   },
+   {
+    "t": "h2",
+    "text": "Content use"
+   },
+   {
+    "t": "p",
+    "text": "Original text, diagrams and tools are © WaterFiltrationMaintenance.com. You may link to any page and quote short excerpts with attribution and a link. You may share our original diagrams for non-commercial education with attribution and a link; any other reuse needs written permission. Government data we cite keeps its original terms."
+   },
+   {
+    "t": "h2",
+    "text": "External links"
+   },
+   {
+    "t": "p",
+    "text": "We link to official and third-party sites for your convenience; we do not control them and are not responsible for their content or availability."
+   },
+   {
+    "t": "h2",
+    "text": "No warranty; limitation of liability"
+   },
+   {
+    "t": "p",
+    "text": "The site is provided “as is”. To the extent permitted by law, we make no warranties about accuracy, completeness or fitness for a purpose and are not liable for losses arising from use of the site."
+   },
+   {
+    "t": "h2",
+    "text": "Changes"
+   },
+   {
+    "t": "p",
+    "text": "We may update these terms; changes take effect when they are posted on this page."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-affiliate-disclosure.dc.html": {
+  "h1": "Affiliate & advertising disclosure",
+  "lead": "How we earn money and how it is kept separate from technical content.",
+  "answer": "How we earn money and how it is kept separate from technical content.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Affiliate links"
+   },
+   {
+    "t": "p",
+    "text": "We may earn a commission on purchases at no extra cost to you."
+   },
+   {
+    "t": "h2",
+    "text": "Referral partners"
+   },
+   {
+    "t": "p",
+    "text": "We may be paid when you request a service quote."
+   },
+   {
+    "t": "h2",
+    "text": "Advertising"
+   },
+   {
+    "t": "p",
+    "text": "Ads are labeled and never block a tool result or safety guidance."
+   },
+   {
+    "t": "h2",
+    "text": "Sponsored content"
+   },
+   {
+    "t": "p",
+    "text": "Always labeled “Sponsored” with the sponsor named."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-disclaimer.dc.html": {
+  "h1": "Engineering & safety disclaimer",
+  "lead": "What our information can and cannot replace.",
+  "answer": "What our information can and cannot replace.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Not a substitute for"
+   },
+   {
+    "t": "p",
+    "text": "Certified laboratory results, licensed design, local permits, manufacturer instructions or emergency services."
+   },
+   {
+    "t": "h2",
+    "text": "Electrical & septic hazards"
+   },
+   {
+    "t": "p",
+    "text": "We never instruct homeowners to work on energized equipment or open or enter septic tanks."
+   },
+   {
+    "t": "h2",
+    "text": "Water safety"
+   },
+   {
+    "t": "p",
+    "text": "We never declare water safe; boiling does not remove chemical contaminants."
+   },
+   {
+    "t": "h2",
+    "text": "Local rules"
+   },
+   {
+    "t": "p",
+    "text": "State and county requirements control."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
+ },
+ "trust-accessibility.dc.html": {
+  "h1": "Accessibility statement",
+  "lead": "Our commitment to WCAG 2.2 AA and how to report a barrier.",
+  "answer": "Our commitment to WCAG 2.2 AA and how to report a barrier.",
+  "chips": [
+   [
+    "info",
+    "Trust & legal"
+   ],
+   [
+    "ok",
+    "Policy page"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Our standard"
+   },
+   {
+    "t": "p",
+    "text": "We aim to meet WCAG 2.2 Level AA across pages, tools and diagrams."
+   },
+   {
+    "t": "h2",
+    "text": "What we have built in"
+   },
+   {
+    "t": "p",
+    "text": "Every diagram has a text description and labels that stay readable on mobile; tools use labeled inputs, keyboard access, visible focus, clear error messages and touch targets of at least 44 px; color is never the only way information is shown."
+   },
+   {
+    "t": "h2",
+    "text": "Status and known limits"
+   },
+   {
+    "t": "p",
+    "text": "This is a self-assessment; no independent accessibility audit has been completed yet. Some third-party embeds, such as maps, may not fully meet the standard."
+   },
+   {
+    "t": "h2",
+    "text": "Report a barrier"
+   },
+   {
+    "t": "p",
+    "text": "Use the contact form and choose “Accessibility barrier”. Tell us the page and what you were trying to do. We aim to reply within 5 business days and to fix confirmed barriers as quickly as we can."
+   }
+  ],
+  "faq": [],
+  "sources": [
+   "WaterFiltrationMaintenance.com site policies"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "About us",
+    "href": "trust-about.dc.html"
+   },
+   {
+    "label": "Contact us",
+    "href": "trust-contact.dc.html"
+   },
+   {
+    "label": "Editorial policy",
+    "href": "trust-editorial-policy.dc.html"
+   },
+   {
+    "label": "Research & calculation methodology",
+    "href": "Methodology.dc.html"
+   },
+   {
+    "label": "Corrections policy",
+    "href": "trust-corrections.dc.html"
+   },
+   {
+    "label": "Privacy policy",
+    "href": "trust-privacy.dc.html"
+   }
+  ],
+  "proTitle": "Questions about this policy?",
+  "proCta": "Contact us"
  }
 }

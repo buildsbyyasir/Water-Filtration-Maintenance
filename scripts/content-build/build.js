@@ -131,16 +131,19 @@ function interactive(name) {
   }
   return false;
 }
+// FAQs of hand-built pages (written by patch_bespoke.py)
+const BESPOKE_FAQ = (() => { try { return require('./bespoke_faq.json'); } catch (e) { return {}; } })();
 function faqOf(name) {
   const def = REG[name];
-  if (!def || !def.factory) return [];
+  if (!def || !def.factory) return BESPOKE_FAQ[name] || [];
   try {
     const C = def.factory(require('./src/dc-render.js').DCLogic);
     const c = new C(def.defaults); c.props = def.defaults; if (!c.state) c.state = {};
     const v = c.renderVals() || {};
     const o = v.page || v.hub || v.calc || {};
-    return (o.faq || []).map(q => ({ q: q.q || q.question, a: q.a || q.answer })).filter(x => x.q && x.a);
-  } catch (e) { return []; }
+    const list = (o.faq && o.faq.length) ? o.faq : (BESPOKE_FAQ[name] || []);
+    return list.map(q => ({ q: q.q || q.question, a: q.a || q.answer })).filter(x => x.q && x.a);
+  } catch (e) { return BESPOKE_FAQ[name] || []; }
 }
 
 // ---- render

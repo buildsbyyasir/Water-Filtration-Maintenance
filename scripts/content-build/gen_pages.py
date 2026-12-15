@@ -152,7 +152,9 @@ def rewrite(target, rw, man, slots):
     if rw.get('title'): e['meta_title'] = rw['title']
     if rw.get('desc'): e['meta_description'] = rw['desc']
     if rw.get('h1'): e['h1'] = rw['h1']
-    if page.get('faq'): e['schema'] = 'Article, BreadcrumbList, FAQPage'
+    if page.get('faq'):
+        sc = e.get('schema') or 'Article, BreadcrumbList'
+        e['schema'] = sc if 'FAQPage' in sc else sc + ', FAQPage'
 
 
 def main():

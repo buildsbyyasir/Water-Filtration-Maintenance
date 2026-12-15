@@ -1,0 +1,72 @@
+{
+ "SoftenerCalc": [
+  {
+   "q": "What size water softener do I need?",
+   "a": "One whose capacity at your salt setting covers several days of daily grain removal — hardness × people × daily use."
+  },
+  {
+   "q": "Does iron change the size?",
+   "a": "Yes. Many dealers add iron compensation; high iron usually needs separate treatment first."
+  }
+ ],
+ "ReportAnalyzer": [
+  {
+   "q": "What if my result is above the MCL?",
+   "a": "Stop using the water for drinking and cooking, retest with a certified lab, and contact your local health department for advice."
+  },
+  {
+   "q": "Is a result just under the limit okay?",
+   "a": "Limits are regulatory lines, not safety guarantees; consider retesting and how often you drink the water."
+  }
+ ],
+ "SystemBuilder": [
+  {
+   "q": "Do I need every stage shown?",
+   "a": "No. Only the stages your test results call for."
+  },
+  {
+   "q": "Is this a final design?",
+   "a": "No — a licensed installer should confirm sizing, order and certifications for your exact water."
+  }
+ ],
+ "TankDrawdown": [
+  {
+   "q": "Why does my pump click on and off quickly?",
+   "a": "Often a waterlogged tank or wrong pre-charge; check pre-charge with power off."
+  },
+  {
+   "q": "Does a bigger tank help?",
+   "a": "More drawdown means longer pump runs and fewer starts, which most pumps prefer."
+  }
+ ],
+ "ROAnalyzer": [
+  {
+   "q": "What is a good TDS rejection rate?",
+   "a": "Compare with your system’s data sheet; a drop from its normal rate is the useful warning."
+  },
+  {
+   "q": "Why is RO water slow in winter?",
+   "a": "Colder feed water lowers membrane output."
+  }
+ ],
+ "HubWell": [
+  {
+   "q": "How often should I test my well water?",
+   "a": "At least once a year for the CDC basics, and after floods, repairs or any change in taste, color or smell."
+  },
+  {
+   "q": "Who should work on my well pump?",
+   "a": "A licensed well or pump contractor — pressure switches and control boxes carry line voltage."
+  }
+ ],
+ "Guide": [
+  {
+   "q": "Is iron in well water harmful?",
+   "a": "EPA treats iron as a secondary (aesthetic) contaminant at 0.3 mg/L; it mainly causes staining and taste."
+  },
+  {
+   "q": "Can a water softener remove iron?",
+   "a": "Some softeners handle low levels of dissolved iron; higher levels usually need a dedicated iron filter first."
+  }
+ ]
+}

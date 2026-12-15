@@ -1102,7 +1102,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Category hub",
   "parent": "",
-  "schema": "CollectionPage, BreadcrumbList",
+  "schema": "CollectionPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water",
   "cpc": null
@@ -1134,7 +1134,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / contaminant",
   "parent": "",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/iron-and-manganese",
   "cpc": null
@@ -1212,7 +1212,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #1",
   "parent": "",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-softener-sizing-calculator",
   "cpc": null
@@ -1228,7 +1228,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tool #8",
   "parent": "",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/pressure-tank-drawdown-calculator",
   "cpc": 0.0
@@ -1244,7 +1244,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "E · Tools #14 & #21",
   "parent": "",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/ro-performance-analyzer",
   "cpc": 0.0
@@ -1260,7 +1260,7 @@
   "metric_source": "Semrush US: no data returned (Dec 13, 2026)",
   "template": "E · Tool #17",
   "parent": "",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-report-analyzer"
  },
@@ -1275,7 +1275,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "E · Tool #18",
   "parent": "",
-  "schema": "WebApplication, BreadcrumbList",
+  "schema": "WebApplication, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/tools/water-treatment-system-builder",
   "cpc": null
@@ -3154,7 +3154,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/about"
  },
@@ -3169,7 +3169,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/contact"
  },
@@ -3184,7 +3184,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/editorial-policy"
  },
@@ -3199,7 +3199,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/corrections"
  },
@@ -3214,7 +3214,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/privacy"
  },
@@ -3229,7 +3229,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/terms"
  },
@@ -3244,7 +3244,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/affiliate-disclosure"
  },
@@ -3259,7 +3259,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/disclaimer"
  },
@@ -3274,7 +3274,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Trust page",
   "parent": "/",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "WebPage, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/accessibility"
  },
