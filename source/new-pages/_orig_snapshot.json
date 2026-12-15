@@ -29196,5 +29196,1790 @@
   ],
   "proTitle": "Find a water treatment professional",
   "proCta": "Search by ZIP code"
+ },
+ "tr-specialty-media.dc.html": {
+  "h1": "Specialty Treatment Media: Arsenic, Nitrate, Tannins and Low pH",
+  "lead": "Some contaminants need media designed for them rather than general filtration.",
+  "answer": "Specialty media work only within their design conditions — pH, competing ions and flow. They should be selected from a full lab report, sized by a professional and verified with follow-up testing.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Common specialty media"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Problem",
+     "Media",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Arsenic",
+      "Iron-based adsorptive media",
+      "pH, phosphate, silica; arsenic form"
+     ],
+     [
+      "Nitrate",
+      "Nitrate-selective anion resin",
+      "Sulfate competition; regeneration"
+     ],
+     [
+      "Tannins",
+      "Anion resin for organics",
+      "Hardness and iron upstream"
+     ],
+     [
+      "Low pH",
+      "Calcite / magnesium oxide",
+      "Adds hardness; media top-ups"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Verify:",
+    "text": "retest after installation and on a schedule; media exhaustion is not visible."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can one system handle several contaminants?",
+    "a": "Sometimes, but combined problems usually need staged treatment."
+   },
+   {
+    "q": "Are these certified?",
+    "a": "Check the certifier listing for the specific contaminant and system."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "State cooperative extension water quality fact sheets",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Arsenic in water",
+    "href": "wq-arsenic.dc.html"
+   },
+   {
+    "label": "Nitrates in water",
+    "href": "wq-nitrate.dc.html"
+   },
+   {
+    "label": "Water pH",
+    "href": "wq-ph.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "prob-septic-drainage-problems.dc.html": {
+  "h1": "Slow Drains and Gurgling on a Septic System: What It Means",
+  "lead": "If one fixture is slow, the clog is probably in the house plumbing. If several fixtures are slow or gurgle, the septic tank, effluent filter, outlet line or drain field may be involved.",
+  "answer": "Cut water use, avoid running several appliances at once, and schedule an inspection with a licensed septic professional. Never open or lean into a septic tank yourself.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "One drain or many?"
+   },
+   {
+    "t": "table",
+    "head": [
+     "What you notice",
+     "Likely area"
+    ],
+    "rows": [
+     [
+      "One sink or toilet slow",
+      "Clog in that fixture’s drain"
+     ],
+     [
+      "Several fixtures slow, gurgling",
+      "Main line, tank outlet or effluent filter"
+     ],
+     [
+      "Slow drains plus wet or lush ground over the drain field",
+      "Drain field stress or failure"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "What to do now"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Reduce water use: spread out laundry, showers and dishwasher runs.",
+     "Fix running toilets and leaks.",
+     "Check pumping records — when was the tank last pumped?",
+     "Keep vehicles and heavy equipment off the tank and drain field.",
+     "Schedule a professional inspection."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+    "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+    "caption": "Inlet baffle, layers in the tank, outlet baffle with effluent filter, distribution box and drain field."
+   },
+   {
+    "t": "h2",
+    "text": "DIY or professional?"
+   },
+   {
+    "t": "diy",
+    "rows": [
+     [
+      "Reduce water use, fix leaks",
+      "Homeowner",
+      "No risk"
+     ],
+     [
+      "Clear a single fixture clog",
+      "Manual-guided",
+      "Use mechanical methods"
+     ],
+     [
+      "Tank, effluent filter, drain field",
+      "Licensed pro",
+      "Pathogens, toxic gases, confined spaces"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do additives fix slow septic drains?",
+    "a": "EPA and most extension services do not recommend relying on additives; regular inspection and pumping are the proven care."
+   },
+   {
+    "q": "How often should a septic tank be pumped?",
+    "a": "EPA guidance: inspect at least every three years and pump typically every three to five years, depending on use and inspection results."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Household water usage calculator",
+    "href": "tool-water-usage.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic warning signs",
+    "href": "prob-septic-warning-signs.dc.html"
+   },
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic inspection quotes"
+ },
+ "prob-septic-warning-signs.dc.html": {
+  "h1": "Septic System Warning Signs Every Homeowner Should Know",
+  "lead": "A septic system usually gives warnings before it fails. Spotting them early can mean a pump-out or filter cleaning instead of a drain-field replacement.",
+  "answer": "Call a licensed septic professional if you notice backups, slow drains throughout the house, sewage odors, wet or spongy ground, unusually green grass over the drain field, or bacteria or nitrate in a nearby well test.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/septic-system-failure-warning-signs-soggy-drain-field.webp",
+    "alt": "Septic warning signs: slow drains in the house, soggy ground and extra-green grass over the drain field, a full tank and saturated trenches",
+    "caption": "Warning signs of a failing septic system above ground, and what is happening in the tank and drain field below.",
+    "w": 766,
+    "h": 431
+   },
+   {
+    "t": "h2",
+    "text": "Warning signs"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Backups",
+      "t": "Sewage backing into tubs, sinks or the lowest drains."
+     },
+     {
+      "h": "Slow drains everywhere",
+      "t": "Many fixtures draining slowly or gurgling."
+     },
+     {
+      "h": "Odors",
+      "t": "Sewage smells outdoors near the tank or drain field, or indoors."
+     },
+     {
+      "h": "Wet or spongy ground",
+      "t": "Standing water or soggy soil over the drain field in dry weather."
+     },
+     {
+      "h": "Unusually green grass",
+      "t": "A lush strip over the drain field can mean effluent is surfacing."
+     },
+     {
+      "h": "Well test changes",
+      "t": "Bacteria or nitrate in a nearby well can indicate septic problems."
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Health first:",
+    "text": "keep children and pets away from wet areas and surfacing sewage, and never enter or lean into a septic tank."
+   },
+   {
+    "t": "h2",
+    "text": "What usually helps"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Professional inspection, including sludge and scum depth.",
+     "Pumping when inspection shows it is needed.",
+     "Cleaning or replacing a clogged effluent filter.",
+     "Reducing water use and fixing leaks.",
+     "Diverting roof and surface water away from the drain field."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do I know when my septic tank needs pumping?",
+    "a": "EPA guidance says a tank needs pumping if the bottom of the scum layer is within six inches of the outlet, or the top of the sludge layer is within twelve inches of it — measured by a professional."
+   },
+   {
+    "q": "Can a failing drain field be fixed?",
+    "a": "Sometimes; options depend on the cause and local rules. A licensed designer or inspector can advise."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "NOWRA — onsite wastewater homeowner resources",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Septic pumping frequency planner",
+    "href": "tool-septic-pumping.dc.html"
+   },
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Septic drainage problems",
+    "href": "prob-septic-drainage-problems.dc.html"
+   },
+   {
+    "label": "Septic backup",
+    "href": "prob-septic-backup.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic inspection quotes"
+ },
+ "wq-sample-collection.dc.html": {
+  "h1": "How to Collect a Water Sample for Lab Testing",
+  "lead": "A test is only as good as the sample. Bacteria and lead in particular need different collection methods.",
+  "answer": "Always follow your laboratory’s instructions and use its bottles. Bacteria samples need a sterile bottle, careful handling and fast delivery; lead samples are usually first-draw after water has sat for hours.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/17c41ec8fbe36b53626fbda51fa425e4",
+    "alt": "Hands with gloves filling a lab sample bottle from an outdoor faucet, cooler nearby. Labels: Sample tap, Lab sample bottle, Cooler for transport.",
+    "caption": "Hands with gloves filling a lab sample bottle from an outdoor faucet, cooler nearby. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Bacteria sample"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Use the lab’s sterile bottle; do not rinse it or touch the inside of the cap.",
+     "Remove the aerator and clean the faucet tip if the lab instructs.",
+     "Run cold water for the time the lab specifies, then fill to the line.",
+     "Cap, label, chill and deliver within the lab’s holding time."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Lead sample"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Let water sit unused for the time the lab specifies (often 6 hours or more).",
+     "Collect the very first water from the kitchen cold tap.",
+     "Do not run water before filling."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "General tips"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Fill in the chain-of-custody form completely.",
+     "Sample from a tap before any treatment if you want to know raw water quality — or after, to check treatment.",
+     "Record the date and time."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Raw vs treated:",
+    "text": "to design treatment, test raw water. To check treatment works, test after it — label both clearly."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I use my own bottle?",
+    "a": "No. Lab bottles are clean or sterile and may contain preservatives."
+   },
+   {
+    "q": "Why is timing important?",
+    "a": "Bacteria counts change over time, so labs set short holding times."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Your laboratory’s sampling instructions",
+   "State laboratory certification program"
+  ],
+  "tools": [
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Water quality report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Find a certified lab",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Test kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   },
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "prob-slow-ro-output.dc.html": {
+  "h1": "Slow Reverse Osmosis Output: Why Your RO Faucet Is Weak",
+  "lead": "RO membranes produce water slowly by design, and output falls further with low feed pressure, cold water, clogged pre-filters, incorrect tank air pressure or a fouled membrane.",
+  "answer": "Start with the easy checks: when were the pre-filters changed, what is your feed pressure, and is the storage tank air pressure set as the manual specifies (checked with the tank empty)? Measure TDS to see whether the membrane itself is the problem.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Common causes"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Low feed pressure",
+      "t": "Many under-sink RO units are rated at a specific feed pressure; below it, output drops. A permeate or booster pump may help."
+     },
+     {
+      "h": "Cold water",
+      "t": "Output falls as water temperature drops; winter output is often noticeably lower."
+     },
+     {
+      "h": "Clogged pre-filters",
+      "t": "Sediment and carbon stages restrict flow when overdue."
+     },
+     {
+      "h": "Tank air pressure",
+      "t": "If the tank pre-charge is wrong, the tank holds less water. Check it empty, per the manual."
+     },
+     {
+      "h": "Fouled or scaled membrane",
+      "t": "Hard water, iron or no pre-treatment shortens membrane life."
+     },
+     {
+      "h": "Kinked tubing or a faulty valve",
+      "t": "Shut-off or check valve problems can stop production."
+     }
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/ro-tank-pressure-check.webp",
+    "alt": "Checking an RO storage tank’s air pressure at the Schrader valve with the tank empty",
+    "caption": "Checking an RO storage tank’s air pressure at the Schrader valve with the tank empty.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Safe homeowner checks"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Check the dates of the last pre-filter and membrane changes.",
+     "Close the tank valve, open the RO faucet and see how fast water trickles from the membrane.",
+     "Measure feed and product TDS.",
+     "With the tank empty, check tank air pressure with a gauge and compare with the manual."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+    "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+    "caption": "Flow through a five-stage RO system: pre-filters, membrane, tank, post-filter and faucet."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long should an RO tank take to refill?",
+    "a": "It varies widely with membrane rating, pressure and temperature — often several hours for a full tank. Compare with the manual’s rated output."
+   },
+   {
+    "q": "Do I need a booster pump?",
+    "a": "If your feed pressure is below the system’s rated pressure, a permeate pump or booster pump may improve output. Check compatibility with the manufacturer."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "RO performance analyzer",
+    "href": "ROAnalyzer.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement interval planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "RO system problems",
+    "href": "prob-ro-system-problems.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "wq-read-lab-report.dc.html": {
+  "h1": "How to Read a Certified Water Quality Lab Report",
+  "lead": "A lab report lists each parameter, the result, units, the method and the detection or reporting limit — and often flags results above a standard.",
+  "answer": "Check units first (mg/L vs µg/L, nitrate as N vs as NO₃), note results reported as “<” a limit (not detected above that limit), then compare with the matching EPA level. The report analyzer does these steps and flags anything not directly comparable.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Unit",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "mg/L = ppm",
+      "Milligrams per liter"
+     ],
+     [
+      "µg/L = ppb",
+      "Micrograms per liter (1,000 µg/L = 1 mg/L)"
+     ],
+     [
+      "gpg",
+      "Grains per gallon (hardness)"
+     ],
+     [
+      "NTU",
+      "Turbidity"
+     ],
+     [
+      "µS/cm",
+      "Conductivity"
+     ],
+     [
+      "CFU/100 mL or P/A",
+      "Bacteria count or presence/absence"
+     ],
+     [
+      "pCi/L",
+      "Radioactivity"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/water-test-process-sample-certified-lab-epa-limit.webp",
+    "alt": "Water testing steps: collect the sample, keep it cold, send it to a certified lab, read the lab report and compare to the EPA limit",
+    "caption": "From sample to result: how a water test moves from your tap to a certified laboratory and back to a comparison with EPA limits.",
+    "w": 1536,
+    "h": 424
+   },
+   {
+    "t": "h2",
+    "text": "Common report terms"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "MDL / RL — the lowest level the lab can detect or report.",
+     "ND or “<” — not detected above that limit.",
+     "Qualifier flags — notes on sample condition or method."
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Enter your results",
+    "text": "Get plain-language explanations and EPA comparisons.",
+    "links": [
+     {
+      "label": "Report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     },
+     {
+      "label": "MCL vs SMCL",
+      "href": "wq-mcl-vs-smcl.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "The columns on a typical report"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Column",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "Analyte",
+      "The substance measured, such as nitrate-N or lead"
+     ],
+     [
+      "Result",
+      "The amount found, in the units shown"
+     ],
+     [
+      "Units",
+      "mg/L (ppm), µg/L (ppb), ng/L (ppt), pCi/L or CFU/100 mL"
+     ],
+     [
+      "RL / MRL / PQL",
+      "Reporting limit — the lowest level the lab reports with confidence"
+     ],
+     [
+      "ND or <RL",
+      "Not detected at or above the reporting limit — not proof of zero"
+     ],
+     [
+      "MCL or limit",
+      "The EPA (or state) limit some labs print for comparison"
+     ],
+     [
+      "Qualifier",
+      "Flags such as J (estimated value) or H (holding time exceeded)"
+     ],
+     [
+      "Method",
+      "The EPA method number used, such as 200.8 for metals"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Common mistakes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Comparing mg/L to a limit written in µg/L — a factor of 1,000.",
+     "Reading nitrate “as NO₃” against the limit written “as N”.",
+     "Treating “ND” as zero when the reporting limit is above the health limit.",
+     "Using a bacteria result from a sample that arrived after the lab’s holding time."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Bacteria results"
+   },
+   {
+    "t": "p",
+    "text": "Total coliform and E. coli are usually reported as present/absent or as a count per 100 mL. Any E. coli is a reason to stop drinking the water untreated and follow your health department’s guidance; total coliform without E. coli points to a pathway for surface contamination, such as a damaged well cap."
+   },
+   {
+    "t": "cta",
+    "title": "Check your whole report at once",
+    "text": "Enter results in any unit; the analyzer converts them and compares each one with the EPA limit.",
+    "links": [
+     {
+      "label": "Water test report analyzer",
+      "href": "ReportAnalyzer.dc.html"
+     },
+     {
+      "label": "EPA drinking water standards",
+      "href": "wq-epa-standards.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does “<0.001” mean?",
+    "a": "The substance was not detected at or above 0.001 in the units shown."
+   },
+   {
+    "q": "Who can explain my results?",
+    "a": "Your laboratory and your health department."
+   },
+   {
+    "q": "What does ND mean on a water test?",
+    "a": "Not detected: the analyte was below the lab’s reporting limit. Check that the reporting limit is lower than the health limit you care about."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations",
+   "US EPA — Secondary Drinking Water Standards",
+   "Your laboratory’s report guide"
+  ],
+  "tools": [
+   {
+    "label": "Report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "MCL vs SMCL",
+    "href": "wq-mcl-vs-smcl.dc.html"
+   },
+   {
+    "label": "Test kits vs labs",
+    "href": "wq-test-kits-vs-labs.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "well-precharge.dc.html": {
+  "h1": "How to Check a Well Pressure Tank’s Air Pre-Charge",
+  "lead": "The air pre-charge sets how much water your tank can deliver. It must be checked with the tank empty of water and the pump off.",
+  "answer": "A common starting point is about 2 psi below the pump’s cut-in pressure — for instance 38 psi on a 40/60 switch — but the tank manufacturer’s instruction takes priority. If water comes out of the air valve, the bladder or diaphragm has failed.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/pressure-tank-gauge-switch.webp",
+    "alt": "Well pressure tank with tank tee, pressure gauge and pressure switch",
+    "caption": "Well pressure tank with tank tee, pressure gauge and pressure switch.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Steps (manual-guided)"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Switch off the pump breaker.",
+     "Open a nearby tap until water stops and the gauge reads zero.",
+     "Remove the air valve cap and check pressure with a tyre gauge.",
+     "Compare with the tank manual; add air or release air to match.",
+     "Close the tap, restore power and watch a full pump cycle."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Stop if:",
+    "text": "water comes from the air valve, the tank is rusted through, or you are unsure — call a well professional."
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/2142a591676e9858b1c32d4679876509",
+    "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+    "caption": "Schrader valve at the top of the tank; pressure gauge on the tank tee."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I check pre-charge?",
+    "a": "Follow the tank manual; many owners check yearly."
+   },
+   {
+    "q": "Why measure with the tank empty?",
+    "a": "Water pressure in the tank would add to the reading."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "Water Systems Council — wellcare® well owner information"
+  ],
+  "tools": [
+   {
+    "label": "Pressure tank drawdown",
+    "href": "TankDrawdown.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Pressure tank problems",
+    "href": "prob-pressure-tank-problems.dc.html"
+   },
+   {
+    "label": "Pressure switch settings",
+    "href": "well-pressure-switch.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-freeze-protection.dc.html": {
+  "h1": "Protecting Filters and Softeners in Garages and Outdoors from Freezing",
+  "lead": "Treatment equipment in garages, crawlspaces or outdoors can crack, leak or fail when water freezes inside.",
+  "answer": "The best protection is a heated location. Otherwise use manufacturer-approved enclosures, insulation and heat sources, and drain and bypass equipment if the building is unheated or vacant.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Protect"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Install equipment in conditioned space where possible.",
+     "Use insulated enclosures and approved heat sources.",
+     "Insulate pipes to and from the equipment."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Vacant or seasonal homes"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Bypass and drain filters and softeners per the manual.",
+     "Power down UV only per manufacturer instructions; disinfect and retest on return.",
+     "Leave the house heated where feasible."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "After a freeze:",
+    "text": "check housings, valves and fittings for cracks before restoring pressure."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a softener freeze?",
+    "a": "Yes — the control valve and tanks can be damaged."
+   },
+   {
+    "q": "What about UV in winter?",
+    "a": "UV units need power and clear water; protect them from freezing."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Leaking filter housing",
+    "href": "prob-water-filter-leak.dc.html"
+   },
+   {
+    "label": "Winter septic care",
+    "href": "sep-winterizing.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "prob-water-filter-clogging.dc.html": {
+  "h1": "Water Filter Clogging Too Fast: Causes and Fixes",
+  "lead": "When cartridges clog far sooner than their rated life, the filter is usually catching more than it was sized for — sand, oxidized iron or scale — or it is too fine for the job.",
+  "answer": "Look at the used cartridge. Sand or grit points to a sediment problem; orange or black slime points to iron, manganese or bacteria. Staged filtration from coarse to fine, or treating iron first, usually extends cartridge life.",
+  "chips": [
+   [
+    "info",
+    "Troubleshooting guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Read the used cartridge"
+   },
+   {
+    "t": "table",
+    "head": [
+     "What you see",
+     "Likely cause",
+     "Typical fix"
+    ],
+    "rows": [
+     [
+      "Sand, grit",
+      "Sediment from the well",
+      "Spin-down screen ahead of the cartridge"
+     ],
+     [
+      "Orange or brown coating",
+      "Iron oxidizing in the filter",
+      "Iron treatment before fine filtration"
+     ],
+     [
+      "Black coating",
+      "Manganese",
+      "Test; oxidation treatment"
+     ],
+     [
+      "Slime",
+      "Iron or sulfur bacteria",
+      "Professional disinfection; retest"
+     ],
+     [
+      "White, gritty",
+      "Scale (hardness)",
+      "Softening or scale control"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/clean-vs-fouled-sediment-cartridge.webp",
+    "alt": "New sediment cartridge beside a fouled one from well water",
+    "caption": "New sediment cartridge beside a fouled one from well water.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Ways to extend cartridge life"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use staged filtration: a coarser pre-filter before a finer cartridge.",
+     "Choose a larger housing (for instance 4.5-inch diameter) for more dirt-holding capacity.",
+     "Fit pressure gauges before and after the filter and change it at the pressure drop the manufacturer specifies.",
+     "Treat iron or manganese before fine filtration."
+    ]
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · clean vs fouled sediment cartridges side by side · /images/maintenance/clean-vs-fouled-sediment-cartridge.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What micron rating should I use?",
+    "a": "It depends on the particles and the equipment downstream. Finer is not always better — too fine a cartridge clogs quickly."
+   },
+   {
+    "q": "Is a clogged filter a health risk?",
+    "a": "Mostly it reduces pressure, but slimy deposits can indicate bacteria. Test if you see slime or odor."
+   }
+  ],
+  "sources": [
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "NSF — Home water treatment standards and certified product listings",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Filter replacement interval planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Lifecycle cost calculator",
+    "href": "tool-lifecycle.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   },
+   {
+    "label": "Brown water",
+    "href": "prob-brown-water.dc.html"
+   }
+  ],
+  "proTitle": "Find a qualified local professional",
+  "proCta": "Get local service quotes"
+ },
+ "home-pressure-reducing-valves.dc.html": {
+  "h1": "Pressure Reducing Valves (PRV): When You Need One and How to Check It",
+  "lead": "A pressure reducing valve (PRV) lowers high street water pressure to a safer level inside the house.",
+  "answer": "The IPC (§604.8) and IRC (P2903.3.1) require an approved PRV — conforming to ASSE 1003 — where static water pressure exceeds 80 psi. Many plumbers set PRVs below that ceiling. Because a PRV can create a closed system, the water heater then usually needs thermal expansion control.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/water-pressure-reducing-valve-main-line.webp",
+    "alt": "Water pressure reducing valve on the main line: main shut-off, pressure reducing valve, adjustment screw and pressure gauge",
+    "caption": "A pressure reducing valve lowers street pressure to a safe level for household plumbing.",
+    "w": 952,
+    "h": 535
+   },
+   {
+    "t": "h2",
+    "text": "Test your pressure"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Screw a pressure gauge onto an outside hose bib or laundry faucet.",
+     "Make sure no water is running in the house.",
+     "Read the static pressure; check again at night when street pressure peaks.",
+     "Above 80 psi means a PRV is required by code; a reading that creeps up overnight can mean thermal expansion."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Signs a PRV is failing"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pressure much higher or lower than before",
+     "Banging pipes or running toilets",
+     "Relief valve dripping at the water heater",
+     "Pressure that fluctuates"
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Adjusting and replacing"
+   },
+   {
+    "t": "p",
+    "text": "PRVs have an adjusting screw and often a strainer. Adjust slowly while watching a gauge. Replacement is usually a plumber’s job because it means cutting into the water service and may need a permit."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Well owners:",
+    "text": "private wells are controlled by the pressure switch, not a PRV."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What pressure should a PRV be set to?",
+    "a": "At or below 80 psi under the code; many homes are set lower."
+   },
+   {
+    "q": "How long does a PRV last?",
+    "a": "It varies with water quality and use; check pressure yearly."
+   },
+   {
+    "q": "Do I need an expansion tank with a PRV?",
+    "a": "Often yes — a PRV can make the system closed; see thermal expansion control."
+   }
+  ],
+  "sources": [
+   "International Plumbing Code §604.8 and IRC P2903.3.1 — pressure-reducing valve required above 80 psi static (ASSE 1003)",
+   "Caleffi — acceptable building water pressure range (IPC/UPC)",
+   "Watts — pressure reducing valve and anti-siphon sillcock product documentation"
+  ],
+  "tools": [
+   {
+    "label": "Water pressure gauges",
+    "href": "well-pressure-gauge.dc.html"
+   },
+   {
+    "label": "Pressure loss calculator",
+    "href": "tool-head-loss.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Expansion tanks",
+    "href": "home-wh-expansion.dc.html"
+   },
+   {
+    "label": "Low water pressure",
+    "href": "prob-low-water-pressure.dc.html"
+   },
+   {
+    "label": "Outdoor faucets",
+    "href": "home-outdoor-faucets.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-outdoor-faucets.dc.html": {
+  "h1": "Outdoor Faucets (Hose Bibs): Frost-Free, Anti-Siphon and Repair",
+  "lead": "Outdoor faucets — hose bibs, sillcocks or spigots — need backflow protection, and in cold climates a frost-free design.",
+  "answer": "The IPC (§608.15.4.2) and IRC (P2902.4.3) require hose connections to have an atmospheric or pressure vacuum breaker, or a permanently attached hose-connection vacuum breaker, so dirty water cannot be siphoned back into your pipes. Frost-free sillcocks place the shutoff inside the heated wall and must slope outward to drain.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Good for",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Standard hose bib",
+      "Warm climates",
+      "Freezes if left on in cold areas"
+     ],
+     [
+      "Frost-free sillcock",
+      "Cold climates",
+      "Must slope down outside; remove hose in winter"
+     ],
+     [
+      "Anti-siphon sillcock",
+      "All",
+      "Has built-in vacuum breaker"
+     ],
+     [
+      "Yard hydrant",
+      "Gardens, barns",
+      "Needs drainage at the base"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/frost-free-outdoor-faucet-sillcock-cutaway.webp",
+    "alt": "Frost-free sillcock cutaway: outdoor faucet with vacuum breaker and its valve seat inside the heated wall",
+    "caption": "A frost-free sillcock shuts off water inside the wall, where it cannot freeze.",
+    "w": 983,
+    "h": 553
+   },
+   {
+    "t": "h2",
+    "text": "Dripping outside faucet"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Shut off the water to the faucet (inside shutoff or main).",
+     "Open the faucet to drain.",
+     "Remove the handle and stem; replace the washer or seat (or the whole cartridge on frost-free models).",
+     "If water leaks inside the wall after a freeze, the pipe may be split — call a plumber."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Winter checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Disconnect hoses (a hose left on can trap water in a frost-free valve).",
+     "Close interior shutoffs to non-frost-free bibs and drain them.",
+     "Check for leaks inside when you first use it in spring."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does my outside faucet leak when the hose is on?",
+    "a": "Usually the vacuum breaker or packing; it is meant to vent water when pressure drops."
+   },
+   {
+    "q": "Can I replace an outdoor spigot myself?",
+    "a": "A threaded spigot, often yes; soldered or frost-free units into the wall are often plumber work."
+   }
+  ],
+  "sources": [
+   "IPC §608.15.4.2 / IRC P2902.4.3 — hose connections need a vacuum breaker (ICC CodeNotes: Backflow Preventers)",
+   "Watts — pressure reducing valve and anti-siphon sillcock product documentation"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Pressure reducing valves",
+    "href": "home-pressure-reducing-valves.dc.html"
+   },
+   {
+    "label": "Leaking pipes",
+    "href": "home-leaking-pipes.dc.html"
+   },
+   {
+    "label": "Winterizing (well & filters)",
+    "href": "filt-freeze-protection.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "bg-whole-house-filters.dc.html": {
+  "h1": "Whole-House Water Filter Buying Guide: Flow, Media, Certification and Upkeep",
+  "lead": "A whole-house (point-of-entry) filter treats every tap. The right one depends on what is in your water and how much water your home uses at once.",
+  "answer": "Start with a lab test, size the system to your peak flow, choose media that targets your actual contaminants, and check the certifier’s listing for the claims you need. Whole-house carbon mainly addresses chlorine taste and odor; health-related contaminants are often better handled at the drinking tap.",
+  "chips": [
+   [
+    "info",
+    "Buying guide"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "h2",
+    "text": "1 · Decide what you are treating"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Problem",
+     "Typical whole-house approach"
+    ],
+    "rows": [
+     [
+      "Sediment, sand",
+      "Sediment / spin-down filter"
+     ],
+     [
+      "Chlorine or chloramine taste",
+      "Activated or catalytic carbon tank"
+     ],
+     [
+      "Iron, manganese, sulfur",
+      "Oxidizing filter (air, greensand, catalytic)"
+     ],
+     [
+      "Hardness",
+      "Ion-exchange softener"
+     ],
+     [
+      "Bacteria (well)",
+      "Fix the source, then NSF/ANSI 55 Class A UV"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "2 · Size for peak flow"
+   },
+   {
+    "t": "p",
+    "text": "Peak flow is the most water your home uses at one moment. A system rated below it causes pressure drop. Use the peak flow calculator and compare with the manufacturer’s rated service flow."
+   },
+   {
+    "t": "h2",
+    "text": "3 · Verify the claims"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "NSF/ANSI 42 covers aesthetic claims such as chlorine taste and odor.",
+     "NSF/ANSI 53 and 401 cover health-related and emerging contaminants — check each contaminant on the listing.",
+     "NSF/ANSI 61 covers material safety, not contaminant reduction.",
+     "“Tested to” a standard is not the same as “certified to” it."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "4 · Plan maintenance"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Cartridge or media replacement interval and cost.",
+     "Backwash water and a drain for backwashing tanks.",
+     "Space, bypass valve and pressure gauges."
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "Where a whole-house filter fits in a complete treatment train."
+   },
+   {
+    "t": "cta",
+    "title": "Size and compare",
+    "text": "Build a plan from your test, then compare up to four products on your own specs.",
+    "links": [
+     {
+      "label": "Build my plan",
+      "href": "SystemBuilder.dc.html"
+     },
+     {
+      "label": "Compare products",
+      "href": "tool-compare.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need a whole-house filter or just a drinking-water filter?",
+    "a": "If the concern is only what you drink, a certified point-of-use filter or RO is often the better value."
+   },
+   {
+    "q": "How long does whole-house carbon last?",
+    "a": "It depends on gallons treated and chlorine level; follow the rated capacity on the performance data sheet."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Water Quality Association — hardness and treatment technical resources",
+   "US EPA — Private Drinking Water Wells",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   },
+   {
+    "label": "Lifecycle cost",
+    "href": "tool-lifecycle.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Whole-house vs point-of-use",
+    "href": "tr-whole-house-vs-pou.dc.html"
+   },
+   {
+    "label": "Treatment train order",
+    "href": "filt-treatment-train.dc.html"
+   },
+   {
+    "label": "Filter housing sizes",
+    "href": "filt-housing-sizes.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
+ },
+ "wq-asbestos.dc.html": {
+  "h1": "Asbestos in Drinking Water and Asbestos-Cement Pipe",
+  "lead": "Many US water systems still have asbestos-cement (AC) mains installed between the 1940s and 1970s. As these pipes age, fibers can be released into the water, especially where water is aggressive to cement.",
+  "answer": "EPA limits asbestos fibers longer than 10 micrometers to 7 million fibers per liter (7 MFL), with the same health goal. The health concern listed by EPA for drinking it is an increased risk of benign intestinal polyps. Carbon block and RO filters certified to NSF/ANSI 53 or 58 for asbestos reduction remove fibers at the tap.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Reference",
+     "Level"
+    ],
+    "rows": [
+     [
+      "EPA MCL and MCLG",
+      "7 million fibers/L (fibers > 10 µm)"
+     ],
+     [
+      "Health effect listed by EPA",
+      "Increased risk of developing benign intestinal polyps"
+     ],
+     [
+      "Common sources",
+      "Decay of asbestos-cement water mains; natural deposits"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Do you have asbestos-cement mains?"
+   },
+   {
+    "t": "p",
+    "text": "Your utility can tell you what pipe materials serve your street; many publish this in capital plans or lead service line inventories. AC pipe inside a home is rare, but some older homes have AC service lines. Do not cut or sand AC pipe yourself — fibers in air are the far greater health hazard, and removal is regulated."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-asbestos.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment"
+   },
+   {
+    "t": "p",
+    "text": "Fibers are particles, so fine filtration removes them. Choose a carbon block or RO system whose NSF/ANSI 53 or 58 listing includes asbestos reduction, and replace cartridges on schedule."
+   },
+   {
+    "t": "h2",
+    "text": "How to test for asbestos"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Asbestos analysis uses transmission electron microscopy (EPA Method 100.2); few labs offer it, so call ahead.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is showering in water with asbestos dangerous?",
+    "a": "The main risk from waterborne fibers is swallowing them; airborne fibers from dried residue are a smaller concern than from building materials, but keep humidifiers filled with treated water if levels are high."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "US EPA — Asbestos in drinking water (basic information)",
+   "AWWA — Asbestos-cement pipe in water distribution systems",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Sediment filtration",
+    "href": "tr-sediment-filtration.dc.html"
+   },
+   {
+    "label": "Reverse osmosis explained",
+    "href": "tr-reverse-osmosis.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-cryptosporidium.dc.html": {
+  "h1": "Cryptosporidium and Giardia in Drinking Water",
+  "lead": "Cryptosporidium and Giardia are microscopic parasites that come from human and animal waste. Their tough outer shells (cysts and oocysts) let them survive normal chlorine levels, so treatment depends on filtration or other barriers.",
+  "answer": "EPA regulates both through treatment-technique rules, with a health goal of zero. At home, a rolling boil for 1 minute (3 minutes above 6,500 ft) kills them. Filters with an absolute pore size of 1 micron or smaller, or certified to NSF/ANSI 53 or 58 for cyst reduction, remove them. UV systems certified to NSF/ANSI 55 Class A inactivate them in clear water.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "EPA standard",
+      "Treatment technique (filtration and disinfection rules); MCLG zero"
+     ],
+     [
+      "Illness",
+      "Diarrhea, cramps, nausea — severe for people with weakened immune systems"
+     ],
+     [
+      "Boiling (CDC)",
+      "Rolling boil 1 minute; 3 minutes above 6,500 ft"
+     ],
+     [
+      "Filters (CDC)",
+      "Absolute 1 micron or smaller, or NSF/ANSI 53 or 58 cyst reduction"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Who is at higher risk"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "People with weakened immune systems — CDC advises them to talk with their doctor about extra precautions with tap water",
+     "Households on surface water or shallow wells influenced by surface water",
+     "Wells near livestock, manure storage or failing septic systems",
+     "Anyone during a boil-water advisory"
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-cryptosporidium.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Home barriers that work"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Boiling",
+      "t": "The most reliable emergency method."
+     },
+     {
+      "h": "Certified filters",
+      "t": "Look for “cyst reduction” on an NSF/ANSI 53 or 58 listing, or an absolute (not nominal) 1-micron rating."
+     },
+     {
+      "h": "UV (NSF/ANSI 55 Class A)",
+      "t": "Effective when water is clear; needs sediment pre-filtration and an annual lamp change."
+     },
+     {
+      "h": "Not enough alone",
+      "t": "Household chlorine bleach at normal doses does not reliably kill Cryptosporidium."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Testing"
+   },
+   {
+    "t": "p",
+    "text": "Parasite testing needs large sample volumes and specialized labs, so it is rarely used for homes. A total coliform and E. coli test is the usual first check for fecal contamination of a well. Positive results, or a well affected by surface water, are reasons to add a cyst-rated filter or UV system."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a refrigerator filter remove Cryptosporidium?",
+    "a": "Only if its listing includes cyst reduction. Many do not."
+   },
+   {
+    "q": "Is RO water safe from parasites?",
+    "a": "RO systems certified to NSF/ANSI 58 with a cyst reduction claim remove them. Keep up with filter changes so the system itself stays clean."
+   }
+  ],
+  "sources": [
+   "US EPA — National Primary Drinking Water Regulations (table of MCLGs and MCLs), checked Dec 14, 2026",
+   "CDC — Cryptosporidium: Prevention and water filters",
+   "CDC — Giardia: Prevention and control",
+   "US EPA — Long Term 2 Enhanced Surface Water Treatment Rule",
+   "NSF International — Home water treatment standards (NSF/ANSI 42, 44, 53, 55, 58, 62) and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Boil water advisories",
+    "href": "wq-boil-water.dc.html"
+   },
+   {
+    "label": "UV disinfection",
+    "href": "tr-uv-disinfection.dc.html"
+   },
+   {
+    "label": "Coliform or E. coli positive",
+    "href": "prob-bacteria-positive.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "wq-sulfate.dc.html": {
+  "h1": "Sulfate in Well Water: Taste, Laxative Effect and Treatment",
+  "lead": "Sulfate dissolves from gypsum and other minerals and is common in wells across the Great Plains and Midwest. At high levels it gives water a bitter taste and can have a laxative effect on people and animals who are not used to it.",
+  "answer": "EPA’s secondary standard for sulfate is 250 mg/L for taste, and its health advisory is 500 mg/L, mainly to protect infants and visitors from diarrhea. Reverse osmosis and distillation reduce sulfate for drinking water; anion exchange can treat the whole house. Sulfate itself is not the rotten-egg smell — that is hydrogen sulfide.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Reference",
+     "Level"
+    ],
+    "rows": [
+     [
+      "EPA secondary standard",
+      "250 mg/L"
+     ],
+     [
+      "EPA drinking water advisory",
+      "500 mg/L (laxative effects)"
+     ],
+     [
+      "Common sources",
+      "Gypsum, pyrite and other natural minerals; mine drainage"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Sulfate vs sulfur smell"
+   },
+   {
+    "t": "p",
+    "text": "Sulfate (SO₄) is odorless. In wells and water heaters, sulfate-reducing bacteria can convert some of it to hydrogen sulfide gas, which smells like rotten eggs. If the smell is only in hot water, the water heater’s magnesium anode is a common trigger; if it is in cold water too, the gas is coming from the well."
+   },
+   {
+    "t": "diagram",
+    "src": "/diagrams/info-sulfate.svg",
+    "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+    "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+   },
+   {
+    "t": "h2",
+    "text": "Treatment choices"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "h": "Reverse osmosis",
+      "t": "Reduces sulfate at the kitchen tap; very high sulfate shortens membrane life."
+     },
+     {
+      "h": "Distillation",
+      "t": "Effective for drinking water, slower output."
+     },
+     {
+      "h": "Anion exchange",
+      "t": "Whole-house option that swaps sulfate for chloride."
+     }
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "How to test for sulfate"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "City water: read your utility’s annual Consumer Confidence Report (CCR) first — it lists the highest level found and the range for every regulated contaminant the system detected.",
+     "Private well: order the test from a state-certified drinking-water laboratory. Your state health or environmental agency keeps the list of certified labs.",
+     "Sulfate is part of most general mineral panels. If you also smell sulfur, test for hydrogen sulfide on site — it escapes from samples quickly.",
+     "Compare the lab result with the limit in the table above, in the same units (1 mg/L = 1,000 µg/L = 1 ppm; 1 µg/L = 1 ppb)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Will a water softener remove sulfate?",
+    "a": "No. Softeners remove calcium and magnesium (cations); sulfate is an anion."
+   }
+  ],
+  "sources": [
+   "US EPA — Secondary Drinking Water Standards: Guidance for Nuisance Chemicals",
+   "US EPA — Drinking Water Advisory: Sulfate (2003)",
+   "CDC — Sulfate in private water systems",
+   "State extension services — sulfate in well water"
+  ],
+  "tools": [
+   {
+    "label": "Water test report analyzer",
+    "href": "ReportAnalyzer.dc.html"
+   },
+   {
+    "label": "Well water testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "ZIP water lookup",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Rotten egg smell in water",
+    "href": "prob-rotten-egg-odor.dc.html"
+   },
+   {
+    "label": "Iron and sulfur removal",
+    "href": "tr-iron-sulfur-removal.dc.html"
+   },
+   {
+    "label": "Water distillation",
+    "href": "tr-distillation.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
  }
 }

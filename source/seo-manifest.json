@@ -304,7 +304,7 @@
   "metric_source": "Semrush US: no data returned (Dec 13, 2026)",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/water-filter-clogging"
  },
@@ -319,7 +319,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/slow-ro-water-output",
   "cpc": 0.0
@@ -399,7 +399,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/septic-drainage-problems",
   "cpc": 3.22
@@ -415,7 +415,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "A · Troubleshooting",
   "parent": "/problems",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/problems/septic-warning-signs",
   "cpc": 0.0
@@ -910,7 +910,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / contaminant",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/how-to-collect-a-water-sample",
   "cpc": 0.0
@@ -1061,8 +1061,8 @@
  },
  "tr-specialty-media.dc.html": {
   "url": "/treatment/specialty-contaminant-media",
-  "meta_title": "Specialty Water Treatment Media Explained",
-  "meta_description": "Specialty media target specific problems: adsorptive media for arsenic, nitrate-selective resin, tannin resin and calcite for low pH — and their limits.",
+  "meta_title": "Specialty Water Treatment Media: Arsenic, Fluoride, More",
+  "meta_description": "Specialty treatment media: iron-based arsenic adsorbents, activated alumina for fluoride, selective resins for nitrate, uranium and PFAS, and limits.",
   "h1": "Specialty Treatment Media: Arsenic, Nitrate, Tannins and Low pH",
   "primary_keyword": "specialty water treatment",
   "volume": 20,
@@ -1070,7 +1070,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/specialty-contaminant-media",
   "cpc": 0.0
@@ -1734,7 +1734,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/check-pressure-tank-precharge",
   "cpc": 0.0
@@ -2061,8 +2061,8 @@
  },
  "filt-freeze-protection.dc.html": {
   "url": "/water-filtration/freeze-protection",
-  "meta_title": "Freeze Protection for Water Filters & Softeners",
-  "meta_description": "Frozen water kills filter housings, softener valves and UV lamps. Placement, insulation, heat and draining steps to protect equipment.",
+  "meta_title": "Freeze Protection for Water Filters and Softeners",
+  "meta_description": "Protect water filters, softeners, RO and UV from freezing: heated locations, enclosures, heat cable, draining for vacant homes, and after-freeze checks.",
   "h1": "Protecting Filters and Softeners in Garages and Outdoors from Freezing",
   "primary_keyword": "freeze protection water filter",
   "volume": null,
@@ -2070,7 +2070,7 @@
   "metric_source": "Semrush US: no data returned (Dec 13, 2026)",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/freeze-protection"
  },
@@ -2181,7 +2181,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/how-to-read-a-water-test-report",
   "cpc": 3.66
@@ -3289,7 +3289,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Buying guide",
   "parent": "/products",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/whole-house-water-filters",
   "cpc": null
@@ -4671,7 +4671,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/pressure-reducing-valves"
  },
@@ -4686,7 +4686,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/outdoor-faucets-hose-bibs"
  },

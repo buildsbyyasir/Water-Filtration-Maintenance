@@ -4336,5 +4336,275 @@
   "name": "under-sink-ro-with-tank-and-faucet",
   "alt": "Under-sink RO system with storage tank and dedicated faucet above",
   "brief": "Real-looking photo: cabinet open showing RO, faucet on sink. No brand."
+ },
+ {
+  "page": "tr-specialty-media.dc.html",
+  "url": "/treatment/specialty-contaminant-media",
+  "after": "Common specialty media",
+  "kind": "diagram",
+  "name": "specialty-media-contaminant-matching",
+  "alt": "Specialty media matched to contaminants: arsenic adsorbent, activated alumina for fluoride, nitrate-selective resin, uranium resin, PFAS media",
+  "brief": "Matrix of contaminant icons to media tanks with key condition notes (pH, competing ions). Mobile stacked."
+ },
+ {
+  "page": "tr-specialty-media.dc.html",
+  "url": "/treatment/specialty-contaminant-media",
+  "after": "Before choosing a specialty system",
+  "kind": "image",
+  "name": "specialty-media-tanks-well-treatment-room",
+  "alt": "Row of specialty media tanks in a well water treatment room",
+  "brief": "Real-looking photo: several mineral tanks with valves and labels. No brand."
+ },
+ {
+  "page": "prob-septic-drainage-problems.dc.html",
+  "url": "/problems/septic-drainage-problems",
+  "after": "DIY or professional?",
+  "kind": "diagram",
+  "name": "septic-slow-drains-one-vs-all",
+  "alt": "Septic drainage problems: one slow drain means a local clog; all drains slow means tank, line or drain field issue",
+  "brief": "House cutaway with one-fixture vs whole-house scenario and septic system. Mobile stacked."
+ },
+ {
+  "page": "prob-septic-drainage-problems.dc.html",
+  "url": "/problems/septic-drainage-problems",
+  "after": "Water use tips while you wait",
+  "kind": "image",
+  "name": "slow-draining-bathtub-water",
+  "alt": "Bathtub slowly draining with standing water from a septic drainage problem",
+  "brief": "Real-looking photo: tub with few inches of water, drain visible. No brand."
+ },
+ {
+  "page": "prob-septic-warning-signs.dc.html",
+  "url": "/problems/septic-warning-signs",
+  "after": "What usually helps",
+  "kind": "diagram",
+  "name": "septic-warning-signs-house-and-yard",
+  "alt": "Septic warning signs: slow drains, gurgling, sewage odors indoors and outdoors, soggy ground, lush grass, backups",
+  "brief": "Split illustration: indoor signs and yard signs with icons. Mobile stacked."
+ },
+ {
+  "page": "prob-septic-warning-signs.dc.html",
+  "url": "/problems/septic-warning-signs",
+  "after": "Sign and likely cause",
+  "kind": "image",
+  "name": "lush-green-stripes-lawn-septic-field",
+  "alt": "Lawn with unusually lush green stripes over a septic drain field",
+  "brief": "Real-looking photo: parallel greener grass strips in yard. No people."
+ },
+ {
+  "page": "wq-sample-collection.dc.html",
+  "url": "/water-quality/how-to-collect-a-water-sample",
+  "after": "General tips",
+  "kind": "diagram",
+  "name": "water-sample-collection-steps",
+  "alt": "Water sample collection steps: choose the right tap, remove aerator, disinfect if told, run water, fill without touching inside, label, keep cold, deliver on time",
+  "brief": "Eight numbered steps with icons. Mobile 2-column."
+ },
+ {
+  "page": "wq-sample-collection.dc.html",
+  "url": "/water-quality/how-to-collect-a-water-sample",
+  "after": "Which tap to use",
+  "kind": "image",
+  "name": "labeling-water-sample-bottle-with-date",
+  "alt": "Labeling a water sample bottle with date and time before delivery to a lab",
+  "brief": "Real-looking photo: hand writing on label of bottle, cooler nearby. No lab name."
+ },
+ {
+  "page": "prob-slow-ro-output.dc.html",
+  "url": "/problems/slow-ro-water-output",
+  "after": "Safe homeowner checks",
+  "kind": "diagram",
+  "name": "slow-ro-output-check-sequence",
+  "alt": "Slow RO output check sequence: pre-filters, feed pressure, tank air pressure, membrane, flow restrictor, check valve",
+  "brief": "Numbered sequence over RO schematic. Mobile."
+ },
+ {
+  "page": "prob-slow-ro-output.dc.html",
+  "url": "/problems/slow-ro-water-output",
+  "after": "Feed pressure matters",
+  "kind": "image",
+  "name": "ro-faucet-slow-trickle-glass",
+  "alt": "RO faucet with a slow trickle filling a glass",
+  "brief": "Real-looking photo: thin stream from slim faucet into glass. No brand."
+ },
+ {
+  "page": "wq-read-lab-report.dc.html",
+  "url": "/water-quality/how-to-read-a-water-test-report",
+  "after": "Bacteria results",
+  "kind": "diagram",
+  "name": "water-test-report-annotated",
+  "alt": "Annotated water test report: sample info, analyte, result, units, reporting limit, standard, qualifier flags",
+  "brief": "Generic report table with callouts for each column. No real lab. Mobile cards."
+ },
+ {
+  "page": "wq-read-lab-report.dc.html",
+  "url": "/water-quality/how-to-read-a-water-test-report",
+  "after": "Bacteria results",
+  "kind": "image",
+  "name": "water-test-report-with-highlighter",
+  "alt": "Water test report on a table with a highlighted result line",
+  "brief": "Real-looking photo: printed generic report, highlighter, glass of water. No lab name."
+ },
+ {
+  "page": "well-precharge.dc.html",
+  "url": "/well-water/check-pressure-tank-precharge",
+  "after": "Steps (manual-guided)",
+  "kind": "diagram",
+  "name": "pressure-tank-precharge-check-steps",
+  "alt": "Pressure tank precharge check: power off, drain to zero, measure at air valve, adjust to 2 psi below cut-in, restore power",
+  "brief": "Five-step graphic with tank, gauge, pump. Mobile."
+ },
+ {
+  "page": "well-precharge.dc.html",
+  "url": "/well-water/check-pressure-tank-precharge",
+  "after": "Why it matters",
+  "kind": "image",
+  "name": "tire-gauge-on-pressure-tank-air-valve",
+  "alt": "Tire pressure gauge on the air valve of a well pressure tank",
+  "brief": "Real-looking close-up: gauge pressed on Schrader valve on tank top. No brand."
+ },
+ {
+  "page": "filt-freeze-protection.dc.html",
+  "url": "/water-filtration/freeze-protection",
+  "after": "Vacant or seasonal homes",
+  "kind": "diagram",
+  "name": "water-treatment-freeze-protection-options",
+  "alt": "Freeze protection for water treatment: heated room, insulated enclosure, heat cable on pipes, draining equipment for vacant homes",
+  "brief": "Four options with icons around a garage installation. Mobile 2×2."
+ },
+ {
+  "page": "filt-freeze-protection.dc.html",
+  "url": "/water-filtration/freeze-protection",
+  "after": "After a freeze",
+  "kind": "image",
+  "name": "cracked-frozen-filter-housing",
+  "alt": "Cracked water filter housing after freezing in an unheated garage",
+  "brief": "Real-looking photo: clear housing with visible crack, frost on pipes. No brand."
+ },
+ {
+  "page": "prob-water-filter-clogging.dc.html",
+  "url": "/problems/water-filter-clogging",
+  "after": "Ways to extend cartridge life",
+  "kind": "diagram",
+  "name": "used-cartridge-color-diagnosis",
+  "alt": "Reading a used filter cartridge: sand or grit, orange iron, black manganese, slime from bacteria, white scale",
+  "brief": "Five cartridge illustrations with color coding and likely cause. Mobile stacked."
+ },
+ {
+  "page": "prob-water-filter-clogging.dc.html",
+  "url": "/problems/water-filter-clogging",
+  "after": "Clogging fast? Common fixes",
+  "kind": "image",
+  "name": "clean-vs-clogged-sediment-cartridges",
+  "alt": "New white sediment cartridge next to a clogged brown cartridge",
+  "brief": "Real-looking photo: two cartridges side by side on bench. No brand."
+ },
+ {
+  "page": "home-pressure-reducing-valves.dc.html",
+  "url": "/maintenance/pressure-reducing-valves",
+  "after": "Adjusting and replacing",
+  "kind": "diagram",
+  "name": "pressure-reducing-valve-cutaway",
+  "alt": "Pressure reducing valve cutaway: inlet high pressure, spring and diaphragm, adjusting screw, outlet reduced pressure",
+  "brief": "Cutaway valve with flow arrows and labeled parts; gauge before/after. Mobile."
+ },
+ {
+  "page": "home-pressure-reducing-valves.dc.html",
+  "url": "/maintenance/pressure-reducing-valves",
+  "after": "Expansion control",
+  "kind": "image",
+  "name": "brass-pressure-reducing-valve-main-line",
+  "alt": "Brass pressure reducing valve installed on a home’s main water line",
+  "brief": "Real-looking photo: bell-shaped brass PRV with adjusting screw on copper line. No brand."
+ },
+ {
+  "page": "home-outdoor-faucets.dc.html",
+  "url": "/maintenance/outdoor-faucets-hose-bibs",
+  "after": "Winter checklist",
+  "kind": "diagram",
+  "name": "frost-free-sillcock-cutaway",
+  "alt": "Frost-free sillcock cutaway: valve seat inside the heated wall, long stem, sloped body draining when hose removed, vacuum breaker",
+  "brief": "Cutaway through wall with interior seat, slope, vacuum breaker; warning about leaving hose attached. Mobile."
+ },
+ {
+  "page": "home-outdoor-faucets.dc.html",
+  "url": "/maintenance/outdoor-faucets-hose-bibs",
+  "after": "Types of outdoor faucets",
+  "kind": "image",
+  "name": "frost-free-hose-bib-with-vacuum-breaker",
+  "alt": "Frost-free outdoor hose bib with vacuum breaker on a brick wall",
+  "brief": "Real-looking photo: brass spigot with vacuum breaker cap. No brand."
+ },
+ {
+  "page": "bg-whole-house-filters.dc.html",
+  "url": "/products/whole-house-water-filters",
+  "after": "4 · Plan maintenance",
+  "kind": "diagram",
+  "name": "whole-house-filter-system-layout",
+  "alt": "Whole-house water filter system layout: main shutoff, bypass, sediment stage, carbon tank, pressure gauges, softener and UV if needed",
+  "brief": "Pipeline schematic with bypass loop and gauges. Mobile vertical."
+ },
+ {
+  "page": "bg-whole-house-filters.dc.html",
+  "url": "/products/whole-house-water-filters",
+  "after": "Common mistakes",
+  "kind": "image",
+  "name": "whole-house-carbon-tank-and-sediment-filter",
+  "alt": "Whole-house carbon filter tank with sediment prefilter on a main water line",
+  "brief": "Real-looking photo: tall tank and housing with bypass valves in garage. No brand."
+ },
+ {
+  "page": "wq-asbestos.dc.html",
+  "url": "/water-quality/asbestos-in-drinking-water",
+  "after": "How to test for asbestos",
+  "kind": "diagram",
+  "name": "asbestos-cement-pipe-fiber-release",
+  "alt": "Asbestos-cement water main: aggressive water and age can release fibers; filtration certified for asbestos reduces them at the tap",
+  "brief": "Pipe section with fibers shedding; point-of-use filter icon. Mobile."
+ },
+ {
+  "page": "wq-asbestos.dc.html",
+  "url": "/water-quality/asbestos-in-drinking-water",
+  "after": "How to test for asbestos",
+  "kind": "image",
+  "name": "old-asbestos-cement-water-main-section",
+  "alt": "Section of old gray asbestos-cement water pipe on a work site",
+  "brief": "Real-looking photo: gray cement pipe segment, caution tape. No people."
+ },
+ {
+  "page": "wq-cryptosporidium.dc.html",
+  "url": "/water-quality/cryptosporidium-and-giardia",
+  "after": "Testing",
+  "kind": "diagram",
+  "name": "cryptosporidium-barriers-at-home",
+  "alt": "Home barriers for Cryptosporidium and Giardia: boiling, absolute 1 micron filters, reverse osmosis, UV",
+  "brief": "Four barrier icons with check marks; note chlorine is not reliable for Crypto. Mobile."
+ },
+ {
+  "page": "wq-cryptosporidium.dc.html",
+  "url": "/water-quality/cryptosporidium-and-giardia",
+  "after": "Testing",
+  "kind": "image",
+  "name": "absolute-one-micron-filter-cartridge",
+  "alt": "Absolute 1 micron filter cartridge used for cyst reduction",
+  "brief": "Real-looking photo: pleated cartridge on counter. No brand."
+ },
+ {
+  "page": "wq-sulfate.dc.html",
+  "url": "/water-quality/sulfate-in-well-water",
+  "after": "How to test for sulfate",
+  "kind": "diagram",
+  "name": "sulfate-vs-hydrogen-sulfide",
+  "alt": "Sulfate vs hydrogen sulfide: sulfate is dissolved and tastes bitter or salty; hydrogen sulfide is a gas with rotten-egg smell",
+  "brief": "Two-column comparison with molecule icons and symptom icons. Mobile."
+ },
+ {
+  "page": "wq-sulfate.dc.html",
+  "url": "/water-quality/sulfate-in-well-water",
+  "after": "How to test for sulfate",
+  "kind": "image",
+  "name": "gypsum-rock-sulfate-source",
+  "alt": "Gypsum rock, a natural source of sulfate in groundwater",
+  "brief": "Real-looking close-up: white gypsum crystals. No text."
  }
 ]

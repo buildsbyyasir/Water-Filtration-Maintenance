@@ -1655,5 +1655,143 @@
    "h": 864
   }
  ],
- "brand-ao-smith.dc.html": []
+ "brand-ao-smith.dc.html": [],
+ "tr-specialty-media.dc.html": [],
+ "prob-septic-drainage-problems.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/f9f4edcdd006d1c69a8fd65f087b5fce",
+   "alt": "Cross-section of a conventional septic system: house sewer, inlet baffle, scum, effluent and sludge layers, outlet baffle with effluent filter, risers, distribution box and drain-field trenches.",
+   "caption": "Inlet baffle, layers in the tank, outlet baffle with effluent filter, distribution box and drain field."
+  }
+ ],
+ "prob-septic-warning-signs.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-system-failure-warning-signs-soggy-drain-field.webp",
+   "alt": "Septic warning signs: slow drains in the house, soggy ground and extra-green grass over the drain field, a full tank and saturated trenches",
+   "caption": "Warning signs of a failing septic system above ground, and what is happening in the tank and drain field below.",
+   "w": 766,
+   "h": 431
+  }
+ ],
+ "wq-sample-collection.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/17c41ec8fbe36b53626fbda51fa425e4",
+   "alt": "Hands with gloves filling a lab sample bottle from an outdoor faucet, cooler nearby. Labels: Sample tap, Lab sample bottle, Cooler for transport.",
+   "caption": "Hands with gloves filling a lab sample bottle from an outdoor faucet, cooler nearby. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "prob-slow-ro-output.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/ro-tank-pressure-check.webp",
+   "alt": "Checking an RO storage tank’s air pressure at the Schrader valve with the tank empty",
+   "caption": "Checking an RO storage tank’s air pressure at the Schrader valve with the tank empty.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/e1c4137a7c8046f8ade4ab13c8a1f1dd",
+   "alt": "Five-stage reverse osmosis flow diagram: sediment, GAC and carbon block pre-filters, RO membrane, storage tank, post-carbon filter and faucet, with concentrate to drain.",
+   "caption": "Flow through a five-stage RO system: pre-filters, membrane, tank, post-filter and faucet."
+  }
+ ],
+ "wq-read-lab-report.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-test-process-sample-certified-lab-epa-limit.webp",
+   "alt": "Water testing steps: collect the sample, keep it cold, send it to a certified lab, read the lab report and compare to the EPA limit",
+   "caption": "From sample to result: how a water test moves from your tap to a certified laboratory and back to a comparison with EPA limits.",
+   "w": 1536,
+   "h": 424
+  }
+ ],
+ "well-precharge.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/pressure-tank-gauge-switch.webp",
+   "alt": "Well pressure tank with tank tee, pressure gauge and pressure switch",
+   "caption": "Well pressure tank with tank tee, pressure gauge and pressure switch.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/2142a591676e9858b1c32d4679876509",
+   "alt": "Cutaway of a diaphragm well pressure tank with Schrader valve, air chamber, diaphragm, drawdown volume, water chamber, pressure switch, gauge, tank tee and check valve.",
+   "caption": "Schrader valve at the top of the tank; pressure gauge on the tank tee."
+  }
+ ],
+ "filt-freeze-protection.dc.html": [],
+ "prob-water-filter-clogging.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/clean-vs-fouled-sediment-cartridge.webp",
+   "alt": "New sediment cartridge beside a fouled one from well water",
+   "caption": "New sediment cartridge beside a fouled one from well water.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · clean vs fouled sediment cartridges side by side · /images/maintenance/clean-vs-fouled-sediment-cartridge.webp"
+  }
+ ],
+ "home-pressure-reducing-valves.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/water-pressure-reducing-valve-main-line.webp",
+   "alt": "Water pressure reducing valve on the main line: main shut-off, pressure reducing valve, adjustment screw and pressure gauge",
+   "caption": "A pressure reducing valve lowers street pressure to a safe level for household plumbing.",
+   "w": 952,
+   "h": 535
+  }
+ ],
+ "home-outdoor-faucets.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/frost-free-outdoor-faucet-sillcock-cutaway.webp",
+   "alt": "Frost-free sillcock cutaway: outdoor faucet with vacuum breaker and its valve seat inside the heated wall",
+   "caption": "A frost-free sillcock shuts off water inside the wall, where it cannot freeze.",
+   "w": 983,
+   "h": 553
+  }
+ ],
+ "bg-whole-house-filters.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "Where a whole-house filter fits in a complete treatment train."
+  }
+ ],
+ "wq-asbestos.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-asbestos.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-cryptosporidium.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-cryptosporidium.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ],
+ "wq-sulfate.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/diagrams/info-sulfate.svg",
+   "alt": "Infographic: where it comes from, the federal limit and the treatment that reduces it",
+   "caption": "At a glance: source, EPA limit and treatment options, from the sources listed on this page."
+  }
+ ]
 }
