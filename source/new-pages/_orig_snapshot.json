@@ -7014,5 +7014,1602 @@
   ],
   "proTitle": "Find a state-certified laboratory",
   "proCta": "Find a certified lab"
+ },
+ "filt-shower-filters.dc.html": {
+  "h1": "Shower Water Filters: What They Can Do and How to Check Claims",
+  "lead": "Shower filters mainly target chlorine for bathing comfort.",
+  "answer": "NSF/ANSI 177 is the standard for shower filtration systems and covers reduction of free available chlorine. Most shower filters do not soften water or remove hardness, and hot water shortens media life. Check certification and replacement interval.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/images/shower-filter-cutaway.webp",
+    "alt": "Shower filter cutaway: KDF media, carbon layer and flow restrictor",
+    "caption": "Shower filter cutaway: KDF media, carbon layer and flow restrictor.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "image",
+    "src": "/_blob/c3a341e45026498d602a3d06023b6782",
+    "alt": "Chrome showerhead with an inline shower filter cartridge in a clean tiled bathroom. Labels: Shower filter, Showerhead.",
+    "caption": "Chrome showerhead with an inline shower filter cartridge in a clean tiled bathroom. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Shower filters sit between the arm and the head."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Claim",
+     "Reality check"
+    ],
+    "rows": [
+     [
+      "Removes chlorine",
+      "Possible — look for NSF/ANSI 177"
+     ],
+     [
+      "Softens water",
+      "Usually not; hardness needs ion exchange"
+     ],
+     [
+      "Removes chloramine",
+      "Harder for most shower media; check data"
+     ],
+     [
+      "Lasts months",
+      "Depends on gallons and hot water"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Hard water?",
+    "text": "a whole-house softener addresses scale and soap issues in the shower."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do shower filters help skin?",
+    "a": "They can reduce chlorine; effects on skin vary and are not certified claims."
+   },
+   {
+    "q": "How often to replace?",
+    "a": "Follow the rated capacity or months on the manual."
+   }
+  ],
+  "sources": [
+   "NSF/ANSI 177 — Shower filtration systems (aesthetic effects)",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Hard vs soft water",
+    "href": "wq-hard-vs-soft.dc.html"
+   },
+   {
+    "label": "Chlorine and chloramine",
+    "href": "wq-chlorine.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-portable.dc.html": {
+  "h1": "Portable Water Filters and Filter Bottles: What They Remove",
+  "lead": "Portable filters range from bottle filters for tap-water taste to backcountry filters and purifiers designed for untreated sources.",
+  "answer": "CDC notes that boiling — a rolling boil for 1 minute, 3 minutes above 6,500 feet — kills germs. Filters vary: many remove protozoa and bacteria but not viruses, and none remove chemicals unless designed and tested for them. Match the device to the water source.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Device",
+     "Typical target",
+     "Check"
+    ],
+    "rows": [
+     [
+      "Filter bottle (tap use)",
+      "Taste, chlorine",
+      "NSF/ANSI 42 listing"
+     ],
+     [
+      "Backcountry filter",
+      "Protozoa, bacteria",
+      "Manufacturer test data / pore size"
+     ],
+     [
+      "Purifier (filter + chemical/UV)",
+      "Adds viruses",
+      "Test standard claimed"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Boiling does not remove chemicals.",
+    "text": "Use a source free of fuel or chemical contamination; CDC advises against using such water."
+   },
+   {
+    "t": "cta",
+    "title": "More on safe water",
+    "text": "Boil water advisories explained.",
+    "links": [
+     {
+      "label": "Boil water advisories",
+      "href": "wq-boil-water.dc.html"
+     },
+     {
+      "label": "Gravity filters",
+      "href": "filt-gravity.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do filter bottles remove bacteria?",
+    "a": "Only those designed and tested for it — read the claims and test standard."
+   },
+   {
+    "q": "Is boiling enough?",
+    "a": "It kills germs; it does not remove chemicals."
+   }
+  ],
+  "sources": [
+   "CDC — Water treatment options when hiking, camping or traveling",
+   "CDC — Boil water advisory and drinking water advisories",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter comparison tool",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water purification tablets & boiling",
+    "href": "wq-boil-water.dc.html"
+   },
+   {
+    "label": "RV water filters",
+    "href": "filt-rv.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "well-storage-tanks.dc.html": {
+  "h1": "Potable Water Storage Tanks for Wells and Cisterns: Materials and Sizing",
+  "lead": "Storage tanks let a slow well refill a reserve during the day so the house can draw more at peak times.",
+  "answer": "Use tanks listed for drinking water (NSF/ANSI 61), size them from your well’s recovery and peak demand, keep them sealed, screened and vented, and plan disinfection and testing. A booster pump and pressure tank deliver water from atmospheric storage to the house.",
+  "chips": [
+   [
+    "info",
+    "Private well guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Choice",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "Material",
+      "Polyethylene, fiberglass or concrete listed for potable water (NSF/ANSI 61)"
+     ],
+     [
+      "Location",
+      "Above or below ground; freeze and sunlight protection"
+     ],
+     [
+      "Openings",
+      "Sealed lid, screened vent and overflow"
+     ],
+     [
+      "Delivery",
+      "Booster pump + pressure tank"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Size the tank",
+    "text": "Use your well test numbers.",
+    "links": [
+     {
+      "label": "Storage calculator",
+      "href": "tool-storage.dc.html"
+     },
+     {
+      "label": "Booster pump calculator",
+      "href": "tool-booster-pump.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Sanitation:",
+    "text": "disinfect after installation or repairs and test for coliform bacteria before drinking."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How big should a storage tank be?",
+    "a": "It depends on peak demand and well recovery — the storage calculator shows the math."
+   },
+   {
+    "q": "Can I store rainwater for drinking?",
+    "a": "Rainwater systems need their own treatment and may be regulated; check state guidance."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Water Systems Council — wellcare® well owner information",
+   "CDC — Private Ground Water Wells: testing and treatment"
+  ],
+  "tools": [
+   {
+    "label": "Storage calculator",
+    "href": "tool-storage.dc.html"
+   },
+   {
+    "label": "Booster pump calculator",
+    "href": "tool-booster-pump.dc.html"
+   },
+   {
+    "label": "Well yield",
+    "href": "tool-well-yield.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Low-yield wells",
+    "href": "well-low-yield-cistern.dc.html"
+   },
+   {
+    "label": "Well anatomy",
+    "href": "well-anatomy.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed well professional",
+  "proCta": "Get well service quotes"
+ },
+ "filt-treatment-train.dc.html": {
+  "h1": "Whole-House Water Treatment Train: Putting Stages in the Right Order",
+  "lead": "A treatment train is the sequence of equipment water passes through. Order matters because each stage protects or prepares water for the next.",
+  "answer": "A common logic is: remove particles first, then oxidize iron, manganese and sulfur, then soften, then polish with carbon if needed, and finish with UV disinfection on clear water, with RO at the drinking tap. Your test results decide which stages you need at all.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "A typical treatment train; not every home needs every stage."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Stage",
+     "Why it goes here"
+    ],
+    "rows": [
+     [
+      "Sediment",
+      "Protects everything downstream"
+     ],
+     [
+      "Oxidation (iron/sulfur)",
+      "Iron fouls softener resin and UV sleeves"
+     ],
+     [
+      "Softener",
+      "Hardness scales UV sleeves and fixtures"
+     ],
+     [
+      "Carbon",
+      "Taste/odor polish; removes chlorine if added upstream"
+     ],
+     [
+      "UV",
+      "Needs clear, treated water"
+     ],
+     [
+      "Point-of-use RO",
+      "Drinking water polish"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Design checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Recent certified lab results",
+     "Peak flow and well backwash capacity",
+     "Space, drain and power",
+     "Maintenance you will actually do"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Design yours",
+    "text": "The builder explains each stage it includes.",
+    "links": [
+     {
+      "label": "Build my plan",
+      "href": "SystemBuilder.dc.html"
+     },
+     {
+      "label": "Peak flow",
+      "href": "tool-peak-flow.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need all these stages?",
+    "a": "Rarely. Many homes need one or two."
+   },
+   {
+    "q": "Where does a softener go?",
+    "a": "After iron removal and before UV, in most designs."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "NSF — Home water treatment standards and certified product listings",
+   "State cooperative extension water quality fact sheets"
+  ],
+  "tools": [
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Peak flow calculator",
+    "href": "tool-peak-flow.dc.html"
+   },
+   {
+    "label": "Lifecycle cost",
+    "href": "tool-lifecycle.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Whole-house vs point-of-use",
+    "href": "tr-whole-house-vs-pou.dc.html"
+   },
+   {
+    "label": "Iron & sulfur removal",
+    "href": "tr-iron-sulfur-removal.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "filt-rv.dc.html": {
+  "h1": "RV and Camper Water Filters: Hose Filters, Canisters and Tank Care",
+  "lead": "Most RVers use an external filter on the fill hose at hookups, sometimes with a second canister stage, plus periodic sanitizing of the fresh-water tank.",
+  "answer": "A filter improves taste and catches sediment; it does not make unsafe water safe unless certified for the microbes or chemicals in question. Use a drinking-water-safe hose, and follow your RV maker’s instructions for sanitizing the fresh-water system.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/6d43c62de08d16f2024f6b878e8be7d6",
+    "alt": "Blue inline hose water filter connected between a campground spigot and an RV fresh-water inlet with a pressure regulator. Labels: Pressure regulator, Hose water filter, Drinking-water-safe hose, City water inlet.",
+    "caption": "Blue inline hose water filter connected between a campground spigot and an RV fresh-water inlet with a pressure regulator. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "A simple setup"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Drinking-water-safe hose (kept separate from sewer hoses)",
+     "Pressure regulator at the spigot",
+     "Sediment and/or carbon filter on the fill line",
+     "Optional point-of-use filter at the galley tap"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Questionable source?",
+    "text": "If a campground posts a boil notice or the source is unknown, boil per CDC guidance or use bottled water."
+   },
+   {
+    "t": "cta",
+    "title": "Related",
+    "text": "Softening on the road and portable filters.",
+    "links": [
+     {
+      "label": "Portable softeners",
+      "href": "soft-portable.dc.html"
+     },
+     {
+      "label": "Portable filters",
+      "href": "filt-portable.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How often should I change an RV hose filter?",
+    "a": "Per its rated gallons or season — sooner if flow drops."
+   },
+   {
+    "q": "Should I filter water going into the fresh tank?",
+    "a": "Yes, at least for sediment; sanitize the tank on the RV maker’s schedule."
+   }
+  ],
+  "sources": [
+   "CDC — Water treatment options when hiking, camping or traveling",
+   "CDC — Boil water advisory and drinking water advisories",
+   "NSF certified drinking water treatment unit listings (info.nsf.org)"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Boil water advisories",
+    "href": "wq-boil-water.dc.html"
+   },
+   {
+    "label": "Holding tanks & RV septic",
+    "href": "sep-holding-tanks.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-retention-detention-ponds.dc.html": {
+  "h1": "Retention Pond vs Detention Pond: What’s the Difference?",
+  "lead": "A retention pond holds a permanent pool of water; a detention pond (or basin) is usually dry and fills only during and after storms.",
+  "answer": "EPA describes both as basins that collect runoff and release it slowly to reduce flooding and erosion; the difference is whether a permanent pool is present. Wet retention ponds generally remove more pollutants, while dry detention basins mainly slow the flow.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Retention (wet) pond",
+     "Detention (dry) pond/basin"
+    ],
+    "rows": [
+     [
+      "Water most of the time",
+      "Permanent pool",
+      "Dry between storms"
+     ],
+     [
+      "Main job",
+      "Flood control and settling pollutants",
+      "Flood control (slows peak flow)"
+     ],
+     [
+      "Pollutant removal",
+      "Higher",
+      "Lower"
+     ],
+     [
+      "Looks like",
+      "A pond",
+      "A grassy depression with an outlet"
+     ],
+     [
+      "Typical cost",
+      "Higher (larger)",
+      "Lower"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "If one is near your home"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "It is often owned by an HOA, the city or a business; find out who maintains it.",
+     "Do not swim — inflow is untreated runoff.",
+     "Report blocked outlets, erosion or algae blooms to the owner.",
+     "Never dump yard waste or chemicals into it."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Not drinking water:",
+    "text": "stormwater ponds are not a water source; keep private wells and septic fields at the distances your local code sets."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a retention pond the same as a detention basin?",
+    "a": "No — a retention pond keeps water; a detention basin drains between storms."
+   },
+   {
+    "q": "Why do subdivisions have retention ponds?",
+    "a": "Local stormwater rules require new development to control runoff."
+   }
+  ],
+  "sources": [
+   "US EPA Emergency Response Research — detention and retention basins",
+   "US EPA — Stormwater BMP fact sheets: dry detention ponds and wet ponds (EPA-832-F-21-031)",
+   "Texas A&M Transportation Institute — Detention and retention ponds"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "Yard & storm drains",
+    "href": "home-yard-storm-drains.dc.html"
+   },
+   {
+    "label": "Dry wells",
+    "href": "home-dry-wells.dc.html"
+   },
+   {
+    "label": "What is a watershed",
+    "href": "wq-watershed.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "tr-activated-carbon.dc.html": {
+  "h1": "Activated and Catalytic Carbon Filtration: How It Works and What It Removes",
+  "lead": "Activated carbon has an enormous internal surface that traps (adsorbs) chlorine, many taste and odor compounds and some organic chemicals. Catalytic carbon is processed to break down chloramine and hydrogen sulfide.",
+  "answer": "Carbon is the standard choice for chlorine taste and odor. Some carbon block filters are also certified for lead or specific chemicals. Carbon does not remove hardness, nitrate, most dissolved minerals or bacteria, and its capacity runs out — replace it on schedule.",
+  "chips": [
+   [
+    "info",
+    "Treatment technology"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/9f2edb3c6612aa619178aa1096782e69",
+    "alt": "Close macro of granular activated carbon media in a clear container. Labels: Granular activated carbon.",
+    "caption": "Close macro of granular activated carbon media in a clear container. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Types"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Granular activated carbon (GAC)",
+      "Whole-house tanks and cartridges; chlorine, taste, odor"
+     ],
+     [
+      "Carbon block",
+      "Finer filtration; some certified for lead, cysts, chemicals"
+     ],
+     [
+      "Catalytic carbon",
+      "Chloramine and hydrogen sulfide"
+     ]
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/whole-house-carbon-filter.webp",
+    "alt": "Whole-house carbon filter tank treating city water before the taps",
+    "caption": "Whole-house carbon filter tank treating city water before the taps.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Certifications"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "NSF/ANSI 42 — aesthetic effects such as chlorine taste and odor.",
+     "NSF/ANSI 53 — specific health-related contaminants such as lead.",
+     "NSF/ANSI 401 — specific emerging contaminants listed."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Limits"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Does not soften water or remove nitrate.",
+     "Not a disinfection method.",
+     "Exhausted carbon stops working without obvious signs — follow rated gallons."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a carbon filter last?",
+    "a": "By rated gallons or the manufacturer’s time limit, whichever comes first."
+   },
+   {
+    "q": "Can carbon grow bacteria?",
+    "a": "Carbon removes chlorine, so bacteria can grow on media; replace on schedule."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed",
+   "US EPA — Private Drinking Water Wells"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Filter compatibility finder",
+    "href": "FilterFinder.dc.html"
+   },
+   {
+    "label": "Lifecycle cost calculator",
+    "href": "tool-lifecycle.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Chlorine and chloramine",
+    "href": "wq-chlorine.dc.html"
+   },
+   {
+    "label": "Lead in drinking water",
+    "href": "wq-lead.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-sump-pumps.dc.html": {
+  "h1": "Sump Pumps: How They Work, Backups and Well-Water Owners’ Caveat",
+  "lead": "A sump pump sits in a pit in the basement or crawl space and pumps out groundwater collected by drain tile before it can flood the floor.",
+  "answer": "A float switch starts the pump as water rises; a check valve stops discharge water falling back. Backup pumps cover power or pump failure: battery backups need charged batteries, and water-powered backups use municipal water pressure — Liberty Pumps notes its SJ10 will not operate during a power outage if you have a well pump.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "image",
+    "src": "/_blob/a274af53aa250fbfe19be8e148ead951",
+    "alt": "Basement sump pit with a submersible sump pump, PVC discharge pipe and check valve. Labels: Sump pump, Check valve, Float switch, High-water alarm, Groundwater.",
+    "caption": "Basement sump pit with a submersible sump pump, PVC discharge pipe and check valve. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/51beffb0f38434e730c673b40b26e103",
+    "alt": "Sump pit with a primary electric pump, float switch and check valve, plus a backup pump on a higher float, discharging away from the foundation and septic field.",
+    "caption": "Primary pump, float, check valve and backup."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Type",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Submersible",
+      "Sits in the pit; quieter; common in finished basements"
+     ],
+     [
+      "Pedestal",
+      "Motor above the pit; easier to service"
+     ],
+     [
+      "Battery backup",
+      "Works in outages until batteries run down"
+     ],
+     [
+      "Water-powered backup",
+      "Needs city water pressure; uses water while running; not for well homes"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Maintenance (twice a year is common)"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Pour water into the pit to test the float and pump.",
+     "Clear debris from the pit and intake.",
+     "Check the discharge line is open and drains away from the foundation and septic field.",
+     "Test backup pumps per the manufacturer (Ann Arbor’s guide suggests twice a year)."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Electrical safety:",
+    "text": "pumps, controls and water heaters run on line voltage (and gas heaters on fuel). Leave wiring, gas and pressure-relief work to licensed professionals."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a sump pump drain into the septic system?",
+    "a": "No — groundwater overloads septic systems and is prohibited in most areas."
+   },
+   {
+    "q": "How long do sump pumps last?",
+    "a": "It varies with use; test regularly and replace when unreliable."
+   }
+  ],
+  "sources": [
+   "Consumer Reports — Sump pump buying guide",
+   "Liberty Pumps — SJ10 SumpJet product notes (municipal water required)",
+   "City of Ann Arbor — Water-powered backup sump pump maintenance"
+  ],
+  "tools": [
+   {
+    "label": "Maintenance planner",
+    "href": "tool-maint-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "French drains",
+    "href": "home-french-drain.dc.html"
+   },
+   {
+    "label": "Utility & transfer pumps",
+    "href": "home-utility-pumps.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "home-drain-sewer-pipe-types.dc.html": {
+  "h1": "Drain and Sewer Pipe Types: PVC, ABS, Cast Iron, Clay and Orangeburg",
+  "lead": "Most homes built recently use PVC or ABS plastic drain and sewer pipe; older homes may have cast iron, vitrified clay or Orangeburg.",
+  "answer": "Each material fails differently: cast iron corrodes from the inside, clay lets roots in at joints, and Orangeburg (bituminized fiber) deforms and collapses. Cities such as Ann Arbor report that most sewer failures they see involve Orangeburg pipe. A camera inspection is the reliable way to identify the material underground.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Material",
+     "Where you see it",
+     "Typical problems"
+    ],
+    "rows": [
+     [
+      "PVC (white/cream)",
+      "Drains, vents, building sewers",
+      "Can crack if poorly bedded"
+     ],
+     [
+      "ABS (black)",
+      "Drains and vents (where allowed)",
+      "Similar to PVC"
+     ],
+     [
+      "Cast iron",
+      "Older stacks and building drains",
+      "Internal corrosion, scaling, cracks"
+     ],
+     [
+      "Vitrified clay",
+      "Older building sewers",
+      "Root intrusion at joints, offsets"
+     ],
+     [
+      "Orangeburg",
+      "Sewers from roughly 1945–1972",
+      "Deforms, blisters, collapses"
+     ]
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+    "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+    "caption": "Drain pipes inside the house join the building drain, then the building sewer outside."
+   },
+   {
+    "t": "h2",
+    "text": "Drain pipe vs sewer pipe"
+   },
+   {
+    "t": "p",
+    "text": "Inside the house, fixture drains feed branches and stacks that join the building drain. The IPC ends the building drain about 30 inches outside the wall, where the building sewer begins and runs to the public main or septic tank."
+   },
+   {
+    "t": "h2",
+    "text": "Signs of a failing pipe"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Repeated clogs in the main line",
+     "Gurgling toilets when other fixtures drain",
+     "Sewage odor in the yard or basement",
+     "Soggy patches over the line"
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Sewage safety:",
+    "text": "raw sewage carries disease-causing germs. Wear gloves and eye protection, keep children and pets away, and call a professional for a sewer-line clog or backup."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What type of pipe is used for sewer lines today?",
+    "a": "Mostly PVC (and in some areas ABS or HDPE), installed per local code."
+   },
+   {
+    "q": "How do I know if I have Orangeburg pipe?",
+    "a": "A sewer camera inspection; it can look like cast iron on camera, so use an experienced inspector."
+   },
+   {
+    "q": "Can PVC connect to cast iron or clay?",
+    "a": "Yes, with approved transition couplings."
+   }
+  ],
+  "sources": [
+   "Angi — Types of sewer pipe (PVC, ABS, cast iron, clay, Orangeburg)",
+   "City of Ann Arbor and City of Tempe — Orangeburg (bituminized fiber) sewer pipe",
+   "City of San Luis Obispo — sewer lateral pipe materials",
+   "International Plumbing Code Table 710.1(1) — building drain sizing; minimum 3-inch building drain serving a water closet"
+  ],
+  "tools": [
+   {
+    "label": "Find local services",
+    "href": "LocalLookup.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "PVC drain pipe sizes",
+    "href": "home-pvc-drain-pipe-sizes.dc.html"
+   },
+   {
+    "label": "Sewer line replacement",
+    "href": "home-sewer-line-replacement.dc.html"
+   },
+   {
+    "label": "Plumbing cleanouts",
+    "href": "home-cleanouts.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
+ },
+ "brand-zerowater.dc.html": {
+  "h1": "Culligan ZeroWater Filters: 5-Stage Filter, TDS Meter and Certifications",
+  "lead": "ZeroWater pitchers and dispensers — now sold as Culligan with ZeroWater Technology — use a 5-stage filter that removes most dissolved solids, and come with a TDS meter.",
+  "answer": "The maker says to change the filter when the included TDS meter reads 006 or higher, so filter life depends on how many dissolved solids your tap water has. Culligan states its filters are certified (by IAPMO) to reduce lead, PFOA/PFOS and other PFAS, chromium and mercury, and are compatible with all ZeroWater devices.",
+  "chips": [
+   [
+    "info",
+    "Brand guide"
+   ],
+   [
+    "ok",
+    "Specs from manufacturer documents"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Independent page:",
+    "text": "no rankings, ratings or paid placement. Specifications come from the manufacturer’s own documents and certifier listings; always confirm against the manual for your exact model and date of manufacture."
+   },
+   {
+    "t": "h2",
+    "text": "Culligan ZeroWater: documented facts"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "What the manufacturer documents",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Filter type",
+      "5-stage filter with ion exchange",
+      "Culligan ZeroWater"
+     ],
+     [
+      "When to change",
+      "When the TDS meter reads 006 or higher",
+      "Culligan ZeroWater blog and packaging"
+     ],
+     [
+      "Filter life",
+      "Varies with your water’s TDS; package lists an estimated capacity",
+      "Culligan ZeroWater packaging"
+     ],
+     [
+      "Certified claims",
+      "Lead, PFOA/PFOS (Total PFAS on newer packs), chromium, mercury — IAPMO",
+      "Culligan ZeroWater packaging"
+     ],
+     [
+      "Compatibility",
+      "Filters fit all Culligan ZeroWater devices",
+      "Culligan ZeroWater packaging"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Why ZeroWater filters can run out fast"
+   },
+   {
+    "t": "p",
+    "text": "Because the filter removes dissolved solids, high-TDS tap water uses it up sooner. Check your tap water with the meter to estimate how long a filter will last."
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Fishy or sour taste:",
+    "text": "Culligan lists an acidic or lemony taste as a sign the filter is exhausted."
+   },
+   {
+    "t": "callout",
+    "tone": "warn",
+    "title": "Compatibility rule:",
+    "text": "a part, cartridge or lamp is shown as compatible only when the manufacturer documents it. Similar dimensions alone do not make a replacement compatible."
+   },
+   {
+    "t": "h2",
+    "text": "Verify a certification claim"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Find the exact model number on the unit or manual.",
+     "Look it up on the certifier’s own listing (NSF, WQA or IAPMO R&T).",
+     "Check which contaminants are certified — “tested to” a standard is not the same as “certified to” it.",
+     "Compare the listed rated capacity, flow and daily production with the marketing figures."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How long does a ZeroWater filter last?",
+    "a": "It depends on your tap water’s TDS; change at a reading of 006."
+   },
+   {
+    "q": "Is ZeroWater owned by Culligan?",
+    "a": "Products are now sold as Culligan with ZeroWater Technology."
+   }
+  ],
+  "sources": [
+   "Culligan — Why change your ZeroWater filter at 006; when to change ZeroWater filters",
+   "Culligan ZeroWater — filter packaging and certification statements (IAPMO)",
+   "NSF — Home water treatment standards and certified product listings",
+   "WQA and IAPMO R&T product certification listings"
+  ],
+  "tools": [
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   },
+   {
+    "label": "Compare products",
+    "href": "tool-compare.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water filter pitchers",
+    "href": "filt-pitcher-filters.dc.html"
+   },
+   {
+    "label": "Total dissolved solids",
+    "href": "wq-tds.dc.html"
+   },
+   {
+    "label": "PFAS filters",
+    "href": "filt-pfas.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment professional",
+  "proCta": "Search by ZIP code"
+ },
+ "filt-pitcher-filters.dc.html": {
+  "h1": "Water Filter Pitchers: What They Reduce, Certifications and Cartridge Life",
+  "lead": "Pitcher filters pour tap water through a cartridge by gravity. They are inexpensive and portable but treat small volumes.",
+  "answer": "Claims differ widely by cartridge model, not just brand. Check the certifier’s listing for the exact cartridge: NSF/ANSI 42 covers taste and odor, 53 and 401 cover health-related contaminants such as lead or PFOA/PFOS. Replace cartridges at the rated capacity, not by taste.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+    "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+    "caption": "Pitchers are the simplest point-of-use filter."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Check",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Certified claims for the cartridge",
+      "Brands sell several cartridges with different claims"
+     ],
+     [
+      "Rated capacity (gallons)",
+      "Performance is verified only up to it"
+     ],
+     [
+      "Flow time",
+      "Finer filtration is often slower"
+     ],
+     [
+      "Annual cartridge cost",
+      "Often the main cost"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Compare costs",
+    "text": "Pitcher vs under-sink vs RO over 5 years.",
+    "links": [
+     {
+      "label": "TCO comparison",
+      "href": "tool-tco.dc.html"
+     },
+     {
+      "label": "Replacement planner",
+      "href": "tool-filter-interval.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do pitchers remove lead?",
+    "a": "Some cartridges are certified for lead reduction — check the specific model."
+   },
+   {
+    "q": "Do pitchers remove fluoride?",
+    "a": "Most carbon pitchers do not; check the listing."
+   }
+  ],
+  "sources": [
+   "NSF — Home water treatment standards and certified product listings",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "TCO comparison",
+    "href": "tool-tco.dc.html"
+   },
+   {
+    "label": "Filter replacement planner",
+    "href": "tool-filter-interval.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "All filter types compared",
+    "href": "filt-point-of-use-types.dc.html"
+   },
+   {
+    "label": "Lead in water",
+    "href": "wq-lead.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "wq-hard-vs-soft.dc.html": {
+  "h1": "Hard Water vs Soft Water: Signs, Effects and When to Soften",
+  "lead": "Hard water carries dissolved calcium and magnesium; soft water has little of either.",
+  "answer": "Signs of hard water include white scale on fixtures, spotty dishes, poor soap lather and shortened water heater life. Hardness is not a federal health standard; test it, then decide whether softening is worth it for your home.",
+  "chips": [
+   [
+    "info",
+    "Water quality guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "",
+     "Hard water",
+     "Soft water"
+    ],
+    "rows": [
+     [
+      "Minerals",
+      "Calcium and magnesium",
+      "Low; softened water contains sodium or potassium instead"
+     ],
+     [
+      "Scale",
+      "Builds up in heaters and fixtures",
+      "Little to none"
+     ],
+     [
+      "Soap",
+      "Poor lather, film",
+      "Easy lather"
+     ]
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Common signs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "White crust on faucets and shower heads",
+     "Spots on glassware",
+     "Stiff laundry and soap scum",
+     "Scale in kettles and water heaters"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Measure and convert",
+    "text": "Convert gpg and mg/L, then size a softener.",
+    "links": [
+     {
+      "label": "Hardness converter",
+      "href": "tool-hardness-converter.dc.html"
+     },
+     {
+      "label": "Softener sizing",
+      "href": "SoftenerCalc.dc.html"
+     }
+    ]
+   },
+   {
+    "t": "diagram",
+    "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+    "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+    "caption": "How ion-exchange softening works."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is soft water safe to drink?",
+    "a": "Softened water adds some sodium; people on low-sodium diets can ask their doctor or keep an unsoftened drinking tap."
+   },
+   {
+    "q": "Is hard water bad for health?",
+    "a": "Hardness is not regulated as a health contaminant; its effects are mostly scale and soap."
+   }
+  ],
+  "sources": [
+   "Water Quality Association — hardness and treatment technical resources",
+   "USGS — Hardness of Water",
+   "US EPA — Secondary Drinking Water Standards"
+  ],
+  "tools": [
+   {
+    "label": "Hardness converter",
+    "href": "tool-hardness-converter.dc.html"
+   },
+   {
+    "label": "Softener sizing",
+    "href": "SoftenerCalc.dc.html"
+   },
+   {
+    "label": "Salt calculator",
+    "href": "tool-salt.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Water hardness explained",
+    "href": "wq-hardness.dc.html"
+   },
+   {
+    "label": "Salt-free vs softener",
+    "href": "filt-salt-free-vs-softener.dc.html"
+   }
+  ],
+  "proTitle": "Find a state-certified laboratory",
+  "proCta": "Find a certified lab"
+ },
+ "sep-risers-lids.dc.html": {
+  "h1": "Septic Tank Risers and Lids: Access, Retrofit and Safety",
+  "lead": "A riser is a vertical extension from a tank opening up to the ground surface, topped with a lid. It makes inspection, pumping and filter cleaning easier.",
+  "answer": "Risers save digging and help maintenance happen on time, but lids must be secured, undamaged and child-resistant. A cracked or loose lid is a fall hazard — mark it off and replace it promptly.",
+  "chips": [
+   [
+    "info",
+    "Septic guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "Benefits"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "No digging for routine service.",
+     "Easier effluent filter access.",
+     "Encourages regular inspections."
+    ]
+   },
+   {
+    "t": "image",
+    "src": "/images/septic-riser-installation.webp",
+    "alt": "Septic tank riser and secured lid brought up to grade",
+    "caption": "Septic tank riser and secured lid brought up to grade.",
+    "w": 1536,
+    "h": 864
+   },
+   {
+    "t": "h2",
+    "text": "Lid safety checklist"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Screws or locks in place.",
+     "No cracks, sagging or loose fit.",
+     "Keep mowers and vehicles off weak lids.",
+     "Never use decorative covers as the only barrier."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "danger",
+    "title": "Fall hazard:",
+    "text": "an open or broken septic lid can be fatal, especially for children. Cordon it off and call a professional."
+   },
+   {
+    "t": "photo",
+    "text": "Genuine photo needed · septic riser lids at grade with secured screws · /images/septic-systems/septic-riser-lids.webp"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do risers have to be at grade?",
+    "a": "Local rules vary; many require or recommend access to grade for inspection."
+   },
+   {
+    "q": "Can I install a riser myself?",
+    "a": "It involves opening the tank; use a licensed septic professional."
+   }
+  ],
+  "sources": [
+   "US EPA — SepticSmart: homeowner septic system care",
+   "State and county onsite wastewater rules",
+   "Manufacturer installation and service manuals for the equipment discussed"
+  ],
+  "tools": [
+   {
+    "label": "Septic maintenance planner",
+    "href": "tool-septic-planner.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Tank materials",
+    "href": "sep-tank-materials.dc.html"
+   },
+   {
+    "label": "Effluent filters",
+    "href": "sep-effluent-filter.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed septic professional",
+  "proCta": "Get septic service quotes"
+ },
+ "bg-well-water-filtration.dc.html": {
+  "h1": "Well Water Filtration Systems: Build Treatment From Your Test Results",
+  "lead": "There is no single “well water filter.” A well system is built stage by stage from your lab results.",
+  "answer": "Test for bacteria, nitrate, hardness, iron, manganese, pH, TDS and any local concerns. Add only the stages you need — sediment, oxidation for iron and sulfur, a softener, UV for bacteria and RO for drinking water — in an order that protects each stage.",
+  "chips": [
+   [
+    "info",
+    "Filtration guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "diagram",
+    "src": "/_blob/16ccb283883583915a1876058a857d2c",
+    "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+    "caption": "A complete treatment train; most wells need only some stages."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Test result",
+     "Stage to consider"
+    ],
+    "rows": [
+     [
+      "Sand / sediment",
+      "Spin-down or cartridge prefilter"
+     ],
+     [
+      "Iron, manganese, rotten-egg odor",
+      "Oxidizing filter"
+     ],
+     [
+      "Hardness",
+      "Softener"
+     ],
+     [
+      "Coliform bacteria",
+      "Fix the source, disinfect, then Class A UV"
+     ],
+     [
+      "Low pH",
+      "Acid neutralizer"
+     ],
+     [
+      "Arsenic, nitrate, PFAS",
+      "Certified point-of-use RO or specialty media"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Build your treatment plan",
+    "text": "Enter your results to get an ordered plan.",
+    "links": [
+     {
+      "label": "Build my plan",
+      "href": "SystemBuilder.dc.html"
+     },
+     {
+      "label": "Well testing planner",
+      "href": "tool-well-testing.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need a filter if my well water looks clean?",
+    "a": "Appearance tells you little — test for bacteria and nitrate at least yearly."
+   },
+   {
+    "q": "Which stage goes first?",
+    "a": "Particles, then oxidation, softening, UV, and RO at the tap — see the treatment train guide."
+   }
+  ],
+  "sources": [
+   "CDC — Private Ground Water Wells: testing and treatment",
+   "Water Quality Association — hardness and treatment technical resources",
+   "NSF — Home water treatment standards and certified product listings"
+  ],
+  "tools": [
+   {
+    "label": "Treatment system builder",
+    "href": "SystemBuilder.dc.html"
+   },
+   {
+    "label": "Well testing planner",
+    "href": "tool-well-testing.dc.html"
+   },
+   {
+    "label": "Iron filter sizing",
+    "href": "tool-iron-filter.dc.html"
+   },
+   {
+    "label": "UV sizing",
+    "href": "tool-uv-sizing.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Treatment train order",
+    "href": "filt-treatment-train.dc.html"
+   },
+   {
+    "label": "Well water treatment hub",
+    "href": "HubWell.dc.html"
+   }
+  ],
+  "proTitle": "Find a water treatment installer",
+  "proCta": "Get local quotes"
+ },
+ "home-dry-wells.dc.html": {
+  "h1": "Dry Wells: What a Dry Well Is, How It Works and the Rules",
+  "lead": "A dry well is an underground structure — often a perforated chamber or gravel-filled pit — that collects stormwater from roofs or yards and lets it soak into the soil.",
+  "answer": "EPA’s Underground Injection Control program lists dry wells among stormwater drainage wells regulated as Class V wells, because they can carry pollutants toward groundwater. Most small residential roof-drain dry wells need no federal permit, but states and cities may require registration or local permits.",
+  "chips": [
+   [
+    "info",
+    "Home water systems guide"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "h2",
+    "text": "How a residential dry well works"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "A downspout or yard drain sends water through a solid pipe.",
+     "Water enters a perforated chamber or gravel pit sized for the roof area.",
+     "It infiltrates into unsaturated soil around the chamber.",
+     "An overflow handles storms larger than the design."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Placement cautions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Keep well away from foundations, septic tanks and drain fields.",
+     "Keep away from private drinking water wells.",
+     "Do not route driveway, garage or chemical runoff into a dry well.",
+     "Clay soils or a high water table can make a dry well fail."
+    ]
+   },
+   {
+    "t": "h2",
+    "text": "Maintenance"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Clean gutter guards and inlet screens.",
+     "Check the inspection port after big storms.",
+     "Silted chambers may need cleaning or replacement."
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Check local rules:",
+    "text": "some states (for instance Pennsylvania) distinguish dry wells that drain into unsaturated soil from drainage wells that reach the water table."
+   }
+  ],
+  "faq": [
+   {
+    "q": "How deep is a dry well?",
+    "a": "It depends on soil, roof area and local rules; designs are sized from a percolation test."
+   },
+   {
+    "q": "Is a dry well the same as a French drain?",
+    "a": "No — a French drain is a gravel trench with pipe that carries water away; a dry well stores and infiltrates it in one place."
+   }
+  ],
+  "sources": [
+   "US EPA Underground Injection Control — Stormwater drainage wells and Class V wells (dry wells)",
+   "Pennsylvania DEP — Stormwater drainage wells vs dry wells (vadose zone)"
+  ],
+  "tools": [],
+  "guides": [
+   {
+    "label": "French drains",
+    "href": "home-french-drain.dc.html"
+   },
+   {
+    "label": "Yard & storm drains",
+    "href": "home-yard-storm-drains.dc.html"
+   },
+   {
+    "label": "Rainwater harvesting systems",
+    "href": "filt-rainwater-harvesting.dc.html"
+   }
+  ],
+  "proTitle": "Find a licensed plumber",
+  "proCta": "Get plumbing quotes"
  }
 }

@@ -949,8 +949,8 @@
  },
  "tr-activated-carbon.dc.html": {
   "url": "/treatment/activated-carbon-filtration",
-  "meta_title": "Activated Carbon Filters: What They Remove & Limits",
-  "meta_description": "How activated carbon adsorbs chlorine, taste, odor and some chemicals; GAC vs carbon block; catalytic carbon for chloramine and H₂S; certifications.",
+  "meta_title": "Activated Carbon Filters: GAC vs Carbon Block vs Catalytic",
+  "meta_description": "How activated carbon filtration works, granular vs carbon block vs catalytic carbon, what carbon removes and misses, breakthrough and replacement.",
   "h1": "Activated and Catalytic Carbon Filtration: How It Works and What It Removes",
   "primary_keyword": "activated carbon filter",
   "volume": 8100,
@@ -958,7 +958,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article / technology",
   "parent": "/treatment",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/treatment/activated-carbon-filtration",
   "cpc": null
@@ -1485,8 +1485,8 @@
  },
  "sep-risers-lids.dc.html": {
   "url": "/septic/septic-tank-risers-and-lids",
-  "meta_title": "Septic Tank Risers & Lids: Retrofit & Safety",
-  "meta_description": "Septic risers bring tank access to ground level so inspections and pumping need no digging. Learn about lids, locks, safety and retrofitting.",
+  "meta_title": "Septic Tank Risers and Lids: Benefits, Types, Safety",
+  "meta_description": "Why septic tank risers save money at every pump-out, riser materials, what installation involves, lid security and child-safety checks, and inspection tips.",
   "h1": "Septic Tank Risers and Lids: Access, Retrofit and Safety",
   "primary_keyword": "septic tank riser",
   "volume": 6600,
@@ -1494,7 +1494,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/septic",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/septic/septic-tank-risers-and-lids",
   "cpc": null
@@ -1885,8 +1885,8 @@
  },
  "filt-treatment-train.dc.html": {
   "url": "/water-filtration/whole-house-treatment-train",
-  "meta_title": "Whole-House Treatment Train: Order of Stages Explained",
-  "meta_description": "Why whole-house treatment stages go in a specific order — sediment, oxidation, softening, carbon, UV — and how to design yours from a water test.",
+  "meta_title": "Whole House Water Treatment Train: Order of Filters",
+  "meta_description": "How to order a whole-house water treatment system: sediment, iron and sulfur, softener, carbon, UV and drinking-tap RO — why order matters.",
   "h1": "Whole-House Water Treatment Train: Putting Stages in the Right Order",
   "primary_keyword": "whole house filtration system",
   "volume": 8100,
@@ -1894,7 +1894,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/whole-house-treatment-train",
   "cpc": null
@@ -3536,8 +3536,8 @@
  },
  "well-storage-tanks.dc.html": {
   "url": "/well-water/water-storage-tanks",
-  "meta_title": "Water Storage Tanks for Wells: Materials & Sizing",
-  "meta_description": "Choosing a potable water storage tank for a low-yield well or cistern: NSF/ANSI 61 materials, sizing from recovery rate, sanitation and booster pumps.",
+  "meta_title": "Water Storage Tanks for Wells: Sizing, Materials, Safety",
+  "meta_description": "Choosing a potable storage tank for a well: NSF/ANSI 61 listing, sizing from yield and peak demand, placement, vents and screens, disinfection.",
   "h1": "Potable Water Storage Tanks for Wells and Cisterns: Materials and Sizing",
   "primary_keyword": "water storage tanks",
   "volume": 8100,
@@ -3545,7 +3545,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/well-water",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/well-water/water-storage-tanks",
   "cpc": null
@@ -3568,8 +3568,8 @@
  },
  "wq-hard-vs-soft.dc.html": {
   "url": "/water-quality/hard-water-vs-soft-water",
-  "meta_title": "Hard Water vs Soft Water: Signs, Effects & Options",
-  "meta_description": "How hard and soft water differ, everyday signs of hard water, how to measure it, and when softening or conditioning makes sense.",
+  "meta_title": "Hard Water vs Soft Water: Signs, Effects, Testing",
+  "meta_description": "Hard vs soft water: what hardness is, USGS levels, signs around the house, effects on appliances, sodium in softened water, and how to test.",
   "h1": "Hard Water vs Soft Water: Signs, Effects and When to Soften",
   "primary_keyword": "hard water vs soft water",
   "volume": 6600,
@@ -3577,7 +3577,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-quality",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-quality/hard-water-vs-soft-water",
   "cpc": null
@@ -3632,8 +3632,8 @@
  },
  "filt-pitcher-filters.dc.html": {
   "url": "/water-filtration/water-filter-pitchers",
-  "meta_title": "Water Filter Pitchers: What They Reduce & How to Check",
-  "meta_description": "What pitcher filters such as Brita, PUR and ZeroWater-style units can and cannot reduce, how to check certified claims, and cartridge replacement.",
+  "meta_title": "Water Filter Pitchers: Compare Certifications and Cost",
+  "meta_description": "Comparing water filter pitchers: certified claims by cartridge, capacity, cost per gallon, speed, upkeep, and when under-sink is the better choice.",
   "h1": "Water Filter Pitchers: What They Reduce, Certifications and Cartridge Life",
   "primary_keyword": "water filtration pitchers brita",
   "volume": 6600,
@@ -3641,7 +3641,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/water-filter-pitchers",
   "cpc": null
@@ -3664,8 +3664,8 @@
  },
  "filt-shower-filters.dc.html": {
   "url": "/water-filtration/shower-filters",
-  "meta_title": "Shower Filters: What They Do & NSF/ANSI 177 Claims",
-  "meta_description": "What shower filters reduce (mainly chlorine), the NSF/ANSI 177 standard, hot-water limits, and what they cannot do for hard water.",
+  "meta_title": "Shower Water Filters: What They Remove and What to Check",
+  "meta_description": "What shower filters can and cannot do, NSF/ANSI 177 for chlorine, chloramine vs chlorine, media types, hot water and filter life, and alternatives.",
   "h1": "Shower Water Filters: What They Can Do and How to Check Claims",
   "primary_keyword": "best shower water filter",
   "volume": 8100,
@@ -3673,7 +3673,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/shower-filters",
   "cpc": null
@@ -3696,8 +3696,8 @@
  },
  "bg-well-water-filtration.dc.html": {
   "url": "/water-filtration/well-water-filtration-systems",
-  "meta_title": "Well Water Filtration Systems: Match Treatment to Test",
-  "meta_description": "How to choose well water filtration: test first, then sediment, iron/sulfur, softening, UV and drinking-water treatment in the right order.",
+  "meta_title": "Well Water Filtration Systems: How to Choose (2026)",
+  "meta_description": "Choose a well water filtration system from your test results: treatment by problem, the right order of stages, sizing, certifications and installed cost ranges.",
   "h1": "Well Water Filtration Systems: Build Treatment From Your Test Results",
   "primary_keyword": "water filtration system for well water",
   "volume": 6600,
@@ -3705,7 +3705,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/well-water-filtration-systems",
   "cpc": null
@@ -4152,8 +4152,8 @@
  },
  "filt-rv.dc.html": {
   "url": "/water-filtration/rv-water-filters",
-  "meta_title": "RV Water Filter Guide: Hookups & Tanks",
-  "meta_description": "How to filter water at RV park hookups, choosing hose and canister filters, certifications, and sanitizing an RV fresh-water system.",
+  "meta_title": "RV Water Filters: Setup, Hoses, Sanitizing and Safety",
+  "meta_description": "RV water filtration setup: inline vs canister filters, drinking-water-safe hoses, pressure regulators, sanitizing the fresh tank, and filter limits.",
   "h1": "RV and Camper Water Filters: Hose Filters, Canisters and Tank Care",
   "primary_keyword": "rv water filter",
   "volume": 8100,
@@ -4161,14 +4161,14 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/rv-water-filters"
  },
  "filt-portable.dc.html": {
   "url": "/water-filtration/portable-water-filters",
-  "meta_title": "Portable Water Filters & Filter Bottles",
-  "meta_description": "Portable water filters, filter bottles and purifiers: protozoa, bacteria and virus reduction, CDC backcountry guidance, and when boiling is still needed.",
+  "meta_title": "Portable Water Filters: Straws, Pumps, Gravity & UV Pens",
+  "meta_description": "Portable water filters compared: straws, squeeze, pump, gravity, bottles and UV pens — what each stops (protozoa, bacteria, viruses) and upkeep.",
   "h1": "Portable Water Filters and Filter Bottles: What They Remove",
   "primary_keyword": "portable water filter",
   "volume": 8100,
@@ -4176,7 +4176,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/water-filtration",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/water-filtration/portable-water-filters"
  },
@@ -4377,8 +4377,8 @@
  },
  "home-sump-pumps.dc.html": {
   "url": "/maintenance/sump-pumps",
-  "meta_title": "Sump Pump Guide: Types & Backup Options",
-  "meta_description": "How a sump pump works, submersible vs pedestal, battery and water-powered backups, why water-powered backups do not work on private wells, and maintenance.",
+  "meta_title": "Sump Pumps: Types, Sizing, Installation & Maintenance",
+  "meta_description": "How sump pumps work, submersible vs pedestal, sizing by gallons per hour at your lift, pit, check valve and discharge, backups and installed cost.",
   "h1": "Sump Pumps: How They Work, Backups and Well-Water Owners’ Caveat",
   "primary_keyword": "sump pumps",
   "volume": 8100,
@@ -4386,7 +4386,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/sump-pumps"
  },
@@ -4452,8 +4452,8 @@
  },
  "home-drain-sewer-pipe-types.dc.html": {
   "url": "/maintenance/drain-and-sewer-pipe-types",
-  "meta_title": "Sewer Pipes & Drain Pipe Types Explained",
-  "meta_description": "The drain and sewer pipe materials found in US homes — PVC, ABS, cast iron, clay and Orangeburg — how they fail, and how to tell which you have.",
+  "meta_title": "Sewer Pipe Types: PVC, Cast Iron, Clay, Orangeburg & ABS",
+  "meta_description": "Drain and sewer pipe materials compared — PVC, ABS, cast iron, clay, Orangeburg, HDPE — how each fails, how to tell which you have, and repair options.",
   "h1": "Drain and Sewer Pipe Types: PVC, ABS, Cast Iron, Clay and Orangeburg",
   "primary_keyword": "sewer pipes",
   "volume": 8100,
@@ -4461,7 +4461,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/drain-and-sewer-pipe-types"
  },
@@ -4572,8 +4572,8 @@
  },
  "home-dry-wells.dc.html": {
   "url": "/maintenance/dry-wells",
-  "meta_title": "What Is a Dry Well? Drywell Design & Rules",
-  "meta_description": "What a dry well (drywell) is, how it soaks up roof and yard runoff, when EPA regulates it as a Class V injection well, and maintenance and placement cautions.",
+  "meta_title": "Dry Wells: How They Work, Sizing, Rules & Maintenance",
+  "meta_description": "How a residential dry well handles roof runoff, sizing and soil tests, setbacks from foundations, septic and wells, EPA Class V rules, upkeep.",
   "h1": "Dry Wells: What a Dry Well Is, How It Works and the Rules",
   "primary_keyword": "drywell",
   "volume": 6600,
@@ -4581,7 +4581,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/dry-wells"
  },
@@ -4602,8 +4602,8 @@
  },
  "home-retention-detention-ponds.dc.html": {
   "url": "/maintenance/retention-vs-detention-ponds",
-  "meta_title": "Retention vs Detention Pond: Stormwater Basics",
-  "meta_description": "The difference between a retention pond (wet pond) and a detention pond or basin (dry), how each controls stormwater, and what homeowners near one should know.",
+  "meta_title": "Retention Pond vs Detention Pond: Differences & Safety",
+  "meta_description": "Retention (wet) vs detention (dry) ponds explained: how they control stormwater, pollutant removal, who maintains them, safety around ponds, and homeowner tips.",
   "h1": "Retention Pond vs Detention Pond: What’s the Difference?",
   "primary_keyword": "retention pond",
   "volume": 8100,
@@ -4611,7 +4611,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Article",
   "parent": "/maintenance",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/maintenance/retention-vs-detention-ponds"
  },
@@ -5532,8 +5532,8 @@
  },
  "brand-zerowater.dc.html": {
   "url": "/products/brands/zerowater",
-  "meta_title": "ZeroWater Filters: When to Change & What They Reduce",
-  "meta_description": "ZeroWater (now Culligan with ZeroWater Technology) facts from the maker: 5-stage filter, change at a TDS reading of 006, and certified lead and PFAS claims.",
+  "meta_title": "ZeroWater Filters: How They Work, TDS Meter & Filter Life",
+  "meta_description": "ZeroWater filters explained: ion-exchange stages, the 006 TDS replacement rule, why filters run out fast in high-TDS water, and cost per gallon.",
   "h1": "Culligan ZeroWater Filters: 5-Stage Filter, TDS Meter and Certifications",
   "primary_keyword": "zerowater",
   "volume": 8100,
@@ -5541,7 +5541,7 @@
   "metric_source": "Semrush US — All Keywords Final (2,230), supplied by owner",
   "template": "Brand guide",
   "parent": "/products/brands",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/products/brands/zerowater"
  },

@@ -826,5 +826,275 @@
   "name": "under-sink-ro-faucet-glass-water",
   "alt": "Glass being filled from a dedicated reverse osmosis faucet at a kitchen sink",
   "brief": "Real-looking photo: small chrome RO faucet filling a glass; no brand."
+ },
+ {
+  "page": "filt-shower-filters.dc.html",
+  "url": "/water-filtration/shower-filters",
+  "after": "Media types",
+  "kind": "diagram",
+  "name": "shower-filter-inside-media-layers",
+  "alt": "Inside a shower filter: inlet, sediment screen, KDF and carbon media layers, outlet to showerhead",
+  "brief": "Cutaway of an inline shower filter cartridge with labeled media layers and water flow arrows. Mobile-friendly."
+ },
+ {
+  "page": "filt-shower-filters.dc.html",
+  "url": "/water-filtration/shower-filters",
+  "after": "Getting the most from one",
+  "kind": "image",
+  "name": "inline-shower-filter-installed-shower-arm",
+  "alt": "Inline shower filter installed between the shower arm and the showerhead",
+  "brief": "Real-looking photo: chrome or white inline filter on a shower arm, tiled wall, water off. No brand marks."
+ },
+ {
+  "page": "filt-portable.dc.html",
+  "url": "/water-filtration/portable-water-filters",
+  "after": "Types compared",
+  "kind": "diagram",
+  "name": "portable-water-filter-types-what-they-remove",
+  "alt": "Portable water treatment types and what they stop: protozoa, bacteria, viruses, chemicals",
+  "brief": "Matrix with rows straw/pump/gravity/bottle/UV pen/tablets/boiling and columns protozoa, bacteria, viruses, chemicals; check/partial/cross icons. Mobile stacked cards."
+ },
+ {
+  "page": "filt-portable.dc.html",
+  "url": "/water-filtration/portable-water-filters",
+  "after": "Care",
+  "kind": "image",
+  "name": "gravity-water-filter-bag-campsite",
+  "alt": "Gravity water filter bag hanging from a tree at a campsite, filling a clean container",
+  "brief": "Real-looking outdoor photo: hanging dirty-water bag, inline hollow-fiber filter, clean reservoir below; forest backdrop. No logos."
+ },
+ {
+  "page": "well-storage-tanks.dc.html",
+  "url": "/well-water/water-storage-tanks",
+  "after": "Sizing",
+  "kind": "diagram",
+  "name": "well-water-storage-tank-system-layout",
+  "alt": "Well water storage system: well pump fills tank with level switch, vented and screened lid, overflow, booster pump and pressure tank to house",
+  "brief": "Layout diagram: well → fill line → tank (float, vent with screen, overflow with flap) → booster → pressure tank → treatment → house. Mobile vertical."
+ },
+ {
+  "page": "well-storage-tanks.dc.html",
+  "url": "/well-water/water-storage-tanks",
+  "after": "Keeping stored water safe",
+  "kind": "image",
+  "name": "potable-water-storage-tank-booster-pump",
+  "alt": "White potable water storage tank with booster pump and pressure tank in a utility room",
+  "brief": "Real-looking photo: large poly tank, booster pump, pressure tank, labeled pipes. No logos."
+ },
+ {
+  "page": "filt-treatment-train.dc.html",
+  "url": "/water-filtration/whole-house-treatment-train",
+  "after": "Why order matters",
+  "kind": "diagram",
+  "name": "whole-house-water-treatment-train-order",
+  "alt": "Whole-house water treatment train in order: sediment, iron and sulfur filter, softener, carbon, UV, then house, with RO at the kitchen tap",
+  "brief": "Horizontal pipeline (mobile: vertical) of equipment icons in order with short “why” labels; branch to under-sink RO. Clear numbering."
+ },
+ {
+  "page": "filt-treatment-train.dc.html",
+  "url": "/water-filtration/whole-house-treatment-train",
+  "after": "Cost guide",
+  "kind": "image",
+  "name": "basement-well-water-treatment-equipment-row",
+  "alt": "Basement row of well water treatment equipment: sediment filter, iron filter tank, softener with brine tank and UV unit",
+  "brief": "Real-looking photo: neat row of tanks and housings on a basement wall with bypass valves and labels. No logos."
+ },
+ {
+  "page": "filt-rv.dc.html",
+  "url": "/water-filtration/rv-water-filters",
+  "after": "Filter options",
+  "kind": "diagram",
+  "name": "rv-water-hookup-regulator-filter-hose",
+  "alt": "RV city-water hookup: spigot, pressure regulator, filter, drinking-water hose, RV inlet",
+  "brief": "Simple left-to-right (mobile vertical) diagram of campground spigot → pressure regulator → filter → white potable hose → RV inlet. Labels."
+ },
+ {
+  "page": "filt-rv.dc.html",
+  "url": "/water-filtration/rv-water-filters",
+  "after": "Sanitizing the fresh tank",
+  "kind": "image",
+  "name": "rv-campground-water-hookup-filter-regulator",
+  "alt": "RV campground water hookup with pressure regulator, inline filter and white drinking water hose",
+  "brief": "Real-looking outdoor photo: campground spigot with brass regulator, blue inline filter, white hose to RV. No brand names."
+ },
+ {
+  "page": "home-retention-detention-ponds.dc.html",
+  "url": "/maintenance/retention-vs-detention-ponds",
+  "after": "If one is near your home",
+  "kind": "diagram",
+  "name": "retention-vs-detention-pond-cross-section",
+  "alt": "Cross-sections of a retention pond with a permanent pool and a detention pond that drains between storms, with inlet and outlet structures",
+  "brief": "Two cross-sections (mobile stacked) with water levels at storm and normal times, outlet riser, emergency spillway. Labels."
+ },
+ {
+  "page": "home-retention-detention-ponds.dc.html",
+  "url": "/maintenance/retention-vs-detention-ponds",
+  "after": "Safety around ponds",
+  "kind": "image",
+  "name": "neighborhood-retention-pond-with-fountain",
+  "alt": "Neighborhood stormwater retention pond with a fountain and native plantings along the bank",
+  "brief": "Real-looking photo: suburban pond, fountain aerator, planted shoreline, houses in distance. No people."
+ },
+ {
+  "page": "tr-activated-carbon.dc.html",
+  "url": "/treatment/activated-carbon-filtration",
+  "after": "How carbon works",
+  "kind": "diagram",
+  "name": "activated-carbon-adsorption-how-it-works",
+  "alt": "Activated carbon adsorption: contaminant molecules sticking to pores in a carbon granule while water passes",
+  "brief": "Magnified carbon granule with pore channels and molecules attaching; side panel showing flow → contact time → breakthrough curve. Mobile."
+ },
+ {
+  "page": "tr-activated-carbon.dc.html",
+  "url": "/treatment/activated-carbon-filtration",
+  "after": "Breakthrough and replacement",
+  "kind": "image",
+  "name": "granular-activated-carbon-vs-carbon-block-cartridge",
+  "alt": "Granular activated carbon in a dish beside a carbon block filter cartridge",
+  "brief": "Real-looking studio photo: black carbon granules in a glass dish next to a cylindrical carbon block. No brand."
+ },
+ {
+  "page": "home-sump-pumps.dc.html",
+  "url": "/maintenance/sump-pumps",
+  "after": "Submersible vs pedestal",
+  "kind": "diagram",
+  "name": "submersible-vs-pedestal-sump-pump",
+  "alt": "Submersible sump pump inside a pit compared with a pedestal sump pump with motor above the pit",
+  "brief": "Two pit cross-sections (mobile stacked) with float, check valve, discharge pipe labeled. ’"
+ },
+ {
+  "page": "home-sump-pumps.dc.html",
+  "url": "/maintenance/sump-pumps",
+  "after": "Installed cost",
+  "kind": "image",
+  "name": "basement-sump-pump-pit-check-valve",
+  "alt": "Basement sump pit with submersible pump, PVC discharge pipe and check valve",
+  "brief": "Real-looking photo: open sump basin, pump visible, white PVC discharge with check valve going up the wall. No logos."
+ },
+ {
+  "page": "home-drain-sewer-pipe-types.dc.html",
+  "url": "/maintenance/drain-and-sewer-pipe-types",
+  "after": "Materials compared",
+  "kind": "diagram",
+  "name": "sewer-pipe-materials-and-failure-modes",
+  "alt": "Sewer pipe materials and how they fail: PVC cracking, cast iron corrosion, clay root intrusion, Orangeburg collapse",
+  "brief": "Four pipe cross-sections with failure illustrated (crack, tuberculation, roots at joint, oval collapse). Mobile 2×2 grid."
+ },
+ {
+  "page": "home-drain-sewer-pipe-types.dc.html",
+  "url": "/maintenance/drain-and-sewer-pipe-types",
+  "after": "How to tell what you have",
+  "kind": "image",
+  "name": "old-cast-iron-vs-new-pvc-sewer-pipe",
+  "alt": "Section of corroded cast iron drain pipe beside new white PVC pipe",
+  "brief": "Real-looking photo: cut cast iron pipe with internal scale next to clean PVC section on a work surface. No logos."
+ },
+ {
+  "page": "brand-zerowater.dc.html",
+  "url": "/products/brands/zerowater",
+  "after": "How it differs from carbon pitchers",
+  "kind": "diagram",
+  "name": "zerowater-filter-stages-ion-exchange",
+  "alt": "Multi-stage pitcher filter with screen, carbon and ion-exchange resin layers removing dissolved solids",
+  "brief": "Cutaway of a tall pitcher cartridge with layered stages and TDS meter icon showing 000 → 006 replacement. Mobile."
+ },
+ {
+  "page": "brand-zerowater.dc.html",
+  "url": "/products/brands/zerowater",
+  "after": "Cost per gallon",
+  "kind": "image",
+  "name": "tds-meter-reading-filtered-pitcher-water",
+  "alt": "TDS meter dipped in filtered water from a pitcher reading near zero",
+  "brief": "Real-looking close-up: TDS pen in a glass beside a generic pitcher; display shows 000. No brand marks."
+ },
+ {
+  "page": "filt-pitcher-filters.dc.html",
+  "url": "/water-filtration/water-filter-pitchers",
+  "after": "Compare on these points",
+  "kind": "diagram",
+  "name": "water-filter-pitcher-cost-per-gallon",
+  "alt": "How to compare water filter pitchers: cartridge price divided by rated gallons equals cost per gallon",
+  "brief": "Formula graphic with cartridge icon ($) ÷ gallon jug = cost per gallon; small comparison bars with labels A/B/C (no real brands or numbers)."
+ },
+ {
+  "page": "filt-pitcher-filters.dc.html",
+  "url": "/water-filtration/water-filter-pitchers",
+  "after": "When a pitcher is not enough",
+  "kind": "image",
+  "name": "water-filter-pitcher-in-refrigerator-door",
+  "alt": "Water filter pitcher stored in a refrigerator door shelf",
+  "brief": "Real-looking photo: generic filter pitcher in a fridge door, filled with water. No brand."
+ },
+ {
+  "page": "wq-hard-vs-soft.dc.html",
+  "url": "/water-quality/hard-water-vs-soft-water",
+  "after": "Hardness levels",
+  "kind": "diagram",
+  "name": "hard-water-vs-soft-water-effects",
+  "alt": "Hard water vs soft water: scale in pipes and water heater, soap scum and spots versus clean fixtures and better lather",
+  "brief": "Split illustration: left hard water (scaled pipe cross-section, spotted glass, crusted showerhead), right soft (clean pipe, clear glass, lather). Mobile stacked."
+ },
+ {
+  "page": "wq-hard-vs-soft.dc.html",
+  "url": "/water-quality/hard-water-vs-soft-water",
+  "after": "Hard vs soft at a glance",
+  "kind": "image",
+  "name": "hard-water-scale-on-faucet-and-showerhead",
+  "alt": "White mineral scale crusted on a faucet aerator and showerhead from hard water",
+  "brief": "Real-looking macro photo: chalky white deposits on chrome faucet and showerhead nozzles. No brand."
+ },
+ {
+  "page": "sep-risers-lids.dc.html",
+  "url": "/septic/septic-tank-risers-and-lids",
+  "after": "Riser materials",
+  "kind": "diagram",
+  "name": "septic-tank-riser-lid-cross-section",
+  "alt": "Septic tank riser cross-section: tank opening, adapter ring, sealed riser sections, secured lid at grade",
+  "brief": "Cross-section showing tank top, adapter, sealed riser rings, lid with screws at lawn level; inset safety screw/lock. Mobile."
+ },
+ {
+  "page": "sep-risers-lids.dc.html",
+  "url": "/septic/septic-tank-risers-and-lids",
+  "after": "What installation involves",
+  "kind": "image",
+  "name": "green-septic-riser-lids-lawn",
+  "alt": "Two green septic riser lids flush with a lawn",
+  "brief": "Real-looking photo: two round green lids with screw fasteners at lawn level. No logos."
+ },
+ {
+  "page": "bg-well-water-filtration.dc.html",
+  "url": "/water-filtration/well-water-filtration-systems",
+  "after": "Treatment by problem",
+  "kind": "diagram",
+  "name": "well-water-test-results-to-treatment-map",
+  "alt": "Map from well water test results to treatment: bacteria to UV, iron to iron filter, hardness to softener, low pH to neutralizer, nitrate and arsenic to RO",
+  "brief": "Flow map with test parameters on left and equipment on right, arrows; order numbers. Mobile vertical cards."
+ },
+ {
+  "page": "bg-well-water-filtration.dc.html",
+  "url": "/water-filtration/well-water-filtration-systems",
+  "after": "Cost",
+  "kind": "image",
+  "name": "well-water-filtration-system-uv-softener-basement",
+  "alt": "Well water filtration system in a basement: sediment filter, softener and UV unit near the pressure tank",
+  "brief": "Real-looking photo: pressure tank, sediment housing, softener + brine tank, UV chamber on wall. No logos."
+ },
+ {
+  "page": "home-dry-wells.dc.html",
+  "url": "/maintenance/dry-wells",
+  "after": "Before you build one",
+  "kind": "diagram",
+  "name": "residential-dry-well-cross-section-downspout",
+  "alt": "Residential dry well cross-section: downspout pipe, perforated chamber or gravel pit wrapped in fabric, soil infiltration, overflow",
+  "brief": "Cross-section with downspout → solid pipe → dry well chamber in gravel with fabric, arrows into soil; label setback ruler to foundation. Mobile."
+ },
+ {
+  "page": "home-dry-wells.dc.html",
+  "url": "/maintenance/dry-wells",
+  "after": "Upkeep after storms",
+  "kind": "image",
+  "name": "dry-well-installation-gravel-chamber-yard",
+  "alt": "Plastic dry well chamber set in a gravel-filled hole wrapped in landscape fabric with a downspout pipe",
+  "brief": "Real-looking photo: open excavation with perforated plastic dry well, fabric, gravel, PVC pipe from house. No logos."
  }
 ]

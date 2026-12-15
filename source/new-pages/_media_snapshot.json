@@ -372,5 +372,132 @@
    "h": 653
   }
  ],
- "wq-fluoride.dc.html": []
+ "wq-fluoride.dc.html": [],
+ "filt-shower-filters.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/shower-filter-cutaway.webp",
+   "alt": "Shower filter cutaway: KDF media, carbon layer and flow restrictor",
+   "caption": "Shower filter cutaway: KDF media, carbon layer and flow restrictor.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "image",
+   "src": "/_blob/c3a341e45026498d602a3d06023b6782",
+   "alt": "Chrome showerhead with an inline shower filter cartridge in a clean tiled bathroom. Labels: Shower filter, Showerhead.",
+   "caption": "Chrome showerhead with an inline shower filter cartridge in a clean tiled bathroom. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Shower filters sit between the arm and the head."
+  }
+ ],
+ "filt-portable.dc.html": [],
+ "well-storage-tanks.dc.html": [],
+ "filt-treatment-train.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "A typical treatment train; not every home needs every stage."
+  }
+ ],
+ "filt-rv.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/6d43c62de08d16f2024f6b878e8be7d6",
+   "alt": "Blue inline hose water filter connected between a campground spigot and an RV fresh-water inlet with a pressure regulator. Labels: Pressure regulator, Hose water filter, Drinking-water-safe hose, City water inlet.",
+   "caption": "Blue inline hose water filter connected between a campground spigot and an RV fresh-water inlet with a pressure regulator. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-retention-detention-ponds.dc.html": [],
+ "tr-activated-carbon.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/9f2edb3c6612aa619178aa1096782e69",
+   "alt": "Close macro of granular activated carbon media in a clear container. Labels: Granular activated carbon.",
+   "caption": "Close macro of granular activated carbon media in a clear container. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "image",
+   "src": "/images/whole-house-carbon-filter.webp",
+   "alt": "Whole-house carbon filter tank treating city water before the taps",
+   "caption": "Whole-house carbon filter tank treating city water before the taps.",
+   "w": 1536,
+   "h": 864
+  }
+ ],
+ "home-sump-pumps.dc.html": [
+  {
+   "t": "image",
+   "src": "/_blob/a274af53aa250fbfe19be8e148ead951",
+   "alt": "Basement sump pit with a submersible sump pump, PVC discharge pipe and check valve. Labels: Sump pump, Check valve, Float switch, High-water alarm, Groundwater.",
+   "caption": "Basement sump pit with a submersible sump pump, PVC discharge pipe and check valve. Original drawing for this site — not a photograph of a real installation, inspection or test.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "diagram",
+   "src": "/_blob/51beffb0f38434e730c673b40b26e103",
+   "alt": "Sump pit with a primary electric pump, float switch and check valve, plus a backup pump on a higher float, discharging away from the foundation and septic field.",
+   "caption": "Primary pump, float, check valve and backup."
+  }
+ ],
+ "home-drain-sewer-pipe-types.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/42f7896cd31ac702e863de9e00a01712",
+   "alt": "House drain system: fixtures drain to the building drain and out through the building sewer, with an exterior cleanout, to a city sewer main or a septic tank; roots, sags and cracks are common failure points.",
+   "caption": "Drain pipes inside the house join the building drain, then the building sewer outside."
+  }
+ ],
+ "brand-zerowater.dc.html": [],
+ "filt-pitcher-filters.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/db8d67af39f38ebf2e4514bd44e250b0",
+   "alt": "Six point-of-use filter types: pitcher, faucet-mount, countertop, under-sink, refrigerator and shower filter.",
+   "caption": "Pitchers are the simplest point-of-use filter."
+  }
+ ],
+ "wq-hard-vs-soft.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/5b0d75bada4664799919a23586db11ee",
+   "alt": "Five-panel diagram of a water softener regeneration cycle: service, backwash, brine draw, rinse and brine refill.",
+   "caption": "How ion-exchange softening works."
+  }
+ ],
+ "sep-risers-lids.dc.html": [
+  {
+   "t": "image",
+   "src": "/images/septic-riser-installation.webp",
+   "alt": "Septic tank riser and secured lid brought up to grade",
+   "caption": "Septic tank riser and secured lid brought up to grade.",
+   "w": 1536,
+   "h": 864
+  },
+  {
+   "t": "photo",
+   "text": "Genuine photo needed · septic riser lids at grade with secured screws · /images/septic-systems/septic-riser-lids.webp"
+  }
+ ],
+ "bg-well-water-filtration.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/16ccb283883583915a1876058a857d2c",
+   "alt": "Schematic of a whole-house well water treatment train from the submersible pump through the pressure tank, sediment pre-filter, oxidation filter, softener, UV chamber and under-sink RO.",
+   "caption": "A complete treatment train; most wells need only some stages."
+  }
+ ],
+ "home-dry-wells.dc.html": []
 }
