@@ -2797,7 +2797,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/south-dakota"
  },
@@ -2812,7 +2812,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/tennessee"
  },
@@ -2827,7 +2827,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/texas"
  },
@@ -2842,7 +2842,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/utah"
  },
@@ -2857,7 +2857,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/vermont"
  },
@@ -2872,7 +2872,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/virginia"
  },
@@ -2887,7 +2887,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/washington"
  },
@@ -2902,7 +2902,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/west-virginia"
  },
@@ -2917,7 +2917,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/wisconsin"
  },
@@ -2932,7 +2932,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/wyoming"
  },
@@ -2947,7 +2947,7 @@
   "metric_source": "not in supplied files — unverified",
   "template": "State directory",
   "parent": "/states",
-  "schema": "WebPage, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/states/district-of-columbia"
  },

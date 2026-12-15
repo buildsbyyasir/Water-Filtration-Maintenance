@@ -1,0 +1,29 @@
+{
+"wisconsin": {
+ "testing": [["Who tests", "Protection and maintenance of a private well is largely the homeowner’s responsibility; DHS recommends regular testing with a Wisconsin-certified lab.", "Wisconsin DHS — Drinking Water: Private Wells", "https://dhs.wisconsin.gov/water/private.htm"],
+             ["Help with cost", "Wisconsin runs a Well Testing Access Program (WellTAP) for private well users.", "Wisconsin DHS — Drinking Water: Private Wells", "https://dhs.wisconsin.gov/water/private.htm"],
+             ["Home sales", "State law does not require a well inspection or water testing for a property transfer, and DNR is not involved in the sale.", "Wisconsin DNR — Buying or selling a home with a private well", "https://dnr.wisconsin.gov/topic/wells/retransfer.html"]],
+ "records": [["Well construction reports", "All Wisconsin well construction reports are in DNR’s data system; reports for wells drilled in the last two months may not be there yet.", "Wisconsin DNR — Look up groundwater and well data", "https://dnr.wisconsin.gov/topic/Groundwater/Data.html"],
+             ["History", "DNR has required drillers to file a well construction report since 1936.", "Wisconsin Geological and Natural History Survey — Well Records", "https://home.wgnhs.wisc.edu/water/well-records/"]],
+ "local": ["About 30 percent of Wisconsin residents get drinking water from private wells, according to DHS.",
+           "Local well testing data can be viewed in the Wisconsin Well Water Quality Viewer, and DNR offers well compensation grants for some contaminated wells."],
+ "local_src": [["Wisconsin DHS — Drinking Water: Private Wells", "https://dhs.wisconsin.gov/water/private.htm"], ["Wisconsin DNR — Information for private well owners", "https://dnr.wisconsin.gov/topic/wells/homeowners.html"]]
+},
+"wyoming": {
+ "testing": [["Who regulates", "Water quality in private wells is not regulated by the state or federal government; owners are responsible.", "Wyoming DEQ — Know Your Well Day (Mar 13, 2026)", "https://content.govdelivery.com/accounts/WYDEQ/bulletins/40d6888"],
+             ["State lab", "The Wyoming Public Health Laboratory tests water for total coliform and E. coli and accepts samples from private individuals.", "Wyoming Department of Health — Public Health Laboratory water testing", "https://health.wyo.gov/?p=1805"],
+             ["Free PFAS testing", "DEQ’s PFAS in Drinking Water Monitoring Assistance Program offers cost-free support to private well owners near known or suspected PFAS sources.", "Wyoming DEQ — PFAS Monitoring Assistance Program", "https://deq.wyoming.gov/water-quality/emerging-contaminants/pfas-in-drinking-water-monitoring-assistance-program/"]],
+ "records": [["Well permits", "The Wyoming State Engineer’s Office regulates permitting and construction of water wells; a permit is needed before construction.", "Wyoming State Engineer’s Office — Groundwater FAQs", "https://seo.wyo.gov/ground-water/faqs"]],
+ "local": ["Wyoming DEQ cites more than 53,000 private wells in the state and marks March 13 as Know Your Well Day.",
+           "DEQ’s Know Your Well program helps owners choose a lab and understand results."],
+ "local_src": [["Wyoming DEQ — Know Your Well", "https://deq.wyoming.gov/category/deq/water-quality/know-your-well/"], ["Wyoming DEQ — Know Your Well", "https://deq.wyoming.gov/wqd/know-your-well"]]
+},
+"district-of-columbia": {
+ "testing": [],
+ "records": [["Well permits", "DOEE’s Regulatory Review Division reviews permit applications to construct wells on private and public space under 21 DCMR Chapter 18.", "DOEE — Wells and soil borings", "https://doee.dc.gov/node/9782"],
+             ["How to apply", "For private property, start with a soil boring permit through the District’s permitting agency, then apply to DOEE through its Surface and Groundwater System.", "DOEE — Wells and soil borings", "https://doee.dc.gov/am/node/9782"],
+             ["Permit data", "DC publishes a DC Well Permits open dataset of applications reviewed by DOEE.", "Data.gov — DC Well Permits", "https://catalog.data.gov/dataset/dc-well-permits"]],
+ "local": [],
+ "local_src": []
+}
+}

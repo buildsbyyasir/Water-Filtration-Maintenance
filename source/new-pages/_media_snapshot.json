@@ -2122,5 +2122,71 @@
    "t": "photo",
    "text": "Map slot · South Carolina outline from public-domain boundaries · /images/states/state-south-carolina.svg"
   }
+ ],
+ "state-south-dakota.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · South Dakota outline from public-domain boundaries · /images/states/state-south-dakota.svg"
+  }
+ ],
+ "state-tennessee.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Tennessee outline from public-domain boundaries · /images/states/state-tennessee.svg"
+  }
+ ],
+ "state-texas.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Texas outline from public-domain boundaries · /images/states/state-texas.svg"
+  }
+ ],
+ "state-utah.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Utah outline from public-domain boundaries · /images/states/state-utah.svg"
+  }
+ ],
+ "state-vermont.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Vermont outline from public-domain boundaries · /images/states/state-vermont.svg"
+  }
+ ],
+ "state-virginia.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Virginia outline from public-domain boundaries · /images/states/state-virginia.svg"
+  }
+ ],
+ "state-washington.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Washington outline from public-domain boundaries · /images/states/state-washington.svg"
+  }
+ ],
+ "state-west-virginia.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · West Virginia outline from public-domain boundaries · /images/states/state-west-virginia.svg"
+  }
+ ],
+ "state-wisconsin.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Wisconsin outline from public-domain boundaries · /images/states/state-wisconsin.svg"
+  }
+ ],
+ "state-wyoming.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · Wyoming outline from public-domain boundaries · /images/states/state-wyoming.svg"
+  }
+ ],
+ "state-district-of-columbia.dc.html": [
+  {
+   "t": "photo",
+   "text": "Map slot · District of Columbia outline from public-domain boundaries · /images/states/state-district-of-columbia.svg"
+  }
  ]
 }

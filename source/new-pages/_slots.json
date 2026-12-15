@@ -5542,5 +5542,185 @@
   "name": "south-carolina-rural-home-private-well",
   "alt": "Rural home with a private well in a typical South Carolina landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of South Carolina. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-south-dakota.dc.html",
+  "url": "/states/south-dakota",
+  "after": "Private well testing in South Dakota",
+  "kind": "diagram",
+  "name": "south-dakota-private-well-testing-steps",
+  "alt": "How to get a private well tested in South Dakota: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to South Dakota using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-south-dakota.dc.html",
+  "url": "/states/south-dakota",
+  "after": "South Dakota well water: what to know",
+  "kind": "image",
+  "name": "south-dakota-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical South Dakota landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of South Dakota. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-tennessee.dc.html",
+  "url": "/states/tennessee",
+  "after": "Private well testing in Tennessee",
+  "kind": "diagram",
+  "name": "tennessee-private-well-testing-steps",
+  "alt": "How to get a private well tested in Tennessee: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Tennessee using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-tennessee.dc.html",
+  "url": "/states/tennessee",
+  "after": "Tennessee well water: what to know",
+  "kind": "image",
+  "name": "tennessee-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Tennessee landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Tennessee. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-texas.dc.html",
+  "url": "/states/texas",
+  "after": "Private well testing in Texas",
+  "kind": "diagram",
+  "name": "texas-private-well-testing-steps",
+  "alt": "How to get a private well tested in Texas: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Texas using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-texas.dc.html",
+  "url": "/states/texas",
+  "after": "Texas well water: what to know",
+  "kind": "image",
+  "name": "texas-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Texas landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Texas. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-utah.dc.html",
+  "url": "/states/utah",
+  "after": "Private well testing in Utah",
+  "kind": "diagram",
+  "name": "utah-private-well-testing-steps",
+  "alt": "How to get a private well tested in Utah: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Utah using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-utah.dc.html",
+  "url": "/states/utah",
+  "after": "Utah well water: what to know",
+  "kind": "image",
+  "name": "utah-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Utah landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Utah. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-vermont.dc.html",
+  "url": "/states/vermont",
+  "after": "Private well testing in Vermont",
+  "kind": "diagram",
+  "name": "vermont-private-well-testing-steps",
+  "alt": "How to get a private well tested in Vermont: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Vermont using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-vermont.dc.html",
+  "url": "/states/vermont",
+  "after": "Vermont well water: what to know",
+  "kind": "image",
+  "name": "vermont-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Vermont landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Vermont. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-virginia.dc.html",
+  "url": "/states/virginia",
+  "after": "Private well testing in Virginia",
+  "kind": "diagram",
+  "name": "virginia-private-well-testing-steps",
+  "alt": "How to get a private well tested in Virginia: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Virginia using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-virginia.dc.html",
+  "url": "/states/virginia",
+  "after": "Virginia well water: what to know",
+  "kind": "image",
+  "name": "virginia-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Virginia landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Virginia. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-washington.dc.html",
+  "url": "/states/washington",
+  "after": "Private well testing in Washington",
+  "kind": "diagram",
+  "name": "washington-private-well-testing-steps",
+  "alt": "How to get a private well tested in Washington: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Washington using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-washington.dc.html",
+  "url": "/states/washington",
+  "after": "Washington well water: what to know",
+  "kind": "image",
+  "name": "washington-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Washington landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Washington. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-west-virginia.dc.html",
+  "url": "/states/west-virginia",
+  "after": "Private well testing in West Virginia",
+  "kind": "diagram",
+  "name": "west-virginia-private-well-testing-steps",
+  "alt": "How to get a private well tested in West Virginia: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to West Virginia using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-west-virginia.dc.html",
+  "url": "/states/west-virginia",
+  "after": "West Virginia well water: what to know",
+  "kind": "image",
+  "name": "west-virginia-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical West Virginia landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of West Virginia. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-wisconsin.dc.html",
+  "url": "/states/wisconsin",
+  "after": "Private well testing in Wisconsin",
+  "kind": "diagram",
+  "name": "wisconsin-private-well-testing-steps",
+  "alt": "How to get a private well tested in Wisconsin: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Wisconsin using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-wisconsin.dc.html",
+  "url": "/states/wisconsin",
+  "after": "Wisconsin well water: what to know",
+  "kind": "image",
+  "name": "wisconsin-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Wisconsin landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Wisconsin. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-wyoming.dc.html",
+  "url": "/states/wyoming",
+  "after": "Private well testing in Wyoming",
+  "kind": "diagram",
+  "name": "wyoming-private-well-testing-steps",
+  "alt": "How to get a private well tested in Wyoming: who to contact, what is tested, where to send the sample, and what to do with results",
+  "brief": "Step flow specific to Wyoming using only the facts in the testing table on this page (agency names, kit pickup, what is tested). Mobile vertical."
+ },
+ {
+  "page": "state-wyoming.dc.html",
+  "url": "/states/wyoming",
+  "after": "Wyoming well water: what to know",
+  "kind": "image",
+  "name": "wyoming-rural-home-private-well",
+  "alt": "Rural home with a private well in a typical Wyoming landscape",
+  "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Wyoming. No people, no logos, no recognizable addresses."
  }
 ]

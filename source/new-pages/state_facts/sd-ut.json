@@ -1,0 +1,37 @@
+{
+"south-dakota": {
+ "testing": [["New wells", "Under the 1989 Centennial Environmental Protection Act, a water sample must be submitted to the SD Department of Health Laboratory or another approved lab for each new domestic well.", "SD DANR — Well Drilling", "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrilling.aspx"],
+             ["State lab", "The Department of Health’s Environmental Health Laboratory tests water for coliform bacteria, inorganic and organic chemicals and radiochemicals; you need a kit from the Department of Health or a designated location.", "SD DOH — Environmental Testing", "https://doh.sd.gov/laboratory/environmental-testing/"]],
+ "records": [["Well Completion Reports", "SD DANR keeps a searchable database of original Well Completion Reports, with mobile-friendly and map search; drillers were not required to file reports before 1975.", "SD DANR — Well Completion Reports", "https://danr.sd.gov/OfficeOfWater/WaterRights/Databases/WellCompletionReports.aspx"]],
+ "local": ["DANR certifies labs for drinking water analysis in South Dakota and keeps the list of certified labs.",
+           "SDSU Extension explains step by step how to find your well completion report on the DANR site."],
+ "local_src": [["SDSU — Water sample analysis and interpretation", "https://www.sdstate.edu/water-sample-analysis-and-interpretation"], ["SDSU Extension — Finding private well completion reports", "https://extension.sdstate.edu/finding-private-well-completion-reports"]]
+},
+"tennessee": {
+ "testing": [["State requirement", "Tennessee has no requirements for sampling private water supplies; if a lender requires a test, ask it which parameters it needs.", "TDEC — Well Water", "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality/well-water.html"],
+             ["Recommended test", "TDEC’s Division of Water Resources recommends testing private water supplies for bacteria every year.", "Tennessee Department of Health — Private Water Supply", "https://tennessee.gov/health/cedep/environmental/environmental-health-topics/eht/pws.html"],
+             ["Labs", "TDEC keeps a list of commercial labs certified for drinking water analysis.", "TDEC — Certified commercial labs (Aug 2025)", "https://www.tn.gov/content/dam/tn/environment/water/drinking-water-unit/wr_wq_dw_certified-commercial-labs.pdf"]],
+ "records": [["Licensing", "All water well drillers, pump installers and water treatment device installers in Tennessee must be licensed by the state.", "TDEC — Well Water", "https://www.tn.gov/content/tn/environment/program-areas/wr-water-resources/water-quality/well-water.html"]],
+ "local": ["About 10 percent of Tennesseans use a private water supply, usually a well or spring, according to the Tennessee Department of Health.",
+           "TDEC’s Healthy Well Manual notes the state does not periodically test private wells or springs."],
+ "local_src": [["Tennessee Department of Health — Private Water Supply", "https://tennessee.gov/health/cedep/environmental/environmental-health-topics/eht/pws.html"], ["TDEC — Tennessee Healthy Well Manual", "https://www.tennessee.gov/content/dam/tn/environment/water/drinking-water-unit/TnHealthyWell.pdf"]]
+},
+"texas": {
+ "testing": [["Well owner education", "The Texas Well Owner Network (TWON) program serves Texas residents who rely on household wells for drinking water.", "Texas Groundwater Protection Committee — Water Wells", "https://tgpc.state.tx.us/water-wells/"]],
+ "records": [["Well reports since 2003", "Well reports drilled since 2003 are filed electronically in the Submitted Drillers Reports database; you can search by owner, address, driller or drill date.", "TWDB — Locating a Water Well Report", "https://www.twdb.texas.gov/groundwater/data/locwwrep.asp"],
+             ["Older reports", "Paper reports filed before 2003 are in TCEQ’s Water Well Report Viewer.", "TCEQ — Need to find a water-well report?", "https://www.tceq.texas.gov/goto/wells"],
+             ["Licensed drillers", "Registered water well drillers must submit reports for each well; find licensed drillers and pump installers through TDLR.", "Texas Well Owner Network — Resources", "https://twon.tamu.edu/resources/"]],
+ "local": ["TWDB estimates about 1.75 million wells have been drilled in Texas since 1900.",
+           "The Submitted Drillers Reports database holds over 650,000 well reports and over 230,000 plugging reports."],
+ "local_src": [["TWDB — Explanation of the Groundwater Database", "https://www.twdb.texas.gov/groundwater/faq/faqgwdb.asp"], ["Texas Groundwater Protection Committee — Water Wells", "https://tgpc.texas.gov/water-wells"]]
+},
+"utah": {
+ "testing": [["Who regulates", "The EPA and the state of Utah do not regulate or set standards for private wells; owners are responsible.", "USU Extension — Drinking water testing", "https://extension.usu.edu/waterquality/drinkingwater/testing.php"],
+             ["Local rules", "Your local health department may have required or recommended testing for private wells; requirements vary by county.", "USU Extension — Required Well Water Testing by County", "https://extension.usu.edu/waterquality/drinkingwater/required-county-testing.php"],
+             ["State lab", "The Utah Public Health Laboratory’s Environmental Chemistry Program offers private well testing.", "Utah Public Health Laboratory — Private Wells", "https://uphl.utah.gov/environmental-chemistry-program/env_chem_privatewells/"]],
+ "records": [["Well logs", "Licensed drillers must submit a well log to the Division of Water Rights after completing regulated well work; well documents are searchable online.", "Utah Division of Water Rights — Water Well Drilling Information", "https://waterrights.utah.gov/wellinfo/"]],
+ "local": ["Utah’s well rules note that setbacks and water quality testing requirements are generally set by local health departments.",
+           "Utah DEQ says private wells and springs are not regulated by the Division of Drinking Water."],
+ "local_src": [["Utah Division of Water Rights — Rule R655-4", "https://waterrights.utah.gov/rules/R655-4.pdf"], ["Utah DEQ — Consumer information", "https://deq.utah.gov/drinking-water/consumer-information-drinking-water"]]
+}
+}

@@ -1,0 +1,39 @@
+{
+"vermont": {
+ "testing": [["Recommended tests", "The Health Department recommends a total coliform/E. coli test every year, an inorganic chemical test every five years and gross alpha radiation screening every five years (the Vermont Homeowner Testing Package).", "Vermont Department of Health — Testing Drinking Water from Your Private Well (Sept 2023)", "https://healthvermont.gov/sites/default/files/document/env-dw-testing-fact-sheet-spanish.pdf"],
+             ["New wells", "Vermont law requires landowners to test drinking water before using a new drilled, shallow or driven well, spring or other groundwater source.", "Vermont Department of Health — New drilled well testing", "https://www.healthvermont.gov/node/17686"],
+             ["State lab", "Order kits from the Health Department Laboratory or another certified drinking water lab.", "Vermont Department of Health — How to test your private drinking water", "https://www.healthvermont.gov/node/21481"]],
+ "records": [["Rental properties", "The Vermont Rental Housing Health Code requires that rental water supplies be safe; landlords on private wells are advised to test on the Health Department schedule.", "Vermont Department of Health — Laboratory drinking water tests", "https://www.healthvermont.gov/node/654"]],
+ "local": ["CDC, describing a Vermont Department of Health program, notes arsenic, uranium, manganese and radon are common in Vermont groundwater and private well testing is optional.",
+           "The Health Department uses submitted test results to map areas of concern for water contaminants."],
+ "local_src": [["CDC — Outreach to Increase Private Well Testing (Vermont)", "https://cdc.gov/environmental-health-practice/php/gateway/outreach-to-increase-private-well-testing.html"], ["Vermont Department of Health — New drilled well testing", "https://www.healthvermont.gov/environment/drinking-water/new-drilled-well-testing-what-you-need-know"]]
+},
+"virginia": {
+ "testing": [["New wells", "Virginia’s Private Well Regulations (12VAC5-630) require newly constructed wells to be tested for coliform bacteria.", "VDH — Guidance on testing your private well water", "https://www.vdh.virginia.gov/environmental-health/onsite-sewage-water-services-updated/organizations/private-well-water-information/guidance-on-testing-your-private-well-water/"],
+             ["After that", "VDH does not test private wells and has no authority to require ongoing testing; the owner is responsible.", "VDH — Private Well Program", "https://www.vdh.virginia.gov/environmental-health/onsite-sewage-water-services-updated/private-well-program/"],
+             ["Low-cost clinics", "The Virginia Household Water Quality Program, run by Virginia Cooperative Extension, holds low-cost drinking water clinics around the state.", "VDH — Guidance on testing your private well water", "https://www.vdh.virginia.gov/environmental-health/onsite-sewage-water-services-updated/organizations/private-well-water-information/guidance-on-testing-your-private-well-water/"]],
+ "records": [["Home sales", "Virginia’s regulations do not require a well inspection or water testing for a property transfer; lenders or localities may.", "VDH — Real estate FAQs", "https://vdh.virginia.gov/environmental-health/?p=4871"],
+             ["Labs", "Commercial labs are accredited under the Virginia Environmental Laboratory Accreditation Program (VELAP).", "VDH — Private well testing guidance", "https://www.vdh.virginia.gov/environmental-health/?p=4826"]],
+ "local": ["VDH says the majority of households in 60 of Virginia’s 95 counties rely on private water supplies.",
+           "VDH recommends PFAS testing for private wells near a known PFAS source or near supplies where PFAS have been found."],
+ "local_src": [["VDH — Private Well Water Information", "https://www.vdh.virginia.gov/environmental-health/onsite-water/private-well-water/"], ["VDH — PFAS and private wells", "https://www.vdh.virginia.gov/environmental-health/?p=15314"]]
+},
+"washington": {
+ "testing": [["Recommended tests", "The Department of Health recommends testing private wells every year for coliform bacteria and nitrate.", "WA Department of Ecology — Testing drinking water", "https://ecology.wa.gov/water-shorelines/water-supply/wells/testing-drinking-water"],
+             ["Home sales", "In most counties, the county health or planning department or the lender may require water sampling results when a home with a private well is sold.", "WA Department of Ecology — Testing drinking water", "https://ecology.wa.gov/water-shorelines/water-supply/wells/testing-drinking-water"],
+             ["Local services", "Some counties offer water testing through local health departments and districts.", "WA Department of Ecology — Testing drinking water", "https://ecology.wa.gov/Water-Shorelines/Water-supply/Wells/Testing-drinking-water"]],
+ "records": [["Well Report Viewer", "Drillers must file a well report with Ecology within 30 days; Ecology’s Well Report Viewer lets anyone search by map or text.", "WA Ecology — Well Report Viewer fact sheet", "https://apps.ecology.wa.gov/publications/documents/0311012.pdf"]],
+ "local": ["Ecology notes PFAS testing for private wells costs around $300–$600, and the Department of Health may have funding to help through its Alternative Drinking Water program.",
+           "Fewer than 10% of well reports include a tax parcel number, so search by other details if parcel search fails."],
+ "local_src": [["WA Ecology — Sites with PFAS in drinking water", "https://ecology.wa.gov/spills-cleanup/contamination-cleanup/cleanup-sites/sites-with-pfas-in-drinking-water"], ["WA Ecology — Well report text search", "https://appswr.ecology.wa.gov/waterresources/map/WCLSWebMap/textsearch.aspx"]]
+},
+"west-virginia": {
+ "testing": [["Start local", "Private citizens needing well water tested should first contact their local county health department, so a sanitarian can collect the sample and check the well.", "WV Office of Laboratory Services — Environmental Microbiology", "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"],
+             ["Initial tests", "The state lab suggests an initial set of tests: total coliform, regulated metals and combined nitrate + nitrite.", "WV Office of Laboratory Services — Environmental Chemistry", "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx"],
+             ["Fees", "State lab service fees are set in rule 64CSR51 (effective Apr 28, 2024).", "WV OLS — Water sample submission form (Apr 2026)", "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf"]],
+ "records": [["Well permits", "You must get a permit from your local health department before drilling, modifying or abandoning a well; rules are in 64 CSR 19 and 64 CSR 46.", "WV OEHS — Individual Water Supplies", "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"]],
+ "local": ["West Virginia’s Office of Laboratory Services certifies drinking water labs and publishes a list several times a year.",
+           "State-lab sample containers must be returned to the Office of Laboratory Services and cannot be sent to another lab."],
+ "local_src": [["WV OEHS — Water quality laboratories certified in WV", "https://oehs.wvdhhr.org/eed/certification-training/water-quality-laboratories-certified-in-wv/"], ["WV OLS — Environmental Microbiology", "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"]]
+}
+}
