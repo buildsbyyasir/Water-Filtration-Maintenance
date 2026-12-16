@@ -15855,7 +15855,7 @@
    },
    {
     "t": "p",
-    "text": "Repairs range from a cartridge change to a new PRV, pressure tank, pump or repiping. A dated, sourced cost range will appear here once verified; compare itemized written quotes in the meantime."
+    "text": "Repairs range from a cartridge change to a new PRV, pressure tank, pump or repiping. Costs vary widely with the part involved, so compare itemized written quotes."
    },
    {
     "t": "cta",
@@ -28885,7 +28885,7 @@
     "t": "callout",
     "tone": "info",
     "title": "Cost:",
-    "text": "tank and installation cost ranges will appear here only with dated, sourced data; compare itemized quotes."
+    "text": "tank and installation costs vary by material, size, region and site work; compare itemized quotes."
    }
   ],
   "faq": [
