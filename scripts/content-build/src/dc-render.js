@@ -123,6 +123,7 @@
       if (lk === 'value' && tag === 'textarea') { ctx = Object.assign({}, ctx, { taVal: String(val) }); continue; }
       if ((lk === 'href' || (lk === 'value' && /\.dc\.html/.test(String(val)))) && this.opts.link) val = this.opts.link(String(val));
       if ((lk === 'src' || lk === 'srcset') && this.opts.src) val = this.opts.src(String(val));
+      if (lk === 'href' && this.opts.src && String(val).indexOf('/_blob/') === 0) val = this.opts.src(String(val));
       if (BOOL[lk] && (val === '' || val === 'true')) { attrs += ' ' + k2; continue; }
       if (BOOL[lk] && val === 'false') continue;
       attrs += ' ' + k2 + '="' + escA(val) + '"';

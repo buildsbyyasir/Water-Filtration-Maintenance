@@ -109,7 +109,7 @@ export function attrs(tag: string, list: Attr[], s: Scope, ctx: Ctx): { props: R
     if (lk === 'value' && tag === 'textarea') { props.defaultValue = String(v); continue; }
     let sv = String(v);
     if ((lk === 'href' || (lk === 'value' && /\.dc\.html/.test(sv)))) sv = link(sv);
-    if (lk === 'src' || lk === 'srcset') sv = src(sv);
+    if (lk === 'src' || lk === 'srcset' || (lk === 'href' && sv.startsWith('/_blob/'))) sv = src(sv);
     if (BOOL.has(lk) && (sv === '' || sv === 'true')) { props[boolProp(tag, lk)] = true; continue; }
     if (BOOL.has(lk) && sv === 'false') continue;
     if (lk === 'style') { props.style = css(sv); continue; }
