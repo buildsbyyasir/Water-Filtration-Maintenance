@@ -70,7 +70,7 @@ CHARTS = {
            ('US EPA · maintenance visit', 250, 500)],
      sources='HomeAdvisor; This Old House; Angi; US EPA'),
  'septic-tank-replacement-cost': dict(
-     title='Septic tank replacement and repair cost',
+     title='Septic tank repair and replacement cost',
      rows=[('Modernize · new tank installed (2026)', 3000, 10000), ('Angi · tank + drain field', 2000, 20000),
            ('US EPA · conventional system', 5000, 15000), ('Fixr · typical repair', 750, 3000), ('Angi · repairs', 165, 6500)],
      sources='Modernize; Angi; US EPA; Fixr'),
@@ -466,10 +466,10 @@ PAGES = [
 
  # 6 ─────────────────────────────── Septic tank replacement and repair
  page(SEPTIC, file='cost-septic-tank-replacement.dc.html', url='/costs/septic-tank-replacement-cost',
-      title='Septic Tank Replacement & Repair Cost (2026): By Part',
-      desc='A new septic tank costs about $3,000–$10,000; tank plus drain field $2,000–$20,000. Repairs run from $150 (lid) to $4,250 (lateral line).',
+      title='Septic Tank Repair & Replacement Cost (2026): By Part and Problem',
+      desc='Septic repairs run from $150 (lid) to $4,250 (lateral line); a backup typically $250–$1,000. A new tank costs about $3,000–$10,000. Costs by part, problem and material.',
       keyword='septic tank replacement cost', crumb='Septic tank replacement cost',
-      h1='Septic Tank Replacement and Repair Cost: Tank, Parts and Full System',
+      h1='Septic Tank Repair and Replacement Cost: By Part, Problem and Full System',
       lead='A failing septic system does not always need a new tank. Many problems are a single part — a baffle, effluent filter, pump or distribution box. Knowing which part failed is the difference between a few hundred dollars and a full replacement.',
       answer='A new septic tank costs about $3,000 to $10,000 installed (Modernize, 2026), and replacing the tank and drain field together runs $2,000 to $20,000 in Angi’s data. US EPA puts repair or replacement of a malfunctioning conventional system at $5,000 to $15,000. Most single-part repairs cost far less — Fixr’s typical repair range is $750 to $3,000.',
       blocks=[

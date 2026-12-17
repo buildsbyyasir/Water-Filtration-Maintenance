@@ -95,8 +95,13 @@ TOOLS = {
 
  'tool-septic-pumping.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A 1,000-gallon tank with 4 people has an occupancy ratio of 4 ÷ (1,000 ÷ 1,000) = 4, which falls in the 2–3 year planning band. With a garbage disposal, the band shortens to 1–2 years.']),
-   G('What really sets the schedule', items=['Measured sludge and scum depth at inspection.', 'Water use and leaks.', 'What goes down the drains.', 'System type and local rules.'])],
-  faq=[Q('How often should a 1,000-gallon septic tank be pumped?', 'EPA says typically every three to five years; heavy use can need it sooner. Inspection decides.')]),
+   G('What really sets the schedule', items=['Measured sludge and scum depth at inspection.', 'Water use and leaks.', 'What goes down the drains.', 'System type and local rules.']),
+   G('Cross-check with a university table', ['New Mexico State University Extension publishes estimated pumping intervals for year-round homes. For a 1,000-gallon tank it lists 12 years for 1 person, 6 for 2, 4 for 3, 3 for 4 and 2 for 5. For a 1,500-gallon tank: 19, 9, 6, 4 and 3 years. NMSU adds that a garbage disposal means pumping more often. If this calculator and the table disagree for your home, use the shorter interval until a pumper has measured your tank.']),
+   G('Turn the estimate into a measured schedule', items=['At the next pumping, ask the company to record scum and sludge depth and the gallons removed.', 'Keep every receipt — Oregon State University Extension recommends pumping records to set the next interval.', 'If the tank was far from full, stretch the next interval; if it was near full, shorten it.', 'Remember that pumping is not an inspection; baffles, filter and drain field need checking too.']),
+   G('Timing the visit', items=['Avoid pumping while the yard is flooded or waterlogged — EPA warns silt can enter the tank and a nearly empty tank can float in saturated soil.', 'Many people schedule before winter so frozen ground does not get in the way of an emergency call.'])],
+  faq=[Q('How often should a 1,000-gallon septic tank be pumped?', 'EPA says typically every three to five years; heavy use can need it sooner. Inspection decides.'),
+       Q('How often does a family of four need to pump a 1,000-gallon tank?', 'NMSU Extension estimates about every 3 years for year-round use, sooner with a garbage disposal.'),
+       Q('Can I pump my septic tank after a flood?', 'Wait until the soil dries. EPA warns that pumping in saturated soil can let silt in and float the tank.')]),
 
  'tool-septic-size.dc.html': dict(guide=[
    G('How sizing works', ['Codes start from bedrooms because they predict how many people a home can hold. The calculator multiplies bedrooms by a flow per bedroom, then applies detention time and compares the result with the code minimum.']),

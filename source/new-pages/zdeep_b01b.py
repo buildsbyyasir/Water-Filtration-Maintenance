@@ -237,7 +237,7 @@ REWRITE = {
        Q('What does a distribution box do?', 'It splits effluent evenly between drain field trenches; if it tilts, one trench gets overloaded.')],
   sources=['US EPA — Types of septic systems; SepticSmart homeowner guide', 'Fixr — septic tank repair cost, ' + C, 'HomeAdvisor — septic tank repair cost, ' + C],
   tools=[L('Septic tank size calculator', 'tool-septic-size.dc.html'), L('Septic drain field calculator', 'tool-drain-field.dc.html')],
-  guides=[L('Septic tank replacement and repair cost', 'cost-septic-tank-replacement.dc.html'), L('Baffles and effluent filters', 'sep-effluent-filter.dc.html'),
+  guides=[L('Septic tank repair and replacement cost', 'cost-septic-tank-replacement.dc.html'), L('Baffles and effluent filters', 'sep-effluent-filter.dc.html'),
           L('Septic risers and lids', 'sep-risers-lids.dc.html'), L('Concrete vs plastic vs fiberglass tanks', 'sep-tank-materials.dc.html'), L('Drain fields and leach fields', 'sep-drain-field-anatomy.dc.html')]),
 
  # ─────────────────────────────────────────────── 13. Sewer line cleaning (49,500)

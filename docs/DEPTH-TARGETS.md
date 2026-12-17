@@ -35,3 +35,19 @@ Semrush API units were exhausted, so results came from web search plus page fetc
 | /maintenance/french-drains | 980 | 1,355 | Angi ~1,100 |
 | /tools/well-water-testing-planner | 440 | 878 | CDC ~1,100 |
 | /products/septic-components | 885 | 1,255 | Penn State, VDH, This Old House |
+
+## Batch 3 (Dec 17, 2026)
+
+Rule followed: add only what people searching the keyword look for and the page did not yet answer.
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /costs/septic-tank-replacement-cost (now "Septic Tank Repair & Replacement Cost") | 879 | 1,585 | Cost by problem, by material, labor/emergency fees, repair-or-replace |
+| /problems/water-softener-problems | 1,034 | 1,520 | Repair or replace, service-call cost, who to call |
+| /well-water/well-pump-repair-or-replace | 923 | 1,384 | Cost by pump type, licensing, test water after repair |
+| /septic/emergency-septic-pumping | 958 | 1,243 | EPA: do not pump in saturated soil; emergency premium |
+| /maintenance/sewer-line-replacement | 956 | 1,353 | Cost by length and location, timeline, insurance |
+| /tools/septic-pumping-frequency-calculator | 424 | 692 | Cross-check with NMSU table, measured schedule |
+
+No new "septic tank repair cost" page: the existing septic repair and replacement cost page already
+covers that search, so it was retitled and expanded instead of creating a competing page.
