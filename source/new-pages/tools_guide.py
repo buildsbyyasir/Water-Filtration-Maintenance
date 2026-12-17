@@ -80,9 +80,12 @@ TOOLS = {
 
  'tool-iron-filter.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A 10-inch tank has a bed area of π × (10 ÷ 12)² ÷ 4 ≈ 0.55 ft². If the media maker lists a service rate of 5 gpm/ft², the tank serves about 0.55 × 5 ≈ 2.7 gpm — check that against your peak flow. Use the media’s published rates, not this example.']),
-   G('Why backwash flow matters', ['Backwashing filters need a strong flow to lift and clean the bed. If your well cannot supply the required backwash rate, the filter will foul — a common reason iron filters fail.'])],
+   G('Why backwash flow matters', ['Backwashing filters need a strong flow to lift and clean the bed. If your well cannot supply the required backwash rate, the filter will foul — a common reason iron filters fail.']),
+   G('Published figures for one common media (Birm)', ['Clack’s data sheet for Birm lists a service flow of 3.5 – 5 gpm per square foot, a backwash rate of 10 – 12 gpm per square foot, a bed depth of 30 – 36 inches and freeboard of at least 50% of bed depth. One distributor’s sizing table for a 10 × 54 inch tank with 1.5 ft³ of Birm shows a recommended service flow of about 1.9 gpm and a backwash flow of 4.5 gpm at 40 °F. Notice that backwash flow is more than twice the service flow — size from the backwash number your well can actually deliver.']),
+   G('Which method fits your test result', ['Extension guides give rough ranges for combined iron and manganese:'], items=['Water softener: dissolved iron under 5 mg/L, pH above 6.7 and hardness 3 – 20 gpg (Penn State).', 'Phosphate feed: up to 3 mg/L combined; it keeps iron dissolved rather than removing it (Virginia Extension).', 'Oxidizing filter: up to about 15 mg/L combined (Virginia Extension; Connecticut DPH).', 'Oxidation followed by filtration: the most effective option above 10 mg/L combined (Penn State).'])],
   faq=[Q('What size iron filter do I need?', 'One whose bed area meets your peak flow at the media’s service rate, with backwash flow your well can supply.'),
-       Q('Do I need a lab test first?', 'Yes — iron, manganese, hydrogen sulfide and pH all change which media works.')]),
+       Q('Do I need a lab test first?', 'Yes — iron, manganese, hydrogen sulfide and pH all change which media works.'),
+       Q('How much backwash flow does an iron filter need?', 'It depends on the media and tank size. For Birm, Clack lists 10 – 12 gpm per square foot of bed area — often more than twice the service flow.')]),
 
  'tool-lifecycle.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A $200 system with $50 installation and two $60 cartridge sets a year costs 250 + (120 × 5) = $850 over five years. Divide by the gallons you treat to get cost per gallon.']),
@@ -165,8 +168,11 @@ TOOLS = {
 
  'tool-well-cost.dc.html': dict(guide=[
    G('How to use the estimate', items=['Get per-foot rates and fixed prices from written quotes.', 'Enter the depth range the driller expects.', 'Add pump, tank, permit and water test lines.', 'Compare quotes on the same items.']),
-   G('Why totals vary', ['Depth, geology, casing length and pump size drive most of the cost. A dry or low-yield hole can change the plan, so ask each driller how they handle it.'])],
-  faq=[Q('Does this calculator know well prices in my area?', 'No — it adds up the rates you enter. Use local written quotes or our sourced well drilling cost guide.')]),
+   G('Why totals vary', ['Depth, geology, casing length and pump size drive most of the cost. A dry or low-yield hole can change the plan, so ask each driller how they handle it.']),
+   G('Published per-foot figures to sanity-check quotes (checked Dec 17, 2026)', items=['Angi: residential wells about $25 – $65 per foot; average total about $5,500, ranging from about $1,800 to $24,500.', 'HomeGuide: $15 – $25 per foot for drilling alone, $25 – $61 per foot for a complete installation; average total $3,750 – $15,300.', 'HomeAdvisor: casing alone for a 100-ft well about $3,550 with 4-inch PVC or $6,120 with 6-inch steel.'], ),
+   G('Questions to ask every driller', items=['Is the per-foot price for drilling only, or does it include casing, grout and the well cap?', 'What do you charge if you hit rock, and at what depth do you expect it?', 'What happens and what do I pay if the hole is dry or low-yield?', 'Who pulls the permit and files the well log with the state?', 'Is a water test included at the end?'])],
+  faq=[Q('Does this calculator know well prices in my area?', 'No — it adds up the rates you enter. Use local written quotes or our sourced well drilling cost guide.'),
+       Q('How much does it cost per foot to drill a well?', 'Angi lists about $25 to $65 per foot for residential wells (checked Dec 17, 2026); HomeGuide lists $15 to $25 per foot for drilling alone.')]),
 
  'tool-well-pump.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Pumping water level 100 ft + 10 ft rise to the tank + 15 ft friction + 50 psi × 2.31 (115.5 ft) gives total dynamic head ≈ 240.5 ft. At 10 GPM, water horsepower = 10 × 240.5 ÷ 3,960 ≈ 0.61 hp before efficiency.']),

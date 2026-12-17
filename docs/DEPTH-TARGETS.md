@@ -274,3 +274,10 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | Softener lifespan | 409 → 669 | Repair, resin, service and replacement costs, 50% rule, making it last |
 | Commercial water treatment | 463 → 760 | FDA Food Code air gap, backflow and service-record rules, ice machine drains, service log |
 | Annual well inspection | 377 → 652 | NGWA checkup contents, testing frequency by agency (Penn State, Michigan, CDC, NGWA) |
+
+## Batch 23 (Dec 17, 2026) — 30 pages in one batch (user asked for 30 per batch)
+
+| Page | Before → After |
+|---|---|
+
+Additions: sourced costs (Angi, HomeGuide, Fixr, Modernize; checked Dec 17, 2026), state code examples (well casing, flowing wells, holding/permits, booster cutoffs), utility guidance (discolored water), certification limits (NSF PFAS, WaterSense RO), manufacturer data clearly labelled (Amtrol, Clack Birm, KDF).
