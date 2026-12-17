@@ -184,3 +184,14 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | Clearly Filtered | 616 → 964 | Certification status as of Dec 17, 2026, cost-per-gallon method, how to check claims |
 | Reverse osmosis buying guide | 665 → 1,045 | Reading a real data sheet, what NSF/ANSI 58 proves, WaterSense line |
 | Under-sink carbon filters | 554 → 887 | PFAS claims (NSF/ANSI 53, P473 history, 20 ppt rule), capacity vs time, flow |
+
+## Batch 15 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Countertop filters | 431 → 757 | Faucet fit (pull-down limits), CDC guidance on cysts and bacteria |
+| Rainwater filtration | 445 → 808 | TWDB yield rules and our annual arithmetic, roof material, upkeep |
+| Unclog a sink | 548 → 817 | Grease as main cause (utility sources), when to call a plumber |
+| Plumbing cleanouts | 526 → 806 | Cleanout install cost, why it pays off, cleanout vs sewer cleaning |
+| Toilet flanges | 529 → 828 | Repair cost, always new seal, repair vs replace table |
+| High-efficiency water heaters | 569 → 974 | 25C credit ended (IRS), ENERGY STAR criteria, savings table; corrected old tax-credit line |
