@@ -241,3 +241,14 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | Buying a septic tank | 500 → 829 | Tank-only prices, labor share, code requirements, supplier questions |
 | Plastic and steel water tanks | 486 → 805 | NSF/ANSI 61 potable listing, reading a tank listing, placement and weight |
 | Emergency water storage | 466 → 752 | Bleach amounts for containers and water, shelf life, pets |
+
+## Batch 20 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Water softener benefits | 486 → 904 | What the research shows (Battelle, labelled industry-funded; SWET eczema trial), sodium for low-sodium diets, hard water and health |
+| How to treat hard water | 481 → 870 | USGS hardness classes with gpg conversion, ASU/WateReuse test of salt-free and magnetic devices, decision path |
+| Home water testers | 490 → 837 | Lead test kit limits (ES&T 2021), using a TDS meter, RO rejection arithmetic, strip and drop-kit technique |
+| Water pH | 463 → 766 | Neutralizer vs soda ash comparison, chemical feed warning, order of treatment |
+| Consumer Confidence Report | 413 → 701 | 2027 rule changes (twice-yearly for 10,000+), how to find yours, five-minute read |
+| Iron and sulfur removal | 439 → 809 | Method by concentration (Penn State, Virginia, CT), rotten-egg source table, venting warning |
