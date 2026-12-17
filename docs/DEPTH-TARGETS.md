@@ -219,3 +219,14 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | Rent vs buy softener | 545 → 839 | Purchase costs (Angi 2026), 5/10-year rent arithmetic, rental contract checks |
 | Shower softeners | 422 → 750 | What NSF/ANSI 177 tests (chloramine caveat), SWET eczema trial |
 | Signs of hard water | 452 → 757 | USGS regional patterns, soap chemistry, look-alike stains table |
+
+## Batch 18 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Gravity filters | 445 → 775 | EPA Berkey stop-sale orders (FIFRA, silver) and court status, CDC germ guidance |
+| Faucet-mount filters | 410 → 687 | Real data sheet (PUR), indicator battery note, lead certification pair |
+| Inline filters | 391 → 670 | Refrigerator pressure requirements (GE, Whirlpool, KitchenAid), cup test, stacking filters |
+| Alkaline water | 406 → 674 | EPA pH guideline, Massachusetts high-pH effects, low pH as the bigger home issue |
+| Sewer backup | 623 → 930 | Insurance endorsement (MN Commerce), backwater valves, who to call table |
+| Brita vs PUR | 556 → 843 | Who certified what, OB03 comparison caveat, cost-per-gallon method |
