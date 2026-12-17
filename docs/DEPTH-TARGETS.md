@@ -461,3 +461,38 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /tools/septic-tank-size-calculator | 592 | 717 |
 | /tools/water-hardness-map | 596 | 739 |
 | /tools/peak-flow-rate-calculator | 611 | 717 |
+
+## Batch 29 (Dec 17, 2026) — 30 content pages
+
+| URL | Before | After |
+|---|---|---|
+| /water-quality/tannins-in-water | 559 | 749 |
+| /water-filtration/brine-tank-maintenance | 566 | 759 |
+| /water-quality/chlorine-and-chloramine | 569 | 754 |
+| /water-filtration/acid-neutralizer | 572 | 742 |
+| /problems/coliform-e-coli-positive | 580 | 748 |
+| /problems/well-pump-problems | 581 | 747 |
+| /water-quality/ph-alkalinity-langelier-index | 581 | 745 |
+| /water-filtration/replace-filter-cartridges | 584 | 758 |
+| /septic/how-to-choose-a-septic-company | 602 | 743 |
+| /water-quality/turbidity | 607 | 732 |
+| /water-filtration/water-softener-regeneration-settings | 615 | 760 |
+| /water-filtration/bath-and-bathtub-filters | 616 | 751 |
+| /water-filtration/water-softener-maintenance-and-service | 616 | 734 |
+| /water-filtration/sand-filters | 617 | 778 |
+| /water-filtration/microplastics-water-filters | 618 | 742 |
+| /water-quality/how-to-test-iron-in-water | 618 | 776 |
+| /water-quality/manganese-in-water | 619 | 785 |
+| /water-filtration/birm-filter-media | 620 | 763 |
+| /water-filtration/countertop-reverse-osmosis | 622 | 730 |
+| /maintenance/yard-and-storm-drains | 624 | 784 |
+| /well-water/constant-pressure-vfd-systems | 633 | 785 |
+| /well-water/artesian-wells | 634 | 788 |
+| /water-filtration/ro-membrane-and-tank-replacement | 635 | 760 |
+| /treatment/sediment-filtration | 636 | 781 |
+| /water-filtration/water-softener-parts | 636 | 786 |
+| /water-quality/how-to-test-chlorine-in-water | 638 | 766 |
+| /water-filtration/kdf-filter-media | 639 | 751 |
+| /water-filtration/ro-water-for-aquariums | 641 | 753 |
+| /maintenance/hot-water-recirculation-pumps | 642 | 776 |
+| /septic/septic-permits-and-diy-installation | 644 | 807 |
