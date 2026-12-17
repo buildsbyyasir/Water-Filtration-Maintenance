@@ -496,3 +496,38 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /water-filtration/ro-water-for-aquariums | 641 | 753 |
 | /maintenance/hot-water-recirculation-pumps | 642 | 776 |
 | /septic/septic-permits-and-diy-installation | 644 | 807 |
+
+## Batch 30 (Dec 17, 2026) — 30 content pages
+
+| URL | Before | After |
+|---|---|---|
+| /water-filtration/water-filters-for-apartments | 644 | 787 |
+| /septic/rv-septic-systems | 645 | 784 |
+| /treatment/uv-disinfection | 650 | 825 |
+| /septic/two-compartment-tanks-and-effluent-filters | 651 | 827 |
+| /well-water/annual-well-inspection-checklist | 652 | 785 |
+| /water-quality/surface-water-vs-groundwater | 655 | 824 |
+| /maintenance/basement-toilet-and-laundry-pumps | 657 | 804 |
+| /maintenance/sewer-bills-and-sewer-charges | 658 | 833 |
+| /septic/septic-tank-additives-treatment | 664 | 785 |
+| /water-filtration/water-softeners-for-iron-and-manganese | 664 | 796 |
+| /septic/drain-field-failure | 667 | 822 |
+| /water-filtration/how-long-does-a-water-softener-last | 669 | 782 |
+| /maintenance/unclog-tub-and-bathroom-sink-drains | 670 | 748 |
+| /water-filtration/inline-water-filters | 670 | 792 |
+| /water-quality/alkaline-and-ionized-water | 674 | 784 |
+| /maintenance/water-heater-maintenance-hard-water | 676 | 815 |
+| /water-filtration/filter-housing-sizes | 683 | 807 |
+| /water-quality/purified-vs-tap-water | 684 | 804 |
+| /water-filtration/faucet-mount-water-filters | 687 | 802 |
+| /water-quality/radon-and-vocs-in-well-water | 687 | 829 |
+| /maintenance/leaking-pipes | 688 | 803 |
+| /problems/yellow-water | 690 | 797 |
+| /septic/how-long-does-a-septic-system-last | 692 | 799 |
+| /well-water/submersible-vs-jet-pumps | 692 | 795 |
+| /water-filtration/water-softener-resin | 700 | 821 |
+| /well-water/air-in-water-lines | 700 | 819 |
+| /water-quality/consumer-confidence-report | 701 | 794 |
+| /water-filtration/pfas-filters | 702 | 850 |
+| /well-water/well-cap-and-wellhead-protection | 707 | 820 |
+| /maintenance/water-pressure-booster-pumps | 719 | 832 |
