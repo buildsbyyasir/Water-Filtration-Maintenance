@@ -49,9 +49,14 @@ TOOLS = {
 
  'tool-filter-interval.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A cartridge rated 300 gallons for 3 people using about 1 gallon each per day lasts 300 ÷ 3 = 100 days by capacity. If the maker also says 6 months maximum (about 182 days), replace at the smaller number: 100 days.']),
-   G('Replace sooner if', items=['Flow drops noticeably.', 'Taste or odor returns.', 'The housing sat unused for weeks.', 'Your water has high sediment.'])],
+   G('Replace sooner if', items=['Flow drops noticeably.', 'Taste or odor returns.', 'The housing sat unused for weeks.', 'Your water has high sediment.']),
+   G('Why an old filter is a problem', ['NSF, the standards body that certifies water filters, warns that filters left in too long lose their benefit and can become hosts for bacteria and other microorganisms. Slower flow from the tap is one clue; otherwise a full filter is hard to notice, so follow the maker’s schedule rather than waiting for a change in taste.']),
+   G('Published intervals, for reference', items=['Brita Standard pitcher filter: 40 gallons, about 2 months (Brita FAQ).', 'Brita Elite pitcher filter: 120 gallons, about 6 months (Brita FAQ).', 'Brita faucet filters: 100 gallons, about 4 months (Brita FAQ).', 'Everything else: the gallons and months printed on your cartridge or in its manual. Enter those numbers in the calculator above.']),
+   G('Before you buy a filter', ['NSF suggests checking how many gallons a cartridge is rated for and what replacements cost before you choose a system. A cheap housing with short-lived cartridges can cost more each year than a pricier one with long-life cartridges.'])],
   faq=[Q('Should I change filters by time or gallons?', 'Whichever comes first, as the manufacturer states.'),
-       Q('Does a filter keep working after its rated capacity?', 'It may still pass water, but certified reduction claims only apply up to the rated capacity.')]),
+       Q('Does a filter keep working after its rated capacity?', 'It may still pass water, but certified reduction claims only apply up to the rated capacity.'),
+       Q('Can bacteria grow in an old water filter?', 'Yes. NSF warns that filters not changed on schedule can host bacteria and other microorganisms.'),
+       Q('How do I know my filter is used up?', 'Slower flow is one clue, and some systems have indicator lights. The safest guide is the gallon and time rating from the maker.')]),
 
  'tool-hardness-converter.dc.html': dict(guide=[
    G('Quick conversions', items=['1 grain per gallon (gpg) ≈ 17.1 mg/L as calcium carbonate.', 'mg/L and ppm are treated as equal for drinking water.', 'Example (our arithmetic): 171 mg/L ÷ 17.1 = 10 gpg.']),

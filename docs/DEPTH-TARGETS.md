@@ -140,3 +140,14 @@ and does not take a side.
 | Well water filtration | 569 → 942 | Bacteria gap, retesting, upkeep by stage, buyer questions |
 
 Pitchers and risers stay below the how-to target on purpose: the remaining gaps would need product testing or local code text we don't have.
+
+## Batch 11 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Water heater expansion tanks | 658 → 1,061 | Cost (Angi, HomeGuide), lifespan and failure signs, tank vs T&P vs PRV |
+| Dry wells | 595 → 963 | Cost by source and material, soil test and permit cost, signs of failure, safety note |
+| Filter replacement calculator (tool) | 413 → 648 | NSF on old filters, published Brita intervals, buying tip |
+| Ion-exchange softening | 521 → 948 | EPA WaterSense softener guidance (May 2026), NSF/ANSI 44 efficiency, salt arithmetic, timer vs demand |
+| Under-sink RO | 518 → 875 | Drain ratio, WaterSense RO spec (Nov 2024), our drain arithmetic, spec-sheet checklist |
+| Pressure tanks (buying guide) | 514 → 978 | Replacement cost, lifespan and signs, failure causes, replacement checklist |
