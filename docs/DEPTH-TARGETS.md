@@ -62,3 +62,18 @@ covers that search, so it was retitled and expanded instead of creating a compet
 | /well-water/pressure-tanks | 852 | 1,351 | Tank tee parts, galvanized tanks, sizing rules, lifespan, pressure vs expansion vs cistern |
 | /well-water/water-pressure-gauge | 741 | 1,155 | Hose-bib test (city and well), leak test, high-pressure limit (IPC 80 psi) |
 | /well-water/low-yield-well-solutions | 707 | 1,274 | Yield definition, NY DOH storage table by bedrooms, cistern water safety |
+
+## Batch 5 (Dec 17, 2026)
+
+Definition-type topics (watershed, DI water, cesspool) are answered well by government and
+encyclopedia pages of roughly 500–1,500 words, so these were brought to about 950–1,200 with facts
+searchers ask about — not stretched further.
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /maintenance/drain-cleaning-services | 670 | 1,211 | Cost by drain and method, after-hours pricing, ways to save |
+| /septic/cesspools | 524 | 1,112 | Why "cesspool" means different things, Hawaii Act 125 facts, conversion cost |
+| /treatment/deionized-water | 445 | 964 | Resistivity table, why DI reads pH ~5, is it safe to drink, where it is used |
+| /water-filtration/emergency-and-backcountry-water-purification | 683 | 1,203 | CDC storage rules, what "emergency RO" can't do, flooded wells |
+| /maintenance/utility-transfer-and-trash-pumps | 487 | 960 | Utility vs sump, semi-trash vs full trash, priming and air lock |
+| /water-quality/what-is-a-watershed | 488 | 964 | Watershed vs basin vs catchment, 17.4 million gallons per inch per sq mi, HUC codes, land use |
