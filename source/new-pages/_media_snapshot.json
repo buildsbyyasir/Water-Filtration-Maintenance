@@ -2214,5 +2214,13 @@
    "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
    "caption": "Drain field design is often the largest cost driver."
   }
+ ],
+ "cost-well-pump.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/76c49869dde684c237e824c7f0628c8a",
+   "alt": "Cross-section of a drilled private well: sanitary cap above grade, casing with grout seal, pitless adapter below the frost line, drop pipe, submersible pump below the static water level, and a screen or open borehole in the aquifer.",
+   "caption": "Pump depth and pipe length drive labor and materials."
+  }
  ]
 }

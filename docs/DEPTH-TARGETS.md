@@ -77,3 +77,17 @@ searchers ask about — not stretched further.
 | /water-filtration/emergency-and-backcountry-water-purification | 683 | 1,203 | CDC storage rules, what "emergency RO" can't do, flooded wells |
 | /maintenance/utility-transfer-and-trash-pumps | 487 | 960 | Utility vs sump, semi-trash vs full trash, priming and air lock |
 | /water-quality/what-is-a-watershed | 488 | 964 | Watershed vs basin vs catchment, 17.4 million gallons per inch per sq mi, HUC codes, land use |
+
+## Batch 6 (Dec 17, 2026)
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /water-filtration/refrigerator-water-filters | 414 | 1,000 | GE's own replacement rules, bypass plug, counterfeit test results (AHAM, CBP), how to avoid fakes |
+| /water-filtration/refrigerator-water-filter-by-brand | 643 | 1,073 | What GE documents, what GE/Samsung/Whirlpool say about non-genuine filters, finding the model number |
+| /products/brands/aquasana | 581 | 1,204 | HealthShield PFAS claims, Rhino manual details, install limits, warranty terms, cost |
+| /water-quality/water-test-kits-vs-lab-testing | 482 | 957 | UMass study results, first-draw vs flushed samples, mail-in kits |
+| /costs/well-pump-replacement-cost | 325 | 1,086 | Five cost surveys, cost by part, cheaper fixes first, failure signs, deep-well costs |
+| /well-water/pressure-switch-settings | 436 | 1,089 | Maker specs (Pentair), range vs differential nut, raising the setting safely, low-pressure cut-off, cost split |
+
+Compatibility statements on the refrigerator pages come only from GE, Samsung and Whirlpool documents;
+no third-party "fits" tables were added.
