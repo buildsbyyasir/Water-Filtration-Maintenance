@@ -531,3 +531,38 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /water-filtration/pfas-filters | 702 | 850 |
 | /well-water/well-cap-and-wellhead-protection | 707 | 820 |
 | /maintenance/water-pressure-booster-pumps | 719 | 832 |
+
+## Batch 31 (Dec 17, 2026) — 30 content pages (second pass)
+
+| URL | Before | After |
+|---|---|---|
+| /water-filtration/freeze-protection | 574 | 792 |
+| /well-water/sand-in-well-water | 580 | 789 |
+| /septic/landscaping-over-drain-field | 609 | 781 |
+| /septic/septic-safe-products | 623 | 828 |
+| /water-quality/mcl-vs-smcl | 638 | 807 |
+| /septic/garbage-disposal-and-water-softener-septic | 640 | 818 |
+| /well-water/2-wire-vs-3-wire-well-pumps | 665 | 822 |
+| /well-water/decommissioning-abandoned-wells | 668 | 851 |
+| /well-water/check-pressure-tank-precharge | 672 | 816 |
+| /septic/concrete-vs-plastic-vs-fiberglass-septic-tanks | 676 | 822 |
+| /water-filtration/greensand-iron-filters | 681 | 846 |
+| /septic/winterizing-septic-systems | 685 | 825 |
+| /treatment/specialty-contaminant-media | 688 | 843 |
+| /problems/septic-drainage-problems | 694 | 830 |
+| /problems/septic-warning-signs | 699 | 809 |
+| /well-water/choosing-a-well-contractor | 706 | 822 |
+| /problems/bad-water-taste | 710 | 821 |
+| /problems/water-filter-clogging | 711 | 824 |
+| /water-quality/water-microbiology-basics | 715 | 822 |
+| /septic/how-to-find-your-septic-tank | 717 | 822 |
+| /problems/slow-ro-water-output | 718 | 836 |
+| /maintenance/tankless-water-heaters | 721 | 844 |
+| /water-filtration/reverse-osmosis-installation | 721 | 842 |
+| /problems/water-filter-leak | 722 | 839 |
+| /well-water/well-pump-lifespan-and-restart | 722 | 839 |
+| /septic/types-of-septic-systems | 724 | 826 |
+| /well-water/shock-chlorination | 724 | 877 |
+| /maintenance/pressure-reducing-valves | 725 | 833 |
+| /well-water/well-drop-pipe-and-wiring | 727 | 888 |
+| /problems/water-odor | 729 | 842 |
