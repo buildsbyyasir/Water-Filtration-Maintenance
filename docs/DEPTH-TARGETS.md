@@ -1,0 +1,37 @@
+# Depth targets per page type
+
+Decided Dec 17, 2026. Instead of one word count for every page, each page is compared with the
+top-ranking results for its own keyword. Competitor lengths below are estimates of main-article
+text (navigation, ads and footers excluded), measured from the live pages on the date shown.
+Semrush API units were exhausted, so results came from web search plus page fetches.
+
+## Targets by page type
+
+| Page type | Competitors seen | Our target |
+|---|---|---|
+| Big evergreen guides (water softener, RO, whole-house filter) | 1,800 – 4,200 | 1,800 – 2,500 |
+| Cost pages | 1,400 – 2,900 | 1,300 – 1,800 |
+| "How often" / problem / how-to guides | 1,100 – 1,400 | 1,100 – 1,500 |
+| Calculators and tools | ~1,100 around the tool | 600 – 1,000 below the tool |
+| State pages | ~670 (state health dept) | Keep ~1,100; add sourced state data, not words |
+| Hubs and trust pages | n/a (navigation) | No word target |
+
+## Pages left alone on purpose
+
+| Page | Keyword | Why |
+|---|---|---|
+| /septic (hub) | septic tank repair | Results are local service pages and cost pages. A hub should stay a hub; a dedicated septic tank repair cost page would match the search better. |
+| /states (hub) | water testing near me | Local intent; results are labs and maps. |
+| /water-filtration/best-water-filtration-system-for-home | best water filtration system for home | Results are product lists that claim hands-on testing. We do not test products, so we keep this a choose-by-type guide rather than a ranked list. |
+| /water-filtration/choosing-a-water-treatment-company | water softener companies near me | Local intent; results are directories and the map pack. |
+
+## Batch 2 (Dec 17, 2026)
+
+| Page | Before | After | Competitor checked |
+|---|---|---|---|
+| /costs/water-softener-installation | 398 | 1,343 | Angi ~2,100 |
+| /septic/septic-tank-cleaning | 817 | 1,545 | Fixr ~2,900 |
+| /maintenance/sewer-line-and-main-drain-cleaning | 826 | 1,306 | Fixr ~2,800 |
+| /maintenance/french-drains | 980 | 1,355 | Angi ~1,100 |
+| /tools/well-water-testing-planner | 440 | 878 | CDC ~1,100 |
+| /products/septic-components | 885 | 1,255 | Penn State, VDH, This Old House |

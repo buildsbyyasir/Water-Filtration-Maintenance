@@ -136,8 +136,26 @@ TOOLS = {
 
  'tool-well-testing.dc.html': dict(guide=[
    G('The baseline every year', ['CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH. The planner adds tests based on your answers and shows the reason for each.']),
-   G('Make results count', items=['Use a state-certified lab.', 'Follow the lab’s bottle and timing instructions.', 'Keep results to compare year to year.', 'Check your state page for local programs and free tests.'])],
-  faq=[Q('What should I test my well water for?', 'At least yearly coliform bacteria, nitrate, TDS and pH, plus local concerns like arsenic, uranium or radon.')]),
+   G('Make results count', items=['Use a state-certified lab.', 'Follow the lab’s bottle and timing instructions.', 'Keep results to compare year to year.', 'Check your state page for local programs and free tests.']),
+   G('When to test right away', ['EPA says to test immediately — not wait for the yearly test — when:'], items=[
+     'There are known groundwater or drinking water problems in your area.',
+     'Conditions near the well change: flooding, land disturbance, new construction or industrial activity.',
+     'Any part of the well system is replaced or repaired.',
+     'The water changes in taste, odor or color.']),
+   G('Test more often if', items=['Small children, older adults, or pregnant or nursing people live in the home (EPA).', 'Someone in the home has an unexplained illness, or neighbors find a contaminant (WellCare).', 'A chemical or fuel spill happens near the well (WellCare).']),
+   G('Collecting a sample the right way', ['Always follow the lab’s own instructions first — bottles, holding times and preservatives differ by test. The general steps from the Water Systems Council’s WellCare program:'], items=[
+     'Use the cold-water tap the lab asks for, often the kitchen sink.',
+     'Remove the aerator if the test calls for it.',
+     'Disinfect the faucet tip and wait a few minutes.',
+     'Run the water about 5 minutes, or until the well pump starts, so the sample comes from the well and not the pipes.',
+     'Lower the flow and fill the bottle without touching the inside of the bottle or cap.',
+     'Seal it and get it to the lab within the time the lab gives you.']),
+   G('Where to get the test', items=['Only use laboratories certified for drinking water testing (EPA).', 'Your local health department may offer free private well testing (EPA).', 'Some states run their own programs — for example, Iowa’s Private Well Grants Program offers free testing for a set list of contaminants. Your state page lists what is available near you.']),
+   G('If a result comes back high', items=['Positive for coliform bacteria: do not drink the water untreated, contact your health department, and retest after the well is disinfected and the cause is fixed.', 'Nitrate above EPA’s limit of 10 mg/L (as nitrogen): do not use the water for infant formula and talk to your health department about next steps.', 'Anything above a health limit: retest with a certified lab before buying treatment, then choose equipment certified for that contaminant.'])],
+  faq=[Q('What should I test my well water for?', 'At least yearly coliform bacteria, nitrate, TDS and pH, plus local concerns like arsenic, uranium or radon.'),
+       Q('When should I test my well water right away?', 'After flooding, nearby construction or land disturbance, any well repair, or a change in taste, odor or color (EPA).'),
+       Q('Can I use a home test kit instead of a lab?', 'EPA advises using laboratories certified for drinking water testing; home kits can screen, but a certified lab result is what to act on.'),
+       Q('How do I take a well water sample?', 'Use the lab’s bottle, disinfect the faucet, run the water about 5 minutes, and fill the bottle without touching the inside.')]),
 
  'tool-well-yield.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Static level 50 ft and pumping level 90 ft give 40 ft of drawdown. Pumping 8 gpm, specific capacity = 8 ÷ 40 = 0.2 gpm per foot. If the level recovers 30 ft in your test window, recovery = 30 ÷ 40 = 75%.']),

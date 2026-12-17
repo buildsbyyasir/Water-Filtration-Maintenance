@@ -40,7 +40,47 @@ BESPOKE = {
 
  'CostGuide.dc.html': dict(before='<section style="padding: 22px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E8F0"><h2 style="margin: 0 0 10px; font-size: 18px; font-weight: 800">Cost sources', gap=26, sections=[
    G('What a quote should include', items=['Exact model and capacity.', 'Bypass valve, fittings and drain line to an approved air gap.', 'Permits where your town requires them.', 'Water test results used for sizing.', 'Warranty terms in writing, and who services it.']),
-   G('Ways to keep costs reasonable', items=['Get two or three written quotes for the same scope.', 'Size from a real hardness test — oversized units cost more up front.', 'Ask what salt and water use the unit will have; it adds up every year.'])]),
+   G('Ways to keep costs reasonable', items=['Get two or three written quotes for the same scope.', 'Size from a real hardness test — oversized units cost more up front.', 'Ask what salt and water use the unit will have; it adds up every year.']),
+   G('What other cost surveys report', ['Each cost site measures something slightly different — some quote the unit plus installation, some labor only, some a whole treatment train. All figures below were checked Dec 17, 2026.'], items=[
+     '<b>Angi (2026 data):</b> national average $1,500; most jobs $200 to $6,000; up to $11,000 when plumbing or electrical upgrades are needed.',
+     '<b>HomeAdvisor:</b> labor-only installation $150 to $1,000, on top of the unit.',
+     '<b>Fixr:</b> average $2,500; from $600 for a small basic system in a 1- to 2-bedroom home up to $7,000 for a multi-tank softening and filtration system in a 5- to 6-bedroom home.',
+     '<b>Thumbtack:</b> national average $958; most common range $564 to $1,692.',
+     '<b>HomeGuide:</b> salt-based softener with installation $1,200 to $3,800; salt-free system $1,500 to $4,500.',
+     '<b>HomeServe:</b> $400 to $5,000, with most homeowners spending around $1,400.',
+     '<b>Modernize:</b> most homeowners pay $1,000 to $3,000 for the unit plus professional installation.']),
+   G('Extra costs that can appear on a quote', ['These are the lines that turn a $1,500 job into a much bigger one. Angi’s 2026 figures (checked Dec 17, 2026):'], items=[
+     'New water pipe: $0.50 to $8 per linear foot — needed when the softener cannot sit near the main line.',
+     'New electrical wiring: $2 to $4 per square foot — most control valves need a nearby outlet.',
+     'Added support framing: about $3,800 on average, where the floor or space needs it.',
+     'Drain line to an approved air gap, a bypass valve, and a soft-water loop if the house was not plumbed for one.',
+     'Permit and inspection where your town requires them, and removal of an old unit.']),
+   G('How the softener type changes the price', ['The unit is usually the biggest line on the quote, and the type you choose sets it (all checked Dec 17, 2026):'], items=[
+     'Single-tank ion-exchange softener: $500 to $1,700 installed, per Angi’s 2026 data.',
+     'Twin-tank (alternating) softener: $1,000 to $5,000 installed, per Angi — useful for large households or very hard water.',
+     'Ion-exchange unit alone $300 to $1,000, with installation $500 to $2,000, according to Hunker.',
+     'Salt-free conditioner: $1,500 to $4,500 with installation, per HomeGuide. These systems reduce scale but do not remove hardness minerals, so compare them on what you need, not price alone.']),
+   G('On a private well', ['Well water often needs treatment before the softener. Test for hardness and iron together — FreshWater Systems notes a test at the home sizes the system better than a general report. If iron, manganese, sediment or low pH show up, the quote may add a sediment filter, an iron filter or an acid neutralizer ahead of the softener, each with its own cost and upkeep. Ask the installer to list those as separate lines so you can see what the softener itself costs.']),
+   G('Questions to ask the installer', items=[
+     'Which hardness and iron numbers did you size this from, and from which test?',
+     'What salt setting will you program, and what capacity does the unit deliver at that setting?',
+     'Where will the drain line discharge, and will it have an air gap?',
+     'Who pulls the permit, if one is needed?',
+     'Are outdoor hose bibs staying on hard water?',
+     'What does the warranty cover — tank, resin, valve, labor — and for how long?']),
+   G('Worked example (our arithmetic)', ['Say an installer needs to run 15 feet of new pipe to reach your main line. At Angi’s $0.50 to $8 per foot, that adds $7.50 to $120. Add HomeAdvisor’s labor-only range of $150 to $1,000 and the installation side comes to about $157.50 to $1,120 before the softener, permit or electrical work. Use the estimator above with the real lines from your quote.']),
+   G('Costs after installation', items=[
+     'Salt refills for salt-based softeners — Angi advises budgeting for them from the start.',
+     'Water used to regenerate; demand-initiated (metered) valves use less than timers.',
+     'Periodic service, valve parts and eventually resin.',
+     'For salt-free systems, media or cartridge replacement on the maker’s schedule.',
+     'Ask for the unit’s NSF/ANSI 44 efficiency rating, if it has one, to compare salt and water use between models.']),
+   G('If you are buying from an in-home sales visit', ['The FTC’s Cooling-Off Rule gives you three business days to cancel most sales of $25 or more made at your home. Get the full price, model and capacity in writing, compare it with the ranges above, and consider an independent test from a state-certified lab rather than relying only on the seller’s test.']),
+   G('DIY installation', ['HomeServe notes that most manufacturers recommend professional installation to keep the warranty in force. Experienced DIYers still need an air gap on the drain line, a bypass valve and any permit your town requires. If the job involves cutting into the main line, new wiring or moving a water heater, hire a licensed plumber.']),
+   G(FAQ, ['<b>How much does it cost to install a water softener?</b><br>Most published 2026 figures center around $1,000 to $3,000 installed; Angi puts the national average at $1,500 (checked Dec 17, 2026).',
+           '<b>How much is labor alone?</b><br>HomeAdvisor lists labor-only installation at $150 to $1,000, separate from the unit (checked Dec 17, 2026).',
+           '<b>Why are some quotes over $5,000?</b><br>Larger or twin-tank systems, added filtration, and plumbing, electrical or framing work. Angi reports complex jobs up to $11,000.',
+           '<b>Can I cancel a softener I bought from a salesperson at home?</b><br>Under the FTC Cooling-Off Rule, most at-home sales of $25 or more can be canceled within three business days.'])]),
 
  'HubWell.dc.html': dict(before='</main>', gap=40, sections=[
    G('A private well owner’s yearly checklist', items=['Test the water every year for coliform bacteria, nitrate, TDS and pH (CDC).', 'Inspect the well cap, casing and the ground around the wellhead.', 'Watch the pressure gauge through a pump cycle.', 'Check pressure tank pre-charge on the maker’s schedule.', 'Service treatment equipment and keep records.']),

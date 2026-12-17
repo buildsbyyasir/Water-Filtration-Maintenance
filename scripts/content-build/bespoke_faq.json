@@ -49,6 +49,24 @@
    "a": "Colder feed water lowers membrane output."
   }
  ],
+ "CostGuide": [
+  {
+   "q": "How much does it cost to install a water softener?",
+   "a": "Most published 2026 figures center around $1,000 to $3,000 installed; Angi puts the national average at $1,500 (checked Dec 17, 2026)."
+  },
+  {
+   "q": "How much is labor alone?",
+   "a": "HomeAdvisor lists labor-only installation at $150 to $1,000, separate from the unit (checked Dec 17, 2026)."
+  },
+  {
+   "q": "Why are some quotes over $5,000?",
+   "a": "Larger or twin-tank systems, added filtration, and plumbing, electrical or framing work. Angi reports complex jobs up to $11,000."
+  },
+  {
+   "q": "Can I cancel a softener I bought from a salesperson at home?",
+   "a": "Under the FTC Cooling-Off Rule, most at-home sales of $25 or more can be canceled within three business days."
+  }
+ ],
  "HubWell": [
   {
    "q": "How often should I test my well water?",
