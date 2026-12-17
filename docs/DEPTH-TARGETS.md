@@ -252,3 +252,14 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | Water pH | 463 → 766 | Neutralizer vs soda ash comparison, chemical feed warning, order of treatment |
 | Consumer Confidence Report | 413 → 701 | 2027 rule changes (twice-yearly for 10,000+), how to find yours, five-minute read |
 | Iron and sulfur removal | 439 → 809 | Method by concentration (Penn State, Virginia, CT), rotten-egg source table, venting warning |
+
+## Batch 21 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Distilled vs DI vs RO water | 421 → 765 | FDA bottled-water labels (21 CFR 165.110), making each at home (NSF/ANSI 62 and 58), water by job |
+| Float valves | 417 → 805 | IPC air-gap rule with size table (our arithmetic), troubleshooting by symptom, cisterns and stock tanks |
+| Holding tanks | 501 → 826 | Minnesota 7080.2290 sizing and 75% alarm, days-to-alarm arithmetic, cutting pumping trips |
+| RO system problems | 474 → 834 | Feed and tank pressure values from maker manuals, low-pressure fixes, tank bladder check |
+| Booster pump calculator (tool) | 434 → 694 | IPC 604.8 / Table 604.3 limits, DOE 60 psi guidance, static vs flowing pressure check |
+| Softener salt calculator (tool) | 475 → 787 | Salt dose vs efficiency (NSF/ANSI 44 arithmetic), too-much-salt signs (Minnesota sources), potassium chloride; worked example aligned to 6 lb dose |
