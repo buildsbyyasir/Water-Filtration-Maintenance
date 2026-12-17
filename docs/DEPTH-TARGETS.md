@@ -354,3 +354,39 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /tools/bottled-water-vs-filter-cost | 354 | 474 |
 | /tools/home-water-maintenance-planner | 389 | 511 |
 | /maintenance/main-sewer-line-clog | 543 | 768 |
+
+
+## Batch 26 (Dec 17, 2026) — 30 pages
+
+| URL | Before | After |
+|---|---|---|
+| /maintenance/pressure-reducing-valves | 470 | 725 |
+| /maintenance/outdoor-faucets-hose-bibs | 482 | 747 |
+| /maintenance/pvc-drain-pipe-sizes | 624 | 825 |
+| /maintenance/plumbing-vents | 578 | 843 |
+| /maintenance/home-plumbing-diagrams | 542 | 756 |
+| /maintenance/main-water-line-repair | 586 | 817 |
+| /maintenance/tankless-water-heaters | 520 | 721 |
+| /products/uv-water-systems | 492 | 699 |
+| /water-filtration/reverse-osmosis-installation | 523 | 721 |
+| /septic/types-of-septic-systems | 486 | 724 |
+| /septic/how-to-find-your-septic-tank | 490 | 717 |
+| /problems/septic-warning-signs | 494 | 699 |
+| /problems/septic-backup | 535 | 790 |
+| /well-water/choosing-a-well-contractor | 486 | 706 |
+| /well-water/private-well-anatomy | 490 | 749 |
+| /well-water/well-pump-lifespan-and-restart | 491 | 722 |
+| /well-water/find-well-records | 500 | 730 |
+| /well-water/sand-point-and-shallow-wells | 538 | 759 |
+| /water-quality/water-microbiology-basics | 478 | 715 |
+| /water-quality/boil-water-advisory | 534 | 768 |
+| /water-quality/sulfate-in-well-water | 536 | 774 |
+| /water-quality/asbestos-in-drinking-water | 570 | 784 |
+| /water-quality/cryptosporidium-and-giardia | 575 | 763 |
+| /problems/water-filter-leak | 505 | 722 |
+| /problems/slow-ro-water-output | 515 | 718 |
+| /problems/water-odor | 534 | 729 |
+| /problems/rotten-egg-smell | 538 | 777 |
+| /problems/pressure-tank-problems | 537 | 753 |
+| /problems/cloudy-water | 542 | 762 |
+| /problems/brown-water | 560 | 746 |
