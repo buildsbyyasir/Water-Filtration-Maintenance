@@ -151,3 +151,14 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | Ion-exchange softening | 521 → 948 | EPA WaterSense softener guidance (May 2026), NSF/ANSI 44 efficiency, salt arithmetic, timer vs demand |
 | Under-sink RO | 518 → 875 | Drain ratio, WaterSense RO spec (Nov 2024), our drain arithmetic, spec-sheet checklist |
 | Pressure tanks (buying guide) | 514 → 978 | Replacement cost, lifespan and signs, failure causes, replacement checklist |
+
+## Batch 12 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Water softener salt | 474 → 910 | KCl setting changes by maker, salt cost and our arithmetic, using less salt, chloride note |
+| Portable water softeners | 454 → 772 | Published specs of common units, regeneration arithmetic, storage |
+| Portable and small water pumps | 511 → 857 | Carbon monoxide (CDC, CPSC, NIOSH), reading a pump rating |
+| Sump pump types and sizing | 606 → 976 | Cost by source and type, lifespan, repair vs replace, test steps |
+| Septic repair and replacement | 635 → 984 | EPA failure signs, what an inspection covers, sewage backup cleanup, why systems fail |
+| High-efficiency softeners | 487 → 805 | Efficiency vs capacity from a real manual, EPA guidance, California and Minnesota rules |
