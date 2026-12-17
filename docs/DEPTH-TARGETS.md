@@ -127,3 +127,16 @@ and does not take a side.
 | /maintenance/drain-and-sewer-pipe-types | 525 | 1,086 | How to identify each pipe, lifespan estimates, Transite caution |
 | /maintenance/retention-vs-detention-ponds | 446 | 979 | Regional term differences (Florida), who maintains, warning signs, building rules |
 | /products/brands/zerowater | 546 | 1,041 | Certifier details, cost per gallon (our arithmetic), warranty limits |
+
+## Batch 10 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Septic risers and lids | 463 → 850 | Riser cost (Angi, FreshWater Systems), kit parts, lid safety rules |
+| Perc test | 640 → 1,129 | Rate arithmetic (UNL), pass ranges by source, Connecticut example, failed-test options |
+| Kinetico | 621 → 1,114 | Product lines from brochures, 10-yr Platinum warranty, transferable warranty, dealer price spread |
+| Hard vs soft water | 464 → 890 | Health (Penn State, WHO), sodium study (Arch Intern Med 1997), MDH corrosion note, scale differences |
+| Water filter pitchers | 385 → 740 | Brita replacement intervals, lead certification (Elite only), cost-per-gallon arithmetic |
+| Well water filtration | 569 → 942 | Bacteria gap, retesting, upkeep by stage, buyer questions |
+
+Pitchers and risers stay below the how-to target on purpose: the remaining gaps would need product testing or local code text we don't have.
