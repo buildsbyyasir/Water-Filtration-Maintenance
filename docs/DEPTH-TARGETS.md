@@ -208,3 +208,14 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | Septic system cost | 426 → 1,061 | Cost by type, pre-install costs, drain field cost, USDA 504 help, ongoing costs (needed REWRITE pass-through) |
 
 Septic system cost stays below the cost-page target on purpose: the next additions would be state-by-state prices we cannot source evenly.
+
+## Batch 17 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Septic additives | 363 → 664 | Washington State additive law and rules, money-better-spent table |
+| Softener bypass valve | 458 → 793 | Automatic bypass during regeneration (GE, Kenmore manuals), when to bypass, hot-water backup note |
+| Septic system diagram | 513 → 852 | Code tank layout (IPSDC 2024, Washington), site-plan distances example (ND), finding your own diagram |
+| Rent vs buy softener | 545 → 839 | Purchase costs (Angi 2026), 5/10-year rent arithmetic, rental contract checks |
+| Shower softeners | 422 → 750 | What NSF/ANSI 177 tests (chloramine caveat), SWET eczema trial |
+| Signs of hard water | 452 → 757 | USGS regional patterns, soap chemistry, look-alike stains table |
