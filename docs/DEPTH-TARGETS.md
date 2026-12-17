@@ -390,3 +390,39 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /problems/pressure-tank-problems | 537 | 753 |
 | /problems/cloudy-water | 542 | 762 |
 | /problems/brown-water | 560 | 746 |
+
+
+## Batch 27 (Dec 17, 2026) — 19 cost pages + 11 water-quality/product pages
+
+| URL | Before | After |
+|---|---|---|
+| /costs/sewer-camera-inspection-cost | 652 | 979 |
+| /costs/hydro-jetting-cost | 677 | 962 |
+| /costs/well-inspection-cost | 730 | 991 |
+| /costs/well-pressure-tank-replacement-cost | 735 | 1002 |
+| /costs/slab-leak-repair-cost | 740 | 1016 |
+| /costs/repipe-house-cost | 748 | 1014 |
+| /costs/septic-inspection-cost | 783 | 1038 |
+| /costs/reverse-osmosis-system-cost | 818 | 1073 |
+| /costs/drain-field-replacement-cost | 820 | 1114 |
+| /costs/sump-pump-installation-cost | 829 | 1116 |
+| /costs/aerobic-and-mound-septic-system-cost | 848 | 1172 |
+| /costs/septic-tank-pumping-cost | 849 | 1098 |
+| /costs/whole-house-water-filter-cost | 964 | 1230 |
+| /costs/well-drilling-cost | 968 | 1144 |
+| /costs/tankless-water-heater-cost | 995 | 1256 |
+| /costs/septic-system-cost | 1061 | 1298 |
+| /costs/well-pump-replacement-cost | 1086 | 1236 |
+| /costs/water-heater-replacement-cost | 1158 | 1337 |
+| /costs/septic-system-installation-cost | 1273 | 1405 |
+| /water-quality/how-to-read-a-water-test-report | 641 | 854 |
+| /water-quality/chromium-6-in-drinking-water | 656 | 814 |
+| /water-quality/atrazine-and-pesticides-in-well-water | 668 | 855 |
+| /water-quality/sodium-and-chloride-in-water | 676 | 882 |
+| /water-quality/radium-and-gross-alpha-in-water | 686 | 870 |
+| /water-quality/benzene-tce-pce-solvents-in-water | 690 | 867 |
+| /water-quality/legionella-in-home-water | 695 | 862 |
+| /water-quality/heavy-metals-in-drinking-water | 720 | 879 |
+| /water-quality/copper-in-drinking-water | 754 | 923 |
+| /water-quality/uranium-in-well-water | 763 | 918 |
+| /products/whole-house-water-filters | 592 | 766 |
