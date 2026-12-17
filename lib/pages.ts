@@ -3,7 +3,7 @@ import path from 'node:path';
 
 export const SITE_URL = 'https://waterfiltrationmaintenance.com';
 export const SITE_NAME = 'WaterFiltrationMaintenance.com';
-export const UPDATED = '2026-12-14';
+export const UPDATED = '2026-12-17';
 
 export type Crumb = { name: string; url: string | null };
 export type Faq = { q: string; a: string };
@@ -95,10 +95,11 @@ export function jsonLd(p: PageEntry): object {
       itemListElement: p.crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.url || p.url) })),
     });
   }
-  if (p.faq.length) {
+  const faq = p.faq.filter((f, i, a) => a.findIndex((x) => x.q.trim().toLowerCase() === f.q.trim().toLowerCase()) === i);
+  if (faq.length) {
     graph.push({
       '@type': 'FAQPage', '@id': p.canonical + '#faq',
-      mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     });
   }
   return { '@context': 'https://schema.org', '@graph': graph };

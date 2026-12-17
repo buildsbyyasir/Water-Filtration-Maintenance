@@ -4,11 +4,13 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import './globals.css';
 import { SITE_NAME, SITE_URL } from '@/lib/pages';
+import Analytics from '@/components/Analytics';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
   icons: { icon: '/icon.svg' },
+  verification: { other: { 'msvalidate.01': '9D6FDFF74AB52DA74309962E6E861542' } },
 };
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#1F4E5F' };
@@ -26,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <style dangerouslySetInnerHTML={{ __html: FONT_FACES }} />
       </head>
       <body>
+        <Analytics />
         {children}
         <Script src="/_dc/site.js" strategy="afterInteractive" />
       </body>
