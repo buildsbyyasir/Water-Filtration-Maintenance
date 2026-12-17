@@ -318,3 +318,39 @@ Additions: sourced costs (Angi, HomeGuide, Fixr, Modernize; checked Dec 17, 2026
 | /water-filtration/filter-housing-sizes | 430 → 683 |
 
 Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources include EPA, CDC, FDA, USGS, NSF/ANSI 55 and 401, state rules (MA Title 5, MN 7080, TX, OK), extension services, and maker manuals (Pentair, Franklin Electric, GE, Rheem, Morton, A. O. Smith), clearly labelled.
+
+
+## Batch 25 (Dec 17, 2026) — 19 pages + 11 tools
+
+| URL | Before | After |
+|---|---|---|
+| /water-filtration/greensand-iron-filters | 383 | 681 |
+| /septic/septic-safe-products | 385 | 623 |
+| /water-quality/mcl-vs-smcl | 363 | 638 |
+| /well-water/2-wire-vs-3-wire-well-pumps | 414 | 665 |
+| /septic/garbage-disposal-and-water-softener-septic | 367 | 640 |
+| /well-water/shock-chlorination | 455 | 724 |
+| /well-water/sand-in-well-water | 345 | 580 |
+| /well-water/decommissioning-abandoned-wells | 397 | 668 |
+| /problems/bad-water-taste | 469 | 710 |
+| /septic/winterizing-septic-systems | 379 | 685 |
+| /septic/concrete-vs-plastic-vs-fiberglass-septic-tanks | 424 | 676 |
+| /septic/landscaping-over-drain-field | 318 | 609 |
+| /problems/septic-drainage-problems | 474 | 694 |
+| /water-quality/how-to-collect-a-water-sample | 484 | 737 |
+| /treatment/specialty-contaminant-media | 397 | 688 |
+| /well-water/check-pressure-tank-precharge | 428 | 672 |
+| /problems/water-filter-clogging | 471 | 711 |
+| /water-filtration/freeze-protection | 349 | 574 |
+| /tools/water-filter-comparison-tool | 370 | 493 |
+| /tools/well-yield-recovery-calculator | 438 | 571 |
+| /tools/water-filter-lifecycle-cost-calculator | 325 | 433 |
+| /tools/home-water-quality-risk-assessment | 387 | 526 |
+| /tools/household-water-usage-calculator | 440 | 568 |
+| /tools/water-pressure-head-loss-calculator | 447 | 573 |
+| /tools/septic-drain-field-calculator | 372 | 504 |
+| /tools/peak-flow-rate-calculator | 475 | 611 |
+| /tools/well-storage-cistern-calculator | 429 | 547 |
+| /tools/bottled-water-vs-filter-cost | 354 | 474 |
+| /tools/home-water-maintenance-planner | 389 | 511 |
+| /maintenance/main-sewer-line-clog | 543 | 768 |

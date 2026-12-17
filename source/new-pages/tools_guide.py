@@ -40,15 +40,21 @@ TOOLS = {
 
  'tool-compare.dc.html': dict(guide=[
    G('How to compare fairly', items=['Compare certified claims for the exact model, not the brand.', 'Use the same years of ownership for every option.', 'Price a full year of cartridges or media, not just the first one.', 'Check that rated flow meets your peak flow.']),
-   G('What the tool does not judge', ['It does not test or rank products. It adds up the numbers you enter so you can see total cost and flow side by side.'])],
+   G('What the tool does not judge', ['It does not test or rank products. It adds up the numbers you enter so you can see total cost and flow side by side.']),
+   G('Certifications worth checking', ['Look up the exact model on the certifier’s listing. The common NSF/ANSI standards are:'], items=['42: taste, odor, chlorine and particulates.', '53: health-related contaminants such as lead and some VOCs.', '58: reverse osmosis systems.', '401: listed emerging contaminants.', '55: UV disinfection (Class A for microbially unsafe water).']),
+   G('Worked example (our arithmetic)', ['System A costs $300 with $80 a year in cartridges: 300 + 80 × 5 = $700 over five years. System B costs $150 with $150 a year: 150 + 150 × 5 = $900. The cheaper unit up front costs $200 more over five years.'])],
   faq=[Q('What is a 5-year total cost of ownership?', 'Purchase price plus five years of cartridges and other recurring costs.'),
-       Q('Why does flow rate matter?', 'A unit rated below your peak flow can drop pressure when several fixtures run at once.')]),
+       Q('Why does flow rate matter?', 'A unit rated below your peak flow can drop pressure when several fixtures run at once.'),
+       Q('Is a certified filter the same as a tested filter?', 'No. “Tested to” a standard is a claim; “certified to” means the certifier lists that exact model for those contaminants.')]),
 
  'tool-drain-field.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['If design flow is 450 gallons per day and the soil’s application rate is 0.6 gal/day/ft², absorption area = 450 ÷ 0.6 = 750 ft². With 3-ft-wide trenches, trench length = 750 ÷ 3 = 250 ft. These inputs are examples — your state code and soil evaluation set the real values.']),
-   G('What decides the real size', items=['A licensed soil evaluator’s perc test or soil profile.', 'Your state or county design flow per bedroom.', 'Required reserve area and setbacks.', 'Whether an alternative system is needed.'])],
+   G('What decides the real size', items=['A licensed soil evaluator’s perc test or soil profile.', 'Your state or county design flow per bedroom.', 'Required reserve area and setbacks.', 'Whether an alternative system is needed.']),
+   G('One state’s loading rates', ['Washington’s rule (WAC 246-272A) has allowed maximum loading rates of 1.0 gal/ft²/day for medium sand, 0.8 for fine sand and 0.6 for very fine sand in some installations. Finer soils such as loams and clays are rated lower. Use your own state’s table — rates differ between codes.']),
+   G('Where the design flow comes from', ['Many designs start from about 150 gallons per day per bedroom, as used in University of Wisconsin research on loading rates. Your state may use a different number.'])],
   faq=[Q('Can I size my own drain field?', 'This gives a planning estimate only; permits require a design approved by your health department.'),
-       Q('Why is my soil’s application rate important?', 'Slow-draining soil needs more area to absorb the same daily flow.')]),
+       Q('Why is my soil’s application rate important?', 'Slow-draining soil needs more area to absorb the same daily flow.'),
+       Q('Why does clay need a bigger drain field?', 'Effluent soaks into clay slowly, so codes assign it a lower loading rate and require more area.')]),
 
  'tool-filter-interval.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A cartridge rated 300 gallons for 3 people using about 1 gallon each per day lasts 300 ÷ 3 = 100 days by capacity. If the maker also says 6 months maximum (about 182 days), replace at the smaller number: 100 days.']),
@@ -80,9 +86,12 @@ TOOLS = {
 
  'tool-head-loss.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Lifting water 20 ft costs 0.433 × 20 ≈ 8.7 psi of static pressure before any friction loss. Long runs, small pipe and many fittings add friction on top.']),
-   G('Reducing pressure loss', items=['Use larger pipe for long runs.', 'Reduce fittings where possible.', 'Replace old galvanized pipe that has narrowed with scale.', 'Check filters and valves for restrictions.'])],
+   G('Reducing pressure loss', items=['Use larger pipe for long runs.', 'Reduce fittings where possible.', 'Replace old galvanized pipe that has narrowed with scale.', 'Check filters and valves for restrictions.']),
+   G('Typical C values', ['Design references list these Hazen-Williams roughness values; lower C means more friction:'], items=['PVC and CPVC: 150 (some references use 140).', 'Polyethylene: 140.', 'Copper: 130–140.', 'Galvanized iron: 120.', 'Cast iron, 20 years old: about 89–100.']),
+   G('Why old pipe matters', ['C falls as pipe ages and scales. Bentley’s WaterCAD reference shows new cast iron at 130 but about 75–90 after 30 years — the same flow loses far more pressure in old, rough pipe.'])],
   faq=[Q('How much pressure do I lose per foot of height?', 'About 0.433 psi per foot of vertical rise.'),
-       Q('What is the C factor?', 'A Hazen-Williams roughness value; smoother pipe has a higher C and less friction.')]),
+       Q('What is the C factor?', 'A Hazen-Williams roughness value; smoother pipe has a higher C and less friction.'),
+       Q('What C factor should I use for PEX?', 'Use the value in the pipe maker’s data; many references use about 140–150 for smooth plastic pipe.')]),
 
  'tool-iron-filter.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A 10-inch tank has a bed area of π × (10 ÷ 12)² ÷ 4 ≈ 0.55 ft². If the media maker lists a service rate of 5 gpm/ft², the tank serves about 0.55 × 5 ≈ 2.7 gpm — check that against your peak flow. Use the media’s published rates, not this example.']),
@@ -95,23 +104,35 @@ TOOLS = {
 
  'tool-lifecycle.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A $200 system with $50 installation and two $60 cartridge sets a year costs 250 + (120 × 5) = $850 over five years. Divide by the gallons you treat to get cost per gallon.']),
-   G('Costs people forget', items=['Membranes, UV lamps and specialty media.', 'Water and salt used by softeners and RO.', 'Electricity for UV or tankless RO.', 'Professional service visits.'])],
-  faq=[Q('Why look at lifecycle cost instead of price?', 'Cheap systems with expensive cartridges can cost more over time.')]),
+   G('Costs people forget', items=['Membranes, UV lamps and specialty media.', 'Water and salt used by softeners and RO.', 'Electricity for UV or tankless RO.', 'Professional service visits.']),
+   G('Per-gallon cost (our arithmetic)', ['Divide total ownership cost by gallons treated. $850 over five years for a drinking-water filter making 2 gallons a day: 2 × 365 × 5 = 3,650 gallons, so $850 ÷ 3,650 ≈ $0.23 per gallon. A whole-house system treating far more water usually has a much lower per-gallon cost.']),
+   G('Use real replacement prices', items=['Look up the current cartridge price from the maker or a retailer, and note the date.', 'Use the rated capacity in gallons, not just the months on the box.', 'If you have heavy sediment or iron, expect shorter life than rated.'])],
+  faq=[Q('Why look at lifecycle cost instead of price?', 'Cheap systems with expensive cartridges can cost more over time.'),
+       Q('How do I compare filters with different cartridge lives?', 'Convert everything to cost per year or per gallon over the same number of years.')]),
 
  'tool-maint-planner.dc.html': dict(guide=[
    G('How to use the plan', items=['Tick each system you have.', 'Add the tasks to your calendar with the intervals shown.', 'Write down dates and readings — records make troubleshooting easier.']),
-   G('About the intervals', ['Green items follow federal guidance (for example CDC well testing and EPA septic inspection). Blue items follow common manufacturer practice — your manual wins where it differs.'])],
-  faq=[Q('What maintenance does a home on a well and septic need?', 'At minimum yearly well water testing and septic inspection about every three years, plus your equipment makers’ schedules.')]),
+   G('About the intervals', ['Green items follow federal guidance (for example CDC well testing and EPA septic inspection). Blue items follow common manufacturer practice — your manual wins where it differs.']),
+   G('Sourced intervals', items=['Well water: test yearly for coliform and nitrate (CDC, extension services).', 'After well disinfection: retest at least 7–10 days later (Kentucky guidance).', 'Septic: inspect about every 3 years; pump typically every 3–5 years (EPA).', 'Pressure tank: check precharge — 2 psi below cut-in, tank empty (Amtrol, Pentair).', 'UV: replace the lamp yearly (most maker manuals).']),
+   G('Keep a simple log', ['For each task write the date, the reading (pressure, hardness, sludge depth) and what you changed. Trends show problems earlier than a single reading.'])],
+  faq=[Q('What maintenance does a home on a well and septic need?', 'At minimum yearly well water testing and septic inspection about every three years, plus your equipment makers’ schedules.'),
+       Q('How often should a septic tank be pumped?', 'EPA says typically every 3–5 years, with inspection about every 3; measured sludge depth decides.')]),
 
  'tool-peak-flow.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['If a shower (2.5 gpm), kitchen faucet (1.5 gpm) and washing machine (3 gpm) can run together, peak flow = 2.5 + 1.5 + 3 = 7 gpm. Use the flow ratings on your own fixtures.']),
-   G('Where peak flow is used', items=['Sizing whole-house filters, softeners and UV units.', 'Choosing pipe size.', 'Checking whether a well pump can keep up.'])],
-  faq=[Q('Should I add every fixture in the house?', 'No — only the ones that realistically run at the same time.')]),
+   G('Where peak flow is used', items=['Sizing whole-house filters, softeners and UV units.', 'Choosing pipe size.', 'Checking whether a well pump can keep up.']),
+   G('A rule of thumb from the trade', ['The Driller describes a common rule for single-family homes: system capacity in gpm about equal to the number of fixtures served. Use it as a cross-check against your fixture-by-fixture total.']),
+   G('Rated flows to enter', items=['Showerhead: up to 2.5 gpm (2.0 gpm WaterSense).', 'Kitchen faucet: up to 2.2 gpm.', 'Bathroom faucet: up to 2.2 gpm (1.5 gpm WaterSense).', 'Washer and outdoor taps: check the appliance manual or measure with a bucket.'])],
+  faq=[Q('Should I add every fixture in the house?', 'No — only the ones that realistically run at the same time.'),
+       Q('What is a normal peak flow for a house?', 'It depends on fixtures that run together; one trade rule sets it near one gpm per fixture.')]),
 
  'tool-risk.dc.html': dict(guide=[
    G('How the priorities are set', ['Known lead sources come first, then the age of your plumbing, then the source of your water. Each item shows why it was added so you can decide what to test.']),
-   G('After you test', items=['Use a certified lab for results you will act on.', 'Read results with our report analyzer.', 'Retest after any treatment is installed.'])],
-  faq=[Q('Is this a diagnosis of my water?', 'No. It is a list of testing priorities; only a lab test shows what is in your water.')]),
+   G('After you test', items=['Use a certified lab for results you will act on.', 'Read results with our report analyzer.', 'Retest after any treatment is installed.']),
+   G('Tests most often recommended for private wells', items=['Coliform bacteria and nitrate every year (CDC, University of Nebraska–Lincoln).', 'Arsenic, especially in known high-arsenic areas — New Jersey recommends it for all Piedmont-region wells.', 'Lead when pipes or fixtures may contain it.', 'After flooding, well work or a change in taste, color or smell.']),
+   G('Why nitrate deserves attention', ['Oregon State University Extension reports that about 1 in 5 households using private wells have nitrate above the level allowed in public supplies. Nitrate has no taste or smell, so only a test shows it.'])],
+  faq=[Q('Is this a diagnosis of my water?', 'No. It is a list of testing priorities; only a lab test shows what is in your water.'),
+       Q('How often should well water be tested?', 'At least yearly for coliform bacteria and nitrate, plus other contaminants common in your area.')]),
 
  'tool-salt.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A 32,000-grain softener holds about 32,000 ÷ 32,000 = 1 ft³ of resin. At a salt dose of 6 lb per ft³, each regeneration uses about 6 lb of salt. Lower doses save salt but give less capacity per regeneration.']),
@@ -153,13 +174,19 @@ TOOLS = {
 
  'tool-storage.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A well recovering 2 gpm supplies 2 × 60 × 2 = 240 gallons over a 2-hour peak. If the household uses 400 gallons in that window, the shortfall is 160 gallons; add a 100-gallon reserve for 260 gallons of storage.']),
-   G('Storage system basics', items=['Use a tank rated for potable water (NSF/ANSI 61).', 'Add a booster pump and pressure tank after storage.', 'Screen vents and overflows; keep hatches sealed.'])],
-  faq=[Q('How big a storage tank does a low-yield well need?', 'Enough to cover the gap between peak use and what the well supplies in that time, plus a reserve.')]),
+   G('Storage system basics', items=['Use a tank rated for potable water (NSF/ANSI 61).', 'Add a booster pump and pressure tank after storage.', 'Screen vents and overflows; keep hatches sealed.']),
+   G('Count the well’s own storage (our arithmetic)', ['A 6-inch well holds about 1.4–1.5 gallons per foot. The Driller gives an example: static level 30 ft and pumping level 70 ft leave 40 ft × 1.4 = 56 gallons available. Subtract that from the tank size you need.']),
+   G('Daily supply versus peak', ['A 1 gpm well supplies 1,440 gallons in 24 hours (our arithmetic). Most low-yield problems are about peak hours, not the daily total — which is why storage, not a bigger pump, is usually the fix.'])],
+  faq=[Q('How big a storage tank does a low-yield well need?', 'Enough to cover the gap between peak use and what the well supplies in that time, plus a reserve.'),
+       Q('Does a slow well always need a storage tank?', 'Not always. If water stored in the casing covers your peak use, a tank may not be needed.')]),
 
  'tool-tco.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Two people drinking 1 gallon each per day use 2 × 1 × 365 = 730 gallons a year. A pitcher filter rated 40 gallons would need 730 ÷ 40 = 18.25, rounded up to 19 filters a year.']),
-   G('What to include', items=['Bottled water price per gallon you actually pay.', 'Filter or cartridge price and rated gallons.', 'Any install cost for under-sink systems.'])],
-  faq=[Q('Is a water filter cheaper than bottled water?', 'Usually over time, but enter your own prices — the tool shows the break-even.')]),
+   G('What to include', items=['Bottled water price per gallon you actually pay.', 'Filter or cartridge price and rated gallons.', 'Any install cost for under-sink systems.']),
+   G('Break-even (our arithmetic)', ['If bottled water costs $X per gallon and a filter costs $Y per gallon including cartridges, the filter saves (X − Y) per gallon. Divide the filter’s purchase price by that saving to get gallons to break even. Enter prices you actually pay — they vary widely by store and size.']),
+   G('What each option is checked against', items=['Bottled water is regulated by the FDA as a food.', 'Public tap water is regulated by EPA standards.', 'A filter’s claims are only as good as its NSF/ANSI certification for the contaminants you care about.'])],
+  faq=[Q('Is a water filter cheaper than bottled water?', 'Usually over time, but enter your own prices — the tool shows the break-even.'),
+       Q('Does bottled water have to meet the same standards as tap water?', 'It is regulated by FDA rather than EPA; check the brand’s quality report if you rely on it.')]),
 
  'tool-uv-sizing.dc.html': dict(guide=[
    G('Sizing in two checks', items=['Choose a unit rated at or above your peak flow at the Class A dose.', 'Make sure water meets the maker’s pretreatment limits (iron, manganese, hardness, turbidity, UVT).']),
@@ -172,8 +199,11 @@ TOOLS = {
 
  'tool-water-usage.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Two 8-minute showers a day at 2.0 gpm use 2 × 8 × 2.0 = 32 gallons a day, or about 32 × 30.4 ≈ 973 gallons a month.']),
-   G('Where the number is used', items=['Softener sizing and salt estimates.', 'Septic pumping planning.', 'Well and storage sizing.', 'Spotting leaks when your bill jumps.'])],
-  faq=[Q('How much water does a household use per day?', 'It varies widely with people, fixtures and habits — enter your own uses for a realistic number.')]),
+   G('Where the number is used', items=['Softener sizing and salt estimates.', 'Septic pumping planning.', 'Well and storage sizing.', 'Spotting leaks when your bill jumps.']),
+   G('National benchmarks', ['EPA WaterSense says the average American family uses more than 300 gallons a day at home, about 70% of it indoors, and that each American uses about 82 gallons a day at home (citing USGS). Compare your total with these only as a sanity check.']),
+   G('Fixture flow limits you can enter', items=['Showerheads: federal maximum 2.5 gpm; WaterSense-labeled 2.0 gpm or less.', 'Faucets: federal maximum 2.2 gpm; WaterSense bathroom faucets 1.5 gpm or less.', 'Toilets: 1.6 gallons per flush standard; WaterSense 1.28 or less.', 'Check the marking on your own fixtures — older ones can use more.'])],
+  faq=[Q('How much water does a household use per day?', 'It varies widely with people, fixtures and habits — enter your own uses for a realistic number.'),
+       Q('How much water does one person use per day?', 'EPA WaterSense cites about 82 gallons per person per day at home.')]),
 
  'tool-well-cost.dc.html': dict(guide=[
    G('How to use the estimate', items=['Get per-foot rates and fixed prices from written quotes.', 'Enter the depth range the driller expects.', 'Add pump, tank, permit and water test lines.', 'Compare quotes on the same items.']),
@@ -217,6 +247,9 @@ TOOLS = {
 
  'tool-well-yield.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Static level 50 ft and pumping level 90 ft give 40 ft of drawdown. Pumping 8 gpm, specific capacity = 8 ÷ 40 = 0.2 gpm per foot. If the level recovers 30 ft in your test window, recovery = 30 ÷ 40 = 75%.']),
-   G('Reading the result', items=['Low specific capacity or slow recovery suggests storage may help.', 'Compare with your well log’s original yield test.', 'A contractor’s yield test is the reliable measurement.'])],
-  faq=[Q('What is a good well recovery rate?', 'It depends on your household demand; compare recovery with peak use or add storage.')]),
+   G('Reading the result', items=['Low specific capacity or slow recovery suggests storage may help.', 'Compare with your well log’s original yield test.', 'A contractor’s yield test is the reliable measurement.']),
+   G('What yield a household needs', ['New York State’s Department of Health fact sheet uses about 110 gallons per bedroom per day for a household with moderate use, and says a well that reliably yields 5 gpm should meet peak and daily needs for most homes. Lower-yield wells can still work with added storage.']),
+   G('Water stored in the casing', ['The same fact sheet says a typical 6-inch well holds about 1.5 gallons per foot of casing. Our arithmetic: 60 ft of water above the pump × 1.5 = about 90 gallons on hand before the well itself must supply more.'])],
+  faq=[Q('What is a good well recovery rate?', 'It depends on your household demand; compare recovery with peak use or add storage.'),
+       Q('Is a 2 gpm well enough for a house?', 'Over a day it supplies a lot (2 × 1,440 = 2,880 gallons by our arithmetic), but peak demand may need storage. New York’s guidance treats 5 gpm as enough for most homes without it.')]),
 }
