@@ -108,8 +108,13 @@ TOOLS = {
 
  'tool-septic-planner.dc.html': dict(guide=[
    G('Building your schedule', items=['Enter the dates of your last inspection and pumping.', 'Add components like pumps, alarms or effluent filters.', 'Save the dates in your calendar and keep service reports.']),
-   G('Why inspection is separate from pumping', ['EPA recommends inspection at least every three years. The inspector measures sludge and scum, and that measurement — not the calendar — decides when to pump.'])],
-  faq=[Q('How often should a septic system be inspected?', 'EPA recommends at least every three years; alternative systems often need more frequent service.')]),
+   G('Why inspection is separate from pumping', ['EPA recommends inspection at least every three years. The inspector measures sludge and scum, and that measurement — not the calendar — decides when to pump.']),
+   G('Systems with pumps or alarms need more', ['EPA says alternative systems with electrical float switches, pumps or other mechanical parts should generally be inspected once a year, and that a service contract is important for them. Some states go further: Washington requires gravity systems to be inspected at least every three years and all other system types at least once a year. Check your county’s rules and enter the shorter interval.']),
+   G('Cut the load between visits', items=['Fix running toilets and dripping faucets — every gallon used ends up in the tank.', 'EPA notes toilets are 25 to 30 percent of household water use; older toilets use 3.5 to 5 gallons a flush, high-efficiency ones 1.6 gallons or less.', 'Spread laundry through the week instead of doing many loads in one day.', 'Keep wipes, grease and chemicals out of drains.', 'Keep cars, sheds and roof runoff off the drain field.']),
+   G('Records worth keeping', items=['Each pumping date with measured sludge and scum depths.', 'Inspection reports and any repairs.', 'Pump, float and alarm service for alternative systems.', 'The permit and as-built drawing showing where the tank and field are. Buyers and inspectors ask for these.'])],
+  faq=[Q('How often should a septic system be inspected?', 'EPA recommends at least every three years; alternative systems with pumps, float switches or mechanical parts generally once a year.'),
+       Q('How often should a septic tank be pumped?', 'EPA says household tanks are typically pumped every three to five years, but the measured sludge and scum level should decide.'),
+       Q('What is the best way to make a septic system last?', 'Regular inspection and pumping, using less water, keeping harmful waste out of drains and protecting the drain field.')]),
 
  'tool-septic-pumping.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A 1,000-gallon tank with 4 people has an occupancy ratio of 4 ÷ (1,000 ÷ 1,000) = 4, which falls in the 2–3 year planning band. With a garbage disposal, the band shortens to 1–2 years.']),

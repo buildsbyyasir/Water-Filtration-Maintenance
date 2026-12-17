@@ -162,3 +162,14 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | Sump pump types and sizing | 606 → 976 | Cost by source and type, lifespan, repair vs replace, test steps |
 | Septic repair and replacement | 635 → 984 | EPA failure signs, what an inspection covers, sewage backup cleanup, why systems fail |
 | High-efficiency softeners | 487 → 805 | Efficiency vs capacity from a real manual, EPA guidance, California and Minnesota rules |
+
+## Batch 13 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Rainwater harvesting | 514 → 880 | Colorado HB16-1005 example, barrel fill arithmetic, seasonal care |
+| everydrop (Whirlpool, KitchenAid) | 618 → 965 | AHAM counterfeit testing, CBP seizures, how to avoid fakes |
+| Septic maintenance planner (tool) | 385 → 662 | Yearly checks for alternative systems (EPA, Washington), water-use tips, records |
+| How a septic system works | 561 → 977 | How common septic is, EPA system types table, water use |
+| Septic inspection for home buying | 450 → 872 | Inspection cost, Massachusetts Title 5 rules, seller questions |
+| Is tap water safe | 459 → 875 | Lead service line rule (LCRI), PFAS rule status as of Dec 2026, when to test |
