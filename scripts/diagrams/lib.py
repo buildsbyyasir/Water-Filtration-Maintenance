@@ -132,14 +132,8 @@ class Doc:
         self.parts.append(svg)
 
     def svg(self):
-        head, h = tblock(PAD, PAD - 6, self.title, INNER, 28, 700, C['teal'])
-        y0 = PAD - 6 + h + 6
-        if self.subtitle:
-            s, sh = tblock(PAD, y0 - 4, self.subtitle, INNER, 18, 400, C['muted'])
-            head += s
-            y0 += sh + 2
-        head += f'<line x1="{PAD}" y1="{y0+8:.1f}" x2="{W-PAD}" y2="{y0+8:.1f}" stroke="{C["line"]}" stroke-width="2"/>'
-        shift = y0 + 30 - PAD
+        # The title and subtitle are shown as page text above the image, not inside it.
+        head, shift = '', 0
         H = math.ceil(self.y - 22 + shift + PAD)
         body = f'<g transform="translate(0 {shift:.1f})">' + ''.join(self.parts) + '</g>'
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '

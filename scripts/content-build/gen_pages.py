@@ -97,6 +97,10 @@ def slot_block(b):
         m = re.search(r'viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)', svg)
         w, h = (round(float(m.group(1))), round(float(m.group(2)))) if m else (1200, 800)
         src = '/diagrams/' + b['name'] + '.svg'
+        tp = os.path.join(ROOT, 'source', 'diagrams', '_titles.json')
+        t = (json.load(open(tp)) if os.path.exists(tp) else {}).get(b['name'], {})
+        if t.get('title'):
+            return {"t": "image", "src": src, "alt": b['alt'], "caption": b.get('caption') or b['alt'], "w": w, "h": h, "title": t['title'], "subtitle": t.get('subtitle', '')}
     else:
         fp = os.path.join(ROOT, 'source', 'images', b['name'] + '.webp')
         if not os.path.exists(fp):
