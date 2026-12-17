@@ -116,3 +116,14 @@ no third-party "fits" tables were added.
 
 Fluoride is a contested policy topic: the page reports official actions and named groups' positions
 and does not take a side.
+
+## Batch 9 (Dec 17, 2026)
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /water-filtration/rv-water-filters | 394 | 863 | When to sanitize, published bleach ratios with a worked example, filter handling |
+| /water-filtration/portable-water-filters | 406 | 819 | P231/P248/EPA protocol, pore sizes, field care |
+| /maintenance/sump-pumps | 518 | 1,080 | Battery backup run time, backup costs, testing schedule, pump life, insurance |
+| /maintenance/drain-and-sewer-pipe-types | 525 | 1,086 | How to identify each pipe, lifespan estimates, Transite caution |
+| /maintenance/retention-vs-detention-ponds | 446 | 979 | Regional term differences (Florida), who maintains, warning signs, building rules |
+| /products/brands/zerowater | 546 | 1,041 | Certifier details, cost per gallon (our arithmetic), warranty limits |
