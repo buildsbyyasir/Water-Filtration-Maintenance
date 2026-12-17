@@ -12,9 +12,22 @@ TOOLS = {
  'tool-anode-rod.dc.html': dict(guide=[
    G('What the anode rod does', ['A storage water heater has a sacrificial anode — usually magnesium or aluminum — that corrodes so the steel tank does not. When the anode is mostly gone, the tank starts to corrode from the inside.']),
    G('Signs it is time to check', items=['Rotten-egg smell from hot water only.', 'Rusty or discolored hot water.', 'The heater is past its warranty period and has never had the anode checked.', 'Hard or softened water — both can change how fast anodes wear.']),
-   G('Safety first', ['Checking an anode means turning off power or gas, closing the cold supply, relieving pressure and loosening a tight hex plug. If you are not comfortable with that, a plumber can inspect it during a flush.'])],
+   G('Safety first', ['Checking an anode means turning off power or gas, closing the cold supply, relieving pressure and loosening a tight hex plug. If you are not comfortable with that, a plumber can inspect it during a flush.']),
+   G('Anode types compared', items=[
+     'Magnesium: protects the tank most actively but wears fastest; HomeServe and Thumbtack describe it as the better fit for soft water.',
+     'Aluminum: lasts longer and suits hard water, per HomeServe and Angi; Bob Vila notes magnesium corrodes much faster in very soft or low-pH water.',
+     'Aluminum/zinc: HomeServe says these are mostly aluminum with a little zinc; Family Handyman recommends them for smelly hot water.',
+     'Powered (titanium): a non-sacrificial anode that uses a small electric current and does not wear away, per HomeServe.']),
+   G('How often to check', items=[
+     'Family Handyman says replacing the anode before it fails, about every five years, can double a water heater’s life.',
+     'Angi says magnesium anodes in hard water may need checking as often as every few years.',
+     'Softened water can wear anodes faster; Hunker notes it can also feed the rotten-egg odor with a magnesium anode.',
+     'Family Handyman notes a few newer plastic-lined tanks have no anode to replace — check your manual.']),
+   G('Where to find it', ['The anode usually sits under a hex plug on top of the heater, sometimes under the sheet-metal top or built into the hot-water outlet nipple, per Family Handyman. Your manual shows the location and which replacement types the maker approves.'])],
   faq=[Q('How often should I check a water heater anode rod?', 'Many manufacturers suggest every few years; check your manual and inspect sooner with softened water.'),
-       Q('Can I remove the anode to stop the smell?', 'No — that can void the warranty and shorten tank life. Ask about an aluminum/zinc or powered anode instead.')]),
+       Q('Can I remove the anode to stop the smell?', 'No — that can void the warranty and shorten tank life. Ask about an aluminum/zinc or powered anode instead.'),
+       Q('Magnesium or aluminum anode rod — which is better?', 'Magnesium protects more actively and suits soft water; aluminum lasts longer and suits hard water. Follow your heater maker’s approved types.'),
+       Q('What is a powered anode rod?', 'A titanium anode that uses a small electric current instead of corroding, so it does not wear away.')]),
 
  'tool-booster-pump.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Incoming 40 psi, target 60 psi, highest fixture 10 ft above the meter: boost = 60 − 40 + 0.433 × 10 = 24.3 psi. Head = 24.3 × 2.31 ≈ 56 ft. At 10 GPM, water horsepower = 10 × 56 ÷ 3,960 ≈ 0.14 hp before pump and motor efficiency.']),

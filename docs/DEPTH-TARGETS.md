@@ -102,3 +102,17 @@ no third-party "fits" tables were added.
 | /water-quality/water-hardness-test-kit | 395 | 870 | Precision by method, getting a good reading, temporary vs permanent hardness |
 | /maintenance/water-heater-size-guide | 593 | 1,271 | DOE worksheet numbers, household table, where FHR is printed, tankless sizing |
 | /maintenance/trenchless-sewer-repair-pipe-lining | 589 | 1,078 | Cost by length, other methods, NASSCO facts |
+
+## Batch 8 (Dec 17, 2026)
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /treatment/activated-carbon-filtration | 432 | 855 | Why carbons differ, what affects performance, certification table |
+| /tools/water-heater-anode-rod-advisor | 442 | 756 | Anode types compared, how often to check, where it is |
+| /water-filtration/whole-house-treatment-train | 443 | 934 | Example trains by test result, NSF standard per stage, peak-flow sizing |
+| /water-quality/fluoride-in-water | 401 | 1,012 | How the 2026 EPA review works, both sides' arguments (neutral), natural fluoride in wells |
+| /well-water/water-storage-tanks | 402 | 876 | Regulator requirements, cleaning/disinfecting steps (no tank entry), sizing links |
+| /water-filtration/shower-filters | 422 | 800 | Media life, claims to be careful with, flow and fit |
+
+Fluoride is a contested policy topic: the page reports official actions and named groups' positions
+and does not take a side.
