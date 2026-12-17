@@ -111,6 +111,35 @@ def slot_block(b):
     return {"t": "image", "src": src, "alt": b['alt'], "caption": b.get('caption') or b['alt'], "w": w, "h": h}
 
 
+MORE = {}  # target -> {'blocks': [...], 'faq_add': [...], 'sources_add': [...]}, from source/new-pages/zzmore_*.py
+
+
+def add_more(target, blocks, page, man, slots, last_h2):
+    mo = MORE.get(target)
+    if not mo:
+        return blocks
+    extra = []
+    for b in mo.get('blocks', []):
+        if b['t'] == 'slot':
+            filled = slot_block(b)
+            slots.append(dict(page=target, url=man[target]['url'], after=last_h2, filled=bool(filled), **{k: v for k, v in b.items() if k != 't'}))
+            if filled:
+                extra.append(filled)
+            continue
+        if b['t'] == 'h2':
+            last_h2 = b['text']
+        extra.append(b)
+    cut = len(blocks)
+    while cut and blocks[cut - 1]['t'] == 'cta':
+        cut -= 1
+    blocks = blocks[:cut] + extra + blocks[cut:]
+    for k in ('faq', 'sources'):
+        add = [x for x in mo.get(k + '_add', []) if x not in page.get(k, [])]
+        if add:
+            page[k] = page.get(k, []) + add
+    return blocks
+
+
 def rewrite(target, rw, man, slots):
     """Replace a topic page's content with a deeper version (source/new-pages/deep_*.py REWRITE).
     {"t": "media", "i": n} re-uses the page's original image/diagram n (snapshotted on first run).
@@ -168,10 +197,10 @@ def rewrite(target, rw, man, slots):
     for k in ('h1', 'lead', 'answer', 'faq', 'sources', 'tools', 'guides', 'chips', 'proTitle', 'proCta'):
         if k in rw:
             page[k] = rw[k]
-    page['blocks'] = blocks
     for k in ('faq', 'sources', 'guides', 'tools'):
         if k + '_add' in rw:
             page[k] = o.get(k, []) + [x for x in rw[k + '_add'] if x not in o.get(k, [])]
+    page['blocks'] = add_more(target, blocks, page, man, slots, last_h2)
     js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
     s = s[:m.start(1)] + js + s[m.end(1):]
     if rw.get('title'):
@@ -191,10 +220,17 @@ def main():
     man = json.load(open(man_path))
     n = 0
     slots = []
+    mods = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'source', 'new-pages', '*.py'))):
         spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
+        mods.append(mod)
+        for t, mo in getattr(mod, 'MORE', {}).items():
+            MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': []})
+            for k in ('blocks', 'faq_add', 'sources_add'):
+                MORE[t][k] += mo.get(k, [])
+    for mod in mods:
         for target, img in getattr(mod, 'IMAGES', {}).items():
             add_image(target, img)
         for target, ex in getattr(mod, 'EXPAND', {}).items():
@@ -205,11 +241,13 @@ def main():
             page = {
                 'h1': p['h1'], 'lead': p['lead'], 'answer': p['answer'],
                 'chips': p.get('chips', [['info', 'Water quality guide']]), 'emergency': p.get('emergency'),
-                'blocks': p['blocks'], 'faq': p.get('faq', []), 'sources': p['sources'],
+                'blocks': p['blocks'], 'faq': list(p.get('faq', [])), 'sources': list(p['sources']),
                 'tools': p.get('tools', []), 'guides': p.get('guides', []),
                 'proTitle': p.get('proTitle', 'Find a state-certified laboratory'),
                 'proCta': p.get('proCta', 'Find a certified lab'),
             }
+            man.setdefault(p['file'], {'url': p['url']})
+            page['blocks'] = add_more(p['file'], list(page['blocks']), page, man, slots, '')
             js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
             out = WRAP.format(title=html.escape(p['title']), parent_label=esc_attr(p['parent_label']),
                               parent_file=p['parent_file'], crumb=esc_attr(p['crumb']), active=p.get('active', 'quality'),
