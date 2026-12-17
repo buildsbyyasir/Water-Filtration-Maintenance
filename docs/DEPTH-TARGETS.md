@@ -173,3 +173,14 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | How a septic system works | 561 → 977 | How common septic is, EPA system types table, water use |
 | Septic inspection for home buying | 450 → 872 | Inspection cost, Massachusetts Title 5 rules, seller questions |
 | Is tap water safe | 459 → 875 | Lead service line rule (LCRI), PFAS rule status as of Dec 2026, when to test |
+
+## Batch 14 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Septic tank sizes | 617 → 978 | Tank material cost and trade-offs, 1,000-gallon tank cost, invoice vs real size |
+| Installing a water softener | 538 → 916 | Drain line rules from maker manuals, who should do the work, after-install checks |
+| Brita | 726 → 1,062 | Elite on PA DEP PFAS list, counterfeit warning, recycling status (US waitlist, Canada change) |
+| Clearly Filtered | 616 → 964 | Certification status as of Dec 17, 2026, cost-per-gallon method, how to check claims |
+| Reverse osmosis buying guide | 665 → 1,045 | Reading a real data sheet, what NSF/ANSI 58 proves, WaterSense line |
+| Under-sink carbon filters | 554 → 887 | PFAS claims (NSF/ANSI 53, P473 history, 20 ppt rule), capacity vs time, flow |
