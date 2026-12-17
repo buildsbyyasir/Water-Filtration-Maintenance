@@ -143,8 +143,12 @@ TOOLS = {
 
  'tool-uv-sizing.dc.html': dict(guide=[
    G('Sizing in two checks', items=['Choose a unit rated at or above your peak flow at the Class A dose.', 'Make sure water meets the maker’s pretreatment limits (iron, manganese, hardness, turbidity, UVT).']),
-   G('Why pretreatment matters', ['UV light must reach every microbe. Particles, iron and scale on the quartz sleeve shield microbes and cut the dose, so the system can pass unsafe water while appearing to run normally.'])],
-  faq=[Q('What size UV system do I need?', 'One rated for your peak flow at an NSF/ANSI 55 Class A dose, with water pretreated to the maker’s limits.')]),
+   G('Why pretreatment matters', ['UV light must reach every microbe. Particles, iron and scale on the quartz sleeve shield microbes and cut the dose, so the system can pass unsafe water while appearing to run normally.']),
+   G('Typical pretreatment limits from maker manuals', ['Several residential UV manuals (VIQUA and others) list the same water limits for their rated dose. Test for each before you size:'], items=['Iron: below 0.3 mg/L.', 'Manganese: below 0.05 mg/L.', 'Hardness: below 7 grains per gallon (120 mg/L); above that, the manuals say to soften.', 'Turbidity: below 1 NTU.', 'Tannins: below 0.1 mg/L.', 'UV transmittance (UVT): above 75% for most models; some makers require 85%.']),
+   G('Upkeep that keeps the dose', items=['Replace the lamp every year — manuals rate lamps for about 9,000 hours, and output fades before the lamp goes dark.', 'Clean the quartz sleeve when you change the lamp, more often on hard water.', 'Change the sediment prefilter on schedule.', 'Disinfect the plumbing after installing UV, and test for bacteria afterward.'])],
+  faq=[Q('What size UV system do I need?', 'One rated for your peak flow at an NSF/ANSI 55 Class A dose, with water pretreated to the maker’s limits.'),
+       Q('Does UV work with hard water?', 'Most manuals say hardness should be under 7 grains per gallon; above that, soften the water first so scale does not coat the sleeve.'),
+       Q('How often should a UV lamp be replaced?', 'Every year, per most maker manuals, even if it still lights.')]),
 
  'tool-water-usage.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Two 8-minute showers a day at 2.0 gpm use 2 × 8 × 2.0 = 32 gallons a day, or about 32 × 30.4 ≈ 973 gallons a month.']),
@@ -158,9 +162,12 @@ TOOLS = {
 
  'tool-well-pump.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Pumping water level 100 ft + 10 ft rise to the tank + 15 ft friction + 50 psi × 2.31 (115.5 ft) gives total dynamic head ≈ 240.5 ft. At 10 GPM, water horsepower = 10 × 240.5 ÷ 3,960 ≈ 0.61 hp before efficiency.']),
-   G('From horsepower to a real pump', items=['Pick a pump whose curve delivers your GPM at your TDH.', 'Do not exceed your well’s sustainable yield.', 'Match the pressure tank drawdown to minimum run time.'])],
+   G('From horsepower to a real pump', items=['Pick a pump whose curve delivers your GPM at your TDH.', 'Do not exceed your well’s sustainable yield.', 'Match the pressure tank drawdown to minimum run time.']),
+   G('How much flow do you need?', ['The Water Systems Council’s simple rule is to count every fixture and faucet in the house; the count is roughly the gallons per minute the pump should supply at peak. A second method uses the water a household draws in a seven-minute peak, such as showers and a washing machine at once. Both give similar results.']),
+   G('When the well cannot keep up', items=['Never install a pump that can deliver more than the well’s sustainable yield; it can pull the water level down to the pump.', 'If peak demand is higher than the yield, size the pump to the well and add storage — a larger pressure tank or a storage tank with a booster pump.', 'New York’s health department uses about 110 gallons per day per bedroom to estimate daily household use (our arithmetic: about 330 gallons a day for three bedrooms).'])],
   faq=[Q('What horsepower well pump do I need?', 'Calculate total dynamic head and required flow, then read the maker’s pump curve.'),
-       Q('What is total dynamic head?', 'Lift from the pumping water level, plus elevation, friction and pressure head.')]),
+       Q('What is total dynamic head?', 'Lift from the pumping water level, plus elevation, friction and pressure head.'),
+       Q('How many GPM does a house need from a well?', 'A common rule is about 1 gallon per minute for each fixture and faucet in the house, but never more than the well can sustain.')]),
 
  'tool-well-testing.dc.html': dict(guide=[
    G('The baseline every year', ['CDC recommends testing private wells every year for total coliform bacteria, nitrate, total dissolved solids and pH. The planner adds tests based on your answers and shows the reason for each.']),

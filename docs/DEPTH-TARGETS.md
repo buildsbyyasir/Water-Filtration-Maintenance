@@ -195,3 +195,16 @@ Pitchers and risers stay below the how-to target on purpose: the remaining gaps 
 | Plumbing cleanouts | 526 → 806 | Cleanout install cost, why it pays off, cleanout vs sewer cleaning |
 | Toilet flanges | 529 → 828 | Repair cost, always new seal, repair vs replace table |
 | High-efficiency water heaters | 569 → 974 | 25C credit ended (IRS), ENERGY STAR criteria, savings table; corrected old tax-credit line |
+
+## Batch 16 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Tankless RO | 505 → 830 | Two real spec sheets, recovery vs efficiency (EPA note on flushing), drain arithmetic |
+| Hard water deposits | 514 → 804 | Battelle findings (labelled industry-funded), cleaning routine |
+| Well pump sizing calculator (tool) | 491 → 696 | Fixture-count and peak-demand methods, low-yield wells, daily use estimate |
+| UV sizing calculator (tool) | 416 → 608 | Maker pretreatment limits, lamp and sleeve upkeep |
+| Alternative septic systems | 516 → 853 | Cost by type, Texas maintenance-contract rules as example |
+| Septic system cost | 426 → 1,061 | Cost by type, pre-install costs, drain field cost, USDA 504 help, ongoing costs (needed REWRITE pass-through) |
+
+Septic system cost stays below the cost-page target on purpose: the next additions would be state-by-state prices we cannot source evenly.
