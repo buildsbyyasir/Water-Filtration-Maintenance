@@ -426,3 +426,38 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /water-quality/copper-in-drinking-water | 754 | 923 |
 | /water-quality/uranium-in-well-water | 763 | 918 |
 | /products/whole-house-water-filters | 592 | 766 |
+
+## Batch 28 (Dec 17, 2026) — 16 cost pages to ~1,300 + 14 tools
+
+| URL | Before | After |
+|---|---|---|
+| /costs/drain-field-replacement-cost | 1114 | 1306 |
+| /costs/hydro-jetting-cost | 962 | 1304 |
+| /costs/repipe-house-cost | 1014 | 1308 |
+| /costs/reverse-osmosis-system-cost | 1073 | 1294 |
+| /costs/septic-inspection-cost | 1038 | 1298 |
+| /costs/septic-tank-pumping-cost | 1098 | 1302 |
+| /costs/sewer-camera-inspection-cost | 979 | 1315 |
+| /costs/slab-leak-repair-cost | 1016 | 1298 |
+| /costs/sump-pump-installation-cost | 1116 | 1301 |
+| /costs/tankless-water-heater-cost | 1256 | 1314 |
+| /costs/well-drilling-cost | 1144 | 1302 |
+| /costs/well-inspection-cost | 991 | 1301 |
+| /costs/well-pressure-tank-replacement-cost | 1002 | 1299 |
+| /costs/well-pump-replacement-cost | 1236 | 1302 |
+| /costs/whole-house-water-filter-cost | 1230 | 1303 |
+| /costs/aerobic-and-mound-septic-system-cost | 1172 | 1300 |
+| /tools/water-filter-lifecycle-cost-calculator | 433 | 608 |
+| /tools/bottled-water-vs-filter-cost | 474 | 609 |
+| /tools/water-filter-comparison-tool | 493 | 628 |
+| /tools/septic-drain-field-calculator | 504 | 637 |
+| /tools/home-water-maintenance-planner | 511 | 633 |
+| /tools/home-water-quality-risk-assessment | 526 | 650 |
+| /tools/well-drilling-cost-estimator | 546 | 691 |
+| /tools/well-storage-cistern-calculator | 547 | 662 |
+| /tools/household-water-usage-calculator | 568 | 698 |
+| /tools/well-yield-recovery-calculator | 571 | 681 |
+| /tools/water-pressure-head-loss-calculator | 573 | 690 |
+| /tools/septic-tank-size-calculator | 592 | 717 |
+| /tools/water-hardness-map | 596 | 739 |
+| /tools/peak-flow-rate-calculator | 611 | 717 |
