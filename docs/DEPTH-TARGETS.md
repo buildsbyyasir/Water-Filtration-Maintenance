@@ -263,3 +263,14 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | RO system problems | 474 → 834 | Feed and tank pressure values from maker manuals, low-pressure fixes, tank bladder check |
 | Booster pump calculator (tool) | 434 → 694 | IPC 604.8 / Table 604.3 limits, DOE 60 psi guidance, static vs flowing pressure check |
 | Softener salt calculator (tool) | 475 → 787 | Salt dose vs efficiency (NSF/ANSI 44 arithmetic), too-much-salt signs (Minnesota sources), potassium chloride; worked example aligned to 6 lb dose |
+
+## Batch 22 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Drain field / leach field | 448 → 747 | Repair, replacement and permit costs (HomeGuide, Angi), what sets field size, what a pro checks |
+| Softener resin | 413 → 700 | Clean-or-replace table, resin cost and 50% rule, crosslink grades (seller claims flagged as unverified) |
+| Distribution box | 504 → 783 | Replacement cost breakdown, concrete vs plastic, inspect at pumping |
+| Softener lifespan | 409 → 669 | Repair, resin, service and replacement costs, 50% rule, making it last |
+| Commercial water treatment | 463 → 760 | FDA Food Code air gap, backflow and service-record rules, ice machine drains, service log |
+| Annual well inspection | 377 → 652 | NGWA checkup contents, testing frequency by agency (Penn State, Michigan, CDC, NGWA) |
