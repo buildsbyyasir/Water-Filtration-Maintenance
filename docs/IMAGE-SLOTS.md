@@ -73,3 +73,9 @@ the right heading and nothing else moved.
 
 Work on a branch (e.g. `images-workshop`) and open a pull request. Vercel builds a preview for
 it. Merging to `main` deploys to production — only merge after the site owner approves.
+
+## Dec 17, 2026 — final Drive image set
+
+- 27 owner Drive illustrations placed in the section each one explains: `source/new-pages/zzzz_final_images.py` (`FINAL` list: page, heading, SEO file name, alt, caption). `gen_pages.py` (`place_after`) puts each one after the heading's first block and re-places it on every run.
+- Replaced on the site: the Water Softener Installation Cost guide image (`water-softener-and-brine-tank.webp`, same name and size, better illustration); the lab-bottle/septic fallback pictures on About, Contact, Accessibility and Corrections (now the general home-water-systems image the other trust pages use).
+- Rejected from the Drive folder: hands inside an open pressure switch (live wiring), a lit UV lamp held outside its chamber, blueprint drawings with invented dimensions, a septic flow arrow pointing the wrong way, pumping through the outlet riser, filters ahead of the pressure tank, a well with both a submersible and a jet pump, a PRV with a bypass around it, and near-duplicates of images already live.

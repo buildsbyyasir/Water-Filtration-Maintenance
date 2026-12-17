@@ -82,6 +82,31 @@ def add_image(target, img):
     print('image', target)
 
 
+def place_after(target, heading, name, alt, caption):
+    """Insert an image in the section it explains: after the given h2 and the block that follows it
+    (FINAL lists in source/new-pages/*.py). Re-running moves it, never duplicates it."""
+    import re
+    from PIL import Image
+    path = os.path.join(ROOT, 'source', 'canvas', target)
+    s = open(path, encoding='utf-8').read()
+    m = re.search(r'renderVals\(\) \{ return \{ page: (\{[\s\S]*\}) \}; \}', s)
+    page = json.loads(m.group(1))
+    src = '/images/' + name + '.webp'
+    page['blocks'] = [b for b in page['blocks'] if b.get('src') != src]  # re-place on every run
+    idx = next((i for i, b in enumerate(page['blocks']) if b['t'] == 'h2' and b['text'] == heading), None)
+    if idx is None:
+        sys.exit('FINAL image: heading not found on ' + target + ': ' + heading)
+    B = page['blocks']
+    nxt = B[idx + 1]['t'] if idx + 1 < len(B) else 'h2'
+    at = idx + 1 if nxt in ('h2', 'cta') else idx + 2
+    if nxt == 'p' and B[idx + 1]['text'].rstrip().endswith(':') and at < len(B) and B[at]['t'] not in ('h2', 'cta'):
+        at += 1  # keep an introducing sentence next to the list or table it introduces
+    w, h = Image.open(os.path.join(ROOT, 'source', 'images', name + '.webp')).size
+    page['blocks'].insert(at, {"t": "image", "src": src, "alt": alt, "caption": caption, "w": w, "h": h})
+    js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+    open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + js + s[m.end(1):])
+
+
 SNAP = os.path.join(ROOT, 'source', 'new-pages', '_media_snapshot.json')
 SLOTS_OUT = os.path.join(ROOT, 'source', 'new-pages', '_slots.json')
 
@@ -260,6 +285,9 @@ def main():
                 'robots': 'index, follow', 'canonical': SITE + p['url'],
             }
             n += 1
+    for mod in mods:
+        for target, heading, name, alt, caption in getattr(mod, 'FINAL', []):
+            place_after(target, heading, name, alt, caption)
     json.dump(man, open(man_path, 'w'), ensure_ascii=False, indent=1)
     json.dump(slots, open(SLOTS_OUT, 'w'), ensure_ascii=False, indent=1)
     print('generated', n, 'slots', len(slots))
