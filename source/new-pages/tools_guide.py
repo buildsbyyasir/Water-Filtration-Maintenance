@@ -63,14 +63,20 @@ TOOLS = {
 
  'tool-hardness-converter.dc.html': dict(guide=[
    G('Quick conversions', items=['1 grain per gallon (gpg) ≈ 17.1 mg/L as calcium carbonate.', 'mg/L and ppm are treated as equal for drinking water.', 'Example (our arithmetic): 171 mg/L ÷ 17.1 = 10 gpg.']),
-   G('Which scale to use', ['Softener makers size equipment in grains per gallon. Lab reports and utility reports usually use mg/L. The USGS and WQA scales on this page label the same numbers slightly differently, so compare like with like.'])],
+   G('Which scale to use', ['Softener makers size equipment in grains per gallon. Lab reports and utility reports usually use mg/L. The USGS and WQA scales on this page label the same numbers slightly differently, so compare like with like.']),
+   G('More conversions', items=['1 mg/L as CaCO₃ ≈ 0.058 grains per gallon.', '1 mg/L ≈ 0.1 French degrees (°f) and ≈ 0.07 Clark (English) degrees.', '1 mmol/L of hardness = 100 mg/L as CaCO₃ (our arithmetic from the molar mass of calcium carbonate).', 'Iron adjustment for softener settings: softener makers such as GE, Rheem and Morton say to add about 5 gpg for every 1 ppm of clear-water iron.']),
+   G('Classification tables differ', ['USGS calls 61 – 120 mg/L moderately hard and over 180 mg/L very hard; the Water Quality Association table used by some extension services adds a “slightly hard” band from about 17 to 60 mg/L; Vermont’s health department calls water hard from 151 mg/L. Always compare a number with the same table.'])],
   faq=[Q('How do I convert mg/L to grains per gallon?', 'Divide mg/L by about 17.1.'),
-       Q('What hardness needs a softener?', 'Many owners consider treatment above about 7 gpg (120 mg/L), where scale problems become common.')]),
+       Q('What hardness needs a softener?', 'Many owners consider treatment above about 7 gpg (120 mg/L), where scale problems become common.'),
+       Q('How do I account for iron when setting a softener?', 'Softener makers commonly say to add about 5 gpg to the hardness setting for each 1 ppm of clear-water iron; check your manual.')]),
 
  'tool-hardness-map.dc.html': dict(guide=[
    G('Using local data well', items=['On city water, read your utility’s Consumer Confidence Report for your service area.', 'On a private well, only a test of your own water tells you its hardness.', 'Regional maps show patterns, not your house.']),
-   G('Next step', ['Once you have a number, convert units with our hardness converter and size a softener with the sizing calculator.'])],
-  faq=[Q('Can a map tell me my exact water hardness?', 'No. Use your utility report or test your own water.')]),
+   G('Next step', ['Once you have a number, convert units with our hardness converter and size a softener with the sizing calculator.']),
+   G('How to read a utility’s hardness number', items=['Look for “hardness” or “total hardness” in the water quality report; it may be listed under secondary or unregulated substances.', 'Check the unit: mg/L (or ppm) as calcium carbonate, or grains per gallon.', 'Note the range, not just the average — utilities blending several sources can vary through the year.', 'If the report lists only calcium and magnesium, ask the utility for total hardness.']),
+   G('Why maps can be out of date', ['The USGS’s well-known national hardness map is based on mean hardness at river monitoring stations in the 1975 water year. It shows broad patterns — the hardest waters it recorded were in streams in Texas, New Mexico, Kansas, Arizona and southern California — but it is not a measure of today’s tap water anywhere.'])],
+  faq=[Q('Can a map tell me my exact water hardness?', 'No. Use your utility report or test your own water.'),
+       Q('Where can I find my water hardness?', 'In your utility’s annual water quality report, by asking the utility, or by testing your own well water.')]),
 
  'tool-head-loss.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['Lifting water 20 ft costs 0.433 × 20 ≈ 8.7 psi of static pressure before any friction loss. Long runs, small pipe and many fittings add friction on top.']),
@@ -139,8 +145,11 @@ TOOLS = {
 
  'tool-septic-size.dc.html': dict(guide=[
    G('How sizing works', ['Codes start from bedrooms because they predict how many people a home can hold. The calculator multiplies bedrooms by a flow per bedroom, then applies detention time and compares the result with the code minimum.']),
-   G('Check with your health department', items=['Minimum tank sizes vary by state and county.', 'Some areas require two-compartment tanks or effluent filters.', 'Additions that add bedrooms can require a larger tank.'])],
-  faq=[Q('What size septic tank do I need for 3 bedrooms?', 'Many states set about 1,000 gallons as the minimum for three bedrooms, but your local code decides.')]),
+   G('Check with your health department', items=['Minimum tank sizes vary by state and county.', 'Some areas require two-compartment tanks or effluent filters.', 'Additions that add bedrooms can require a larger tank.']),
+   G('One state’s table: Minnesota', ['Minnesota’s septic rule (7080.1930) sets minimum liquid capacities by bedrooms:'], items=['3 bedrooms or fewer: 1,000 gallons.', '4 or 5 bedrooms: 1,500 gallons.', '6 or 7 bedrooms: 2,000 gallons.', '8 or 9 bedrooms: 2,500 gallons; above nine, add 250 gallons per extra bedroom.', 'A garbage disposal, or a pump sending sewage from the house to the tank, raises the minimum by at least 50%.']),
+   G('Why the tank size also sets the pumping schedule', ['Ohio State University Extension publishes estimated pumping intervals by tank size and household. A 1,000-gallon tank serving two people may go about 5.9 years between pumpings, but the same tank serving six people about 1.5 years. Larger tanks stretch the interval — one more reason to size up when the code allows.'])],
+  faq=[Q('What size septic tank do I need for 3 bedrooms?', 'Many states set about 1,000 gallons as the minimum for three bedrooms, but your local code decides.'),
+       Q('Does a garbage disposal change septic tank size?', 'Often. Minnesota, for example, requires at least 50% more capacity when a garbage disposal is installed.')]),
 
  'tool-storage.dc.html': dict(guide=[
    G('Worked example (our arithmetic)', ['A well recovering 2 gpm supplies 2 × 60 × 2 = 240 gallons over a 2-hour peak. If the household uses 400 gallons in that window, the shortfall is 160 gallons; add a 100-gallon reserve for 260 gallons of storage.']),

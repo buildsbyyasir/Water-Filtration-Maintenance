@@ -281,3 +281,40 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 |---|---|
 
 Additions: sourced costs (Angi, HomeGuide, Fixr, Modernize; checked Dec 17, 2026), state code examples (well casing, flowing wells, holding/permits, booster cutoffs), utility guidance (discolored water), certification limits (NSF PFAS, WaterSense RO), manufacturer data clearly labelled (Amtrol, Clack Birm, KDF).
+
+## Batch 24 (Dec 17, 2026) — 30 pages
+
+| Page | Before → After |
+|---|---|
+| /septic/is-my-septic-tank-full | 443 → 754 |
+| /septic/septic-aerators-and-aerobic-units | 490 → 750 |
+| /well-water/well-drop-pipe-and-wiring | 487 → 727 |
+| /water-filtration/water-softener-maintenance-and-service | 458 → 616 |
+| /water-filtration/sand-filters | 422 → 617 |
+| /water-quality/purified-vs-tap-water | 470 → 684 |
+| /water-quality/how-to-test-chlorine-in-water | 439 → 638 |
+| /water-quality/how-to-test-iron-in-water | 430 → 618 |
+| /tools/septic-tank-size-calculator | 421 → 592 |
+| /treatment/uv-disinfection | 436 → 650 |
+| /tools/water-hardness-map | 437 → 596 |
+| /well-water/air-in-water-lines | 467 → 700 |
+| /water-quality/tannins-in-water | 362 → 559 |
+| /water-filtration/water-softener-regeneration-settings | 444 → 615 |
+| /maintenance/unclog-tub-and-bathroom-sink-drains | 470 → 670 |
+| /maintenance/sewer-bills-and-sewer-charges | 471 → 658 |
+| /maintenance/leaking-pipes | 492 → 688 |
+| /water-filtration/ro-water-for-aquariums | 421 → 641 |
+| /water-filtration/microplastics-water-filters | 416 → 618 |
+| /maintenance/water-heater-maintenance-hard-water | 464 → 676 |
+| /water-quality/chlorine-and-chloramine | 389 → 569 |
+| /well-water/constant-pressure-vfd-systems | 411 → 633 |
+| /water-quality/radon-and-vocs-in-well-water | 449 → 687 |
+| /costs/well-drilling-cost | 448 → 968 |
+| /water-filtration/water-softeners-for-iron-and-manganese | 439 → 664 |
+| /water-filtration/water-filters-for-apartments | 434 → 644 |
+| /water-quality/ph-alkalinity-langelier-index | 386 → 581 |
+| /water-quality/turbidity | 418 → 607 |
+| /tools/water-hardness-converter | 410 → 632 |
+| /water-filtration/filter-housing-sizes | 430 → 683 |
+
+Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources include EPA, CDC, FDA, USGS, NSF/ANSI 55 and 401, state rules (MA Title 5, MN 7080, TX, OK), extension services, and maker manuals (Pentair, Franklin Electric, GE, Rheem, Morton, A. O. Smith), clearly labelled.

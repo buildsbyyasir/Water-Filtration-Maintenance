@@ -43496,5 +43496,122 @@
   ],
   "proTitle": "Prefer professional installation?",
   "proCta": "Get local quotes"
+ },
+ "cost-well-drilling.dc.html": {
+  "h1": "Well Drilling Cost: Per-Foot Ranges and What a Quote Should Include (Sourced)",
+  "lead": "Wells are priced mostly by depth, so the per-foot rate and your local geology drive the total. National averages hide large regional differences.",
+  "answer": "Published 2026 cost guides put complete residential well installation at roughly $25–$65 per foot, and running water and electric lines from well to house at about $50–$150 per foot. Totals depend on depth, rock type, casing, pump, tank and permits — get itemized local quotes.",
+  "chips": [
+   [
+    "info",
+    "Cost guide · sourced"
+   ],
+   [
+    "ok",
+    "Spec-based · no rankings"
+   ]
+  ],
+  "emergency": null,
+  "blocks": [
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "How this guide works:",
+    "text": "no “top 10” lists, star ratings or paid placement. You get the specifications that decide fit, the certifications to verify, and tools to size your own system. Product claims are shown only when the manufacturer or certifier documents them."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Published range",
+     "Source (date)"
+    ],
+    "rows": [
+     [
+      "Complete residential well, per foot",
+      "$25–$65 per foot",
+      "HomeAdvisor / Angi well drilling cost guides, 2026 (checked Dec 13, 2026)"
+     ],
+     [
+      "Water and electric lines to the house",
+      "$50–$150 per foot",
+      "HomeAdvisor well drilling cost guide (checked Dec 13, 2026)"
+     ]
+    ]
+   },
+   {
+    "t": "callout",
+    "tone": "info",
+    "title": "Why sources disagree:",
+    "text": "cost guides use different scopes (drilling only vs complete system) and survey data. Treat these as planning figures, not quotes."
+   },
+   {
+    "t": "h2",
+    "text": "A complete quote should list"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Drilling per foot and expected depth",
+     "Casing type, diameter and length; grout seal",
+     "Pump, wiring, controls and pressure tank",
+     "Trenching and lines to the house",
+     "Permits, well log filing and water test",
+     "What happens if the well is dry or low-yield"
+    ]
+   },
+   {
+    "t": "cta",
+    "title": "Build your own estimate",
+    "text": "Enter your local quotes line by line.",
+    "links": [
+     {
+      "label": "Well cost estimator",
+      "href": "tool-well-cost.dc.html"
+     },
+     {
+      "label": "Well pump sizing",
+      "href": "tool-well-pump.dc.html"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why does depth vary so much?",
+    "a": "Depth depends on where water-bearing rock or sand is found; neighbors’ well logs give clues."
+   },
+   {
+    "q": "Is a permit required?",
+    "a": "Most states regulate well construction — see your state page."
+   }
+  ],
+  "sources": [
+   "HomeAdvisor — How much does it cost to drill a well (2026)",
+   "Angi — How much does well drilling cost (2026)",
+   "National Ground Water Association — well owner resources"
+  ],
+  "tools": [
+   {
+    "label": "Well cost estimator",
+    "href": "tool-well-cost.dc.html"
+   },
+   {
+    "label": "Well yield",
+    "href": "tool-well-yield.dc.html"
+   }
+  ],
+  "guides": [
+   {
+    "label": "Well anatomy",
+    "href": "well-anatomy.dc.html"
+   },
+   {
+    "label": "Water resources by state",
+    "href": "hub-states.dc.html"
+   }
+  ],
+  "proTitle": "Prefer professional installation?",
+  "proCta": "Get local quotes"
  }
 }

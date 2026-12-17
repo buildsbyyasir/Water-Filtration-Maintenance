@@ -3417,7 +3417,7 @@
   "metric_source": "Semrush API, US database, pulled Dec 13, 2026",
   "template": "Buying guide",
   "parent": "/products",
-  "schema": "Article, BreadcrumbList",
+  "schema": "Article, BreadcrumbList, FAQPage",
   "robots": "index, follow",
   "canonical": "https://waterfiltrationmaintenance.com/costs/well-drilling-cost",
   "cpc": 2.02
