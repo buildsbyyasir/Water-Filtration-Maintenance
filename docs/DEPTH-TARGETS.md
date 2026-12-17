@@ -230,3 +230,14 @@ Septic system cost stays below the cost-page target on purpose: the next additio
 | Alkaline water | 406 → 674 | EPA pH guideline, Massachusetts high-pH effects, low pH as the bigger home issue |
 | Sewer backup | 623 → 930 | Insurance endorsement (MN Commerce), backwater valves, who to call table |
 | Brita vs PUR | 556 → 843 | Who certified what, OB03 comparison caveat, cost-per-gallon method |
+
+## Batch 19 (Dec 17, 2026)
+
+| Page | Before → After | Added |
+|---|---|---|
+| Sewage, effluent and grinder pumps | 565 → 895 | Grinder storage during outages (utility guidance), what grinders can't handle, going away |
+| Drain cleaners | 537 → 808 | Poison center exposure data, safe storage and use, first aid line |
+| Gas water heaters | 620 → 965 | Replacement cost and lifespan, 2029 DOE standard for gas tanks (damper, not condensing), replace signs |
+| Buying a septic tank | 500 → 829 | Tank-only prices, labor share, code requirements, supplier questions |
+| Plastic and steel water tanks | 486 → 805 | NSF/ANSI 61 potable listing, reading a tank listing, placement and weight |
+| Emergency water storage | 466 → 752 | Bleach amounts for containers and water, shelf life, pets |
