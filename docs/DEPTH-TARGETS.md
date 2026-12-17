@@ -566,3 +566,38 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /maintenance/pressure-reducing-valves | 725 | 833 |
 | /well-water/well-drop-pipe-and-wiring | 727 | 888 |
 | /problems/water-odor | 729 | 842 |
+
+## Batch 32 (Dec 17, 2026) — 30 content pages (second pass)
+
+| URL | Before | After |
+|---|---|---|
+| /well-water/find-well-records | 730 | 841 |
+| /well-water/replacing-a-well-pressure-tank | 733 | 889 |
+| /water-quality/find-a-certified-water-testing-lab | 735 | 845 |
+| /water-quality/water-hardness | 735 | 860 |
+| /water-quality/arsenic-in-water | 736 | 837 |
+| /water-quality/how-to-collect-a-water-sample | 737 | 866 |
+| /problems/water-heater-leaking | 739 | 907 |
+| /water-filtration/water-filter-pitchers | 740 | 860 |
+| /problems/brown-water | 746 | 890 |
+| /water-quality/nitrates-in-water | 746 | 871 |
+| /maintenance/outdoor-faucets-hose-bibs | 747 | 873 |
+| /septic/drain-field-leach-field | 747 | 879 |
+| /well-water/private-well-anatomy | 749 | 875 |
+| /septic/septic-aerators-and-aerobic-units | 750 | 891 |
+| /water-filtration/shower-water-softeners | 750 | 866 |
+| /water-filtration/emergency-water-storage | 752 | 879 |
+| /problems/pressure-tank-problems | 753 | 909 |
+| /septic/is-my-septic-tank-full | 754 | 882 |
+| /maintenance/tankless-water-heater-repair | 755 | 855 |
+| /maintenance/home-plumbing-diagrams | 756 | 834 |
+| /water-filtration/countertop-water-filters | 757 | 862 |
+| /water-quality/how-to-tell-if-you-have-hard-water | 757 | 868 |
+| /well-water/sand-point-and-shallow-wells | 759 | 877 |
+| /water-filtration/commercial-water-treatment | 760 | 890 |
+| /problems/cloudy-water | 762 | 873 |
+| /water-quality/cryptosporidium-and-giardia | 763 | 876 |
+| /water-quality/distilled-vs-deionized-vs-reverse-osmosis-water | 765 | 851 |
+| /water-quality/water-ph | 766 | 886 |
+| /water-filtration/choosing-a-water-treatment-company | 767 | 827 |
+| /maintenance/main-sewer-line-clog | 768 | 893 |
