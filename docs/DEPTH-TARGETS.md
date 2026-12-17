@@ -91,3 +91,14 @@ searchers ask about — not stretched further.
 
 Compatibility statements on the refrigerator pages come only from GE, Samsung and Whirlpool documents;
 no third-party "fits" tables were added.
+
+## Batch 7 (Dec 17, 2026)
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /water-quality/total-dissolved-solids | 448 | 934 | WHO taste scale, using a meter well, what each treatment does to TDS |
+| /treatment/water-distillation | 367 | 849 | Gallons per day by wattage, energy per gallon, VOC limits, upkeep |
+| /water-quality/what-is-an-aquifer | 469 | 918 | Artesian wells, groundwater age, what pumping does, falling well levels |
+| /water-quality/water-hardness-test-kit | 395 | 870 | Precision by method, getting a good reading, temporary vs permanent hardness |
+| /maintenance/water-heater-size-guide | 593 | 1,271 | DOE worksheet numbers, household table, where FHR is printed, tankless sizing |
+| /maintenance/trenchless-sewer-repair-pipe-lining | 589 | 1,078 | Cost by length, other methods, NASSCO facts |
