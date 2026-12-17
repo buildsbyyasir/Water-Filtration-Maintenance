@@ -51,3 +51,14 @@ Rule followed: add only what people searching the keyword look for and the page 
 
 No new "septic tank repair cost" page: the existing septic repair and replacement cost page already
 covers that search, so it was retitled and expanded instead of creating a competing page.
+
+## Batch 4 (Dec 17, 2026)
+
+| Page | Before | After | What searchers wanted that was missing |
+|---|---|---|---|
+| /costs/septic-system-installation-cost | 358 | 1,273 | Cost by bedrooms, system type, tank material, quote line items, replacing vs new, approval steps |
+| /products/well-pumps | 835 | 1,344 | Other pump types, 2-wire vs 3-wire, pump–tank matching, what a quote should list |
+| /septic/septic-system-maintenance | 706 | 1,233 | EPA pumping triggers in inches, water-use numbers, hidden overloads, additives, fall-in emergency |
+| /well-water/pressure-tanks | 852 | 1,351 | Tank tee parts, galvanized tanks, sizing rules, lifespan, pressure vs expansion vs cistern |
+| /well-water/water-pressure-gauge | 741 | 1,155 | Hose-bib test (city and well), leak test, high-pressure limit (IPC 80 psi) |
+| /well-water/low-yield-well-solutions | 707 | 1,274 | Yield definition, NY DOH storage table by bedrooms, cistern water safety |

@@ -2206,5 +2206,13 @@
  "trust-terms.dc.html": [],
  "trust-affiliate-disclosure.dc.html": [],
  "trust-disclaimer.dc.html": [],
- "trust-accessibility.dc.html": []
+ "trust-accessibility.dc.html": [],
+ "cost-septic-installation.dc.html": [
+  {
+   "t": "diagram",
+   "src": "/_blob/da613c900e71a5c92014133c2e63c87a",
+   "alt": "Two septic drain field trench cross-sections: a perforated pipe in washed gravel under barrier fabric, and an open-bottom plastic chamber; effluent percolates through unsaturated soil above the seasonal high water table.",
+   "caption": "Drain field design is often the largest cost driver."
+  }
+ ]
 }
