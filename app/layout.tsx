@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
   icons: { icon: '/icon.svg' },
-  verification: { other: { 'msvalidate.01': '9D6FDFF74AB52DA74309962E6E861542' } },
+  verification: { other: { 'msvalidate.01': '9D6FDFF74AB52DA74309962E6E861542', 'p:domain_verify': 'edcfeab35f1c0cd0b4b27c4aa5a6d2c2' } },
 };
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#1F4E5F' };

@@ -66,7 +66,7 @@ export function ogImageFor(url: string): string {
 }
 
 export function jsonLd(p: PageEntry): object {
-  const org = { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png' };
+  const org = { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png', sameAs: ['https://www.facebook.com/waterfiltrationmaintenance/','https://www.linkedin.com/company/waterfiltrationmaintenance/','https://www.pinterest.com/waterfiltrationmaintenance/','https://medium.com/@waterfiltrationmaintenance','https://waterfiltermaintenance.blogspot.com/','https://waterfiltrationmaintenance.wordpress.com/','https://waterfiltrationmaintenance.substack.com/'] };
   const site = { '@type': 'WebSite', '@id': SITE_URL + '/#website', name: SITE_NAME, url: SITE_URL, publisher: { '@id': SITE_URL + '/#org' }, inLanguage: 'en-US' };
   const graph: object[] = [org];
   const types = p.schema.split(/[,(]/).map((s) => s.trim()).filter(Boolean);

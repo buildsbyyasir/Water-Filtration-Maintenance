@@ -27,7 +27,7 @@ const FAQ = [
 const FIND_A_PRO_LD = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png' },
+    { '@type': 'Organization', '@id': SITE_URL + '/#org', name: 'Water Filtration & Maintenance', url: SITE_URL, logo: SITE_URL + '/brand/logo.png', sameAs: ['https://www.facebook.com/waterfiltrationmaintenance/','https://www.linkedin.com/company/waterfiltrationmaintenance/','https://www.pinterest.com/waterfiltrationmaintenance/','https://medium.com/@waterfiltrationmaintenance','https://waterfiltermaintenance.blogspot.com/','https://waterfiltrationmaintenance.wordpress.com/','https://waterfiltrationmaintenance.substack.com/'] },
     { '@type': 'WebSite', '@id': SITE_URL + '/#website', name: 'WaterFiltrationMaintenance.com', url: SITE_URL, publisher: { '@id': SITE_URL + '/#org' } },
     {
       '@type': 'WebApplication', '@id': SITE_URL + '/find-a-pro#page', url: SITE_URL + '/find-a-pro', name: 'ZIP Code Water Lookup',
