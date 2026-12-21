@@ -350,10 +350,206 @@
 
 
 
+<h2 id="s7" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">Worked example: the same water, cold and hot</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">A lab report shows pH 7.2, TDS 300 mg/L, calcium hardness 150 mg/L and alkalinity 120 mg/L, both as calcium carbonate. Using the common LSI formula, we get:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><table style="width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; font-size: 14.5px"><thead><tr><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">Water temperature</th><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">LSI (our calculation)</th><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">Reading</th></tr></thead><tbody><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">55°F, in the cold pipe</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">−0.7</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Potentially corrosive (below −0.5)</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">140°F, in the water heater</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">+0.2</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Balanced, leaning toward scale</td></tr></tbody></table></div>
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">Nothing in the water changed except its temperature. That is why the cold pipes and the water heater in one home can behave differently, and why you should always note the temperature used.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">Now a soft, acidic well: pH 6.2, TDS 100, calcium 20, alkalinity 20. The index at 55°F is about −3.3. That is strongly corrosive, and it is the water that dissolves copper and leaves blue-green stains.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="s8" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">The formula, if you want to try it</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">LSI = pH − pHs, where pHs = (9.3 + A + B) − (C + D).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7; color: #334155"><li>A = (log₁₀(TDS) − 1) ÷ 10</li><li>B = −13.12 × log₁₀(°C + 273) + 34.55</li><li>C = log₁₀(calcium hardness as CaCO₃) − 0.4</li><li>D = log₁₀(alkalinity as CaCO₃)</li></ul>
+
+
+
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">Check the units on your report. If calcium is given as calcium (Ca), multiply it by 2.5 to get calcium hardness as CaCO₃. Mixing up those two is the usual reason for an odd answer.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="s9" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">What moves the number</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><table style="width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; font-size: 14.5px"><thead><tr><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">Change</th><th scope="col" style="text-align: left; padding: 12px 14px; background: #F8FAFC; color: #475569; font-size: 12.5px; border-bottom: 1px solid #E2E8F0">Effect on LSI</th></tr></thead><tbody><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Raise pH</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Up</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Heat the water</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Up</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Soften the water (remove calcium)</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Down</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Pass it through RO</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Down a lot</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Calcite neutralizer</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Up</td></tr><tr><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 600; font-family: inherit">Soda ash feed</td><td style="padding: 12px 14px; border-bottom: 1px solid #E2E8F0; font-weight: 400; font-family: inherit">Up</td></tr></tbody></table></div>
+
+
+
+
+
+
+
+
+
+<p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: #334155">Look at the softener row. Softening protects against scale but lowers the index, so on water that is already acidic, correct the pH first. RO water is low in everything and should run in plastic tubing, not copper.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 id="s10" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">From number to action</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ol style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7; color: #334155"><li>Take pH at the well, because it drifts in the bottle.</li><li>Calculate at the cold temperature and at your heater setting.</li><li>If cold LSI is clearly negative, test first-draw lead and copper.</li><li>If hot LSI is clearly positive, plan for flushing the heater or softening.</li><li>Repeat after any treatment change.</li></ol>
+
+
+
+
+
+
+
+
+
+
 
 <section aria-label="Questions homeowners ask" style="display: flex; flex-direction: column; gap: 10px">
 <h2 id="faq" style="margin: 10px 0 0; font-size: 24px; font-weight: 800; color: #0F172A">Questions homeowners ask</h2>
-<details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Why does hot water scale more?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">LSI rises with temperature, so heated water deposits scale more readily.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Can I calculate LSI myself?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Yes, from lab values; interpretation is best done with a professional.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">What is a good Langelier Saturation Index?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Near zero. USGS treats −0.5 to +0.5 as roughly balanced; below that leans corrosive, above leans scale-forming.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Why does my water heater scale if my LSI is near zero?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Heating water raises its scaling tendency; LSI calculated at tap temperature can understate it.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Is a negative LSI always a problem?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">It indicates a tendency to dissolve calcium carbonate; how much it matters depends on the scale used and on metal test results.</p></details>
+<details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Why does hot water scale more?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">LSI rises with temperature, so heated water deposits scale more readily.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Can I calculate LSI myself?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Yes, from lab values; interpretation is best done with a professional.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">What is a good Langelier Saturation Index?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Near zero. USGS treats −0.5 to +0.5 as roughly balanced; below that leans corrosive, above leans scale-forming.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Why does my water heater scale if my LSI is near zero?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Heating water raises its scaling tendency; LSI calculated at tap temperature can understate it.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Is a negative LSI always a problem?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">It indicates a tendency to dissolve calcium carbonate; how much it matters depends on the scale used and on metal test results.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">Does softening change the Langelier Index?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">Yes. Removing calcium lowers it, so already corrosive water can score even lower after a softener.</p></details><details style="padding: 14px 16px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px"><summary style="cursor: pointer; font-weight: 700">What units do I need for the LSI formula?</summary><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #475569">pH, TDS in mg/L, calcium hardness and alkalinity both as calcium carbonate, and temperature in Celsius.</p></details>
 </section>
 
 <section aria-label="Sources and methodology" style="padding: 20px; background: #F1F5F9; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
@@ -365,7 +561,7 @@
 <aside aria-label="Related" class="wf-art-side">
 <nav aria-label="On this page" style="padding: 18px 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
 <span style="font-size: 12.5px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.06em">On this page</span>
-<a href="#s1" style="color: #1F4E5F">Inputs</a><a href="#s2" style="color: #1F4E5F">pH vs alkalinity</a><a href="#s3" style="color: #1F4E5F">Reading your LSI</a><a href="#s4" style="color: #1F4E5F">How to read an LSI number</a><a href="#s5" style="color: #1F4E5F">What you need from the lab</a><a href="#s6" style="color: #1F4E5F">One extension scale for the index</a><a href="#faq" style="color: #1F4E5F">Questions homeowners ask</a><a href="#sources" style="color: #1F4E5F">Sources &amp; methodology</a>
+<a href="#s1" style="color: #1F4E5F">Inputs</a><a href="#s2" style="color: #1F4E5F">pH vs alkalinity</a><a href="#s3" style="color: #1F4E5F">Reading your LSI</a><a href="#s4" style="color: #1F4E5F">How to read an LSI number</a><a href="#s5" style="color: #1F4E5F">What you need from the lab</a><a href="#s6" style="color: #1F4E5F">One extension scale for the index</a><a href="#s7" style="color: #1F4E5F">Worked example: the same water, cold and hot</a><a href="#s8" style="color: #1F4E5F">The formula, if you want to try it</a><a href="#s9" style="color: #1F4E5F">What moves the number</a><a href="#s10" style="color: #1F4E5F">From number to action</a><a href="#faq" style="color: #1F4E5F">Questions homeowners ask</a><a href="#sources" style="color: #1F4E5F">Sources &amp; methodology</a>
 </nav>
 <div style="padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0; font-size: 16px; font-weight: 700">Related tools</h2>

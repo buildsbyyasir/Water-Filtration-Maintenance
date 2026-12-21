@@ -607,3 +607,41 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 18 new pages from topics in the owner's Semrush export that no live page covered. Content is in
 `source/new-pages/gap18_a.py` and `gap18_b.py`; hub and related-guide links are at the end of `gap18_b.py`.
 Four of the new images are AI illustrations (bfl/flux-2-flex); three diagrams were drawn for these pages.
+
+## Batch 33 (Dec 21, 2026) — the 30 shortest pages
+
+Counting fix: earlier tables in this file (and buildcheck.sh) counted the header and menu text too, about 450 words a page, because the
+counter looked for "SHORT ANSWER" in capitals. The numbers below count only the page content up to the sources.
+
+| URL | Before | After |
+|---|---|---|
+| /maintenance/water-heater-brands | 351 | 868 |
+| /products/brands/bosch-refrigerator-filters | 387 | 932 |
+| /products/brands/multipure | 400 | 890 |
+| /products/brands/apec | 411 | 908 |
+| /products/brands/canopy-shower-filters | 429 | 934 |
+| /maintenance/small-and-mobile-home-water-heaters | 437 | 1024 |
+| /products/brands/puronics | 442 | 949 |
+| /products/brands/ispring | 443 | 962 |
+| /products/brands/frigidaire-puresource | 457 | 929 |
+| /products/brands/lg-refrigerator-filters | 468 | 935 |
+| /products/brands/3m-aqua-pure | 477 | 949 |
+| /products/brands/samsung-refrigerator-filters | 482 | 956 |
+| /products/brands/pelican | 484 | 939 |
+| /products/brands/clack-ws1 | 495 | 988 |
+| /products/brands/ao-smith | 501 | 968 |
+| /products/brands/springwell | 503 | 1029 |
+| /products/brands/fleck | 509 | 1023 |
+| /products/brands/pentair-big-blue | 532 | 1051 |
+| /products/brands/pur | 541 | 1054 |
+| /products/brands/viqua | 546 | 1103 |
+| /products/uv-water-systems | 595 | 960 |
+| /water-filtration/countertop-reverse-osmosis | 605 | 969 |
+| /water-quality/turbidity | 614 | 1004 |
+| /septic/how-to-choose-a-septic-company | 616 | 1083 |
+| /problems/coliform-e-coli-positive | 620 | 1081 |
+| /water-filtration/bath-and-bathtub-filters | 623 | 1043 |
+| /water-filtration/water-softener-maintenance-and-service | 631 | 1050 |
+| /water-quality/ph-alkalinity-langelier-index | 632 | 1034 |
+| /maintenance/water-heater-repair | 634 | 1086 |
+| /water-quality/chlorine-and-chloramine | 634 | 1101 |
