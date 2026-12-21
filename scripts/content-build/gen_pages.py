@@ -143,6 +143,10 @@ def add_more(target, blocks, page, man, slots, last_h2):
     mo = MORE.get(target)
     if not mo:
         return blocks
+    for a, b in mo.get('fix', []):  # corrected wording for text already on the page
+        swap = lambda v: json.loads(json.dumps(v, ensure_ascii=False).replace(a, b))
+        blocks = swap(blocks)
+        page.update({k: swap(v) for k, v in page.items()})
     extra = []
     for b in mo.get('blocks', []):
         if b['t'] == 'slot':
@@ -281,8 +285,8 @@ def main():
         spec.loader.exec_module(mod)
         mods.append(mod)
         for t, mo in getattr(mod, 'MORE', {}).items():
-            MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': []})
-            for k in ('blocks', 'faq_add', 'sources_add'):
+            MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': [], 'fix': []})
+            for k in ('blocks', 'faq_add', 'sources_add', 'fix'):
                 MORE[t][k] += mo.get(k, [])
     for mod in mods:
         for target, img in getattr(mod, 'IMAGES', {}).items():
