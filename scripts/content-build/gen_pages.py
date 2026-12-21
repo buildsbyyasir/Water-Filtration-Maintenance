@@ -293,6 +293,7 @@ def main():
     print('generated', n, 'slots', len(slots))
     import subprocess
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'brief50.py'), '--place'], check=True)
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'blob_text.py')], check=True)
 
 
 if __name__ == '__main__':

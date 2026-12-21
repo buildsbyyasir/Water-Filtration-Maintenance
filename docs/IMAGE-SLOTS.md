@@ -79,3 +79,11 @@ it. Merging to `main` deploys to production — only merge after the site owner 
 - 27 owner Drive illustrations placed in the section each one explains: `source/new-pages/zzzz_final_images.py` (`FINAL` list: page, heading, SEO file name, alt, caption). `gen_pages.py` (`place_after`) puts each one after the heading's first block and re-places it on every run.
 - Replaced on the site: the Water Softener Installation Cost guide image (`water-softener-and-brine-tank.webp`, same name and size, better illustration); the lab-bottle/septic fallback pictures on About, Contact, Accessibility and Corrections (now the general home-water-systems image the other trust pages use).
 - Rejected from the Drive folder: hands inside an open pressure switch (live wiring), a lit UV lamp held outside its chamber, blueprint drawings with invented dimensions, a septic flow arrow pointing the wrong way, pumping through the outlet riser, filters ahead of the pressure tank, a well with both a submersible and a jet pump, a PRV with a bypass around it, and near-duplicates of images already live.
+
+## Image check, Dec 21, 2026
+
+- Fixed technical errors in five live images (anode rod, water heater flushing, softener drain air gap, copper stain crop, septic pump chamber).
+- Replaced the weak vector base images with owner-supplied Drive illustrations or AI-generated illustrations (bfl/flux-2-flex via Vercel AI Gateway). None of these are photographs of real installations.
+- Kept four original drawings (UV system, TDS meter, expansion tank, rainwater first flush).
+- Added 13 more owner-supplied Drive images (see `source/new-pages/zzzz_final_images.py`).
+- Alt text and captions for replaced base images live in `scripts/content-build/blob_text.py`. Edit them there when a picture changes.
