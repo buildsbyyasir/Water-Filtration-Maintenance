@@ -601,3 +601,9 @@ Notes: cost-well-drilling needed a REWRITE pass-through (canvas-placed). Sources
 | /water-quality/water-ph | 766 | 886 |
 | /water-filtration/choosing-a-water-treatment-company | 767 | 827 |
 | /maintenance/main-sewer-line-clog | 768 | 893 |
+
+## Keyword-gap pages (Dec 21, 2026)
+
+18 new pages from topics in the owner's Semrush export that no live page covered. Content is in
+`source/new-pages/gap18_a.py` and `gap18_b.py`; hub and related-guide links are at the end of `gap18_b.py`.
+Four of the new images are AI illustrations (bfl/flux-2-flex); three diagrams were drawn for these pages.

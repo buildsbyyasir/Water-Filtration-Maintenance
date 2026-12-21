@@ -240,6 +240,35 @@ def rewrite(target, rw, man, slots):
         e['schema'] = sc if 'FAQPage' in sc else sc + ', FAQPage'
 
 
+def add_links(mod):
+    """Hub cards and related-guide links for new pages. Safe to run again: existing links are left alone."""
+    import re
+    def edit(target, fn):
+        path = os.path.join(ROOT, 'source', 'canvas', target)
+        s = open(path, encoding='utf-8').read()
+        m = re.search(r'renderVals\(\) \{ return \{ (?:page|hub): (\{[\s\S]*\}) \}; \}', s)
+        page = json.loads(m.group(1))
+        if fn(page):
+            js = json.dumps(page, ensure_ascii=False).replace('</', '<\\/')
+            open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + js + s[m.end(1):])
+            print('links', target)
+    def add(lst, links):
+        new = [x for x in links if x['href'] not in {y['href'] for y in lst}]
+        lst.extend(new)
+        return bool(new)
+    for target, c in getattr(mod, 'HUB_CLUSTERS', {}).items():
+        def f(p, c=c):
+            if any(x['h'] == c['h'] for x in p['clusters']):
+                return False
+            p['clusters'].append(c)
+            return True
+        edit(target, f)
+    for target, (h, links) in getattr(mod, 'HUB_LINKS', {}).items():
+        edit(target, lambda p, h=h, links=links: add(next(x for x in p['clusters'] if x['h'] == h)['links'], links))
+    for target, links in getattr(mod, 'GUIDE_LINKS', {}).items():
+        edit(target, lambda p, links=links: add(p.setdefault('guides', []), links))
+
+
 def main():
     man_path = os.path.join(ROOT, 'source', 'seo-manifest.json')
     man = json.load(open(man_path))
@@ -288,6 +317,8 @@ def main():
     for mod in mods:
         for target, heading, name, alt, caption in getattr(mod, 'FINAL', []):
             place_after(target, heading, name, alt, caption)
+    for mod in mods:
+        add_links(mod)
     json.dump(man, open(man_path, 'w'), ensure_ascii=False, indent=1)
     json.dump(slots, open(SLOTS_OUT, 'w'), ensure_ascii=False, indent=1)
     print('generated', n, 'slots', len(slots))
