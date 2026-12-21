@@ -156,7 +156,7 @@ B = [
   'Your utility’s annual water quality report shows what was found in your tap water and how it compares with EPA limits.',
   ['wq-tap-water-safety.dc.html', 'wq-ccr.dc.html']),
  ('d05-copper-blue-green-stains', 'copper-in-water-blue-green-stains-sink',
-  'Blue-green copper stains in a sink below the faucet, with copper supply pipes under the basin',
+  'Labeled picture of blue-green copper stains in a white sink below a chrome faucet',
   'Blue-green staining is the classic sign of copper dissolving from household plumbing.',
   ['wq-copper.dc.html']),
  ('d06-showerhead-descaling', 'showerhead-descaling-mineral-scale-legionella-prevention',
