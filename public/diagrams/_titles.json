@@ -1486,5 +1486,125 @@
  "well-vs-city-what-to-check": {
   "title": "Your yearly check",
   "subtitle": ""
+ },
+ "well-pump-symptom-decision": {
+  "title": "Well pump trouble: where to look first",
+  "subtitle": ""
+ },
+ "low-pressure-bucket-test": {
+  "title": "The bucket test",
+  "subtitle": ""
+ },
+ "septic-backup-first-hour": {
+  "title": "Septic backup: the first hour",
+  "subtitle": ""
+ },
+ "three-types-of-water-advisory": {
+  "title": "What the notice means",
+  "subtitle": ""
+ },
+ "rotten-egg-smell-test-steps": {
+  "title": "Five-minute smell test",
+  "subtitle": ""
+ },
+ "filter-leak-decision": {
+  "title": "Where is the filter leaking?",
+  "subtitle": ""
+ },
+ "pfas-rule-timeline": {
+  "title": "The federal PFAS rule, step by step",
+  "subtitle": ""
+ },
+ "chromium-numbers-compared": {
+  "title": "Chromium numbers side by side (µg/L)",
+  "subtitle": ""
+ },
+ "sulfate-level-scale": {
+  "title": "What your sulfate number means",
+  "subtitle": ""
+ },
+ "yellow-water-decision": {
+  "title": "Why is the water yellow?",
+  "subtitle": ""
+ },
+ "portable-softener-gallons-by-hardness": {
+  "title": "Gallons from a 16,000-grain unit",
+  "subtitle": ""
+ },
+ "ro-output-by-temperature": {
+  "title": "What slows a 50-gallon-a-day membrane",
+  "subtitle": ""
+ },
+ "whole-house-filter-type-chooser": {
+  "title": "Which whole-house filter?",
+  "subtitle": ""
+ },
+ "gravity-filter-flow-factors": {
+  "title": "What makes a gravity filter fast or slow",
+  "subtitle": ""
+ },
+ "well-care-by-season": {
+  "title": "Well care through the year",
+  "subtitle": ""
+ },
+ "iron-manganese-treatment-ranges": {
+  "title": "How much iron + manganese can each method handle?",
+  "subtitle": ""
+ },
+ "septic-warning-urgency": {
+  "title": "How soon should you call?",
+  "subtitle": ""
+ },
+ "softener-days-between-regenerations": {
+  "title": "Days between regenerations",
+  "subtitle": ""
+ },
+ "before-you-buy-septic-additive": {
+  "title": "Before you buy a septic additive",
+  "subtitle": ""
+ },
+ "sediment-cartridge-surface-comparison": {
+  "title": "Cartridge size and dirt-catching surface",
+  "subtitle": ""
+ },
+ "radium-testing-decision": {
+  "title": "Radium: what to test, and when to treat",
+  "subtitle": ""
+ },
+ "voc-exposure-routes": {
+  "title": "Three ways solvents can reach you",
+  "subtitle": ""
+ },
+ "acid-water-method-by-ph": {
+  "title": "Which method for your pH?",
+  "subtitle": ""
+ },
+ "boiling-microplastics-hard-soft": {
+  "title": "Boil, then filter: particles removed",
+  "subtitle": ""
+ },
+ "hard-water-spot-or-etching": {
+  "title": "Film, scale or etching?",
+  "subtitle": ""
+ },
+ "drain-field-setback-guide": {
+  "title": "What can go where",
+  "subtitle": ""
+ },
+ "filter-cartridge-size-guide": {
+  "title": "Common cartridge sizes",
+  "subtitle": ""
+ },
+ "distribution-box-check": {
+  "title": "What the open box tells the inspector",
+  "subtitle": ""
+ },
+ "brown-water-three-glass-test": {
+  "title": "The three-glass test",
+  "subtitle": ""
+ },
+ "kdf-backwash-flow-comparison": {
+  "title": "Backwash flow needed in a 10-inch tank",
+  "subtitle": ""
  }
 }

@@ -162,6 +162,9 @@ def add_more(target, blocks, page, man, slots, last_h2):
     while cut and blocks[cut - 1]['t'] == 'cta':
         cut -= 1
     blocks = blocks[:cut] + extra + blocks[cut:]
+    drop = set(mo.get('faq_drop', []))  # questions that repeat another one on the page
+    if drop:
+        page['faq'] = [x for x in page.get('faq', []) if x['q'] not in drop]
     for k in ('faq', 'sources'):
         add = [x for x in mo.get(k + '_add', []) if x not in page.get(k, [])]
         if add:
@@ -285,8 +288,8 @@ def main():
         spec.loader.exec_module(mod)
         mods.append(mod)
         for t, mo in getattr(mod, 'MORE', {}).items():
-            MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': [], 'fix': []})
-            for k in ('blocks', 'faq_add', 'sources_add', 'fix'):
+            MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': [], 'fix': [], 'faq_drop': []})
+            for k in ('blocks', 'faq_add', 'sources_add', 'fix', 'faq_drop'):
                 MORE[t][k] += mo.get(k, [])
     for mod in mods:
         for target, img in getattr(mod, 'IMAGES', {}).items():

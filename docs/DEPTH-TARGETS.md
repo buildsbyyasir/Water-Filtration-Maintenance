@@ -667,3 +667,10 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Text: `source/new-pages/gap25_a.py`, `gap25_b.py`, `gap25_c.py`. Diagrams (50): `scripts/diagrams/specs_b07.py`.
 - Topics: cisterns, electric and propane tank heaters, purification tablets, types of water, filter faucets, lead / arsenic / fluoride filters, softeners on wells, filter plus softener, commercial UV, RO water and health, check valves, small septic tanks, Amana filters, treatment chemicals, pump horsepower, offices and schools, tankless heater filters, drinking softened water, 3-stage filters, micron ratings, softener drain lines, well vs city water.
 - Each page links to the older page on the same subject and is linked back from it, so the pairs do not compete.
+
+## 30 shortest topic pages deepened (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b34.py`, `zzmore_b35.py`. One new diagram per page: `scripts/diagrams/specs_b08.py`.
+- Counted words went from about 400-560 to about 870-1,020 per page (paragraphs, lists, tables and questions; card blocks not counted).
+- `MORE` entries now accept `faq_drop` to remove questions that repeat another one on the page.
+- Facts on the 25 pages added earlier the same day were checked against sources: water heater circuit (NEC 422.13), state arsenic limits, FDA daily values, fluoride notice (40 CFR 141.208), school lead sampling, Red Lion pump figures.
+- Time-sensitive, recheck: PFAS proposals (not final in early Dec 2026), Berkey case (Sept 18, 2026 ruling), chromium decision due Aug 1, 2027.

@@ -1,5 +1,55 @@
 [
  {
+  "page": "wq-radium.dc.html",
+  "url": "/water-quality/radium-and-gross-alpha-in-water",
+  "after": "How common is it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "radium-testing-decision",
+  "alt": "Decision chart for radium testing: region, gross alpha result, uranium, treatment",
+  "caption": "Follow the numbers in your lab report."
+ },
+ {
+  "page": "wq-chromium.dc.html",
+  "url": "/water-quality/chromium-6-in-drinking-water",
+  "after": "What EPA’s newer science review changed",
+  "filled": true,
+  "kind": "diagram",
+  "name": "chromium-numbers-compared",
+  "alt": "Bars comparing chromium numbers: EPA total chromium 100, California total 50, California chromium-6 limit 10, and the California health goal of 0.02 micrograms per liter",
+  "caption": "One result can pass one number and exceed another."
+ },
+ {
+  "page": "wq-fuel-solvents.dc.html",
+  "url": "/water-quality/benzene-tce-pce-solvents-in-water",
+  "after": "Three ways these chemicals reach you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "voc-exposure-routes",
+  "alt": "Three cards: drinking, breathing in the shower, vapor through the floor",
+  "caption": "A kitchen filter covers only the first route."
+ },
+ {
+  "page": "wq-pfas-limits.dc.html",
+  "url": "/water-quality/pfas-drinking-water-limits",
+  "after": "Where the federal rule stands right now",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pfas-rule-timeline",
+  "alt": "Timeline of the federal PFAS drinking water rule from April 2024 to the 2029 and proposed 2031 deadlines",
+  "caption": "Dates from EPA and the Federal Register. The last step is only proposed."
+ },
+ {
+  "page": "wq-sulfate.dc.html",
+  "url": "/water-quality/sulfate-in-well-water",
+  "after": "What different levels mean",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sulfate-level-scale",
+  "alt": "Color scale of sulfate levels from under 250 to over 1,000 milligrams per liter with advice for people and livestock",
+  "caption": "Compare your lab result with the band it falls in."
+ },
+ {
   "page": "well-cistern.dc.html",
   "url": "/well-water/what-is-a-cistern",
   "after": "",
@@ -1880,6 +1930,16 @@
   "brief": "Real-looking photo: blue or gray portable softener cylinder beside RV wheel with hoses. No brand."
  },
  {
+  "page": "soft-portable.dc.html",
+  "url": "/water-filtration/portable-water-softeners",
+  "after": "Could one soften a whole house?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "portable-softener-gallons-by-hardness",
+  "alt": "Bars showing gallons treated by a 16,000 grain portable softener at 5, 10, 15, 20 and 25 grains per gallon",
+  "caption": "Rated capacity divided by hardness. Real output is usually lower."
+ },
+ {
   "page": "soft-high-efficiency.dc.html",
   "url": "/water-filtration/high-efficiency-water-softeners",
   "after": "What drives efficiency",
@@ -2280,6 +2340,16 @@
   "brief": "Real-looking photo: small can for grease next to sink, strainer in drain. No brand."
  },
  {
+  "page": "sep-additives.dc.html",
+  "url": "/septic/septic-tank-additives-treatment",
+  "after": "Reading the label",
+  "filled": true,
+  "kind": "diagram",
+  "name": "before-you-buy-septic-additive",
+  "alt": "Decision chart before buying a septic additive: backup, overdue pumping, state rules, evidence",
+  "caption": "Most reasons for buying an additive have a better answer."
+ },
+ {
   "page": "filt-inline.dc.html",
   "url": "/water-filtration/inline-water-filters",
   "after": "Common uses",
@@ -2398,6 +2468,16 @@
   "name": "stainless-gravity-water-filter-kitchen",
   "alt": "Stainless steel gravity water filter on a kitchen counter filling a glass",
   "brief": "Real-looking photo: tall two-chamber steel filter, spigot over glass. No brand."
+ },
+ {
+  "page": "filt-gravity.dc.html",
+  "url": "/water-filtration/gravity-water-filters",
+  "after": "How fast is a gravity filter?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "gravity-filter-flow-factors",
+  "alt": "Cards explaining what speeds up or slows a gravity filter: water height, number of elements, clogging, temperature",
+  "caption": "A full upper chamber filters fastest. The last inch takes the longest."
  },
  {
   "page": "filt-hard-water-treatment.dc.html",
@@ -2538,6 +2618,16 @@
   "name": "soaking-showerhead-in-vinegar-bag",
   "alt": "Showerhead soaking in a bag of vinegar secured with a rubber band to remove scale",
   "brief": "Real-looking photo: plastic bag tied around showerhead with clear liquid. No brand."
+ },
+ {
+  "page": "prob-hard-water-deposits.dc.html",
+  "url": "/problems/hard-water-deposits",
+  "after": "Film, scale or etching? Test one spot",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hard-water-spot-or-etching",
+  "alt": "Decision chart to tell soap film, hard water scale and etched glass apart",
+  "caption": "Try white vinegar on one small spot for five minutes."
  },
  {
   "page": "well-poly-tanks.dc.html",
@@ -3000,6 +3090,16 @@
   "brief": "Real-looking photo: round gauge on brass spigot, needle mid-scale. No brand."
  },
  {
+  "page": "prob-low-water-pressure.dc.html",
+  "url": "/problems/low-water-pressure",
+  "after": "Pressure or flow? They are not the same",
+  "filled": true,
+  "kind": "diagram",
+  "name": "low-pressure-bucket-test",
+  "alt": "Formula for the bucket test: gallons collected times 60 divided by seconds gives gallons per minute, with an example",
+  "caption": "A bucket and a phone timer are enough."
+ },
+ {
   "page": "filt-resin.dc.html",
   "url": "/water-filtration/water-softener-resin",
   "after": "What shortens resin life",
@@ -3038,6 +3138,16 @@
   "name": "private-well-cap-casing-lawn",
   "alt": "Private well casing and vented well cap above grade in a lawn",
   "brief": "Real-looking photo: steel casing with cap 1–2 feet above ground, grass sloping away. No people."
+ },
+ {
+  "page": "well-annual-inspection.dc.html",
+  "url": "/well-water/annual-well-inspection-checklist",
+  "after": "A ten-minute walk-around, season by season",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-care-by-season",
+  "alt": "Four cards with well care tasks for spring, summer, fall and winter",
+  "caption": "One small job each season is easier than one long list each year."
  },
  {
   "page": "wq-surface-water.dc.html",
@@ -3200,6 +3310,16 @@
   "brief": "Real-looking photo: small concrete box with lid off, pipes in walls, dirt around. No people."
  },
  {
+  "page": "sep-distribution-box.dc.html",
+  "url": "/septic/septic-distribution-box",
+  "after": "How the pieces share the flow",
+  "filled": true,
+  "kind": "diagram",
+  "name": "distribution-box-check",
+  "alt": "Decision chart for what a professional finds in a distribution box: solids, water above outlets, one outlet lower, cracks",
+  "caption": "What the inspector sees in the box, and what it says about the rest of the system."
+ },
+ {
   "page": "home-main-sewer-clog.dc.html",
   "url": "/maintenance/main-sewer-line-clog",
   "after": "Why not DIY?",
@@ -3260,6 +3380,16 @@
   "brief": "Real-looking photo: dark brown-black staining around drain. No brand."
  },
  {
+  "page": "wq-manganese.dc.html",
+  "url": "/water-quality/manganese-in-water",
+  "after": "Which treatment fits which level?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "iron-manganese-treatment-ranges",
+  "alt": "Bars showing upper working limits for combined iron and manganese: phosphate 3, softener 5, chemical oxidation 10, oxidizing filter 15, pressure aeration 25 milligrams per liter",
+  "caption": "Upper working limits for iron plus manganese, from Virginia Cooperative Extension."
+ },
+ {
   "page": "well-cap-wellhead.dc.html",
   "url": "/well-water/well-cap-and-wellhead-protection",
   "after": "Well cap types",
@@ -3300,6 +3430,16 @@
   "brief": "Real-looking photo: transparent housing showing dirty cartridge, pressure gauge. No brand."
  },
  {
+  "page": "tr-sediment-filtration.dc.html",
+  "url": "/treatment/sediment-filtration",
+  "after": "Why a bigger housing lasts longer",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sediment-cartridge-surface-comparison",
+  "alt": "Bars comparing outer surface of common cartridge sizes: 2.5 by 10, 2.5 by 20, 4.5 by 10 and 4.5 by 20 inches",
+  "caption": "Outer surface compared with the small 2.5 × 10 inch size (our arithmetic: diameter × length)."
+ },
+ {
   "page": "sep-drain-field-failure.dc.html",
   "url": "/septic/drain-field-failure",
   "after": "Possible remedies",
@@ -3338,6 +3478,16 @@
   "name": "filter-housing-wrench-whole-house-filter",
   "alt": "Using a filter housing wrench to loosen a whole-house water filter housing",
   "brief": "Real-looking photo: plastic wrench on blue housing, bucket below. No brand."
+ },
+ {
+  "page": "filt-cartridge-replacement.dc.html",
+  "url": "/water-filtration/replace-filter-cartridges",
+  "after": "Buy the right cartridge",
+  "filled": true,
+  "kind": "diagram",
+  "name": "filter-cartridge-size-guide",
+  "alt": "Table of common filter cartridge sizes with where each is used",
+  "caption": "Sizes are names, not exact measurements. A “10 inch” cartridge is often a little shorter."
  },
  {
   "page": "filt-countertop-ro.dc.html",
@@ -3480,6 +3630,16 @@
   "brief": "Real-looking macro: brassy gold granules in a dish. No text."
  },
  {
+  "page": "filt-kdf.dc.html",
+  "url": "/water-filtration/kdf-filter-media",
+  "after": "Can your well backwash KDF?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "kdf-backwash-flow-comparison",
+  "alt": "Bars comparing backwash flow needed in a 10 inch tank: calcite about 6.5 gallons per minute, KDF about 16",
+  "caption": "Flow needed for a 10-inch tank at each maker’s rate (our arithmetic)."
+ },
+ {
   "page": "well-pump-restart.dc.html",
   "url": "/well-water/well-pump-lifespan-and-restart",
   "after": "Lifespan and warning signs",
@@ -3618,6 +3778,16 @@
   "name": "acid-neutralizer-tank-with-control-valve",
   "alt": "Acid neutralizer tank with control valve on a well water system",
   "brief": "Real-looking photo: mineral tank with head and drain line in basement. No brand."
+ },
+ {
+  "page": "filt-acid-neutralizer.dc.html",
+  "url": "/water-filtration/acid-neutralizer",
+  "after": "Match the method to your pH",
+  "filled": true,
+  "kind": "diagram",
+  "name": "acid-water-method-by-ph",
+  "alt": "Color scale of water pH from below 5.3 to 7 with the usual correction method for each band",
+  "caption": "Bands from Clack’s calcite data sheet and Virginia Tech guidance."
  },
  {
   "page": "filt-bath-filters.dc.html",
@@ -3920,6 +4090,16 @@
   "brief": "Real-looking photo: two glasses on counter, one rusty brown. No brand."
  },
  {
+  "page": "prob-brown-water.dc.html",
+  "url": "/problems/brown-water",
+  "after": "Three glasses, one answer",
+  "filled": true,
+  "kind": "diagram",
+  "name": "brown-water-three-glass-test",
+  "alt": "Steps for a three glass test: first cold draw, cold after five minutes, hot water, and how to read them",
+  "caption": "White paper behind the glasses makes small differences easy to see."
+ },
+ {
   "page": "prob-cloudy-water.dc.html",
   "url": "/problems/cloudy-water",
   "after": "DIY or professional?",
@@ -4200,6 +4380,16 @@
   "brief": "Real-looking photo: evenly tea-tinted water in clear glass, daylight. No brand."
  },
  {
+  "page": "prob-yellow-water.dc.html",
+  "url": "/problems/yellow-water",
+  "after": "Do the glass test properly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "yellow-water-decision",
+  "alt": "Decision chart for yellow water: city or well, hot only, settles, after rain, after softener",
+  "caption": "Work from the top and stop at the first “yes.”"
+ },
+ {
   "page": "well-sand-point-shallow.dc.html",
   "url": "/well-water/sand-point-and-shallow-wells",
   "after": "Before you drive a well",
@@ -4360,6 +4550,16 @@
   "brief": "Real-looking close-up: LCD showing settings menu, finger on button. No brand."
  },
  {
+  "page": "soft-regeneration.dc.html",
+  "url": "/water-filtration/water-softener-regeneration-settings",
+  "after": "How hardness changes the interval",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-days-between-regenerations",
+  "alt": "Bars showing days between regenerations for a 24,000 grain setting and 300 gallons a day at 5, 10, 15, 20 and 25 grains per gallon",
+  "caption": "A 24,000-grain setting and 300 gallons a day, before reserve (our arithmetic)."
+ },
+ {
   "page": "filt-ro-aquarium.dc.html",
   "url": "/water-filtration/ro-water-for-aquariums",
   "after": "Practical tips",
@@ -4398,6 +4598,16 @@
   "name": "carbon-block-cartridge-cutaway-fine-pores",
   "alt": "Cut carbon block filter cartridge showing dense filter material",
   "brief": "Real-looking close-up of sliced carbon block. No brand."
+ },
+ {
+  "page": "filt-microplastics.dc.html",
+  "url": "/water-filtration/microplastics-water-filters",
+  "after": "Boiling: a surprising result",
+  "filled": true,
+  "kind": "diagram",
+  "name": "boiling-microplastics-hard-soft",
+  "alt": "Bars showing up to 90 percent of microplastics removed in hard water and about 25 percent in soft water after boiling and filtering",
+  "caption": "Laboratory result from Environmental Science & Technology Letters, 2024."
  },
  {
   "page": "tr-uv-disinfection.dc.html",
@@ -4538,6 +4748,16 @@
   "name": "pot-of-water-rolling-boil-stove",
   "alt": "Pot of water at a rolling boil on a stovetop",
   "brief": "Real-looking photo: steel pot, vigorous boil, kitchen. No brand."
+ },
+ {
+  "page": "wq-boil-water.dc.html",
+  "url": "/water-quality/boil-water-advisory",
+  "after": "Three notices that sound alike",
+  "filled": true,
+  "kind": "diagram",
+  "name": "three-types-of-water-advisory",
+  "alt": "Comparison of boil water, do not drink and do not use advisories",
+  "caption": "Read the first line of the notice. The words decide what you may do."
  },
  {
   "page": "home-water-main-line.dc.html",
@@ -4740,6 +4960,16 @@
   "brief": "Real-looking photo: pitted anode rod on rag next to heater. No brand."
  },
  {
+  "page": "prob-rotten-egg-odor.dc.html",
+  "url": "/problems/rotten-egg-smell",
+  "after": "A five-minute smell test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rotten-egg-smell-test-steps",
+  "alt": "Steps to find the source of a rotten egg smell: outside tap, cold tap, hot tap, one drain, after the softener",
+  "caption": "Use a glass and step away from the sink before you sniff."
+ },
+ {
   "page": "well-vfd.dc.html",
   "url": "/well-water/constant-pressure-vfd-systems",
   "after": "How it works",
@@ -4860,6 +5090,16 @@
   "brief": "Real-looking photo: dark water pooling around floor drain, boots nearby. No faces."
  },
  {
+  "page": "prob-septic-backup.dc.html",
+  "url": "/problems/septic-backup",
+  "after": "The first hour",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-backup-first-hour",
+  "alt": "Steps for the first hour of a septic backup: stop water, keep people out, power, photos, call",
+  "caption": "Stopping the water matters most. Every gallon you use comes back up."
+ },
+ {
   "page": "wq-nitrate.dc.html",
   "url": "/water-quality/nitrates-in-water",
   "after": "Lowering nitrate at the source",
@@ -4958,6 +5198,16 @@
   "name": "well-pump-control-box-basement-wall",
   "alt": "Well pump control box mounted on a basement wall near the pressure tank",
   "brief": "Real-looking photo: gray control box with conduit, pressure tank in background. No brand."
+ },
+ {
+  "page": "prob-well-pump-problems.dc.html",
+  "url": "/problems/well-pump-problems",
+  "after": "Read the gauge first",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-pump-symptom-decision",
+  "alt": "Decision chart for well pump symptoms: breaker, gauge at zero, fast cycling, nonstop running",
+  "caption": "Start at the top. Stop at the first “yes.”"
  },
  {
   "page": "filt-greensand.dc.html",
@@ -5200,6 +5450,16 @@
   "brief": "Real-looking close-up: fingers applying grease to black O-ring in groove. No brand."
  },
  {
+  "page": "prob-water-filter-leak.dc.html",
+  "url": "/problems/water-filter-leak",
+  "after": "Stop the water in this order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "filter-leak-decision",
+  "alt": "Decision chart for a leaking filter housing: crack, seam drip, threads, relief button",
+  "caption": "Dry everything with a towel, then watch where the first drop forms."
+ },
+ {
   "page": "sep-winterizing.dc.html",
   "url": "/septic/winterizing-septic-systems",
   "after": "If it freezes",
@@ -5258,6 +5518,16 @@
   "name": "drain-field-lawn-with-perennial-border",
   "alt": "Septic drain field lawn with a shallow-rooted perennial border at the edge",
   "brief": "Real-looking photo: open lawn with low flowers along edge, no trees nearby. No people."
+ },
+ {
+  "page": "sep-landscaping.dc.html",
+  "url": "/septic/landscaping-over-drain-field",
+  "after": "How close is too close?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drain-field-setback-guide",
+  "alt": "Table of what may go on, near or away from a drain field: grass, flowers, shrubs, trees, vegetables, sheds, pools, driveways",
+  "caption": "General guidance from extension services. Your permit or county may set exact distances."
  },
  {
   "page": "sep-tank-materials.dc.html",
@@ -5380,6 +5650,16 @@
   "brief": "Real-looking photo: parallel greener grass strips in yard. No people."
  },
  {
+  "page": "prob-septic-warning-signs.dc.html",
+  "url": "/problems/septic-warning-signs",
+  "after": "How urgent is it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-warning-urgency",
+  "alt": "Decision chart sorting septic warning signs into call now, call this week and watch",
+  "caption": "When two signs appear together, take the more urgent answer."
+ },
+ {
   "page": "wq-sample-collection.dc.html",
   "url": "/water-quality/how-to-collect-a-water-sample",
   "after": "General tips",
@@ -5418,6 +5698,16 @@
   "name": "ro-faucet-slow-trickle-glass",
   "alt": "RO faucet with a slow trickle filling a glass",
   "brief": "Real-looking photo: thin stream from slim faucet into glass. No brand."
+ },
+ {
+  "page": "prob-slow-ro-output.dc.html",
+  "url": "/problems/slow-ro-water-output",
+  "after": "Cold water can cut output in half",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ro-output-by-temperature",
+  "alt": "Bars comparing output of a 50 gallon per day membrane at 77 and 50 degrees and with low pressure",
+  "caption": "If the system slows every winter and recovers in spring, nothing is broken."
  },
  {
   "page": "wq-read-lab-report.dc.html",
@@ -5560,6 +5850,16 @@
   "brief": "Real-looking photo: tall tank and housing with bypass valves in garage. No brand."
  },
  {
+  "page": "bg-whole-house-filters.dc.html",
+  "url": "/products/whole-house-water-filters",
+  "after": "Cartridge housing or media tank?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "whole-house-filter-type-chooser",
+  "alt": "Decision chart for whole-house filters: contaminant at the tap, sand, iron, chlorine, small home",
+  "caption": "Answer from your water test, not from the ad."
+ },
+ {
   "page": "wq-asbestos.dc.html",
   "url": "/water-quality/asbestos-in-drinking-water",
   "after": "How to test for asbestos",
@@ -5620,6 +5920,16 @@
   "brief": "Real-looking close-up: white gypsum crystals. No text."
  },
  {
+  "page": "wq-sulfate.dc.html",
+  "url": "/water-quality/sulfate-in-well-water",
+  "after": "What different levels mean",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sulfate-level-scale",
+  "alt": "Color scale of sulfate levels from under 250 to over 1,000 milligrams per liter with advice for people and livestock",
+  "caption": "Compare your lab result with the band it falls in."
+ },
+ {
   "page": "wq-legionella.dc.html",
   "url": "/water-quality/legionella-in-home-water",
   "after": "Testing for Legionella",
@@ -5660,6 +5970,16 @@
   "brief": "Real-looking photo: drill cuttings of reddish sandstone near rig. No people faces."
  },
  {
+  "page": "wq-radium.dc.html",
+  "url": "/water-quality/radium-and-gross-alpha-in-water",
+  "after": "How common is it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "radium-testing-decision",
+  "alt": "Decision chart for radium testing: region, gross alpha result, uranium, treatment",
+  "caption": "Follow the numbers in your lab report."
+ },
+ {
   "page": "wq-chromium.dc.html",
   "url": "/water-quality/chromium-6-in-drinking-water",
   "after": "How to test for chromium-6",
@@ -5678,6 +5998,16 @@
   "name": "industrial-site-near-groundwater-monitoring-well",
   "alt": "Groundwater monitoring well near an industrial site",
   "brief": "Real-looking photo: small flush-mount monitoring well cover in grass by fence. No company names."
+ },
+ {
+  "page": "wq-chromium.dc.html",
+  "url": "/water-quality/chromium-6-in-drinking-water",
+  "after": "What EPA’s newer science review changed",
+  "filled": true,
+  "kind": "diagram",
+  "name": "chromium-numbers-compared",
+  "alt": "Bars comparing chromium numbers: EPA total chromium 100, California total 50, California chromium-6 limit 10, and the California health goal of 0.02 micrograms per liter",
+  "caption": "One result can pass one number and exceed another."
  },
  {
   "page": "wq-pesticides.dc.html",
@@ -5718,6 +6048,16 @@
   "name": "gas-station-near-residential-area",
   "alt": "Gas station near a residential neighborhood with homes on private wells",
   "brief": "Real-looking photo: generic fuel station, houses beyond. No brand names."
+ },
+ {
+  "page": "wq-fuel-solvents.dc.html",
+  "url": "/water-quality/benzene-tce-pce-solvents-in-water",
+  "after": "Three ways these chemicals reach you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "voc-exposure-routes",
+  "alt": "Three cards: drinking, breathing in the shower, vapor through the floor",
+  "caption": "A kitchen filter covers only the first route."
  },
  {
   "page": "wq-sodium.dc.html",
@@ -5818,6 +6158,16 @@
   "name": "pfas-sample-bottles-no-teflon",
   "alt": "PFAS water sample bottles from a lab kit on a clean counter",
   "brief": "Real-looking photo: polypropylene bottles and nitrile gloves. No lab name."
+ },
+ {
+  "page": "wq-pfas-limits.dc.html",
+  "url": "/water-quality/pfas-drinking-water-limits",
+  "after": "Where the federal rule stands right now",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pfas-rule-timeline",
+  "alt": "Timeline of the federal PFAS drinking water rule from April 2024 to the 2029 and proposed 2031 deadlines",
+  "caption": "Dates from EPA and the Federal Register. The last step is only proposed."
  },
  {
   "page": "wq-trihalomethanes.dc.html",
