@@ -1,0 +1,1818 @@
+{
+"/": {
+"d": "2026-12-14",
+"h": "e3c3a2284e6be326"
+},
+"/about": {
+"d": "2026-12-22",
+"h": "275e303dc27a3c1d"
+},
+"/accessibility": {
+"d": "2026-12-17",
+"h": "4a08d41bde02d199"
+},
+"/affiliate-disclosure": {
+"d": "2026-12-22",
+"h": "221a4643cb17c4ff"
+},
+"/contact": {
+"d": "2026-12-22",
+"h": "8747ce2a1853d110"
+},
+"/corrections": {
+"d": "2026-12-22",
+"h": "d9508d67289a164c"
+},
+"/costs": {
+"d": "2026-12-17",
+"h": "b0cd1fc0c1e68576"
+},
+"/costs/aerobic-and-mound-septic-system-cost": {
+"d": "2026-12-22",
+"h": "9e1e884b53590d11"
+},
+"/costs/drain-field-replacement-cost": {
+"d": "2026-12-22",
+"h": "a969c5f90c752cf6"
+},
+"/costs/hydro-jetting-cost": {
+"d": "2026-12-22",
+"h": "2c8d69571d5e8eaf"
+},
+"/costs/repipe-house-cost": {
+"d": "2026-12-22",
+"h": "08b9cc3fe2115f60"
+},
+"/costs/reverse-osmosis-system-cost": {
+"d": "2026-12-22",
+"h": "de951b2dc8581b98"
+},
+"/costs/septic-inspection-cost": {
+"d": "2026-12-22",
+"h": "4ac2fba5d2fdc8e9"
+},
+"/costs/septic-system-cost": {
+"d": "2026-12-22",
+"h": "c80e876be2197c03"
+},
+"/costs/septic-system-installation-cost": {
+"d": "2026-12-22",
+"h": "89f1862f73db6bbd"
+},
+"/costs/septic-tank-pumping-cost": {
+"d": "2026-12-22",
+"h": "6af85a6d05a3b01a"
+},
+"/costs/septic-tank-replacement-cost": {
+"d": "2026-12-22",
+"h": "bbf9c3d038bf22ad"
+},
+"/costs/sewer-camera-inspection-cost": {
+"d": "2026-12-22",
+"h": "fee7f7071680be98"
+},
+"/costs/slab-leak-repair-cost": {
+"d": "2026-12-17",
+"h": "30b5334104e50975"
+},
+"/costs/sump-pump-installation-cost": {
+"d": "2026-12-22",
+"h": "9c5ac4350091ce74"
+},
+"/costs/tankless-water-heater-cost": {
+"d": "2026-12-22",
+"h": "04c2e58f73c54dab"
+},
+"/costs/water-heater-replacement-cost": {
+"d": "2026-12-22",
+"h": "ceb853bf1cf4ee51"
+},
+"/costs/water-softener-installation": {
+"d": "2026-12-22",
+"h": "1c9cbb92075c483d"
+},
+"/costs/well-drilling-cost": {
+"d": "2026-12-22",
+"h": "5bbd2e2ec3325c58"
+},
+"/costs/well-inspection-cost": {
+"d": "2026-12-22",
+"h": "27b2012277a7e799"
+},
+"/costs/well-pressure-tank-replacement-cost": {
+"d": "2026-12-22",
+"h": "d38cea4a81878c21"
+},
+"/costs/well-pump-replacement-cost": {
+"d": "2026-12-22",
+"h": "7372476a84a09585"
+},
+"/costs/whole-house-water-filter-cost": {
+"d": "2026-12-22",
+"h": "a825af70e12ceb06"
+},
+"/disclaimer": {
+"d": "2026-12-15",
+"h": "d9969bcaa97cb6e4"
+},
+"/editorial-policy": {
+"d": "2026-12-22",
+"h": "12ce0d107e59954c"
+},
+"/find-a-pro": {
+"d": "2026-12-14",
+"h": "3263a558f6064d8e"
+},
+"/learn": {
+"d": "2026-12-22",
+"h": "65a644f89182a24e"
+},
+"/maintenance": {
+"d": "2026-12-22",
+"h": "60d908532a7014a3"
+},
+"/maintenance/basement-toilet-and-laundry-pumps": {
+"d": "2026-12-22",
+"h": "f8a529a0d32aeddb"
+},
+"/maintenance/battery-backup-sump-pumps": {
+"d": "2026-12-22",
+"h": "f8310ba4467beee5"
+},
+"/maintenance/boiler-expansion-tank": {
+"d": "2026-12-22",
+"h": "e9d8305203412fe4"
+},
+"/maintenance/commercial-drain-cleaning": {
+"d": "2026-12-22",
+"h": "8ed879a03c230308"
+},
+"/maintenance/drain-and-sewer-pipe-types": {
+"d": "2026-12-22",
+"h": "80830cbe4a1888aa"
+},
+"/maintenance/drain-cleaners-chemical-vs-natural": {
+"d": "2026-12-22",
+"h": "233669545b18c7db"
+},
+"/maintenance/drain-cleaning-services": {
+"d": "2026-12-22",
+"h": "c24d092ee8631735"
+},
+"/maintenance/dry-wells": {
+"d": "2026-12-17",
+"h": "ca9bb1afd8321c57"
+},
+"/maintenance/electric-water-heaters": {
+"d": "2026-12-22",
+"h": "2d3f6dae3d682f19"
+},
+"/maintenance/float-valves": {
+"d": "2026-12-22",
+"h": "6f377a6d2a53efb2"
+},
+"/maintenance/french-drains": {
+"d": "2026-12-22",
+"h": "971039dba6fdf6cc"
+},
+"/maintenance/gas-water-heaters": {
+"d": "2026-12-22",
+"h": "229352969078f63b"
+},
+"/maintenance/grundfos-recirculation-pumps": {
+"d": "2026-12-22",
+"h": "dee8349a96b692b2"
+},
+"/maintenance/high-efficiency-water-heaters": {
+"d": "2026-12-22",
+"h": "97d9d556f5f4f3aa"
+},
+"/maintenance/home-plumbing-diagrams": {
+"d": "2026-12-22",
+"h": "ce96dc14f94b742a"
+},
+"/maintenance/hot-water-recirculation-pumps": {
+"d": "2026-12-22",
+"h": "549ad5be822bed3f"
+},
+"/maintenance/leaking-pipes": {
+"d": "2026-12-22",
+"h": "170bcdd7aa3c3460"
+},
+"/maintenance/main-sewer-line-clog": {
+"d": "2026-12-22",
+"h": "b9016563040f084d"
+},
+"/maintenance/main-water-line-repair": {
+"d": "2026-12-22",
+"h": "bc46ebfb2750da69"
+},
+"/maintenance/outdoor-faucets-hose-bibs": {
+"d": "2026-12-22",
+"h": "fbb2d985a5528976"
+},
+"/maintenance/plumbing-cleanouts": {
+"d": "2026-12-22",
+"h": "1cf42d5bbd238e65"
+},
+"/maintenance/plumbing-vents": {
+"d": "2026-12-22",
+"h": "dd705329c0114625"
+},
+"/maintenance/portable-and-small-water-pumps": {
+"d": "2026-12-22",
+"h": "eec6a7bdfac6606f"
+},
+"/maintenance/pressure-reducing-valves": {
+"d": "2026-12-22",
+"h": "61f8fcc3a7ae3efc"
+},
+"/maintenance/propane-tankless-water-heaters": {
+"d": "2026-12-22",
+"h": "fdd8469df0d52cfa"
+},
+"/maintenance/propane-water-heaters": {
+"d": "2026-12-22",
+"h": "ae27a9530632c034"
+},
+"/maintenance/pvc-drain-pipe-sizes": {
+"d": "2026-12-22",
+"h": "6b871af96e390976"
+},
+"/maintenance/pvc-pipe-fittings": {
+"d": "2026-12-21",
+"h": "3cd4cfbae14a7707"
+},
+"/maintenance/retention-vs-detention-ponds": {
+"d": "2026-12-22",
+"h": "09d11b3f5ebed90d"
+},
+"/maintenance/sewage-ejector-effluent-and-grinder-pumps": {
+"d": "2026-12-22",
+"h": "6563088f0cd3b5d1"
+},
+"/maintenance/sewer-backup-what-to-do": {
+"d": "2026-12-22",
+"h": "cdf874eec7b6a803"
+},
+"/maintenance/sewer-bills-and-sewer-charges": {
+"d": "2026-12-22",
+"h": "8aede51b348abc9c"
+},
+"/maintenance/sewer-line-and-main-drain-cleaning": {
+"d": "2026-12-22",
+"h": "eb1dd5366db95545"
+},
+"/maintenance/sewer-line-repair-and-replacement-cost": {
+"d": "2026-12-22",
+"h": "23b5942a5e14341d"
+},
+"/maintenance/sewer-line-replacement": {
+"d": "2026-12-22",
+"h": "f05eb5c60c1408e2"
+},
+"/maintenance/small-and-mobile-home-water-heaters": {
+"d": "2026-12-22",
+"h": "35f29104f64a49c2"
+},
+"/maintenance/sump-pump-repair": {
+"d": "2026-12-22",
+"h": "431b432ace5cb22f"
+},
+"/maintenance/sump-pump-types-and-sizing": {
+"d": "2026-12-22",
+"h": "6a048b83715b5b57"
+},
+"/maintenance/sump-pumps": {
+"d": "2026-12-22",
+"h": "8920484e49a052dd"
+},
+"/maintenance/tank-vs-tankless-water-heater": {
+"d": "2026-12-22",
+"h": "2603122f681f79ce"
+},
+"/maintenance/tankless-water-heater-repair": {
+"d": "2026-12-22",
+"h": "f41116caa8ae464f"
+},
+"/maintenance/tankless-water-heaters": {
+"d": "2026-12-22",
+"h": "7f944b3a78b0523d"
+},
+"/maintenance/toilet-flanges": {
+"d": "2026-12-22",
+"h": "9a663c41a98e6df0"
+},
+"/maintenance/trenchless-sewer-repair-pipe-lining": {
+"d": "2026-12-17",
+"h": "a30f9d9458e6cad5"
+},
+"/maintenance/unclog-a-sink-septic-safe": {
+"d": "2026-12-22",
+"h": "76fc66cb582fc676"
+},
+"/maintenance/unclog-tub-and-bathroom-sink-drains": {
+"d": "2026-12-22",
+"h": "1aecf878d140f6e3"
+},
+"/maintenance/utility-transfer-and-trash-pumps": {
+"d": "2026-12-22",
+"h": "7b2768c7ebb5f5c2"
+},
+"/maintenance/water-heater-brands": {
+"d": "2026-12-21",
+"h": "a148bc6fec6eb915"
+},
+"/maintenance/water-heater-expansion-tanks": {
+"d": "2026-12-22",
+"h": "05d12a269d120277"
+},
+"/maintenance/water-heater-maintenance-hard-water": {
+"d": "2026-12-22",
+"h": "14f88a737e0c0fc7"
+},
+"/maintenance/water-heater-repair": {
+"d": "2026-12-22",
+"h": "88bcc0b4983756c3"
+},
+"/maintenance/water-heater-size-guide": {
+"d": "2026-12-22",
+"h": "31c338c3e22caca6"
+},
+"/maintenance/water-pressure-booster-pumps": {
+"d": "2026-12-22",
+"h": "a8b0b06044aba283"
+},
+"/maintenance/yard-and-storm-drains": {
+"d": "2026-12-22",
+"h": "ea5a0493e27a3760"
+},
+"/methodology": {
+"d": "2026-12-22",
+"h": "2b4e776cdd9c2dbe"
+},
+"/my-records": {
+"d": "2026-12-22",
+"h": "bfbb54588106eed0"
+},
+"/privacy": {
+"d": "2026-12-22",
+"h": "21fa74ede36ef9b1"
+},
+"/problems": {
+"d": "2026-12-21",
+"h": "233a2ea21ac9cdd5"
+},
+"/problems/bad-water-taste": {
+"d": "2026-12-22",
+"h": "8b475ee1b805775a"
+},
+"/problems/brown-water": {
+"d": "2026-12-22",
+"h": "abef38f0c1bb9698"
+},
+"/problems/cloudy-water": {
+"d": "2026-12-22",
+"h": "904efb225c1b1dbe"
+},
+"/problems/coliform-e-coli-positive": {
+"d": "2026-12-22",
+"h": "52d6ad431c0b32e6"
+},
+"/problems/hard-water-deposits": {
+"d": "2026-12-22",
+"h": "13ebfa6e42cf5218"
+},
+"/problems/low-water-pressure": {
+"d": "2026-12-22",
+"h": "512b081087d2f543"
+},
+"/problems/no-water-from-well": {
+"d": "2026-12-22",
+"h": "f307877f35626c25"
+},
+"/problems/pressure-tank-problems": {
+"d": "2026-12-22",
+"h": "effbdd9a45cfee8f"
+},
+"/problems/reverse-osmosis-problems": {
+"d": "2026-12-22",
+"h": "5aaaa29a9d8a8acd"
+},
+"/problems/rotten-egg-smell": {
+"d": "2026-12-22",
+"h": "173db1acbcfdd8d3"
+},
+"/problems/septic-backup": {
+"d": "2026-12-22",
+"h": "9184d7f9c7a7a159"
+},
+"/problems/septic-drainage-problems": {
+"d": "2026-12-22",
+"h": "c385ab5070967da1"
+},
+"/problems/septic-warning-signs": {
+"d": "2026-12-22",
+"h": "6e78f947affb5a68"
+},
+"/problems/slow-ro-water-output": {
+"d": "2026-12-22",
+"h": "7555242bf389be18"
+},
+"/problems/water-filter-clogging": {
+"d": "2026-12-22",
+"h": "db727b7325b4cbab"
+},
+"/problems/water-filter-leak": {
+"d": "2026-12-22",
+"h": "c9b756ec61b01348"
+},
+"/problems/water-heater-leaking": {
+"d": "2026-12-22",
+"h": "4e7a08cd74fe825a"
+},
+"/problems/water-heater-no-hot-water": {
+"d": "2026-12-22",
+"h": "1072739517076210"
+},
+"/problems/water-odor": {
+"d": "2026-12-22",
+"h": "13e2ba22bec1e6ac"
+},
+"/problems/water-softener-problems": {
+"d": "2026-12-22",
+"h": "78a8be61c31a27c1"
+},
+"/problems/water-tastes-sweet": {
+"d": "2026-12-21",
+"h": "f2b299f79019cbb0"
+},
+"/problems/well-pump-problems": {
+"d": "2026-12-22",
+"h": "aa3b7f948c0d263e"
+},
+"/problems/yellow-water": {
+"d": "2026-12-22",
+"h": "d052fca76b613824"
+},
+"/products/brands/3m-aqua-pure": {
+"d": "2026-12-22",
+"h": "c4761ebc2c33d9ee"
+},
+"/products/brands/amana-refrigerator-water-filters": {
+"d": "2026-12-22",
+"h": "f576dfa1f1d9ed05"
+},
+"/products/brands/ao-smith": {
+"d": "2026-12-22",
+"h": "bf9e1efb2fdd18f6"
+},
+"/products/brands/apec": {
+"d": "2026-12-22",
+"h": "8e0b2d01aeda9676"
+},
+"/products/brands/aquasana": {
+"d": "2026-12-22",
+"h": "874b0e341167db3c"
+},
+"/products/brands/aquatru": {
+"d": "2026-12-22",
+"h": "632c7bcf35fd097e"
+},
+"/products/brands/bosch-refrigerator-filters": {
+"d": "2026-12-22",
+"h": "aded5eb3d4595f52"
+},
+"/products/brands/brita": {
+"d": "2026-12-22",
+"h": "e2b2f9af977512ba"
+},
+"/products/brands/brita-vs-pur": {
+"d": "2026-12-22",
+"h": "aafad988ed802fe1"
+},
+"/products/brands/canopy-shower-filters": {
+"d": "2026-12-22",
+"h": "23099cd1be749f5d"
+},
+"/products/brands/clack-ws1": {
+"d": "2026-12-22",
+"h": "543906eeeaac15e1"
+},
+"/products/brands/clearly-filtered": {
+"d": "2026-12-22",
+"h": "43342474a14a1fd3"
+},
+"/products/brands/culligan": {
+"d": "2026-12-22",
+"h": "e08b143eb1c42a6b"
+},
+"/products/brands/everydrop-whirlpool-kitchenaid": {
+"d": "2026-12-22",
+"h": "323fa86f6bd438fb"
+},
+"/products/brands/fleck": {
+"d": "2026-12-22",
+"h": "ded92c1e15393866"
+},
+"/products/brands/frigidaire-puresource": {
+"d": "2026-12-22",
+"h": "da2846808dd6a8ee"
+},
+"/products/brands/ge-refrigerator-water-filters": {
+"d": "2026-12-22",
+"h": "5ae47c50a0730d5f"
+},
+"/products/brands/ge-whole-house-water-filter": {
+"d": "2026-12-22",
+"h": "7e0450e875982b85"
+},
+"/products/brands/ispring": {
+"d": "2026-12-22",
+"h": "167df58c654079e1"
+},
+"/products/brands/kangen-water": {
+"d": "2026-12-21",
+"h": "2a8ddc9a6ac81110"
+},
+"/products/brands/kinetico": {
+"d": "2026-12-22",
+"h": "4b8f81fb2eed08bb"
+},
+"/products/brands/lg-refrigerator-filters": {
+"d": "2026-12-22",
+"h": "8ff06a69297a6763"
+},
+"/products/brands/multipure": {
+"d": "2026-12-22",
+"h": "442bcf76b7a22f80"
+},
+"/products/brands/pelican": {
+"d": "2026-12-22",
+"h": "23e19ecb33c4ba15"
+},
+"/products/brands/pentair-big-blue": {
+"d": "2026-12-22",
+"h": "866ded6343c4179f"
+},
+"/products/brands/pur": {
+"d": "2026-12-22",
+"h": "2695036e9e2d94db"
+},
+"/products/brands/puronics": {
+"d": "2026-12-22",
+"h": "7074af4c431f38da"
+},
+"/products/brands/samsung-refrigerator-filters": {
+"d": "2026-12-22",
+"h": "a7ec01841c07feb7"
+},
+"/products/brands/springwell": {
+"d": "2026-12-22",
+"h": "4d7d718d9faeae2c"
+},
+"/products/brands/viqua": {
+"d": "2026-12-22",
+"h": "3673c3dbcae72dac"
+},
+"/products/brands/zerowater": {
+"d": "2026-12-22",
+"h": "61ad3769b239a6eb"
+},
+"/products/pressure-tanks": {
+"d": "2026-12-22",
+"h": "eebfe96578433089"
+},
+"/products/reverse-osmosis-systems": {
+"d": "2026-12-22",
+"h": "d3d610a6f0e1c3bd"
+},
+"/products/septic-components": {
+"d": "2026-12-22",
+"h": "118823da307709d0"
+},
+"/products/uv-water-systems": {
+"d": "2026-12-22",
+"h": "c2ae4f67d40a3422"
+},
+"/products/water-softeners": {
+"d": "2026-12-22",
+"h": "7e4d6357f7419bc9"
+},
+"/products/well-pumps": {
+"d": "2026-12-22",
+"h": "863d111826b68506"
+},
+"/products/whole-house-water-filters": {
+"d": "2026-12-22",
+"h": "281a0c7726dbf83a"
+},
+"/research": {
+"d": "2026-12-22",
+"h": "9b0322a78d0e0074"
+},
+"/reviews": {
+"d": "2026-12-22",
+"h": "51fa8d0e4a121240"
+},
+"/septic": {
+"d": "2026-12-22",
+"h": "a3f5cf3b9b5159f8"
+},
+"/septic/alternative-septic-systems": {
+"d": "2026-12-22",
+"h": "74986775003b8198"
+},
+"/septic/buying-a-septic-tank": {
+"d": "2026-12-22",
+"h": "8c56d70eb9f07e51"
+},
+"/septic/cesspools": {
+"d": "2026-12-17",
+"h": "3f6e7191a91a7a5a"
+},
+"/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks": {
+"d": "2026-12-22",
+"h": "056b9c88af0a5602"
+},
+"/septic/drain-field-failure": {
+"d": "2026-12-22",
+"h": "9f09866512eca10a"
+},
+"/septic/drain-field-leach-field": {
+"d": "2026-12-22",
+"h": "a1f3d9e41cd4166e"
+},
+"/septic/emergency-septic-pumping": {
+"d": "2026-12-22",
+"h": "73e10613480e7251"
+},
+"/septic/garbage-disposal-and-water-softener-septic": {
+"d": "2026-12-22",
+"h": "ef54cc5df0d398d2"
+},
+"/septic/holding-tanks-and-above-ground-septic-tanks": {
+"d": "2026-12-22",
+"h": "34696d3d4aea2c9c"
+},
+"/septic/how-a-septic-system-works": {
+"d": "2026-12-22",
+"h": "1650ae4b45d1fd2a"
+},
+"/septic/how-long-does-a-septic-system-last": {
+"d": "2026-12-22",
+"h": "397f5bffa099a8a5"
+},
+"/septic/how-to-choose-a-septic-company": {
+"d": "2026-12-22",
+"h": "d19a19338c0c01c4"
+},
+"/septic/how-to-find-your-septic-tank": {
+"d": "2026-12-22",
+"h": "40e7fa35378fa47b"
+},
+"/septic/infiltrator-septic-tanks-and-chambers": {
+"d": "2026-12-22",
+"h": "4ee2c78c41ccbb9a"
+},
+"/septic/is-my-septic-tank-full": {
+"d": "2026-12-22",
+"h": "8058491b24548945"
+},
+"/septic/landscaping-over-drain-field": {
+"d": "2026-12-22",
+"h": "941c5d58e0aadef6"
+},
+"/septic/percolation-perc-test": {
+"d": "2026-12-22",
+"h": "2cca4200789f936f"
+},
+"/septic/rv-septic-systems": {
+"d": "2026-12-22",
+"h": "32273fc0679bb038"
+},
+"/septic/septic-aerators-and-aerobic-units": {
+"d": "2026-12-22",
+"h": "62134b93dd8dadfd"
+},
+"/septic/septic-distribution-box": {
+"d": "2026-12-22",
+"h": "c2ad097b638fed92"
+},
+"/septic/septic-inspection-home-buying": {
+"d": "2026-12-22",
+"h": "40696bcea4a97227"
+},
+"/septic/septic-permits-and-diy-installation": {
+"d": "2026-12-22",
+"h": "4840e3a725e909a1"
+},
+"/septic/septic-repair-and-replacement": {
+"d": "2026-12-22",
+"h": "492f42e7640467ce"
+},
+"/septic/septic-safe-products": {
+"d": "2026-12-22",
+"h": "cea49f7ed84785e6"
+},
+"/septic/septic-system-diagram": {
+"d": "2026-12-22",
+"h": "5fd990e5c752bcf6"
+},
+"/septic/septic-system-maintenance": {
+"d": "2026-12-22",
+"h": "2bba17193b63ab4f"
+},
+"/septic/septic-tank-additives-treatment": {
+"d": "2026-12-22",
+"h": "c82f9dce3261c620"
+},
+"/septic/septic-tank-cleaning": {
+"d": "2026-12-22",
+"h": "899788edcccf1761"
+},
+"/septic/septic-tank-pumping": {
+"d": "2026-12-22",
+"h": "400661d16bb47762"
+},
+"/septic/septic-tank-risers-and-lids": {
+"d": "2026-12-22",
+"h": "3a94a46b03a17f72"
+},
+"/septic/septic-tank-sizes": {
+"d": "2026-12-22",
+"h": "cb3de081e5a77c96"
+},
+"/septic/small-septic-tanks": {
+"d": "2026-12-22",
+"h": "7749634b109d70bc"
+},
+"/septic/two-compartment-tanks-and-effluent-filters": {
+"d": "2026-12-22",
+"h": "58d1bd66c84d1654"
+},
+"/septic/types-of-septic-systems": {
+"d": "2026-12-22",
+"h": "bbc9f17bea3f2c66"
+},
+"/septic/winterizing-septic-systems": {
+"d": "2026-12-22",
+"h": "d84a9fa092ff656f"
+},
+"/states": {
+"d": "2026-12-15",
+"h": "dd45b4fb5a948170"
+},
+"/states/[state]": {
+"d": "2026-12-14",
+"h": "9c52360f39f74fb2"
+},
+"/states/alabama": {
+"d": "2026-12-22",
+"h": "e8d66b3d2773fc4f"
+},
+"/states/alaska": {
+"d": "2026-12-22",
+"h": "3b19adb492b50ed4"
+},
+"/states/arizona": {
+"d": "2026-12-22",
+"h": "f4d92e6803a2048b"
+},
+"/states/arkansas": {
+"d": "2026-12-22",
+"h": "78e7ad1203539522"
+},
+"/states/california": {
+"d": "2026-12-22",
+"h": "901c18e876ae6b03"
+},
+"/states/colorado": {
+"d": "2026-12-22",
+"h": "5837265ffaed9716"
+},
+"/states/connecticut": {
+"d": "2026-12-22",
+"h": "103a951e4adfcece"
+},
+"/states/delaware": {
+"d": "2026-12-22",
+"h": "09f8fa9414cc5ab8"
+},
+"/states/district-of-columbia": {
+"d": "2026-12-22",
+"h": "5e43c993ea23dc94"
+},
+"/states/florida": {
+"d": "2026-12-22",
+"h": "87425a6ec4f52fe0"
+},
+"/states/georgia": {
+"d": "2026-12-22",
+"h": "9bee127b9d2b8857"
+},
+"/states/hawaii": {
+"d": "2026-12-22",
+"h": "c0468761e5f97d54"
+},
+"/states/idaho": {
+"d": "2026-12-22",
+"h": "c38b69fd688588f0"
+},
+"/states/illinois": {
+"d": "2026-12-22",
+"h": "a972e61c893884e8"
+},
+"/states/indiana": {
+"d": "2026-12-22",
+"h": "e5aeb1baef1c8c27"
+},
+"/states/iowa": {
+"d": "2026-12-22",
+"h": "e29704cb03dea5d0"
+},
+"/states/kansas": {
+"d": "2026-12-22",
+"h": "628dd9b17d331475"
+},
+"/states/kentucky": {
+"d": "2026-12-22",
+"h": "65898b27b8b2d085"
+},
+"/states/louisiana": {
+"d": "2026-12-22",
+"h": "e5bbc7e8c98e3483"
+},
+"/states/maine": {
+"d": "2026-12-22",
+"h": "e748afabf91e5486"
+},
+"/states/maryland": {
+"d": "2026-12-22",
+"h": "a846e4b1c3f01f54"
+},
+"/states/massachusetts": {
+"d": "2026-12-22",
+"h": "9b7f6849738f04a8"
+},
+"/states/michigan": {
+"d": "2026-12-22",
+"h": "36fa4314fba289b3"
+},
+"/states/minnesota": {
+"d": "2026-12-22",
+"h": "54e0657d48ee815e"
+},
+"/states/mississippi": {
+"d": "2026-12-22",
+"h": "65b8056d511ab262"
+},
+"/states/missouri": {
+"d": "2026-12-22",
+"h": "46b96455f2563a02"
+},
+"/states/montana": {
+"d": "2026-12-22",
+"h": "3f5f321cb7bfaf7e"
+},
+"/states/nebraska": {
+"d": "2026-12-22",
+"h": "512ad4a2612c9ae0"
+},
+"/states/nevada": {
+"d": "2026-12-22",
+"h": "32055a21b1980e14"
+},
+"/states/new-hampshire": {
+"d": "2026-12-22",
+"h": "4aedb11fe5395250"
+},
+"/states/new-jersey": {
+"d": "2026-12-22",
+"h": "f7d4ecc428063f4b"
+},
+"/states/new-mexico": {
+"d": "2026-12-22",
+"h": "14db83c04173c89a"
+},
+"/states/new-york": {
+"d": "2026-12-22",
+"h": "f1a3c853bc186da3"
+},
+"/states/north-carolina": {
+"d": "2026-12-22",
+"h": "b3170cfaf19fd2eb"
+},
+"/states/north-dakota": {
+"d": "2026-12-22",
+"h": "87b6fb33fd3ecf37"
+},
+"/states/ohio": {
+"d": "2026-12-22",
+"h": "1e0979dd836d639d"
+},
+"/states/oklahoma": {
+"d": "2026-12-22",
+"h": "0b04bfb0cebb46c7"
+},
+"/states/oregon": {
+"d": "2026-12-22",
+"h": "af439d74e6305b0a"
+},
+"/states/pennsylvania": {
+"d": "2026-12-22",
+"h": "4b68c64adcbfa92a"
+},
+"/states/rhode-island": {
+"d": "2026-12-22",
+"h": "128e64baf6639f26"
+},
+"/states/south-carolina": {
+"d": "2026-12-22",
+"h": "7fc2a61a3872e4c8"
+},
+"/states/south-dakota": {
+"d": "2026-12-22",
+"h": "8a16531454d63862"
+},
+"/states/tennessee": {
+"d": "2026-12-22",
+"h": "501a655b09616e01"
+},
+"/states/texas": {
+"d": "2026-12-22",
+"h": "8cddecd4ea4649d8"
+},
+"/states/utah": {
+"d": "2026-12-22",
+"h": "4d2dcc4864825d0a"
+},
+"/states/vermont": {
+"d": "2026-12-22",
+"h": "b67ed284e637d3f6"
+},
+"/states/virginia": {
+"d": "2026-12-22",
+"h": "c11fedc59517756b"
+},
+"/states/washington": {
+"d": "2026-12-22",
+"h": "c5fba56ef1310f38"
+},
+"/states/west-virginia": {
+"d": "2026-12-22",
+"h": "2b486d22ea031f02"
+},
+"/states/wisconsin": {
+"d": "2026-12-22",
+"h": "a60ac5ff630554ba"
+},
+"/states/wyoming": {
+"d": "2026-12-22",
+"h": "a7a626f72c0b963b"
+},
+"/terms": {
+"d": "2026-12-22",
+"h": "79da25f913591d73"
+},
+"/tools": {
+"d": "2026-12-14",
+"h": "83863fa329812b52"
+},
+"/tools/bottled-water-vs-filter-cost": {
+"d": "2026-12-22",
+"h": "74b2e87ec7adaf0f"
+},
+"/tools/filter-compatibility-finder": {
+"d": "2026-12-22",
+"h": "66ea0a44318dd20c"
+},
+"/tools/home-water-maintenance-planner": {
+"d": "2026-12-17",
+"h": "e80397cf31bb2806"
+},
+"/tools/home-water-quality-risk-assessment": {
+"d": "2026-12-22",
+"h": "281938d93acaa3ae"
+},
+"/tools/household-water-usage-calculator": {
+"d": "2026-12-17",
+"h": "d092e990d3f169f6"
+},
+"/tools/iron-manganese-sulfur-filter-calculator": {
+"d": "2026-12-22",
+"h": "cac92d8d8a386963"
+},
+"/tools/peak-flow-rate-calculator": {
+"d": "2026-12-17",
+"h": "6ab55e2add5ef5a8"
+},
+"/tools/pressure-tank-drawdown-calculator": {
+"d": "2026-12-22",
+"h": "58e07b703210f334"
+},
+"/tools/ro-performance-analyzer": {
+"d": "2026-12-22",
+"h": "9655a50038a524c7"
+},
+"/tools/septic-drain-field-calculator": {
+"d": "2026-12-22",
+"h": "63a3667f76161804"
+},
+"/tools/septic-maintenance-planner": {
+"d": "2026-12-22",
+"h": "521f112538dfbbc2"
+},
+"/tools/septic-pumping-frequency-calculator": {
+"d": "2026-12-22",
+"h": "9fff0ccb81b28e36"
+},
+"/tools/septic-tank-size-calculator": {
+"d": "2026-12-22",
+"h": "1ccb9c7072ec9c03"
+},
+"/tools/troubleshooting-assistant": {
+"d": "2026-12-22",
+"h": "43100b95af9be16a"
+},
+"/tools/uv-sterilizer-sizing-calculator": {
+"d": "2026-12-22",
+"h": "02cefec7e54e0cc2"
+},
+"/tools/water-filter-comparison-tool": {
+"d": "2026-12-22",
+"h": "27380d059b78eb31"
+},
+"/tools/water-filter-lifecycle-cost-calculator": {
+"d": "2026-12-22",
+"h": "1ca32ca5299b20e5"
+},
+"/tools/water-filter-replacement-calculator": {
+"d": "2026-12-22",
+"h": "f6b8bfaeb9715ef5"
+},
+"/tools/water-hardness-by-zip": {
+"d": "2026-12-22",
+"h": "0a6344106c7d2d0e"
+},
+"/tools/water-hardness-converter": {
+"d": "2026-12-17",
+"h": "8493a7844d425438"
+},
+"/tools/water-hardness-map": {
+"d": "2026-12-22",
+"h": "cb44f94281dae39a"
+},
+"/tools/water-heater-anode-rod-advisor": {
+"d": "2026-12-22",
+"h": "114568828b8199c3"
+},
+"/tools/water-pressure-booster-pump-calculator": {
+"d": "2026-12-22",
+"h": "ed4227a498f46a6d"
+},
+"/tools/water-pressure-head-loss-calculator": {
+"d": "2026-12-22",
+"h": "e5543d0a63afa95f"
+},
+"/tools/water-report-analyzer": {
+"d": "2026-12-22",
+"h": "b41a0f68999e9092"
+},
+"/tools/water-softener-salt-calculator": {
+"d": "2026-12-22",
+"h": "0023c994869b3228"
+},
+"/tools/water-softener-sizing-calculator": {
+"d": "2026-12-22",
+"h": "2dcd99173ee33449"
+},
+"/tools/water-treatment-system-builder": {
+"d": "2026-12-22",
+"h": "47497bc07d7a6cc4"
+},
+"/tools/well-drilling-cost-estimator": {
+"d": "2026-12-22",
+"h": "64d24952a581bf2e"
+},
+"/tools/well-pump-sizing-calculator": {
+"d": "2026-12-22",
+"h": "966177559ff65c20"
+},
+"/tools/well-storage-cistern-calculator": {
+"d": "2026-12-22",
+"h": "9b380f1f36b8bd84"
+},
+"/tools/well-water-testing-planner": {
+"d": "2026-12-17",
+"h": "c0c0d5f6a64592e4"
+},
+"/tools/well-yield-recovery-calculator": {
+"d": "2026-12-22",
+"h": "76fa7438954d0b38"
+},
+"/treatment": {
+"d": "2026-12-22",
+"h": "8b57b5cd96dbd7b8"
+},
+"/treatment/activated-carbon-filtration": {
+"d": "2026-12-22",
+"h": "84d799fa0d86c15c"
+},
+"/treatment/deionized-water": {
+"d": "2026-12-22",
+"h": "42744aae64614c0d"
+},
+"/treatment/iron-and-sulfur-removal": {
+"d": "2026-12-22",
+"h": "3f3ac49a6d03e502"
+},
+"/treatment/reverse-osmosis": {
+"d": "2026-12-22",
+"h": "7cdb477814f8f171"
+},
+"/treatment/sediment-filtration": {
+"d": "2026-12-22",
+"h": "30b7e3e382072924"
+},
+"/treatment/specialty-contaminant-media": {
+"d": "2026-12-22",
+"h": "5e1dc3feef8fa304"
+},
+"/treatment/uv-disinfection": {
+"d": "2026-12-22",
+"h": "f87d1461fde9721c"
+},
+"/treatment/water-distillation": {
+"d": "2026-12-22",
+"h": "52eeb892486efd99"
+},
+"/treatment/water-softening-ion-exchange": {
+"d": "2026-12-22",
+"h": "aed20f27b4f6699c"
+},
+"/treatment/water-treatment-chemicals": {
+"d": "2026-12-22",
+"h": "2fb90173e77ac5d5"
+},
+"/treatment/whole-house-vs-point-of-use": {
+"d": "2026-12-22",
+"h": "809bb1221df7c59e"
+},
+"/water-filtration": {
+"d": "2026-12-22",
+"h": "df9952c496f019f6"
+},
+"/water-filtration/3-stage-water-filter": {
+"d": "2026-12-22",
+"h": "15bcfe7f40632c18"
+},
+"/water-filtration/acid-neutralizer": {
+"d": "2026-12-22",
+"h": "d825bf0a7a915433"
+},
+"/water-filtration/arsenic-water-filters": {
+"d": "2026-12-22",
+"h": "ab75d1c8b549670b"
+},
+"/water-filtration/bath-and-bathtub-filters": {
+"d": "2026-12-22",
+"h": "50982b86c00d76d1"
+},
+"/water-filtration/best-water-filtration-system-for-home": {
+"d": "2026-12-22",
+"h": "6b621c9c5b60e612"
+},
+"/water-filtration/best-water-softener": {
+"d": "2026-12-22",
+"h": "dc39ebee0e966d0e"
+},
+"/water-filtration/birm-filter-media": {
+"d": "2026-12-22",
+"h": "1f42c96227f90d8a"
+},
+"/water-filtration/brine-tank-maintenance": {
+"d": "2026-12-22",
+"h": "044386d8faca622d"
+},
+"/water-filtration/choosing-a-water-treatment-company": {
+"d": "2026-12-22",
+"h": "c7bbe9e4b562c50c"
+},
+"/water-filtration/commercial-reverse-osmosis": {
+"d": "2026-12-22",
+"h": "5669ae21413876dd"
+},
+"/water-filtration/commercial-uv-water-treatment": {
+"d": "2026-12-22",
+"h": "bacc93f3a3394754"
+},
+"/water-filtration/commercial-water-softeners": {
+"d": "2026-12-22",
+"h": "5295361266b1c857"
+},
+"/water-filtration/commercial-water-treatment": {
+"d": "2026-12-22",
+"h": "93379d33227f30a5"
+},
+"/water-filtration/countertop-reverse-osmosis": {
+"d": "2026-12-22",
+"h": "d50b188a9427d78e"
+},
+"/water-filtration/countertop-water-filters": {
+"d": "2026-12-22",
+"h": "905edbe505e155b8"
+},
+"/water-filtration/emergency-and-backcountry-water-purification": {
+"d": "2026-12-22",
+"h": "621febaca3854d4c"
+},
+"/water-filtration/emergency-water-storage": {
+"d": "2026-12-22",
+"h": "82340f840ceb7701"
+},
+"/water-filtration/faucet-mount-water-filters": {
+"d": "2026-12-22",
+"h": "6c3334bd02d3b625"
+},
+"/water-filtration/filter-housing-sizes": {
+"d": "2026-12-22",
+"h": "72acfa726e9435dd"
+},
+"/water-filtration/filtered-water-faucet": {
+"d": "2026-12-22",
+"h": "0e8c3a928df9a554"
+},
+"/water-filtration/freeze-protection": {
+"d": "2026-12-22",
+"h": "efffc375c20122a1"
+},
+"/water-filtration/gravity-water-filters": {
+"d": "2026-12-22",
+"h": "682af512e4cfa984"
+},
+"/water-filtration/greensand-iron-filters": {
+"d": "2026-12-22",
+"h": "b9883eabcc83c2a4"
+},
+"/water-filtration/high-efficiency-water-softeners": {
+"d": "2026-12-22",
+"h": "707efbdc92123499"
+},
+"/water-filtration/homemade-water-filter": {
+"d": "2026-12-22",
+"h": "58fd7daa1180976c"
+},
+"/water-filtration/how-long-does-a-water-softener-last": {
+"d": "2026-12-22",
+"h": "dabde488218e0697"
+},
+"/water-filtration/how-to-remove-fluoride-from-water": {
+"d": "2026-12-22",
+"h": "5f6af734dd3ab7d9"
+},
+"/water-filtration/how-to-treat-hard-water": {
+"d": "2026-12-22",
+"h": "ef884618944e91f2"
+},
+"/water-filtration/inline-water-filters": {
+"d": "2026-12-22",
+"h": "9ecb567f1516bfbd"
+},
+"/water-filtration/installing-a-water-softener": {
+"d": "2026-12-22",
+"h": "f0685a5e11b7dd2e"
+},
+"/water-filtration/kdf-filter-media": {
+"d": "2026-12-22",
+"h": "d7fcdb67a1bdddce"
+},
+"/water-filtration/lead-water-filters": {
+"d": "2026-12-22",
+"h": "5b6c5e844f349d25"
+},
+"/water-filtration/micron-ratings": {
+"d": "2026-12-22",
+"h": "4d3442296b00a945"
+},
+"/water-filtration/microplastics-water-filters": {
+"d": "2026-12-22",
+"h": "c815bc9c44d8a3d4"
+},
+"/water-filtration/nitrate-water-filters": {
+"d": "2026-12-22",
+"h": "4b13cfc61559eed7"
+},
+"/water-filtration/office-and-school-water-filtration": {
+"d": "2026-12-22",
+"h": "8daff0f74d3cf4d6"
+},
+"/water-filtration/pfas-filters": {
+"d": "2026-12-22",
+"h": "1dd7fdb38d9b9870"
+},
+"/water-filtration/portable-water-filters": {
+"d": "2026-12-22",
+"h": "c2cbe9f8e0e911ce"
+},
+"/water-filtration/portable-water-softeners": {
+"d": "2026-12-22",
+"h": "a290e547e3c4869d"
+},
+"/water-filtration/rainwater-filtration": {
+"d": "2026-12-22",
+"h": "f569e86e6bbe181a"
+},
+"/water-filtration/rainwater-harvesting-systems": {
+"d": "2026-12-22",
+"h": "3e2d94a79f3d6d11"
+},
+"/water-filtration/refrigerator-water-filter-by-brand": {
+"d": "2026-12-22",
+"h": "8f160a336ec269d1"
+},
+"/water-filtration/refrigerator-water-filters": {
+"d": "2026-12-22",
+"h": "5deadd94c73aab36"
+},
+"/water-filtration/rent-vs-buy-water-softener": {
+"d": "2026-12-22",
+"h": "06bb582f6e4dbec1"
+},
+"/water-filtration/replace-filter-cartridges": {
+"d": "2026-12-22",
+"h": "68ad43954034a461"
+},
+"/water-filtration/reverse-osmosis-installation": {
+"d": "2026-12-22",
+"h": "5c97c2f12b96ad1c"
+},
+"/water-filtration/ro-membrane-and-tank-replacement": {
+"d": "2026-12-22",
+"h": "e150f18a8822f956"
+},
+"/water-filtration/ro-water-for-aquariums": {
+"d": "2026-12-22",
+"h": "611655d7372d956f"
+},
+"/water-filtration/rv-water-filters": {
+"d": "2026-12-22",
+"h": "2ad35c1a80a75bbc"
+},
+"/water-filtration/salt-free-conditioner-vs-softener": {
+"d": "2026-12-22",
+"h": "18be7c233099187c"
+},
+"/water-filtration/sand-filters": {
+"d": "2026-12-22",
+"h": "fd0a1236c3ce5f4e"
+},
+"/water-filtration/shower-filters": {
+"d": "2026-12-22",
+"h": "11eb802ad33383df"
+},
+"/water-filtration/shower-water-softeners": {
+"d": "2026-12-22",
+"h": "27806c1b265c69ab"
+},
+"/water-filtration/spin-down-water-filters": {
+"d": "2026-12-22",
+"h": "24dde66674a0c469"
+},
+"/water-filtration/tankless-reverse-osmosis": {
+"d": "2026-12-22",
+"h": "1dfaa74f90d38b7b"
+},
+"/water-filtration/under-sink-reverse-osmosis": {
+"d": "2026-12-22",
+"h": "ea1f5db0aef4b7a0"
+},
+"/water-filtration/under-sink-water-filters": {
+"d": "2026-12-22",
+"h": "bb10643e946a5db0"
+},
+"/water-filtration/water-filter-for-tankless-water-heater": {
+"d": "2026-12-22",
+"h": "6f5f004bfac37836"
+},
+"/water-filtration/water-filter-pitchers": {
+"d": "2026-12-22",
+"h": "6254b50faaa7263e"
+},
+"/water-filtration/water-filters-for-apartments": {
+"d": "2026-12-22",
+"h": "12c53c82cacc009d"
+},
+"/water-filtration/water-purification-tablets": {
+"d": "2026-12-22",
+"h": "9920fc1abe089e0c"
+},
+"/water-filtration/water-softener-benefits": {
+"d": "2026-12-22",
+"h": "ff5ec01a8bf156fb"
+},
+"/water-filtration/water-softener-bypass-valve": {
+"d": "2026-12-22",
+"h": "5f60a12742013bf4"
+},
+"/water-filtration/water-softener-drain-line": {
+"d": "2026-12-22",
+"h": "5ee74389ffaab0ad"
+},
+"/water-filtration/water-softener-for-well-water": {
+"d": "2026-12-22",
+"h": "35fe566cceade6b2"
+},
+"/water-filtration/water-softener-maintenance-and-service": {
+"d": "2026-12-22",
+"h": "91bc489ecce2e6ac"
+},
+"/water-filtration/water-softener-parts": {
+"d": "2026-12-22",
+"h": "0bdd691c0b1fa493"
+},
+"/water-filtration/water-softener-regeneration-settings": {
+"d": "2026-12-22",
+"h": "119b661ba089dec8"
+},
+"/water-filtration/water-softener-repair": {
+"d": "2026-12-22",
+"h": "a7e2bb70754b55c4"
+},
+"/water-filtration/water-softener-resin": {
+"d": "2026-12-22",
+"h": "219ec9a69d6bc9ee"
+},
+"/water-filtration/water-softener-salt": {
+"d": "2026-12-22",
+"h": "c6628d150808d866"
+},
+"/water-filtration/water-softeners-for-iron-and-manganese": {
+"d": "2026-12-22",
+"h": "43068855856a420a"
+},
+"/water-filtration/well-water-filtration-systems": {
+"d": "2026-12-22",
+"h": "800ffde394e848de"
+},
+"/water-filtration/whole-house-filter-and-softener": {
+"d": "2026-12-22",
+"h": "c6a8e0a521f2a0c9"
+},
+"/water-filtration/whole-house-reverse-osmosis": {
+"d": "2026-12-22",
+"h": "98ba03250a8c7ada"
+},
+"/water-filtration/whole-house-treatment-train": {
+"d": "2026-12-22",
+"h": "8c024e18fdc24b0a"
+},
+"/water-quality": {
+"d": "2026-12-22",
+"h": "f45c2372f578daae"
+},
+"/water-quality/alkaline-and-ionized-water": {
+"d": "2026-12-22",
+"h": "9798e696f5630694"
+},
+"/water-quality/arsenic-in-water": {
+"d": "2026-12-22",
+"h": "ecc9ec1e5ea0f633"
+},
+"/water-quality/asbestos-in-drinking-water": {
+"d": "2026-12-22",
+"h": "2789f1b8c8f4e70b"
+},
+"/water-quality/atrazine-and-pesticides-in-well-water": {
+"d": "2026-12-22",
+"h": "6724670182216297"
+},
+"/water-quality/benzene-tce-pce-solvents-in-water": {
+"d": "2026-12-22",
+"h": "c697d9fc73d413f3"
+},
+"/water-quality/boil-water-advisory": {
+"d": "2026-12-22",
+"h": "c7880cf381f54ca1"
+},
+"/water-quality/can-you-drink-softened-water": {
+"d": "2026-12-22",
+"h": "bb834f04535b0a17"
+},
+"/water-quality/chlorine-and-chloramine": {
+"d": "2026-12-22",
+"h": "992f160ae3e07e43"
+},
+"/water-quality/chromium-6-in-drinking-water": {
+"d": "2026-12-22",
+"h": "329dc0b355d7d021"
+},
+"/water-quality/consumer-confidence-report": {
+"d": "2026-12-22",
+"h": "e144a703265c2702"
+},
+"/water-quality/copper-in-drinking-water": {
+"d": "2026-12-22",
+"h": "e9922351cb62a704"
+},
+"/water-quality/cryptosporidium-and-giardia": {
+"d": "2026-12-22",
+"h": "56c0db24d1306fcf"
+},
+"/water-quality/distilled-vs-deionized-vs-reverse-osmosis-water": {
+"d": "2026-12-22",
+"h": "99eb5984b202807f"
+},
+"/water-quality/epa-drinking-water-standards": {
+"d": "2026-12-22",
+"h": "6c84e37b41b97bf3"
+},
+"/water-quality/find-a-certified-water-testing-lab": {
+"d": "2026-12-22",
+"h": "5967456015eb45ee"
+},
+"/water-quality/fluoride-in-water": {
+"d": "2026-12-22",
+"h": "83eea53297494c37"
+},
+"/water-quality/hard-water-vs-soft-water": {
+"d": "2026-12-22",
+"h": "535d4418b74dce2f"
+},
+"/water-quality/heavy-metals-in-drinking-water": {
+"d": "2026-12-22",
+"h": "4e3726baf1be06b7"
+},
+"/water-quality/home-water-testers-and-meters": {
+"d": "2026-12-22",
+"h": "b64e5913e8afb228"
+},
+"/water-quality/how-to-collect-a-water-sample": {
+"d": "2026-12-22",
+"h": "ddd6f9d5b26140f6"
+},
+"/water-quality/how-to-read-a-water-test-report": {
+"d": "2026-12-22",
+"h": "e8ecc5e5189138b8"
+},
+"/water-quality/how-to-tell-if-you-have-hard-water": {
+"d": "2026-12-22",
+"h": "dfddf3fe5ca58a4d"
+},
+"/water-quality/how-to-test-chlorine-in-water": {
+"d": "2026-12-22",
+"h": "d8198dcf57ec5fcd"
+},
+"/water-quality/how-to-test-iron-in-water": {
+"d": "2026-12-22",
+"h": "e1a569b592cd082f"
+},
+"/water-quality/iron-and-manganese": {
+"d": "2026-12-22",
+"h": "e4ff79f9ede66f88"
+},
+"/water-quality/is-reverse-osmosis-water-good-for-you": {
+"d": "2026-12-22",
+"h": "52eefb57eed071d5"
+},
+"/water-quality/is-tap-water-safe": {
+"d": "2026-12-22",
+"h": "c87d5f4f64b82b50"
+},
+"/water-quality/lead-in-water": {
+"d": "2026-12-22",
+"h": "aab53c68aa23e2fb"
+},
+"/water-quality/legionella-in-home-water": {
+"d": "2026-12-22",
+"h": "ffa6c7eaa83292b6"
+},
+"/water-quality/manganese-in-water": {
+"d": "2026-12-22",
+"h": "13353fcd08e5a65f"
+},
+"/water-quality/mcl-vs-smcl": {
+"d": "2026-12-22",
+"h": "0f3d1a713b55fda2"
+},
+"/water-quality/nitrates-in-water": {
+"d": "2026-12-22",
+"h": "acee08ee9d8fb4d7"
+},
+"/water-quality/pfas-drinking-water-limits": {
+"d": "2026-12-22",
+"h": "209d9a0d934140f4"
+},
+"/water-quality/ph-alkalinity-langelier-index": {
+"d": "2026-12-22",
+"h": "624dd09d6cc591ff"
+},
+"/water-quality/purified-vs-tap-water": {
+"d": "2026-12-22",
+"h": "5db18f2cf1a3e9ee"
+},
+"/water-quality/radium-and-gross-alpha-in-water": {
+"d": "2026-12-22",
+"h": "c40a2a0a2ebba2ed"
+},
+"/water-quality/radon-and-vocs-in-well-water": {
+"d": "2026-12-22",
+"h": "ce9a7ddf93cb2fe0"
+},
+"/water-quality/sodium-and-chloride-in-water": {
+"d": "2026-12-22",
+"h": "13a65724037ca805"
+},
+"/water-quality/sulfate-in-well-water": {
+"d": "2026-12-22",
+"h": "3e44b9ebc14bd014"
+},
+"/water-quality/surface-water-vs-groundwater": {
+"d": "2026-12-22",
+"h": "ccbe6daf5b04dbe5"
+},
+"/water-quality/tannins-in-water": {
+"d": "2026-12-22",
+"h": "23e18fdf18e54ce3"
+},
+"/water-quality/total-dissolved-solids": {
+"d": "2026-12-22",
+"h": "dc4ed106c15ed32c"
+},
+"/water-quality/trihalomethanes-haa5-disinfection-byproducts": {
+"d": "2026-12-22",
+"h": "ae658cf4c8a0ce90"
+},
+"/water-quality/turbidity": {
+"d": "2026-12-22",
+"h": "6084a41d8683e612"
+},
+"/water-quality/types-of-water": {
+"d": "2026-12-22",
+"h": "539bca43e16a2026"
+},
+"/water-quality/uranium-in-well-water": {
+"d": "2026-12-22",
+"h": "b2e6026bee3ea762"
+},
+"/water-quality/water-hardness": {
+"d": "2026-12-22",
+"h": "b9ba44f10389a270"
+},
+"/water-quality/water-hardness-test-kit": {
+"d": "2026-12-22",
+"h": "ca90f743241a6328"
+},
+"/water-quality/water-microbiology-basics": {
+"d": "2026-12-22",
+"h": "84fbacc95dc0acc1"
+},
+"/water-quality/water-ph": {
+"d": "2026-12-22",
+"h": "f61dab6124538749"
+},
+"/water-quality/water-test-kits-vs-lab-testing": {
+"d": "2026-12-22",
+"h": "10e5cce0dfd60c52"
+},
+"/water-quality/well-water-vs-city-water": {
+"d": "2026-12-22",
+"h": "3082961b2d6f727e"
+},
+"/water-quality/what-is-a-watershed": {
+"d": "2026-12-22",
+"h": "b4994e338d22398e"
+},
+"/water-quality/what-is-an-aquifer": {
+"d": "2026-12-22",
+"h": "f2e9d9c3a73dcef9"
+},
+"/well-water": {
+"d": "2026-12-22",
+"h": "571bcd6abfbec7fe"
+},
+"/well-water/2-wire-vs-3-wire-well-pumps": {
+"d": "2026-12-22",
+"h": "f0be5282ee68bf39"
+},
+"/well-water/air-in-water-lines": {
+"d": "2026-12-22",
+"h": "6afaa4edaaa3a705"
+},
+"/well-water/annual-well-inspection-checklist": {
+"d": "2026-12-22",
+"h": "054456ba1746c8c8"
+},
+"/well-water/artesian-wells": {
+"d": "2026-12-22",
+"h": "45517d002c550357"
+},
+"/well-water/check-pressure-tank-precharge": {
+"d": "2026-12-22",
+"h": "da2781833568eb37"
+},
+"/well-water/choosing-a-well-contractor": {
+"d": "2026-12-22",
+"h": "898906cb9cfa036a"
+},
+"/well-water/constant-pressure-vfd-systems": {
+"d": "2026-12-22",
+"h": "96f19e1b4ffb3881"
+},
+"/well-water/decommissioning-abandoned-wells": {
+"d": "2026-12-22",
+"h": "86095bdfc4082b4e"
+},
+"/well-water/find-well-records": {
+"d": "2026-12-22",
+"h": "23500dd91d7a64f2"
+},
+"/well-water/hand-pumps-for-wells": {
+"d": "2026-12-22",
+"h": "bc8b82ad56f822d2"
+},
+"/well-water/low-yield-well-solutions": {
+"d": "2026-12-22",
+"h": "3691a8d56195bc75"
+},
+"/well-water/plastic-and-steel-water-tanks": {
+"d": "2026-12-22",
+"h": "c7dd7f951dcdaa75"
+},
+"/well-water/pressure-switch-settings": {
+"d": "2026-12-22",
+"h": "7d4fe838718b13ed"
+},
+"/well-water/pressure-tanks": {
+"d": "2026-12-22",
+"h": "e51d57d50fee79ec"
+},
+"/well-water/private-well-anatomy": {
+"d": "2026-12-22",
+"h": "e02f6e088513a0d4"
+},
+"/well-water/replacing-a-well-pressure-tank": {
+"d": "2026-12-22",
+"h": "9697bdd443aa6632"
+},
+"/well-water/sand-in-well-water": {
+"d": "2026-12-22",
+"h": "01b7e44d96bd02ad"
+},
+"/well-water/sand-point-and-shallow-wells": {
+"d": "2026-12-22",
+"h": "eea3b6ac15093fd4"
+},
+"/well-water/shock-chlorination": {
+"d": "2026-12-22",
+"h": "91a963ec030d5204"
+},
+"/well-water/square-d-pressure-switch": {
+"d": "2026-12-21",
+"h": "7dddc1d2149c6cd9"
+},
+"/well-water/submersible-vs-jet-pumps": {
+"d": "2026-12-22",
+"h": "c97a27638b0ba5cb"
+},
+"/well-water/water-pressure-gauge": {
+"d": "2026-12-22",
+"h": "753f81abdd34a0ec"
+},
+"/well-water/water-storage-tanks": {
+"d": "2026-12-22",
+"h": "12c2ade5fb16f648"
+},
+"/well-water/water-tank-sizes": {
+"d": "2026-12-21",
+"h": "a742a7d0924cb7e4"
+},
+"/well-water/well-cap-and-wellhead-protection": {
+"d": "2026-12-22",
+"h": "ed3ca3dfeac84b25"
+},
+"/well-water/well-drop-pipe-and-wiring": {
+"d": "2026-12-22",
+"h": "879ecbae937fb40d"
+},
+"/well-water/well-pump-check-valve": {
+"d": "2026-12-22",
+"h": "d9bf7b96d284e63d"
+},
+"/well-water/well-pump-horsepower": {
+"d": "2026-12-22",
+"h": "979e3fba2f0a01dc"
+},
+"/well-water/well-pump-lifespan-and-restart": {
+"d": "2026-12-22",
+"h": "4b9013fa2af88406"
+},
+"/well-water/well-pump-repair-or-replace": {
+"d": "2026-12-22",
+"h": "8fd8197b537bba5f"
+},
+"/well-water/what-is-a-cistern": {
+"d": "2026-12-22",
+"h": "bf978fd382bfbd1a"
+}
+}

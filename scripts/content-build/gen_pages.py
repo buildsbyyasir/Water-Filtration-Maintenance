@@ -340,6 +340,7 @@ def main():
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'brief50.py'), '--place'], check=True)
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'blob_text.py')], check=True)
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'meta_polish.py')], check=True)
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'dedupe.py')], check=True)
 
 
 if __name__ == '__main__':

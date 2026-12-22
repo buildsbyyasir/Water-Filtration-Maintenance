@@ -709,3 +709,9 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - No topic page is under 700 counted words now. Only the 8 policy pages (privacy, terms, contact and so on) are shorter, on purpose.
 - Editorial policy and Methodology wording corrected: limits, health figures and prices come from named sources; everyday tips are general trade knowledge.
 - Recheck later: arsenic treatment costs (New Jersey, New Hampshire survey), Arkansas lab services.
+
+## Links, dates and repeats (Dec 22, 2026)
+- `source/new-pages/zzlinks_dec22*.py`: related-guide links so pages that Google had not indexed are linked from several related pages; each state links to its neighbors.
+- `scripts/content-build/dedupe.py`: last step of gen_pages; removes tables and questions that repeat another one on the same page.
+- `scripts/content-build/lastmod.py`: run after gen_pages. Writes `source/lastmod.json`; the sitemap and dateModified now show the real day a page changed.
+- Google Search Console, Dec 17, 2026 report: 253 of 452 pages indexed.

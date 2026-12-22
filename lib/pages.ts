@@ -1,9 +1,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import lastmod from '@/source/lastmod.json';
 
 export const SITE_URL = 'https://waterfiltrationmaintenance.com';
 export const SITE_NAME = 'WaterFiltrationMaintenance.com';
-export const UPDATED = '2026-12-17';
+const LASTMOD = lastmod as Record<string, { d: string; h: string }>;
+
+/** Day the page's own content last changed (source/lastmod.json, written by scripts/content-build/lastmod.py). */
+export function updatedOn(url: string): string {
+  return LASTMOD[url]?.d ?? '2026-12-17';
+}
 
 export type Crumb = { name: string; url: string | null };
 export type Faq = { q: string; a: string };
@@ -79,7 +85,7 @@ export function jsonLd(p: PageEntry): object {
   } else {
     const node: Record<string, unknown> = {
       '@type': main, '@id': p.canonical + '#page', url: p.canonical, name: p.title, description: p.description,
-      isPartOf: { '@id': SITE_URL + '/#website' }, publisher: { '@id': SITE_URL + '/#org' }, dateModified: UPDATED, inLanguage: 'en-US',
+      isPartOf: { '@id': SITE_URL + '/#website' }, publisher: { '@id': SITE_URL + '/#org' }, dateModified: updatedOn(p.url), inLanguage: 'en-US',
       primaryImageOfPage: { '@type': 'ImageObject', url: SITE_URL + ogImageFor(p.url), width: 1200, height: 630 },
     };
     if (main === 'Article') {
