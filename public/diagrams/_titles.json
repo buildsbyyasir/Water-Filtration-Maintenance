@@ -1286,5 +1286,205 @@
  "wyoming-private-well-testing-steps": {
   "title": "Getting your well tested in Wyoming",
   "subtitle": ""
+ },
+ "cistern-how-it-works": {
+  "title": "How a cistern system works",
+  "subtitle": ""
+ },
+ "cistern-volume-formula": {
+  "title": "Gallons in a round cistern",
+  "subtitle": ""
+ },
+ "electric-water-heater-cutaway": {
+  "title": "Inside an electric water heater",
+  "subtitle": ""
+ },
+ "electric-water-heater-reheat-time": {
+  "title": "How fast an electric tank recovers",
+  "subtitle": ""
+ },
+ "water-purification-tablet-types": {
+  "title": "What each type of tablet kills",
+  "subtitle": ""
+ },
+ "water-purification-tablet-steps": {
+  "title": "Using a purification tablet",
+  "subtitle": ""
+ },
+ "types-of-water-map": {
+  "title": "Three ways water gets its name",
+  "subtitle": ""
+ },
+ "which-water-for-which-job": {
+  "title": "Which water for which job",
+  "subtitle": ""
+ },
+ "filtered-water-faucet-under-sink": {
+  "title": "How a filtered water faucet connects",
+  "subtitle": ""
+ },
+ "air-gap-vs-standard-filter-faucet": {
+  "title": "Standard or air-gap faucet?",
+  "subtitle": ""
+ },
+ "lead-filter-certification-check": {
+  "title": "Can you trust this filter with lead?",
+  "subtitle": ""
+ },
+ "lead-filter-where-to-put-it": {
+  "title": "Which taps need a lead filter?",
+  "subtitle": ""
+ },
+ "softener-for-well-water-decision": {
+  "title": "Is your well water ready for a softener?",
+  "subtitle": ""
+ },
+ "well-water-softener-sizing-example": {
+  "title": "Sizing a softener for a well: worked example",
+  "subtitle": ""
+ },
+ "filter-or-softener-or-both": {
+  "title": "Filter, softener or both?",
+  "subtitle": ""
+ },
+ "city-and-well-filter-softener-order": {
+  "title": "The right order on city and well water",
+  "subtitle": ""
+ },
+ "commercial-uv-system-layout": {
+  "title": "A commercial UV system",
+  "subtitle": ""
+ },
+ "commercial-uv-flow-dose-tradeoff": {
+  "title": "Same UV unit, different flow ratings",
+  "subtitle": ""
+ },
+ "ro-water-minerals-in-context": {
+  "title": "Calcium in two liters of water",
+  "subtitle": ""
+ },
+ "should-you-drink-ro-water": {
+  "title": "Does RO drinking water make sense for you?",
+  "subtitle": ""
+ },
+ "well-pump-check-valve-location": {
+  "title": "Where the check valve sits",
+  "subtitle": ""
+ },
+ "well-check-valve-or-something-else": {
+  "title": "Pressure drops with no water running?",
+  "subtitle": ""
+ },
+ "small-septic-tank-minimums": {
+  "title": "Smallest tank for a two-bedroom home",
+  "subtitle": ""
+ },
+ "small-septic-tank-holding-time": {
+  "title": "How long water stays in the tank",
+  "subtitle": ""
+ },
+ "refrigerator-filter-200-gallon-life": {
+  "title": "How long 200 gallons lasts",
+  "subtitle": ""
+ },
+ "amana-filter-change-steps": {
+  "title": "Changing the filter",
+  "subtitle": ""
+ },
+ "arsenic-filter-choice": {
+  "title": "Choosing arsenic treatment",
+  "subtitle": ""
+ },
+ "arsenic-iii-to-v-before-ro": {
+  "title": "Turning arsenic III into arsenic V",
+  "subtitle": ""
+ },
+ "fluoride-removal-methods-chart": {
+  "title": "What lowers fluoride?",
+  "subtitle": ""
+ },
+ "fluoride-after-ro-example": {
+  "title": "Fluoride left after reverse osmosis",
+  "subtitle": ""
+ },
+ "water-treatment-chemicals-by-problem": {
+  "title": "Problem, chemical, and what comes after",
+  "subtitle": ""
+ },
+ "chemical-feed-system-layout": {
+  "title": "A chemical feed system on a well",
+  "subtitle": ""
+ },
+ "propane-tank-water-heater-power-vent": {
+  "title": "A power-vented propane water heater",
+  "subtitle": ""
+ },
+ "propane-water-heater-fuel-use": {
+  "title": "How much propane a day?",
+  "subtitle": ""
+ },
+ "well-pump-total-head": {
+  "title": "What “total head” adds up to",
+  "subtitle": ""
+ },
+ "half-hp-vs-one-hp-pump-output": {
+  "title": "1/2 hp and 1 hp: what they deliver",
+  "subtitle": ""
+ },
+ "office-water-filtration-options": {
+  "title": "Office water: four common setups",
+  "subtitle": ""
+ },
+ "school-lead-sampling-steps": {
+  "title": "Testing school taps for lead",
+  "subtitle": ""
+ },
+ "tankless-heater-water-protection-layout": {
+  "title": "Protecting a tankless water heater",
+  "subtitle": ""
+ },
+ "tankless-heater-hardness-scale": {
+  "title": "Hardness and your tankless heater",
+  "subtitle": ""
+ },
+ "sodium-in-softened-water-by-hardness": {
+  "title": "Sodium from two liters of softened water",
+  "subtitle": ""
+ },
+ "softened-water-drinking-choices": {
+  "title": "Three ways to keep a low-sodium tap",
+  "subtitle": ""
+ },
+ "three-stage-filter-flow": {
+  "title": "Three stages, three jobs",
+  "subtitle": ""
+ },
+ "three-stage-filter-yearly-cost": {
+  "title": "Working out the yearly cost",
+  "subtitle": ""
+ },
+ "micron-size-chart": {
+  "title": "How big is a micron?",
+  "subtitle": ""
+ },
+ "nominal-vs-absolute-micron": {
+  "title": "Two filters, both marked “5 micron”",
+  "subtitle": ""
+ },
+ "softener-drain-line-air-gap": {
+  "title": "The air gap: right and wrong",
+  "subtitle": ""
+ },
+ "softener-two-drain-lines": {
+  "title": "Two separate lines",
+  "subtitle": ""
+ },
+ "well-water-vs-city-water-path": {
+  "title": "From the source to your tap",
+  "subtitle": ""
+ },
+ "well-vs-city-what-to-check": {
+  "title": "Your yearly check",
+  "subtitle": ""
  }
 }

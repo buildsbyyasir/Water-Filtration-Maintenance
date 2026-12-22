@@ -662,3 +662,8 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Report analyzer reads pasted text or .txt/.csv in the browser; My Water Records saves to the visitor's browser and exports CSV and .ics.
 - Wrongly aimed links on /learn, /research, /maintenance, /problems/no-water-from-well and the troubleshooting assistant now open the page they name.
 - Contact form sends through the Hostinger Mail API (MAIL_API_TOKEN, MAIL_API_MAILBOX in Vercel, token limited to the contact mailbox).
+
+## 25 keyword-gap pages (Dec 22, 2026)
+- Text: `source/new-pages/gap25_a.py`, `gap25_b.py`, `gap25_c.py`. Diagrams (50): `scripts/diagrams/specs_b07.py`.
+- Topics: cisterns, electric and propane tank heaters, purification tablets, types of water, filter faucets, lead / arsenic / fluoride filters, softeners on wells, filter plus softener, commercial UV, RO water and health, check valves, small septic tanks, Amana filters, treatment chemicals, pump horsepower, offices and schools, tankless heater filters, drinking softened water, 3-stage filters, micron ratings, softener drain lines, well vs city water.
+- Each page links to the older page on the same subject and is linked back from it, so the pairs do not compete.

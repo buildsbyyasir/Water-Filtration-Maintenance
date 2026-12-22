@@ -1,5 +1,505 @@
 [
  {
+  "page": "well-cistern.dc.html",
+  "url": "/well-water/what-is-a-cistern",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "cistern-how-it-works",
+  "alt": "Buried cistern filled by a roof downspout and by a water truck, with a pump sending water to the house through filters and UV",
+  "caption": "Three ways to fill a cistern, and the path from the tank to the tap."
+ },
+ {
+  "page": "well-cistern.dc.html",
+  "url": "/well-water/what-is-a-cistern",
+  "after": "How big should a cistern be?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "cistern-volume-formula",
+  "alt": "Formula for the volume of a round cistern in gallons with a worked example",
+  "caption": "Measure the inside, or read the size from the tank’s plate. Never climb in to measure."
+ },
+ {
+  "page": "home-electric-water-heaters.dc.html",
+  "url": "/maintenance/electric-water-heaters",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "electric-water-heater-cutaway",
+  "alt": "Cutaway of an electric water heater showing the cold dip tube, hot outlet, anode rod, upper and lower elements with thermostats, relief valve and drain",
+  "caption": "What is inside an electric tank heater. The two elements take turns; they do not run together."
+ },
+ {
+  "page": "home-electric-water-heaters.dc.html",
+  "url": "/maintenance/electric-water-heaters",
+  "after": "How sizes compare",
+  "filled": true,
+  "kind": "diagram",
+  "name": "electric-water-heater-reheat-time",
+  "alt": "Formula for electric water heater recovery with results for 3,800, 4,500 and 5,500 watt elements",
+  "caption": "Recovery depends on element watts and how cold the incoming water is."
+ },
+ {
+  "page": "filt-purification-tablets.dc.html",
+  "url": "/water-filtration/water-purification-tablets",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-purification-tablet-types",
+  "alt": "Table comparing chlorine, iodine and chlorine dioxide tablets against bacteria, viruses, Giardia and Cryptosporidium",
+  "caption": "What each chemistry can do when the label is followed. Based on CDC guidance."
+ },
+ {
+  "page": "filt-purification-tablets.dc.html",
+  "url": "/water-filtration/water-purification-tablets",
+  "after": "How to use them properly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-purification-tablet-steps",
+  "alt": "Five steps for using water purification tablets: settle, strain, add, wait, loosen the cap",
+  "caption": "The wait is the treatment. Drinking early is the most common mistake."
+ },
+ {
+  "page": "wq-types-of-water.dc.html",
+  "url": "/water-quality/types-of-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "types-of-water-map",
+  "alt": "Chart sorting types of water by source, by treatment and by mineral content",
+  "caption": "Three questions sort almost every water name: where from, what was done, and what is in it."
+ },
+ {
+  "page": "wq-types-of-water.dc.html",
+  "url": "/water-quality/types-of-water",
+  "after": "Which water for which job?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "which-water-for-which-job",
+  "alt": "Table matching drinking, baby formula, CPAP, car battery, steam iron, aquarium, plants and coffee to suitable water types",
+  "caption": "Follow the appliance manual or your doctor’s advice first."
+ },
+ {
+  "page": "filt-water-faucet.dc.html",
+  "url": "/water-filtration/filtered-water-faucet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "filtered-water-faucet-under-sink",
+  "alt": "Kitchen sink with a separate filtered water faucet connected by quarter inch tubing to an under-sink filter on the cold line",
+  "caption": "How the pieces connect: cold supply, filter, tubing, faucet."
+ },
+ {
+  "page": "filt-water-faucet.dc.html",
+  "url": "/water-filtration/filtered-water-faucet",
+  "after": "Air-gap or standard?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "air-gap-vs-standard-filter-faucet",
+  "alt": "Side-by-side comparison of a standard filter faucet and an air-gap faucet",
+  "caption": "Count the tubes under the faucet: one means standard, three means air-gap."
+ },
+ {
+  "page": "filt-lead.dc.html",
+  "url": "/water-filtration/lead-water-filters",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "lead-filter-certification-check",
+  "alt": "Decision chart for checking a lead filter: NSF 53 lead claim, NSF 42 Class I, listing lookup, capacity",
+  "caption": "Four checks before you trust a filter with lead."
+ },
+ {
+  "page": "filt-lead.dc.html",
+  "url": "/water-filtration/lead-water-filters",
+  "after": "Why a certified filter can still fail you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "lead-filter-where-to-put-it",
+  "alt": "Map of a home showing which taps need a lead filter: kitchen drinking tap, bathroom glass, ice maker; and which do not: shower, laundry, toilet",
+  "caption": "Protect the taps used for drinking, cooking and formula. Showering in water with lead is not considered a main source of exposure, because skin does not absorb it well."
+ },
+ {
+  "page": "soft-well-water.dc.html",
+  "url": "/water-filtration/water-softener-for-well-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-for-well-water-decision",
+  "alt": "Decision chart for a well water softener based on bacteria, iron, sulfur, sediment and pH",
+  "caption": "Work down the list. Each “yes” adds something before the softener."
+ },
+ {
+  "page": "soft-well-water.dc.html",
+  "url": "/water-filtration/water-softener-for-well-water",
+  "after": "Sizing it: a worked example",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-water-softener-sizing-example",
+  "alt": "Worked softener sizing example: 18 grains hardness plus iron allowance, 4 people, 7 days",
+  "caption": "Adjusted hardness × gallons a day × days between regenerations = grains needed."
+ },
+ {
+  "page": "filt-filter-softener-combo.dc.html",
+  "url": "/water-filtration/whole-house-filter-and-softener",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "filter-or-softener-or-both",
+  "alt": "Chart matching symptoms to a filter, a softener or both",
+  "caption": "Match the symptom to the machine before you shop."
+ },
+ {
+  "page": "filt-filter-softener-combo.dc.html",
+  "url": "/water-filtration/whole-house-filter-and-softener",
+  "after": "Which goes first?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "city-and-well-filter-softener-order",
+  "alt": "Two treatment trains: city water sediment, carbon, softener; well water sediment, iron filter, softener, UV",
+  "caption": "City and well homes use a different order for a reason."
+ },
+ {
+  "page": "filt-commercial-uv.dc.html",
+  "url": "/water-filtration/commercial-uv-water-treatment",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "commercial-uv-system-layout",
+  "alt": "Commercial UV system with prefilter, UV chamber, intensity sensor, alarm and automatic shut-off valve",
+  "caption": "A commercial UV installation is more than a lamp: sensor, alarm and shut-off protect people when something fails."
+ },
+ {
+  "page": "filt-commercial-uv.dc.html",
+  "url": "/water-filtration/commercial-uv-water-treatment",
+  "after": "The four numbers that size a system",
+  "filled": true,
+  "kind": "diagram",
+  "name": "commercial-uv-flow-dose-tradeoff",
+  "alt": "Formula showing that the same UV unit handles less flow when a higher dose is required",
+  "caption": "The same lamp has several flow ratings. Compare only ratings at the same dose and UVT."
+ },
+ {
+  "page": "wq-ro-water-healthy.dc.html",
+  "url": "/water-quality/is-reverse-osmosis-water-good-for-you",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ro-water-minerals-in-context",
+  "alt": "Bar comparison of calcium from two liters of hard water and RO water against a daily value of 1,300 milligrams",
+  "caption": "Two liters of hard water with 80 mg/L of calcium give about 160 mg. The FDA daily value is 1,300 mg."
+ },
+ {
+  "page": "wq-ro-water-healthy.dc.html",
+  "url": "/water-quality/is-reverse-osmosis-water-good-for-you",
+  "after": "Claims you can ignore",
+  "filled": true,
+  "kind": "diagram",
+  "name": "should-you-drink-ro-water",
+  "alt": "Decision chart: tested contaminants, medical diet, low-mineral diet, taste",
+  "caption": "Start with your water test, not with the marketing."
+ },
+ {
+  "page": "well-check-valve.dc.html",
+  "url": "/well-water/well-pump-check-valve",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-pump-check-valve-location",
+  "alt": "Submersible well pump with a check valve just above the pump, drop pipe, pitless adapter, pressure switch and tank",
+  "caption": "The main check valve sits at or just above the pump. Many wells also have one at the house, before the tank."
+ },
+ {
+  "page": "well-check-valve.dc.html",
+  "url": "/well-water/well-pump-check-valve",
+  "after": "Choosing the right valve",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-check-valve-or-something-else",
+  "alt": "Decision chart separating a failed check valve from a house leak, a waterlogged tank or a leaking drop pipe",
+  "caption": "Four simple checks before anyone pulls the pump."
+ },
+ {
+  "page": "sep-small-tanks.dc.html",
+  "url": "/septic/small-septic-tanks",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "small-septic-tank-minimums",
+  "alt": "Chart of smallest allowed septic tank sizes for one or two bedrooms in several codes",
+  "caption": "The same small house needs a different tank depending on where it stands."
+ },
+ {
+  "page": "sep-small-tanks.dc.html",
+  "url": "/septic/small-septic-tanks",
+  "after": "Why codes care about size",
+  "filled": true,
+  "kind": "diagram",
+  "name": "small-septic-tank-holding-time",
+  "alt": "Formula comparing holding time in a 500 gallon and a 1,000 gallon septic tank at 200 gallons per day",
+  "caption": "Half the tank means half the settling time, before any sludge has built up."
+ },
+ {
+  "page": "brand-amana-filter.dc.html",
+  "url": "/products/brands/amana-refrigerator-water-filters",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "refrigerator-filter-200-gallon-life",
+  "alt": "Bars showing how many days a 200 gallon refrigerator filter lasts at one, one and a half, two and three gallons a day",
+  "caption": "A 200 gallon filter reaches its limit before six months if you use much more than a gallon a day (our arithmetic)."
+ },
+ {
+  "page": "brand-amana-filter.dc.html",
+  "url": "/products/brands/amana-refrigerator-water-filters",
+  "after": "Changing it, step by step",
+  "filled": true,
+  "kind": "diagram",
+  "name": "amana-filter-change-steps",
+  "alt": "Five steps for changing a refrigerator water filter",
+  "caption": "No tools are needed on most models."
+ },
+ {
+  "page": "filt-arsenic.dc.html",
+  "url": "/water-filtration/arsenic-water-filters",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arsenic-filter-choice",
+  "alt": "Decision chart for arsenic treatment based on test result, arsenic form and use",
+  "caption": "The arsenic form in your lab report decides the equipment."
+ },
+ {
+  "page": "filt-arsenic.dc.html",
+  "url": "/water-filtration/arsenic-water-filters",
+  "after": "Why arsenic III is the troublemaker",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arsenic-iii-to-v-before-ro",
+  "alt": "Treatment path: oxidize arsenic III to arsenic V, remove chlorine with carbon, then reverse osmosis",
+  "caption": "Chlorine must be removed after it has done its work, because it damages most RO membranes."
+ },
+ {
+  "page": "filt-fluoride.dc.html",
+  "url": "/water-filtration/how-to-remove-fluoride-from-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fluoride-removal-methods-chart",
+  "alt": "Table of water treatment methods and whether they lower fluoride",
+  "caption": "What lowers fluoride and what does not."
+ },
+ {
+  "page": "filt-fluoride.dc.html",
+  "url": "/water-filtration/how-to-remove-fluoride-from-water",
+  "after": "How much is left after reverse osmosis?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fluoride-after-ro-example",
+  "alt": "Worked example of fluoride left after reverse osmosis at 81 and 90 percent reduction",
+  "caption": "Reduction is a percentage, so the starting level matters."
+ },
+ {
+  "page": "tr-chemicals.dc.html",
+  "url": "/treatment/water-treatment-chemicals",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-treatment-chemicals-by-problem",
+  "alt": "Table matching water problems with the chemical used and the equipment that must follow it",
+  "caption": "The chemical is half the system. The tank and filter after it are the other half."
+ },
+ {
+  "page": "tr-chemicals.dc.html",
+  "url": "/treatment/water-treatment-chemicals",
+  "after": "How a chemical feed system works",
+  "filled": true,
+  "kind": "diagram",
+  "name": "chemical-feed-system-layout",
+  "alt": "Well line with a chemical feed pump and solution tank, contact tank, filter and house",
+  "caption": "A feed pump runs only when the well pump runs, so the dose follows the flow."
+ },
+ {
+  "page": "home-propane-tank-heaters.dc.html",
+  "url": "/maintenance/propane-water-heaters",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "propane-tank-water-heater-power-vent",
+  "alt": "Propane tank water heater with regulator, gas line, burner, flue and a power vent fan sending exhaust through a side wall",
+  "caption": "A power vent uses a fan and plastic pipe, so it does not need a chimney. It does need an outlet."
+ },
+ {
+  "page": "home-propane-tank-heaters.dc.html",
+  "url": "/maintenance/propane-water-heaters",
+  "after": "Choosing the vent",
+  "filled": true,
+  "kind": "diagram",
+  "name": "propane-water-heater-fuel-use",
+  "alt": "Formula for propane used per day by a water heater with a worked example",
+  "caption": "Gallons of hot water × temperature rise × 8.34, divided by efficiency and by 91,500."
+ },
+ {
+  "page": "well-pump-horsepower.dc.html",
+  "url": "/well-water/well-pump-horsepower",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-pump-total-head",
+  "alt": "Well cross-section showing pumping water level, rise to the house and pressure adding up to total head",
+  "caption": "Total head = lift from the pumping water level + rise to the tank + pressure (psi × 2.31) + pipe friction."
+ },
+ {
+  "page": "well-pump-horsepower.dc.html",
+  "url": "/well-water/well-pump-horsepower",
+  "after": "What one maker’s pumps deliver",
+  "filled": true,
+  "kind": "diagram",
+  "name": "half-hp-vs-one-hp-pump-output",
+  "alt": "Bars comparing flow from a half horsepower and a one horsepower pump at several depths and pressures",
+  "caption": "Published output for two Red Lion 12 gpm pumps."
+ },
+ {
+  "page": "filt-office-school.dc.html",
+  "url": "/water-filtration/office-and-school-water-filtration",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "office-water-filtration-options",
+  "alt": "Table of office water options: under-sink filter, bottleless cooler, bottle filling station and delivered bottles",
+  "caption": "Four common setups and where each one fits."
+ },
+ {
+  "page": "filt-office-school.dc.html",
+  "url": "/water-filtration/office-and-school-water-filtration",
+  "after": "Lead in schools and child care: EPA’s 3Ts",
+  "filled": true,
+  "kind": "diagram",
+  "name": "school-lead-sampling-steps",
+  "alt": "Steps for a school lead sample: map taps, wait 8 to 18 hours, 250 mL first draw, act, share results",
+  "caption": "The first-draw sample shows what a child gets from the first drink of the day."
+ },
+ {
+  "page": "filt-tankless-heater.dc.html",
+  "url": "/water-filtration/water-filter-for-tankless-water-heater",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-heater-water-protection-layout",
+  "alt": "Cold water line with sediment filter, softener, isolation valves and tankless water heater",
+  "caption": "Grit first, hardness second, heater last. Isolation valves make yearly flushing possible."
+ },
+ {
+  "page": "filt-tankless-heater.dc.html",
+  "url": "/water-filtration/water-filter-for-tankless-water-heater",
+  "after": "Filter or softener? Match the problem",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-heater-hardness-scale",
+  "alt": "Color scale of water hardness against tankless heater action: 0 to 4, 4 to 7, 7 to 12, above 12 grains",
+  "caption": "Use the lowest limit printed for your own model."
+ },
+ {
+  "page": "wq-drink-softened-water.dc.html",
+  "url": "/water-quality/can-you-drink-softened-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sodium-in-softened-water-by-hardness",
+  "alt": "Bars showing sodium added by softening at 5, 10, 15, 20 and 30 grains per gallon",
+  "caption": "Sodium added per two liters of softened water (our arithmetic from about 8 mg/L per grain)."
+ },
+ {
+  "page": "wq-drink-softened-water.dc.html",
+  "url": "/water-quality/can-you-drink-softened-water",
+  "after": "Who should be careful",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softened-water-drinking-choices",
+  "alt": "Kitchen plumbing with an unsoftened cold tap, softened hot water and an RO tap",
+  "caption": "Three ways to keep a low-sodium drinking tap in a softened home."
+ },
+ {
+  "page": "filt-3-stage.dc.html",
+  "url": "/water-filtration/3-stage-water-filter",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "three-stage-filter-flow",
+  "alt": "Three filter housings in a row: sediment, carbon and a third stage chosen by the water test",
+  "caption": "Coarse to fine. Each stage protects the next."
+ },
+ {
+  "page": "filt-3-stage.dc.html",
+  "url": "/water-filtration/3-stage-water-filter",
+  "after": "The right order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "three-stage-filter-yearly-cost",
+  "alt": "Worked yearly cost of a 3-stage filter from cartridge price and change interval",
+  "caption": "Multiply each cartridge’s price by the changes in a year. Replace the figures with your own."
+ },
+ {
+  "page": "filt-micron-ratings.dc.html",
+  "url": "/water-filtration/micron-ratings",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "micron-size-chart",
+  "alt": "Size chart from sand at hundreds of microns to bacteria near one micron with filter ratings marked",
+  "caption": "Smaller number, finer filter. Sizes are approximate."
+ },
+ {
+  "page": "filt-micron-ratings.dc.html",
+  "url": "/water-filtration/micron-ratings",
+  "after": "Nominal or absolute: the word that matters",
+  "filled": true,
+  "kind": "diagram",
+  "name": "nominal-vs-absolute-micron",
+  "alt": "Comparison: a nominal filter stops about 85 percent of particles at its rating, an absolute filter about 99.9 percent",
+  "caption": "Figures from University of Nebraska–Lincoln Extension."
+ },
+ {
+  "page": "soft-drain-line.dc.html",
+  "url": "/water-filtration/water-softener-drain-line",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-drain-line-air-gap",
+  "alt": "Softener drain tube ending above a standpipe with an air gap, and the wrong way with the tube inside the drain",
+  "caption": "The gap stops dirty drain water from being sucked back into your drinking water."
+ },
+ {
+  "page": "soft-drain-line.dc.html",
+  "url": "/water-filtration/water-softener-drain-line",
+  "after": "Two lines, not one",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-two-drain-lines",
+  "alt": "Table comparing the valve drain line, which is under pressure, with the brine tank overflow, which flows by gravity",
+  "caption": "Never join these two lines together."
+ },
+ {
+  "page": "wq-well-vs-city.dc.html",
+  "url": "/water-quality/well-water-vs-city-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-water-vs-city-water-path",
+  "alt": "Two paths to the tap: city water from treatment plant and mains, well water from aquifer, pump and pressure tank",
+  "caption": "Where the water comes from and where your responsibility begins."
+ },
+ {
+  "page": "wq-well-vs-city.dc.html",
+  "url": "/water-quality/well-water-vs-city-water",
+  "after": "Is well water safe?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-vs-city-what-to-check",
+  "alt": "Checklist of yearly tests for a well beside yearly checks for city water",
+  "caption": "Ten minutes a year for city water. A lab kit a year for a well."
+ },
+ {
   "page": "bg-water-softeners.dc.html",
   "url": "/products/water-softeners",
   "after": "How a water softener works",
