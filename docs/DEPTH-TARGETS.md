@@ -703,3 +703,9 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Text: `source/new-pages/zzmore_b42.py`, `zzmore_b43.py`. One new diagram per page: `scripts/diagrams/specs_b12.py`.
 - 42 topic pages are still under 700 counted words.
 - Recheck later: water and sewer bill averages (Teodoro 2025, Bluefield 2025, North Carolina 2026) and the bottled water price (IBWA 2025).
+
+## Last 34 short topic pages deepened (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b44.py`, `zzmore_b45.py`, `zzmore_b46.py`. One new diagram per page: `scripts/diagrams/specs_b13.py`.
+- No topic page is under 700 counted words now. Only the 8 policy pages (privacy, terms, contact and so on) are shorter, on purpose.
+- Editorial policy and Methodology wording corrected: limits, health figures and prices come from named sources; everyday tips are general trade knowledge.
+- Recheck later: arsenic treatment costs (New Jersey, New Hampshire survey), Arkansas lab services.

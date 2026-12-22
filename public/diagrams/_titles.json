@@ -2086,5 +2086,141 @@
  "disposal-and-softener-load": {
   "title": "Gallons a week into the septic tank",
   "subtitle": ""
+ },
+ "asbestos-water-concern-decision": {
+  "title": "Is asbestos a question for your tap?",
+  "subtitle": ""
+ },
+ "sodium-chloride-source-decision": {
+  "title": "Where does the salt come from?",
+  "subtitle": ""
+ },
+ "metals-pipe-or-ground": {
+  "title": "Two bottles from one tap",
+  "subtitle": ""
+ },
+ "boil-water-notice-uses": {
+  "title": "Boil-water notice: what may I do?",
+  "subtitle": ""
+ },
+ "pesticide-test-decision": {
+  "title": "Should I order a pesticide test?",
+  "subtitle": ""
+ },
+ "lab-report-reading-order": {
+  "title": "Read the report in this order",
+  "subtitle": ""
+ },
+ "tthm-result-scale": {
+  "title": "Total trihalomethanes, in µg/L",
+  "subtitle": ""
+ },
+ "arsenic-result-scale": {
+  "title": "Your arsenic result, in ppb (µg/L)",
+  "subtitle": ""
+ },
+ "uranium-result-decision": {
+  "title": "What to do with a uranium result",
+  "subtitle": ""
+ },
+ "copper-first-draw-decision": {
+  "title": "High copper: where is it from?",
+  "subtitle": ""
+ },
+ "unknown-cartridge-steps": {
+  "title": "Name an unknown cartridge",
+  "subtitle": ""
+ },
+ "sand-timing-decision": {
+  "title": "When does the sand appear?",
+  "subtitle": ""
+ },
+ "pressure-tank-or-other-decision": {
+  "title": "Tank, switch or leak?",
+  "subtitle": ""
+ },
+ "sample-bottle-order": {
+  "title": "Several bottles, one visit",
+  "subtitle": ""
+ },
+ "taste-five-glass-test": {
+  "title": "Five glasses, one answer",
+  "subtitle": ""
+ },
+ "no-hot-water-decision": {
+  "title": "No hot water: follow the clues",
+  "subtitle": ""
+ },
+ "septic-slow-drain-triage": {
+  "title": "Slow drains on a septic system",
+  "subtitle": ""
+ },
+ "precharge-drawdown-bars": {
+  "title": "Water per pump cycle, 44-gallon tank, 40/60 switch",
+  "subtitle": ""
+ },
+ "freeze-risk-scale": {
+  "title": "Lowest temperature beside the filters",
+  "subtitle": ""
+ },
+ "tank-material-site-decision": {
+  "title": "Which septic tank suits the site?",
+  "subtitle": ""
+ },
+ "old-well-options-decision": {
+  "title": "What to do with an unused well",
+  "subtitle": ""
+ },
+ "shock-or-not-decision": {
+  "title": "Should this well be shocked?",
+  "subtitle": ""
+ },
+ "specialty-media-needed-decision": {
+  "title": "Special media, or something simpler?",
+  "subtitle": ""
+ },
+ "septic-freeze-risk-decision": {
+  "title": "Will my septic system freeze?",
+  "subtitle": ""
+ },
+ "filter-life-scale": {
+  "title": "How long did the cartridge last?",
+  "subtitle": ""
+ },
+ "arkansas-well-test-by-area": {
+  "title": "Arkansas: what to test, by area",
+  "subtitle": ""
+ },
+ "backup-battery-runtime-bars": {
+  "title": "Hours from one 100 amp-hour battery",
+  "subtitle": ""
+ },
+ "propane-tankless-ready-decision": {
+  "title": "Is the house ready for propane tankless?",
+  "subtitle": ""
+ },
+ "prv-pressure-reading-decision": {
+  "title": "What the gauge says about the valve",
+  "subtitle": ""
+ },
+ "legionella-return-home-steps": {
+  "title": "First minutes back home",
+  "subtitle": ""
+ },
+ "tank-tankless-payback": {
+  "title": "Years until tankless pays back",
+  "subtitle": ""
+ },
+ "tankless-fault-decision": {
+  "title": "Tankless heater: first step",
+  "subtitle": ""
+ },
+ "outdoor-faucet-drip-decision": {
+  "title": "Outdoor faucet: where does it leak?",
+  "subtitle": ""
+ },
+ "sump-pump-fault-decision": {
+  "title": "Sump pump: find the fault",
+  "subtitle": ""
  }
 }

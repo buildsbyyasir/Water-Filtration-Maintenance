@@ -1,5 +1,25 @@
 [
  {
+  "page": "wq-trihalomethanes.dc.html",
+  "url": "/water-quality/trihalomethanes-haa5-disinfection-byproducts",
+  "after": "Is your number high, and what now?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tthm-result-scale",
+  "alt": "Color scale of total trihalomethane results from under 40 to over 80 micrograms per liter with suggested steps",
+  "caption": "Limit: 80 µg/L as a yearly average at each sampling point."
+ },
+ {
+  "page": "wq-uranium.dc.html",
+  "url": "/water-quality/uranium-in-well-water",
+  "after": "What your result means",
+  "filled": true,
+  "kind": "diagram",
+  "name": "uranium-result-decision",
+  "alt": "Decision chart for uranium test results: over 30, 20 to 30, detected, not detected, gross alpha high",
+  "caption": "Limit 30 µg/L; Vermont acts at 20."
+ },
+ {
   "page": "wq-radium.dc.html",
   "url": "/water-quality/radium-and-gross-alpha-in-water",
   "after": "How common is it?",
@@ -8,6 +28,26 @@
   "name": "radium-testing-decision",
   "alt": "Decision chart for radium testing: region, gross alpha result, uranium, treatment",
   "caption": "Follow the numbers in your lab report."
+ },
+ {
+  "page": "wq-copper.dc.html",
+  "url": "/water-quality/copper-in-drinking-water",
+  "after": "Two bottles find the cause",
+  "filled": true,
+  "kind": "diagram",
+  "name": "copper-first-draw-decision",
+  "alt": "Decision chart using first-draw and flushed copper results, pH and pipe age to find the cause",
+  "caption": "First bottle: your pipes. Second bottle: the water."
+ },
+ {
+  "page": "wq-legionella.dc.html",
+  "url": "/water-quality/legionella-in-home-water",
+  "after": "Back from vacation: the first ten minutes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "legionella-return-home-steps",
+  "alt": "Steps for flushing home plumbing after vacation: windows, shower head in a bag, hot, cold, wait",
+  "caption": "The mist is the risk, not the glass of water."
  },
  {
   "page": "wq-chromium.dc.html",
@@ -20,6 +60,26 @@
   "caption": "One result can pass one number and exceed another."
  },
  {
+  "page": "wq-heavy-metals.dc.html",
+  "url": "/water-quality/heavy-metals-in-drinking-water",
+  "after": "From the ground or from the pipe?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "metals-pipe-or-ground",
+  "alt": "Decision chart comparing first-draw and flushed samples to tell whether metals come from plumbing or groundwater",
+  "caption": "Two samples from one tap tell you where to look."
+ },
+ {
+  "page": "wq-pesticides.dc.html",
+  "url": "/water-quality/atrazine-and-pesticides-in-well-water",
+  "after": "When and what to test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pesticide-test-decision",
+  "alt": "Decision chart for when a well owner should order a pesticide test: nitrate, crops, shallow well, spill, treated lawn",
+  "caption": "Nitrate is the cheap scout. It travels the same road."
+ },
+ {
   "page": "wq-fuel-solvents.dc.html",
   "url": "/water-quality/benzene-tce-pce-solvents-in-water",
   "after": "Three ways these chemicals reach you",
@@ -28,6 +88,16 @@
   "name": "voc-exposure-routes",
   "alt": "Three cards: drinking, breathing in the shower, vapor through the floor",
   "caption": "A kitchen filter covers only the first route."
+ },
+ {
+  "page": "wq-cryptosporidium.dc.html",
+  "url": "/water-quality/cryptosporidium-and-giardia",
+  "after": "During a boil-water notice",
+  "filled": true,
+  "kind": "diagram",
+  "name": "boil-water-notice-uses",
+  "alt": "Table of household uses during a boil-water notice: drinking, ice, teeth, dishes, showers, laundry, pets",
+  "caption": "For notices about germs. A “do not drink” notice for chemicals is different: boiling does not help."
  },
  {
   "page": "wq-pfas-limits.dc.html",
@@ -40,6 +110,16 @@
   "caption": "Dates from EPA and the Federal Register. The last step is only proposed."
  },
  {
+  "page": "wq-sodium.dc.html",
+  "url": "/water-quality/sodium-and-chloride-in-water",
+  "after": "Where does your salt come from?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sodium-chloride-source-decision",
+  "alt": "Decision chart to find the source of sodium and chloride: softener, road salt, sea water, septic, natural rock",
+  "caption": "Test before and after the softener. That one step answers most questions."
+ },
+ {
   "page": "wq-sulfate.dc.html",
   "url": "/water-quality/sulfate-in-well-water",
   "after": "What different levels mean",
@@ -48,6 +128,16 @@
   "name": "sulfate-level-scale",
   "alt": "Color scale of sulfate levels from under 250 to over 1,000 milligrams per liter with advice for people and livestock",
   "caption": "Compare your lab result with the band it falls in."
+ },
+ {
+  "page": "wq-asbestos.dc.html",
+  "url": "/water-quality/asbestos-in-drinking-water",
+  "after": "Does this concern your home?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "asbestos-water-concern-decision",
+  "alt": "Decision chart for whether asbestos in tap water is worth checking: street pipe, utility report, recent main break, private well",
+  "caption": "Start with the pipe in the street, not with a filter."
  },
  {
   "page": "well-cistern.dc.html",
@@ -560,6 +650,16 @@
   "caption": "Our arithmetic: people × 75 gallons × hardness × 7 days. Add about 5 grains of hardness for each 1 ppm of iron."
  },
  {
+  "page": "FilterFinder.dc.html",
+  "url": "/tools/filter-compatibility-finder",
+  "after": "No label, no number: find it in six steps",
+  "filled": true,
+  "kind": "diagram",
+  "name": "unknown-cartridge-steps",
+  "alt": "Steps to identify an unknown filter cartridge: turn off water, measure, look at ends, read media, search listing",
+  "caption": "A photo with a ruler in it answers most questions at the store."
+ },
+ {
   "page": "soft-repair-cost.dc.html",
   "url": "/water-filtration/water-softener-repair",
   "after": "Diagnose it in fifteen minutes",
@@ -568,6 +668,66 @@
   "name": "softener-repair-decision",
   "alt": "Decision chart for a softener that is not softening: bypass, salt bridge, clock, water level, manual regeneration",
   "caption": "Work through it before you pay for a visit."
+ },
+ {
+  "page": "home-sump-pump-repair.dc.html",
+  "url": "/maintenance/sump-pump-repair",
+  "after": "Quick diagnosis at the pit",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sump-pump-fault-decision",
+  "alt": "Decision chart for a sump pump: does it hum, is there power, does the float move, does water return, is the outlet blocked",
+  "caption": "Water in the basement? Do not step in it until the power to that room is off."
+ },
+ {
+  "page": "home-tank-vs-tankless.dc.html",
+  "url": "/maintenance/tank-vs-tankless-water-heater",
+  "after": "Does it pay back?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tank-tankless-payback",
+  "alt": "Table showing payback years for a tankless heater by extra price and yearly saving",
+  "caption": "Our arithmetic: extra price divided by yearly saving."
+ },
+ {
+  "page": "home-propane-tankless.dc.html",
+  "url": "/maintenance/propane-tankless-water-heaters",
+  "after": "Can your tank keep up?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "propane-tankless-ready-decision",
+  "alt": "Decision chart for whether a home is ready for a propane tankless heater: tank size, other appliances, gas line, vent, hardness, power",
+  "caption": "Your propane company can answer the first three in one visit."
+ },
+ {
+  "page": "home-tankless-repair.dc.html",
+  "url": "/maintenance/tankless-water-heater-repair",
+  "after": "From symptom to first step",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-fault-decision",
+  "alt": "Decision chart for tankless heater faults: gas smell, no power, error code, weak flow, cold bursts, freezing weather",
+  "caption": "Take a photo of the code before you reset anything."
+ },
+ {
+  "page": "home-backup-sump-pumps.dc.html",
+  "url": "/maintenance/battery-backup-sump-pumps",
+  "after": "How long will this battery really run?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "backup-battery-runtime-bars",
+  "alt": "Bars showing hours of run time for a 100 amp-hour battery at different pump duty cycles",
+  "caption": "Our arithmetic: 100 amp-hours, half of it used, pump draws 10 amps."
+ },
+ {
+  "page": "prob-no-hot-water.dc.html",
+  "url": "/problems/water-heater-no-hot-water",
+  "after": "Follow the clues in order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "no-hot-water-decision",
+  "alt": "Decision chart for no hot water: gas smell, whole house, breaker, pilot, runs out, one tap",
+  "caption": "Smell first, then breaker or pilot. Never open the panels."
  },
  {
   "page": "bg-water-softeners.dc.html",
@@ -5960,6 +6120,16 @@
   "brief": "Real-looking photo: mineral tank with control head beside pressure tank. No brand."
  },
  {
+  "page": "wq-arsenic.dc.html",
+  "url": "/water-quality/arsenic-in-water",
+  "after": "From number to decision",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arsenic-result-scale",
+  "alt": "Color scale of arsenic results from under 3 to over 50 micrograms per liter with suggested action",
+  "caption": "1 ppb is 1 µg/L, or 0.001 mg/L."
+ },
+ {
   "page": "home-wh-maintenance.dc.html",
   "url": "/maintenance/water-heater-maintenance-hard-water",
   "after": "Flushing a tank (overview)",
@@ -6580,6 +6750,16 @@
   "brief": "Real-looking photo: rusty pipe in grass. No people."
  },
  {
+  "page": "well-decommissioning.dc.html",
+  "url": "/well-water/decommissioning-abandoned-wells",
+  "after": "Seal it, keep it or use it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "old-well-options-decision",
+  "alt": "Decision chart for an unused well: open hole, still useful, permit, damaged casing, city water connection",
+  "caption": "An open hole is an emergency. All else can be planned."
+ },
+ {
   "page": "well-sand-silt.dc.html",
   "url": "/well-water/sand-in-well-water",
   "after": "Fixes",
@@ -6600,6 +6780,16 @@
   "brief": "Real-looking photo: transparent housing with sand layer, flush valve. No brand."
  },
  {
+  "page": "well-sand-silt.dc.html",
+  "url": "/well-water/sand-in-well-water",
+  "after": "When does the sand come?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sand-timing-decision",
+  "alt": "Decision chart linking when sand appears in well water to the cause: at pump start, after long use, always, only hot, only one tap",
+  "caption": "Watch for three days before you call. The pattern is worth money."
+ },
+ {
   "page": "well-shock-chlorination.dc.html",
   "url": "/well-water/shock-chlorination",
   "after": "Process overview",
@@ -6618,6 +6808,16 @@
   "name": "well-cap-removed-for-disinfection",
   "alt": "Well cap removed to add chlorine solution during well disinfection",
   "brief": "Real-looking photo: open casing top, cap set aside, gloved hand with funnel. No brand."
+ },
+ {
+  "page": "well-shock-chlorination.dc.html",
+  "url": "/well-water/shock-chlorination",
+  "after": "Should this well be shocked at all?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shock-or-not-decision",
+  "alt": "Decision chart for whether to shock chlorinate a well: E. coli, damaged cap, dug well, arsenic area, recent flood, after repair",
+  "caption": "Find the hole first. Chlorine closes nothing."
  },
  {
   "page": "prob-water-filter-leak.dc.html",
@@ -6670,6 +6870,16 @@
   "brief": "Real-looking winter photo: smooth snow over lawn, riser lids visible. No people."
  },
  {
+  "page": "sep-winterizing.dc.html",
+  "url": "/septic/winterizing-septic-systems",
+  "after": "Is your system at risk this winter?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-freeze-risk-decision",
+  "alt": "Decision chart of septic freeze risk: empty house, bare soil, drips, compacted snow, wet field",
+  "caption": "Cold alone seldom does it. Cold plus one of these does."
+ },
+ {
   "page": "prob-bad-water-taste.dc.html",
   "url": "/problems/bad-water-taste",
   "after": "Treatment options",
@@ -6688,6 +6898,16 @@
   "name": "person-tasting-tap-water-kitchen",
   "alt": "Glass of tap water held at a kitchen sink for a taste check",
   "brief": "Real-looking photo: hand holding glass near faucet; no face. No brand."
+ },
+ {
+  "page": "prob-bad-water-taste.dc.html",
+  "url": "/problems/bad-water-taste",
+  "after": "A five-glass test at the kitchen table",
+  "filled": true,
+  "kind": "diagram",
+  "name": "taste-five-glass-test",
+  "alt": "Table of five glasses to compare: kitchen cold first draw, flushed, before softener, filtered, bottled",
+  "caption": "Same glasses, same temperature. Let someone else pour."
  },
  {
   "page": "sep-landscaping.dc.html",
@@ -6740,6 +6960,16 @@
   "brief": "Real-looking photo: ribbed fiberglass tank on ground beside excavation. No logos."
  },
  {
+  "page": "sep-tank-materials.dc.html",
+  "url": "/septic/concrete-vs-plastic-vs-fiberglass-septic-tanks",
+  "after": "Pick by site, not by brochure",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tank-material-site-decision",
+  "alt": "Decision chart for choosing a septic tank material by access, groundwater, traffic, soil and approval",
+  "caption": "The county’s approved list comes first. It may leave you one choice."
+ },
+ {
   "page": "prob-pressure-tank-problems.dc.html",
   "url": "/problems/pressure-tank-problems",
   "after": "DIY or professional?",
@@ -6758,6 +6988,16 @@
   "name": "tapping-pressure-tank-to-find-water-line",
   "alt": "Tapping the side of a well pressure tank to find where water and air meet",
   "brief": "Real-looking photo: knuckles knocking on blue tank side. No brand."
+ },
+ {
+  "page": "prob-pressure-tank-problems.dc.html",
+  "url": "/problems/pressure-tank-problems",
+  "after": "Is it the tank, the switch or a leak?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pressure-tank-or-other-decision",
+  "alt": "Decision chart to separate pressure tank trouble from a leak, a clogged switch and a worn pump",
+  "caption": "Look at the gauge with all taps closed. That is the first test."
  },
  {
   "page": "brand-ao-smith.dc.html",
@@ -6800,6 +7040,16 @@
   "brief": "Real-looking photo: several mineral tanks with valves and labels. No brand."
  },
  {
+  "page": "tr-specialty-media.dc.html",
+  "url": "/treatment/specialty-contaminant-media",
+  "after": "Do you need special media at all?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "specialty-media-needed-decision",
+  "alt": "Decision chart for whether a home needs specialty media or a simple point-of-use RO",
+  "caption": "For one kitchen tap, RO often covers several problems at once."
+ },
+ {
   "page": "prob-septic-drainage-problems.dc.html",
   "url": "/problems/septic-drainage-problems",
   "after": "DIY or professional?",
@@ -6818,6 +7068,16 @@
   "name": "slow-draining-bathtub-water",
   "alt": "Bathtub slowly draining with standing water from a septic drainage problem",
   "brief": "Real-looking photo: tub with few inches of water, drain visible. No brand."
+ },
+ {
+  "page": "prob-septic-drainage-problems.dc.html",
+  "url": "/problems/septic-drainage-problems",
+  "after": "Triage in ten minutes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-slow-drain-triage",
+  "alt": "Decision chart for slow drains on a septic system: one fixture, lowest drain, alarm, rain, wet ground",
+  "caption": "Do this from inside the house and from the lawn. Leave the lid closed."
  },
  {
   "page": "prob-septic-warning-signs.dc.html",
@@ -6870,6 +7130,16 @@
   "brief": "Real-looking photo: hand writing on label of bottle, cooler nearby. No lab name."
  },
  {
+  "page": "wq-sample-collection.dc.html",
+  "url": "/water-quality/how-to-collect-a-water-sample",
+  "after": "One visit, several bottles: the right order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sample-bottle-order",
+  "alt": "Steps for filling several water sample bottles in one visit: first draw, flush, bacteria, chemistry, special vials",
+  "caption": "First-draw metals come before anyone uses water. All others come after."
+ },
+ {
   "page": "prob-slow-ro-output.dc.html",
   "url": "/problems/slow-ro-water-output",
   "after": "Safe homeowner checks",
@@ -6920,6 +7190,16 @@
   "brief": "Real-looking photo: printed generic report, highlighter, glass of water. No lab name."
  },
  {
+  "page": "wq-read-lab-report.dc.html",
+  "url": "/water-quality/how-to-read-a-water-test-report",
+  "after": "Read it in this order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "lab-report-reading-order",
+  "alt": "Steps for reading a water test report: right sample, bacteria, health limits, units, not detected, taste limits",
+  "caption": "Ten calm minutes, a pen and three colors."
+ },
+ {
   "page": "well-precharge.dc.html",
   "url": "/well-water/check-pressure-tank-precharge",
   "after": "Steps (manual-guided)",
@@ -6938,6 +7218,16 @@
   "name": "tire-gauge-on-pressure-tank-air-valve",
   "alt": "Tire pressure gauge on the air valve of a well pressure tank",
   "brief": "Real-looking close-up: gauge pressed on Schrader valve on tank top. No brand."
+ },
+ {
+  "page": "well-precharge.dc.html",
+  "url": "/well-water/check-pressure-tank-precharge",
+  "after": "What a wrong setting costs you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "precharge-drawdown-bars",
+  "alt": "Bars showing gallons delivered per pump cycle from a 44-gallon tank at different air settings with a 40/60 switch",
+  "caption": "Our arithmetic from the gas law for a 44-gallon tank and a 40/60 switch. Your tank’s chart comes first."
  },
  {
   "page": "filt-freeze-protection.dc.html",
@@ -6960,6 +7250,16 @@
   "brief": "Real-looking photo: clear housing with visible crack, frost on pipes. No brand."
  },
  {
+  "page": "filt-freeze-protection.dc.html",
+  "url": "/water-filtration/freeze-protection",
+  "after": "How cold, how long?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "freeze-risk-scale",
+  "alt": "Color scale of room temperature near water treatment equipment and what to do at each level",
+  "caption": "Put a cheap thermometer beside the tank, not in the living room."
+ },
+ {
   "page": "prob-water-filter-clogging.dc.html",
   "url": "/problems/water-filter-clogging",
   "after": "Ways to extend cartridge life",
@@ -6978,6 +7278,16 @@
   "name": "clean-vs-clogged-sediment-cartridges",
   "alt": "New white sediment cartridge next to a clogged brown cartridge",
   "brief": "Real-looking photo: two cartridges side by side on bench. No brand."
+ },
+ {
+  "page": "prob-water-filter-clogging.dc.html",
+  "url": "/problems/water-filter-clogging",
+  "after": "How many days does yours last?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "filter-life-scale",
+  "alt": "Color scale of sediment cartridge life from under two weeks to over six months with suggested action",
+  "caption": "Write the date on the bowl. Without it, you are guessing."
  },
  {
   "page": "home-pressure-reducing-valves.dc.html",
@@ -7000,6 +7310,16 @@
   "brief": "Real-looking photo: bell-shaped brass PRV with adjusting screw on copper line. No brand."
  },
  {
+  "page": "home-pressure-reducing-valves.dc.html",
+  "url": "/maintenance/pressure-reducing-valves",
+  "after": "Read two gauges, find the fault",
+  "filled": true,
+  "kind": "diagram",
+  "name": "prv-pressure-reading-decision",
+  "alt": "Decision chart for house pressure readings: over 80, creeping up at night, drops when water runs, low all day",
+  "caption": "One gauge with a red “memory” hand shows the highest pressure of the night."
+ },
+ {
   "page": "home-outdoor-faucets.dc.html",
   "url": "/maintenance/outdoor-faucets-hose-bibs",
   "after": "Winter checklist",
@@ -7018,6 +7338,16 @@
   "name": "frost-free-hose-bib-with-vacuum-breaker",
   "alt": "Frost-free outdoor hose bib with vacuum breaker on a brick wall",
   "brief": "Real-looking photo: brass spigot with vacuum breaker cap. No brand."
+ },
+ {
+  "page": "home-outdoor-faucets.dc.html",
+  "url": "/maintenance/outdoor-faucets-hose-bibs",
+  "after": "Where does it drip?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-faucet-drip-decision",
+  "alt": "Decision chart for a leaking outdoor faucet: from the spout, handle, vacuum breaker, wall, only with hose",
+  "caption": "The place of the drip names the part."
  },
  {
   "page": "bg-whole-house-filters.dc.html",
@@ -7070,6 +7400,16 @@
   "brief": "Real-looking photo: gray cement pipe segment, caution tape. No people."
  },
  {
+  "page": "wq-asbestos.dc.html",
+  "url": "/water-quality/asbestos-in-drinking-water",
+  "after": "Does this concern your home?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "asbestos-water-concern-decision",
+  "alt": "Decision chart for whether asbestos in tap water is worth checking: street pipe, utility report, recent main break, private well",
+  "caption": "Start with the pipe in the street, not with a filter."
+ },
+ {
   "page": "wq-cryptosporidium.dc.html",
   "url": "/water-quality/cryptosporidium-and-giardia",
   "after": "Testing",
@@ -7088,6 +7428,16 @@
   "name": "absolute-one-micron-filter-cartridge",
   "alt": "Absolute 1 micron filter cartridge used for cyst reduction",
   "brief": "Real-looking photo: pleated cartridge on counter. No brand."
+ },
+ {
+  "page": "wq-cryptosporidium.dc.html",
+  "url": "/water-quality/cryptosporidium-and-giardia",
+  "after": "During a boil-water notice",
+  "filled": true,
+  "kind": "diagram",
+  "name": "boil-water-notice-uses",
+  "alt": "Table of household uses during a boil-water notice: drinking, ice, teeth, dishes, showers, laundry, pets",
+  "caption": "For notices about germs. A “do not drink” notice for chemicals is different: boiling does not help."
  },
  {
   "page": "wq-sulfate.dc.html",
@@ -7138,6 +7488,16 @@
   "name": "flushing-unused-shower-after-vacancy",
   "alt": "Running an unused shower to flush stagnant water after a home has been empty",
   "brief": "Real-looking photo: shower running in clean bathroom, door open for ventilation. No people."
+ },
+ {
+  "page": "wq-legionella.dc.html",
+  "url": "/water-quality/legionella-in-home-water",
+  "after": "Back from vacation: the first ten minutes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "legionella-return-home-steps",
+  "alt": "Steps for flushing home plumbing after vacation: windows, shower head in a bag, hot, cold, wait",
+  "caption": "The mist is the risk, not the glass of water."
  },
  {
   "page": "wq-radium.dc.html",
@@ -7220,6 +7580,16 @@
   "brief": "Real-looking photo: tractor with boom sprayer, distant farmhouse. No people faces."
  },
  {
+  "page": "wq-pesticides.dc.html",
+  "url": "/water-quality/atrazine-and-pesticides-in-well-water",
+  "after": "When and what to test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pesticide-test-decision",
+  "alt": "Decision chart for when a well owner should order a pesticide test: nitrate, crops, shallow well, spill, treated lawn",
+  "caption": "Nitrate is the cheap scout. It travels the same road."
+ },
+ {
   "page": "wq-fuel-solvents.dc.html",
   "url": "/water-quality/benzene-tce-pce-solvents-in-water",
   "after": "How to test for VOCs",
@@ -7270,6 +7640,16 @@
   "brief": "Real-looking photo: white pellets spilling from unbranded bag. No logos."
  },
  {
+  "page": "wq-sodium.dc.html",
+  "url": "/water-quality/sodium-and-chloride-in-water",
+  "after": "Where does your salt come from?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sodium-chloride-source-decision",
+  "alt": "Decision chart to find the source of sodium and chloride: softener, road salt, sea water, septic, natural rock",
+  "caption": "Test before and after the softener. That one step answers most questions."
+ },
+ {
   "page": "wq-heavy-metals.dc.html",
   "url": "/water-quality/heavy-metals-in-drinking-water",
   "after": "How to test for heavy metals",
@@ -7288,6 +7668,16 @@
   "name": "lab-icp-metals-analysis-samples",
   "alt": "Water samples in a laboratory rack ready for metals analysis",
   "brief": "Real-looking photo: rack of small acidified sample tubes. No lab name."
+ },
+ {
+  "page": "wq-heavy-metals.dc.html",
+  "url": "/water-quality/heavy-metals-in-drinking-water",
+  "after": "From the ground or from the pipe?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "metals-pipe-or-ground",
+  "alt": "Decision chart comparing first-draw and flushed samples to tell whether metals come from plumbing or groundwater",
+  "caption": "Two samples from one tap tell you where to look."
  },
  {
   "page": "wq-copper.dc.html",
@@ -7310,6 +7700,16 @@
   "brief": "Real-looking close-up: copper pipe with green crust and wet spot. No brand."
  },
  {
+  "page": "wq-copper.dc.html",
+  "url": "/water-quality/copper-in-drinking-water",
+  "after": "Two bottles find the cause",
+  "filled": true,
+  "kind": "diagram",
+  "name": "copper-first-draw-decision",
+  "alt": "Decision chart using first-draw and flushed copper results, pH and pipe age to find the cause",
+  "caption": "First bottle: your pipes. Second bottle: the water."
+ },
+ {
   "page": "wq-uranium.dc.html",
   "url": "/water-quality/uranium-in-well-water",
   "after": "How to test for uranium",
@@ -7328,6 +7728,16 @@
   "name": "granite-bedrock-outcrop",
   "alt": "Granite bedrock outcrop, a geology linked to natural uranium in groundwater",
   "brief": "Real-looking landscape photo: pink-gray granite boulders. No people."
+ },
+ {
+  "page": "wq-uranium.dc.html",
+  "url": "/water-quality/uranium-in-well-water",
+  "after": "What your result means",
+  "filled": true,
+  "kind": "diagram",
+  "name": "uranium-result-decision",
+  "alt": "Decision chart for uranium test results: over 30, 20 to 30, detected, not detected, gross alpha high",
+  "caption": "Limit 30 µg/L; Vermont acts at 20."
  },
  {
   "page": "wq-pfas-limits.dc.html",
@@ -7378,6 +7788,16 @@
   "name": "water-treatment-plant-chlorine-contact-basin",
   "alt": "Municipal water treatment plant basins",
   "brief": "Real-looking photo: concrete treatment basins outdoors. No signage."
+ },
+ {
+  "page": "wq-trihalomethanes.dc.html",
+  "url": "/water-quality/trihalomethanes-haa5-disinfection-byproducts",
+  "after": "Is your number high, and what now?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tthm-result-scale",
+  "alt": "Color scale of total trihalomethane results from under 40 to over 80 micrograms per liter with suggested steps",
+  "caption": "Limit: 80 µg/L as a yearly average at each sampling point."
  },
  {
   "page": "soft-best-water-softener.dc.html",
@@ -7488,6 +7908,16 @@
   "name": "arkansas-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Arkansas landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Arkansas. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-arkansas.dc.html",
+  "url": "/states/arkansas",
+  "after": "What to test for, by part of the state",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arkansas-well-test-by-area",
+  "alt": "Table of parts of Arkansas with what state and federal studies found and what a well owner should test",
+  "caption": "From US Geological Survey and Arkansas state reports. Your own test counts more."
  },
  {
   "page": "state-california.dc.html",
@@ -8428,6 +8858,16 @@
   "name": "assorted-replacement-filter-cartridges",
   "alt": "Assorted replacement water filter cartridges of different sizes on a workbench",
   "brief": "Real-looking photo: slim and big cartridges, pleated and carbon, tape measure. No brand."
+ },
+ {
+  "page": "FilterFinder.dc.html",
+  "url": "/tools/filter-compatibility-finder",
+  "after": "No label, no number: find it in six steps",
+  "filled": true,
+  "kind": "diagram",
+  "name": "unknown-cartridge-steps",
+  "alt": "Steps to identify an unknown filter cartridge: turn off water, measure, look at ends, read media, search listing",
+  "caption": "A photo with a ruler in it answers most questions at the store."
  },
  {
   "page": "tool-zip-hardness.dc.html",
