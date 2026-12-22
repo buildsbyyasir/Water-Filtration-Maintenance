@@ -645,3 +645,13 @@ counter looked for "SHORT ANSWER" in capitals. The numbers below count only the 
 | /water-quality/ph-alkalinity-langelier-index | 632 | 1033 |
 | /maintenance/water-heater-repair | 634 | 1086 |
 | /water-quality/chlorine-and-chloramine | 634 | 1101 |
+
+## Site-wide check (Dec 22, 2026)
+
+All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
+
+- Diagrams: `scripts/diagrams` now shades equipment (pipes, tanks, concrete, soil, water), uses Inter's real character widths for wrapping, centers text in boxes and outlines lettering over textures. The 19 site-wide diagrams were redrawn in `specs_main.py` with larger type.
+- Pictures: TDS meter, UV system, heater with expansion tank, rainwater tank and faucet filter replaced; two property layouts redrawn (`layouts.py`). Tool pages now get a picture that matches the tool.
+- Key points: the first sentence of each Short answer is marked, and one important figure per paragraph is set in color (`TplTopic.dc.html`, `.wf-key`, `.wf-num`).
+- Phones: 46 pages were wider than the screen (long links, nowrap buttons, lookup form). Fixed.
+- Text: `meta_polish.py` sets 54 clearer descriptions and 6 titles and keeps US spelling. Breadcrumbs on 18 problem pages show the page name.

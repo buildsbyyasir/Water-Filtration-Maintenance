@@ -2,12 +2,17 @@
 import math
 from reg import diagram
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 
 
 def two_panel(d, h, panels):
-    """panels: (title, draw(x, y, w)) side by side; stacked when there are 3+."""
+    """panels: (title, draw(x, y, w)) side by side. The panels grow when a caption needs more room."""
+    import re
     half = (INNER - 20) / 2
+    x, y = PAD, d.y
+    inside = [fn(x + i * (half + 20), y + 44, half) for i, (t, fn) in enumerate(panels)]
+    low = max([float(m) for m in re.findall(r'<text x="[^"]+" y="([\d.]+)"', ''.join(inside))] or [0])
+    h = max(h, low + 18 - y)
 
     def draw(x, y):
         o = ''
@@ -15,7 +20,7 @@ def two_panel(d, h, panels):
             bx = x + i * (half + 20)
             o += rect(bx, y, half, h, '#F8FAFC', C['line'], 2)
             o += text(bx + half / 2, y + 30, t, 19, 700, C['navy'], 'middle')
-            o += fn(bx, y + 44, half)
+            o += inside[i]
         return o
     d.figure(h, draw)
 
@@ -66,9 +71,8 @@ def _(d):
         for wx, depth, lab in ((x + 220, 140, 'Shallow well'), (x + 420, 290, 'Deep well')):
             o += pipe_v(wx, y + 10, depth, 14) + text(wx, y + 4, lab, 15, 700, C['navy'], 'middle')
         o += f'<path d="M{x+420} {y+300} V{y+60}" stroke="{C["sky"]}" stroke-width="4" stroke-dasharray="4 4"/>'
-        o += text(x + 438, y + 74, 'Water rises above the aquifer', 15, 700, C['sky'])
-        o += text(x + 438, y + 92, '(artesian pressure)', 15, 600, C['sky'])
-        o += arrow(x + 40, y + 10, x + 40, y + 80, C['sky'], 3) + text(x + 60, y + 30, 'Recharge from rain', 15, 700, C['sky'])
+        o += text(x + 452, y + 24, 'Artesian pressure lifts the water', 15, 700, '#0369A1')
+        o += arrow(x + 40, y + 10, x + 40, y + 80, C['sky'], 3) + text(x + 60, y + 30, 'Recharge from rain', 15, 700, '#0369A1')
         return o
     d.figure(420, draw)
     d.cards([dict(title='Unconfined', text='Open to the surface above it: recharges quickly, but contamination from the surface can reach it sooner.', tone='sky'),
@@ -398,7 +402,7 @@ def _(d):
         o += f'<path d="M{x+150} {y+395} H{x+480}" stroke="{C["red"]}" stroke-width="3"/><path d="M{x+150} {y+385} v20 M{x+480} {y+385} v20" stroke="{C["red"]}" stroke-width="3"/>'
         o += text(x + 315, y + 388, 'Setback from the foundation: per local code', 15, 700, C['red'], 'middle')
         o += text(x + 300, y + 195, 'Solid pipe', 15, 700, C['navy'], 'middle')
-        o += text(x + 580, y + 178, 'Gravel wrapped in fabric', 14, 700, C['purple'], 'middle')
+        o += text(x + 580, y + 158, 'Gravel wrapped in fabric', 14, 700, C['purple'], 'middle')
         return o
     d.figure(430, draw)
     d.note('Call 811 first, check permits and setbacks, and test how fast your soil drains — clay soils may not work.', 'amber', '!')

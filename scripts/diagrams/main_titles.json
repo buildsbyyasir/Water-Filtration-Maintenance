@@ -1,0 +1,78 @@
+{
+ "aquifer-types-cross-section": {
+  "title": "Aquifers, the water table and wells",
+  "desc": "Cross-section of groundwater: rain and snowmelt soak through the unsaturated zone to the water table, the top of an unconfined aquifer. Below a confining layer of clay or dense rock sits a confined aquifer under pressure. A shallow well draws from the unconfined aquifer; a deeper well is cased through the confining layer into the confined aquifer. Not to scale."
+ },
+ "building-sewer-cleanout": {
+  "title": "Building sewer and cleanout",
+  "desc": "Cross-section of a house drain system: fixtures drain to the building drain, which leaves the house as the building sewer or lateral. An exterior cleanout gives access for snaking and camera inspection. Roots, sags, cracks and offset joints are common failure points. The lateral ends at a city sewer main or, on septic, at the septic tank inlet. A vent stack lets air into the drains."
+ },
+ "conventional-septic-system-cross-section": {
+  "title": "Conventional septic system cross-section",
+  "desc": "Cross-section of a conventional gravity septic system. Wastewater leaves the house through the house sewer line into the septic tank through an inlet baffle. Inside the tank, solids separate into a floating scum layer on top, a clear effluent zone in the middle and a settled sludge layer on the bottom. Effluent leaves through the outlet baffle fitted with an effluent filter. Inspection risers with secured lids bring access to grade over the inlet and outlet. Effluent flows to a distribution box that splits it into perforated drain-field pipes laid in gravel trenches, where it percolates into the soil."
+ },
+ "deionization-two-bed": {
+  "title": "How deionization (DI) works",
+  "desc": "Feed water passes a cation resin that exchanges calcium, magnesium and sodium for hydrogen ions, then an anion resin that exchanges chloride, sulfate and nitrate for hydroxide ions; the hydrogen and hydroxide combine into water, leaving deionized water with very low dissolved ions. DI does not remove bacteria, most organics or particles."
+ },
+ "drain-field-gravel-vs-chamber": {
+  "title": "Septic drain field trench: gravel vs chamber",
+  "desc": "Two cross-sections of a septic drain field trench. Panel A: a perforated pipe lies in washed gravel covered by barrier fabric, backfill, topsoil and grass. Panel B: an open-bottom plastic chamber arches over the native soil with the pipe inside. In both, effluent moves down through unsaturated soil, which filters and treats it, and a separation distance set by local code must remain above the seasonal high water table or other limiting layer. Not to scale."
+ },
+ "five-stage-reverse-osmosis-flow": {
+  "title": "Five-stage under-sink reverse osmosis flow",
+  "desc": "Schematic. Cold feed water passes a feed valve into stage 1 sediment pre-filter, stage 2 granular activated carbon, and stage 3 carbon block. Pressurized water then enters stage 4, the RO membrane, which splits it into permeate (product water) and concentrate. Concentrate (brine) leaves through a flow restrictor to the drain saddle on the sink drain. Permeate passes an automatic shut-off valve and check valve into a pressurized storage tank. When the faucet opens, tank water flows through stage 5 post-carbon polishing filter to the dedicated drinking faucet."
+ },
+ "french-drain-cross-section": {
+  "title": "French drain cross-section",
+  "desc": "A French drain is a sloped trench lined with filter fabric, filled with washed gravel around a perforated pipe. Groundwater and runoff seep into the gravel, enter the pipe and flow by gravity to a safe outlet. Drainage must never be routed onto a septic drain field."
+ },
+ "ion-exchange-softener-regeneration-cycle": {
+  "title": "Ion-exchange water softener regeneration cycle",
+  "desc": "Five panels show a typical downflow-brine softener cycle. 1 Service: hard water flows down through resin beads, which exchange sodium for calcium and magnesium, and soft water exits up the riser tube. 2 Backwash: flow reverses upward through the bed to loosen it and flush sediment to the drain. 3 Brine draw: brine from the brine tank passes down through the resin; the high sodium concentration displaces calcium and magnesium, which go to the drain. 4 Rinse: fresh water flushes remaining brine and hardness to the drain. 5 Brine refill: the brine tank is refilled with water to dissolve salt for the next cycle. Cycle order and names vary by control valve."
+ },
+ "point-of-use-filter-types": {
+  "title": "Point-of-use water filter types",
+  "desc": "Six point-of-use filter types: pitcher (gravity through a cartridge), faucet-mount (diverter at the tap), countertop (hose to the faucet or its own tank), under-sink (plumbed, with a dedicated faucet), refrigerator (in-line cartridge), and shower filter (chlorine reduction for bathing). Certification should be checked on the certifier listing for each model."
+ },
+ "private-well-anatomy": {
+  "title": "Private drilled well anatomy",
+  "desc": "Cross-section of a drilled private well: a sanitary cap above grade tops the steel or plastic casing, which is sealed with grout in the annulus to keep surface water out. A pitless adapter below the frost line carries water sideways to the house. Inside, a drop pipe and wire run down to a submersible pump set below the static water level. At the bottom, a screen or open borehole lets water enter from the aquifer. Not to scale."
+ },
+ "rainwater-collection-treatment": {
+  "title": "Rainwater collection and treatment",
+  "desc": "Rain runs off the roof into gutters, through a first-flush diverter that discards the dirtiest first runoff, into a covered storage tank. Water intended for household use then passes sediment and carbon filters and a UV disinfection unit, with regular testing. Rainwater is not necessarily safe to drink without treatment, and some states regulate collection."
+ },
+ "sump-pump-pit-backup": {
+  "title": "Sump pit with primary and backup pumps",
+  "desc": "A sump pit collects groundwater from foundation drain tile. A primary electric pump with a float switch and check valve discharges water to daylight away from the foundation and septic field. A backup pump with a higher float starts only if water keeps rising; battery backups need charged batteries and water-powered backups need municipal water pressure, so they do not work on a private well during a power outage."
+ },
+ "uv-disinfection-chamber": {
+  "title": "Whole-house UV disinfection system",
+  "desc": "Water from the well or pretreatment passes a sediment prefilter, then flows through a stainless reactor chamber around a quartz sleeve that houses the UV lamp, before going to the house. A controller or ballast powers the lamp and gives lamp-life alarms; monitored models add a UV intensity sensor. The quartz sleeve must be kept clean and the lamp replaced on the manufacturer schedule. Not to scale."
+ },
+ "water-heater-expansion-tank": {
+  "title": "Water heater with a thermal expansion tank",
+  "desc": "Cold water passes a meter, pressure-reducing valve, backflow preventer or check valve, which makes the plumbing a closed system. A thermal expansion tank on the cold supply to the storage water heater absorbs the extra volume of heated water with a pre-charged air cushion. The temperature and pressure relief valve remains the last-resort safety device."
+ },
+ "well-pressure-tank-cutaway": {
+  "title": "Well pressure tank and pressure switch cutaway",
+  "desc": "Cutaway of a diaphragm-style well pressure tank. A pre-charged air chamber sits above a flexible diaphragm; the Schrader air valve on top is used to check and set the pre-charge with the tank empty of water. Below the diaphragm is the water chamber; the volume of water delivered between pump cut-out and cut-in pressure is the drawdown. Water from the well passes a check valve into the tank tee, which carries the pressure switch, pressure gauge and the connection to the tank and to the house. Example settings: a 40/60 switch cuts in at 40 psi and cuts out at 60 psi; a common starting pre-charge is 2 psi below cut-in, subject to the tank manufacturer's instructions."
+ },
+ "whole-house-well-treatment-train": {
+  "title": "Whole-house well water treatment train (example configuration)",
+  "desc": "Schematic. Water is lifted by a submersible pump in the well casing, exits the casing through a pitless adapter below the frost line, and travels to the house. Inside, it passes the tank tee with pressure switch and gauge serving the pressure tank, then a spin-down sediment pre-filter, an iron and sulfur oxidation filter, an ion-exchange water softener with brine tank, and a UV disinfection chamber before supplying the house. A branch feeds an under-sink reverse osmosis system with a dedicated drinking faucet. Not every home needs every stage; the sequence depends on water test results."
+ },
+ "boiler-expansion-tank-vs-water-heater-expansion-tank": {
+  "title": "Boiler expansion tank vs water heater expansion tank",
+  "desc": "Left: a closed heating loop with a boiler, radiators and a heating expansion tank charged to about 12 psi. Right: a potable water heater with an expansion tank on the cold supply line, supplied at about 40 psi and set to house pressure."
+ },
+ "twin-alternating-commercial-water-softener": {
+  "title": "Twin-alternating commercial water softener",
+  "desc": "Hard water enters tank A, which is in service and sends soft water to the building. Tank B regenerates with brine from a brine tank and drains through an air gap. The tanks then swap roles."
+ },
+ "hand-pump-shallow-suction-vs-deep-well-cylinder": {
+  "title": "Shallow suction hand pump vs deep well hand pump",
+  "desc": "Left: a pitcher pump lifts water by suction when the water level is within about 20 to 25 feet. Right: a deep well hand pump has a cylinder below the water level, driven by a rod, for deeper water."
+ }
+}

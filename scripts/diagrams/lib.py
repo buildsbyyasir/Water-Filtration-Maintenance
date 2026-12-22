@@ -4,12 +4,14 @@ Every diagram is 800 px wide (it shows at ~720 px on desktop and ~350 px on phon
 the site's colors, a <title>/<desc> for screen readers, and no external fonts, images or scripts.
 A diagram is a Doc: blocks are stacked top to bottom and the height is worked out at the end.
 """
-import html, math
+import html, math, re
+
+import widths
 
 W = 800
 PAD = 32
 INNER = W - 2 * PAD
-DEFS = ''  # set by art.py
+defs_for = lambda body: ''  # set by art.py
 C = dict(navy='#0F172A', ink='#1E293B', muted='#475569', teal='#1F4E5F', sky='#0EA5E9', skyl='#E0F2FE',
          water='#BAE6FD', waterd='#7DD3FC', light='#F1F5F9', line='#E2E8F0', mid='#94A3B8', accent='#E8A33D',
          accl='#FEF3C7', green='#16A34A', greenl='#DCFCE7', red='#DC2626', redl='#FEE2E2', white='#FFFFFF',
@@ -27,18 +29,9 @@ def esc(t):
 
 
 def tw(text, size, bold=False):
-    """Approximate rendered width of text in px (Inter/Arial)."""
-    w = 0
-    for ch in str(text):
-        if ch in 'il.,:;|!\'’ ':
-            w += 0.30
-        elif ch in 'mwMW@':
-            w += 0.86
-        elif ch.isupper() or ch.isdigit():
-            w += 0.64
-        else:
-            w += 0.53
-    return w * size * (1.06 if bold else 1.0)
+    """Rendered width of text in px, from Inter's own character widths (plus a small margin)."""
+    t = widths.B if bold else widths.R
+    return sum(t.get(ch, 0.62) for ch in str(text)) * size * 1.015
 
 
 def wrap(text, width, size, bold=False):
@@ -89,12 +82,36 @@ def polyarrow(pts, color=None, width=3, dash=False):
             + arrow(x1, y1, x2, y2, color, width, dash))
 
 
+# Equipment (anything outlined in ink) is shaded like a real part: round pipes and tanks catch light along their length.
+SHADE = {'#E2E8F0': 'pvc', '#F1F5F9': 'pvc', '#F8FAFC': 'pvc', '#CBD5E1': 'steel', '#94A3B8': 'steel', '#D6D3D1': 'conc', '#A8A29E': 'conc',
+         '#334155': 'dark', '#475569': 'dark', '#1E293B': 'dark', '#E8A33D': 'brass', '#F59E0B': 'brass', '#1F4E5F': 'teal', '#E0F2FE': 'clear',
+         '#BAE6FD': 'clear', '#16A34A': 'green', '#DC2626': 'redm', '#0EA5E9': 'blue', '#64748B': 'steel', '#7C3AED': 'violet', '#78716C': 'conc', '#E7E5E4': 'conc', '#1F2937': 'dark', '#15803D': 'green', '#4ADE80': 'green',
+         '#8B6F47': 'wood', '#D6BC7A': 'brass', '#FCA5A5': 'heater', '#FDE68A': 'amber', '#C2410C': 'rust', '#84CC16': 'slime', '#F5F5F4': 'heater', '#D9F99D': 'lawnb'}
+LIQUID = {'#C7D9C2': 'effg', '#BFDBFE': 'wat', '#DBEAFE': 'watl', '#BAE6FD': 'wat'}
+EDGE = '#334155'
+
+
+def shade(fill, w, h):
+    if str(fill).upper() in LIQUID:
+        return f'url(#{LIQUID[str(fill).upper()]})'
+    k = SHADE.get(str(fill).upper())
+    return f'url(#{k}{"V" if h > w * 1.15 else "H"})' if k else fill
+
+
 def rect(x, y, w, h, fill='#fff', stroke=None, sw=2, r=12, extra=''):
+    if stroke == C['ink']:
+        if str(fill).upper() == '#F8FAFC' and w > 200 and h > 100:  # inside of a cabinet or room, not a metal part
+            fill = '#FBF6EC'
+        fill, stroke, sw = shade(fill, w, h), EDGE, min(sw, 1.8)
+    elif stroke == '#0369A1' and fill == C['skyl'] and h > w * 1.25 and h > 60:  # filter housings and cartridges
+        fill, stroke, sw = 'url(#clearV)', '#2E6E8E', 1.8
     s = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ''
     return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{fill}"{s}{extra}/>'
 
 
 def circle(cx, cy, r, fill, stroke=None, sw=2):
+    if stroke == C['ink'] and str(fill).upper() in SHADE and r > 5:
+        fill, stroke, sw = f'url(#{SHADE[str(fill).upper()]}R)', EDGE, min(sw, 1.8)
     s = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ''
     return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{fill}"{s}/>'
 
@@ -114,9 +131,39 @@ def mark(cx, cy, kind, r=14):
     return ''
 
 
+def _light(col):
+    if not re.fullmatch(r'#[0-9A-Fa-f]{6}', col):
+        return True
+    a, b, c = (int(col[k:k + 2], 16) for k in (1, 3, 5))
+    return 0.3 * a + 0.59 * b + 0.11 * c > 165
+
+
+def _grass(m):
+    x, y, x2 = float(m[1]), float(m[2]), float(m[3])
+    tufts = ''.join(f'M{g} {y-4:.0f}l{(g*7)%5-2} -{4+(g*3)%5}' for g in range(int(x) + 3, int(x2) - 2, 6))
+    return (f'<rect x="{x}" y="{y-6}" width="{x2-x}" height="11" fill="url(#grs)"/>'
+            f'<path d="{tufts}" stroke="#5E9C2E" stroke-width="1.6" stroke-linecap="round"/>')
+
+
+def halo(svg):
+    """Finish a drawing: real grass and water, and a white outline on dark lettering so it reads over soil and metal."""
+    svg = re.sub(r'<path d="M([\d.]+) ([\d.]+) H([\d.]+)" stroke="#65A30D" stroke-width="[56]"/>', _grass, svg)
+    svg = svg.replace('fill="#BAE6FD"', 'fill="url(#wat)"').replace('fill="#D9F99D"', 'fill="url(#lawn)"').replace('fill="#A8A29E"', 'fill="url(#concV)"')
+    svg = svg.replace('fill="#EAFBD0"', 'fill="url(#lawn)"')
+
+    def fix(m):
+        t, col = m[0], m[1]
+        if _light(col):
+            return t
+        t = t.replace(f'fill="{C["muted"]}"', f'fill="{C["ink"]}"')
+        return t.replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="4.5" stroke-linejoin="round" ', 1)
+    return re.sub(r'<text [^>]*?fill="([^"]+)"[^>]*>', fix, svg)
+
+
 def leader(x1, y1, x2, y2):
-    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{C["muted"]}" stroke-width="1.6"/>'
-            + circle(x1, y1, 4.5, C['teal']))
+    ln = f'x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"'
+    return (f'<line {ln} stroke="#fff" stroke-width="4" opacity=".75"/><line {ln} stroke="{C["ink"]}" stroke-width="1.6"/>'
+            + f'<circle cx="{x1:.1f}" cy="{y1:.1f}" r="5" fill="{C["accent"]}" stroke="#fff" stroke-width="2"/>')
 
 
 class Doc:
@@ -138,7 +185,7 @@ class Doc:
         body = f'<g transform="translate(0 {shift:.1f})">' + ''.join(self.parts) + '</g>'
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
                 f'aria-labelledby="t d"><title id="t">{esc(self.title)}</title><desc id="d">{esc(self.desc)}</desc>'
-                f'<style>text{{font-family:Inter,Arial,Helvetica,sans-serif}}</style>{DEFS}'
+                f'<style>text{{font-family:Inter,Arial,Helvetica,sans-serif}}</style>{defs_for(body)}'
                 f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>{head}{body}</svg>')
 
     # ---------- blocks ----------
@@ -152,7 +199,8 @@ class Doc:
             lb, lh = tblock(tx, y + 12, lab, w - (tx - x) - 20, 22, 700, C['navy'])
             sb, sh = tblock(tx, y + 14 + lh, sub, w - (tx - x) - 20, 18, 400, C['muted']) if sub else ('', 0)
             h = max(62, lh + sh + 30)
-            out += rect(x, y, w, h, fill, ink, 2) + lb + sb
+            dy = (h - (lh + sh + (2 if sub else 0))) / 2 - 12 + 1.5
+            out += rect(x, y, w, h, fill, ink, 2) + f'<g transform="translate(0 {dy:.1f})">{lb}{sb}</g>'
             if numbered:
                 out += badge(x + 32, y + h / 2, i + 1, ink)
             y += h
@@ -172,7 +220,8 @@ class Doc:
             lb, lh = tblock(x + bw / 2, y + 8, lab, bw - 30, 21, 700, C['navy'], 'middle')
             sb, sh = tblock(x + bw / 2, y + 10 + lh, sub, bw - 30, 17, 400, C['muted'], 'middle') if sub else ('', 0)
             h = max(54, lh + sh + 22)
-            out += rect(x, y, bw, h, fill, ink, 2, 10) + lb + sb
+            dy = (h - (lh + sh + (2 if sub else 0))) / 2 - 8 + 1.5
+            out += rect(x, y, bw, h, fill, ink, 2, 10) + f'<g transform="translate(0 {dy:.1f})">{lb}{sb}</g>'
             mids.append(y + h / 2)
             y += h
             if i < len(items) - 1:
@@ -232,8 +281,13 @@ class Doc:
             b, h = tblock(xs[i] + 12, yy + 10, val, widths[i] - 24, size, 700 if bold else 400, color)
             return b, h + 22
         hb, hh = [], 0
+        marks = [any(len(rw) > i and rw[i] in ('yes', 'no', 'some') for rw in rows) for i in range(n)]
         for i, hd in enumerate(headers):
-            b, h = cell(hd, i, y, True, '#fff')
+            if marks[i]:
+                b, h = tblock(xs[i] + widths[i] / 2, y + 10, hd, widths[i] - 16, size, 700, '#fff', 'middle')
+                h += 22
+            else:
+                b, h = cell(hd, i, y, True, '#fff')
             hb.append(b)
             hh = max(hh, h)
         out += rect(PAD, y, INNER, hh, C['teal'], None, 0, 10) + ''.join(hb)
@@ -241,9 +295,14 @@ class Doc:
         for ri, row in enumerate(rows):
             cb, rh = [], 0
             for i, v in enumerate(row):
-                b, h = cell(v, i, y, first_bold and i == 0, C['navy'] if i == 0 else C['ink'])
-                cb.append(b)
+                if marks[i] and v and v not in ('yes', 'no', 'some'):
+                    b, h = tblock(xs[i] + widths[i] / 2, y + 10, v, widths[i] - 16, size, 400, C['ink'], 'middle')
+                    h += 22
+                else:
+                    b, h = cell(v, i, y, first_bold and i == 0, C['navy'] if i == 0 else C['ink'])
+                cb.append((b, h))
                 rh = max(rh, h)
+            cb = [f'<g transform="translate(0 {(rh-h)/2+1:.1f})">{b}</g>' if b else '' for b, h in cb]
             out += rect(PAD, y, INNER, rh, C['light'] if ri % 2 else '#fff', None, 0, 0)
             out += f'<line x1="{PAD}" y1="{y+rh:.1f}" x2="{W-PAD}" y2="{y+rh:.1f}" stroke="{C["line"]}" stroke-width="1.5"/>'
             out += ''.join(cb)
@@ -262,8 +321,8 @@ class Doc:
             fill, ink = TONES[tone]
             rb, rh = tblock(rx + 16, y + 10, res, rw - 32, 18, 600, ink)
             h = max(qh, rh) + 26
-            out += rect(PAD, y, qw, h, C['light'], C['teal'], 2) + qb
-            out += rect(rx, y, rw, h, fill, ink, 2) + rb
+            out += rect(PAD, y, qw, h, C['light'], C['teal'], 2) + f'<g transform="translate(0 {(h-qh)/2-8:.1f})">{qb}</g>'
+            out += rect(rx, y, rw, h, fill, ink, 2) + f'<g transform="translate(0 {(h-rh)/2-8:.1f})">{rb}</g>'
             out += arrow(PAD + qw + 4, y + h / 2, rx - 4, y + h / 2, C['green'], 3)
             out += text(PAD + qw + 35, y + h / 2 - 9, 'Yes', 16, 700, C['green'], 'middle')
             y += h
@@ -279,31 +338,48 @@ class Doc:
 
     def formula(self, parts, size=22):
         """parts: list of (value_label, explanation) boxes and operator strings between them; wraps rows."""
-        out, y, x, rowh = '', self.y, PAD, 0
-        items = []
+        ops = sum(isinstance(p, str) for p in parts)
+        need = [tw(p[0], size, True) + 28 for p in parts if not isinstance(p, str)]
+        want = [max(150, w) for w in need]
+        room = INNER - ops * 40 - 6 * (len(parts) - 1)
+        if sum(want) > room >= sum(max(118, w) for w in need) * 0.9:
+            size = size if sum(max(118, w) for w in need) <= room else size - 3
+            base = [max(112, tw(p[0], size, True) + 24) for p in parts if not isinstance(p, str)]
+            if sum(base) <= room:
+                want = [b + (room - sum(base)) / len(base) for b in base]
+        elif sum(want) < room:
+            want = [w + min(40, (room - sum(want)) / len(want)) for w in want]
+        rows, row, x, k = [], [], 0, 0
         for p in parts:
             if isinstance(p, str):
-                items.append(('op', p, 40, 0))
+                row.append(('op', p, 40))
+                x += 46
             else:
-                lab, sub = p
-                w = min(INNER, max(tw(lab, size, True) + 36, 150))
-                sb_lines = wrap(sub, w - 20, 16)
-                items.append(('box', p, w, len(sb_lines)))
-        for kind, p, w, nl in items:
-            if x + w > W - PAD + 1:
-                x, y = PAD, y + rowh + 16
-                rowh = 0
-            if kind == 'op':
-                out += text(x + w / 2, y + 44, p, 30, 700, C['teal'], 'middle')
-            else:
-                h = 70 + nl * 20
-                out += rect(x, y, w, h, C['skyl'], '#0369A1', 2, 10)
-                out += text(x + w / 2, y + 36, p[0], size, 700, C['navy'], 'middle')
-                b, _ = tblock(x + w / 2, y + 42, p[1], w - 20, 16, 400, C['muted'], 'middle')
-                out += b
-                rowh = max(rowh, h)
-            x += w + 8
-        self.add(out, y + rowh - self.y)
+                w = min(INNER, want[k])
+                k += 1
+                if row and x + w > INNER + 1:
+                    tail = [row.pop()] if row[-1][0] == 'op' else []
+                    rows.append(row)
+                    row, x = tail, 46 * len(tail)
+                row.append(('box', p, w))
+                x += w + 6
+        rows.append(row)
+        out, y = '', self.y
+        for row in rows:
+            h = 58 + 20 * max([len(wrap(p[1], w - 20, 16)) if p[1] else 0 for k_, p, w in row if k_ == 'box'] or [0])
+            x = PAD + max(0, (INNER - sum(it[2] for it in row) - 6 * (len(row) - 1)) / 2)
+            for kind, p, w in row:
+                if kind == 'op':
+                    out += text(x + w / 2, y + h / 2 + 10, p, 30, 700, C['teal'], 'middle')
+                else:
+                    ls = len(wrap(p[1], w - 20, 16)) if p[1] else 0
+                    ty = y + (h - (size + ls * 20.8 + (4 if ls else 0))) / 2
+                    out += rect(x, y, w, h, C['skyl'], '#0369A1', 2, 10) + text(x + w / 2, ty + size - 3, p[0], size, 700, C['navy'], 'middle')
+                    if ls:
+                        out += tblock(x + w / 2, ty + size + 2, p[1], w - 20, 16, 400, C['muted'], 'middle')[0]
+                x += w + 6
+            y += h + 14
+        self.add(out, y - 14 - self.y)
 
     def scale(self, bands, unit_note=None):
         """bands: (label, range_text, color). Vertical list of colored bars (reads well on phones)."""
@@ -311,8 +387,8 @@ class Doc:
         for lab, rng, col in bands:
             out += rect(PAD, y, 160, 52, col, None, 0, 10)
             out += text(PAD + 80, y + 33, rng, 19, 700, C['navy'], 'middle')
-            b, h = tblock(PAD + 180, y + 2, lab, INNER - 180, 20, 600, C['navy'])
-            out += b
+            b, h = tblock(PAD + 180, y, lab, INNER - 180, 20, 600, C['navy'])
+            out += f'<g transform="translate(0 {max(0, (52-h)/2)+2:.1f})">{b}</g>'
             y += max(52, h + 12) + 10
         if unit_note:
             b, h = tblock(PAD, y, unit_note, INNER, 17, 400, C['muted'])
@@ -340,7 +416,7 @@ class Doc:
 
     def figure(self, h, draw):
         """Free drawing area: draw(x0, y0) returns svg for a region INNER wide and h tall."""
-        self.add(draw(PAD, self.y), h)
+        self.add(halo(draw(PAD, self.y)), h)
 
 
 def save(doc, path):

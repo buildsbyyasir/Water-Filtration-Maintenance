@@ -21,7 +21,6 @@ IMAGES = {
     'tr-iron-sulfur-removal.dc.html': D('iron-staining-and-iron-filter', 'Iron staining in a fixture next to a whole-house iron filter'),
     'sep-pumping.dc.html': D('septic-tank-pumping-cutaway', 'Septic tank pumping cutaway showing scum, liquid and sludge layers'),
     'sep-emergency-pumping.dc.html': D('septic-pump-chamber-cutaway', 'Septic pump chamber with effluent pump, floats and alarm'),
-    'sep-distribution-box.dc.html': D('septic-distribution-box', 'Level concrete distribution box feeding equal flow to the drain field lines'),
     'home-sewer-cleaning.dc.html': D('sewer-cleanout-auger', 'Drain auger fed through an outdoor cleanout to clear a main sewer line blockage'),
     'filt-rainwater.dc.html': D('rainwater-harvesting-system', 'Rainwater harvesting: roof, gutter, downspout and storage tank feeding a garden hose'),
     'filt-shower-filters.dc.html': D('shower-filter-cutaway', 'Shower filter cutaway: KDF media, carbon layer and flow restrictor'),

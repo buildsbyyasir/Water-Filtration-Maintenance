@@ -14,15 +14,15 @@ ICON = {
 
 def card(x, title, icon, color, body):
     s = [f'<g transform="translate({x},120)">',
-         f'<rect width="352" height="380" rx="18" fill="#FFFFFF" stroke="{LINE}" stroke-width="2"/>',
+         f'<rect width="352" height="396" rx="18" fill="#FFFFFF" stroke="{LINE}" stroke-width="2"/>',
          f'<g transform="translate(52,62)">{ICON[icon].format(c=color)}</g>',
-         f'<text x="100" y="72" font-size="24" font-weight="800" fill="{INK}">{esc(title)}</text>']
+         f'<text x="100" y="70" font-size="21.5" font-weight="800" fill="{INK}">{esc(title)}</text>']
     s += body
     s.append('</g>')
     return s
 
 def draw(slug, title, source, limit_big, limit_small, works, notwork):
-    W, H = 1200, 530
+    W, H = 1200, 546
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t" font-family="Inter, Arial, sans-serif">',
          f'<title id="t">{esc(title)}: where it comes from, the EPA limit and treatment that works</title>',
          f'<rect width="{W}" height="{H}" fill="#F4F8FB"/>',
@@ -36,16 +36,16 @@ def draw(slug, title, source, limit_big, limit_small, works, notwork):
     y0 = 168 + len(bl) * 50 + 10
     body += [f'<text x="176" y="{y0+i*30}" text-anchor="middle" font-size="20" fill="{MUTED}">{esc(l)}</text>' for i, l in enumerate(lines(limit_small, 28))]
     s += card(424, 'Federal limit', 'limit', BLUE, body)
-    body, y = [], 136
+    body, y = [], 132
     for w in works:
-        for j, l in enumerate(lines(w, 24)):
+        for j, l in enumerate(lines(w, 26)):
             if j == 0: body.append(f'<path d="M32,{y-8} l8,8 l14,-16" fill="none" stroke="{OK}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
-            body.append(f'<text x="66" y="{y}" font-size="21" fill="{INK}">{esc(l)}</text>'); y += 30
+            body.append(f'<text x="66" y="{y}" font-size="21" fill="{INK}">{esc(l)}</text>'); y += 28
         y += 10
     for w in notwork:
-        for j, l in enumerate(lines(w, 24)):
+        for j, l in enumerate(lines(w, 26)):
             if j == 0: body.append(f'<path d="M34,{y-14} l14,14 M48,{y-14} l-14,14" stroke="{NO}" stroke-width="4" stroke-linecap="round"/>')
-            body.append(f'<text x="66" y="{y}" font-size="21" fill="{MUTED}">{esc(l)}</text>'); y += 30
+            body.append(f'<text x="66" y="{y}" font-size="21" fill="{MUTED}">{esc(l)}</text>'); y += 28
         y += 10
     s += card(812, 'What reduces it', 'treat', OK, body)
     for x in (392, 780):

@@ -17,7 +17,7 @@
  "hub-septic.dc.html": {
   "url": "/septic",
   "meta_title": "Septic Systems: How They Work, Pumping, Inspection & Repair",
-  "meta_description": "How conventional, aerobic and mound septic systems work, how often to pump and inspect, warning signs, components and state rules.",
+  "meta_description": "How septic systems work, how often to pump and inspect the septic tank, warning signs, repair options, parts and state rules.",
   "h1": "Septic Systems",
   "primary_keyword": "septic tank repair",
   "volume": 60500,
@@ -32,7 +32,7 @@
  "hub-water-quality.dc.html": {
   "url": "/water-quality",
   "meta_title": "Water Quality & Testing: Contaminants, Units, Lab Reports",
-  "meta_description": "Understand hardness, pH, TDS, iron, arsenic, nitrate, lead and bacteria — units, EPA reference levels, how to test and how to read a lab report.",
+  "meta_description": "Drinking water quality in plain terms: hardness, pH, TDS, iron, arsenic, nitrate, lead and bacteria, with EPA levels and how to test.",
   "h1": "Water Quality & Testing",
   "primary_keyword": "drinking water quality",
   "volume": null,
@@ -47,7 +47,7 @@
  "hub-treatment.dc.html": {
   "url": "/treatment",
   "meta_title": "Water Treatment Technologies: RO, Softening, UV & Carbon",
-  "meta_description": "How reverse osmosis, ion exchange, UV, carbon, oxidation and distillation work — what each treats, its limits, maintenance and certifications.",
+  "meta_description": "Compare water treatment methods: reverse osmosis, softening, UV, carbon, oxidation and distillation. What each treats and where it stops.",
   "h1": "Water Treatment Technologies",
   "primary_keyword": "water treatment technologies",
   "volume": null,
@@ -62,7 +62,7 @@
  "hub-maintenance.dc.html": {
   "url": "/maintenance",
   "meta_title": "Water System Maintenance: Schedules & Checklists",
-  "meta_description": "Filter and membrane replacement, softener care, pump and pressure tank checks, septic pumping and seasonal checklists — with free reminders.",
+  "meta_description": "Home water filtration and plumbing maintenance: filter changes, softener care, pump and tank checks, septic pumping and checklists.",
   "h1": "Maintenance & Replacement",
   "primary_keyword": "water filtration maintenance",
   "volume": 14800,
@@ -77,7 +77,7 @@
  "hub-problems.dc.html": {
   "url": "/problems",
   "meta_title": "Water, Well & Septic Problems: Symptom-First Troubleshooting",
-  "meta_description": "Start from what you notice — low pressure, no water, odors, discolored water, leaks or septic warning signs — and get safe checks and next steps.",
+  "meta_description": "Troubleshoot a water system from what you notice: low pressure, no water, odors, discolored water, leaks or septic warning signs.",
   "h1": "Problems & Troubleshooting",
   "primary_keyword": "water system troubleshooting",
   "volume": null,
@@ -107,7 +107,7 @@
  "hub-research.dc.html": {
   "url": "/research",
   "meta_title": "Water Data & Research Center: Standards, Datasets and CCRs",
-  "meta_description": "Public drinking water data, Consumer Confidence Reports, NSF/ANSI standards, EPA and CDC resources and USGS groundwater context in one place.",
+  "meta_description": "Water quality data in one place: public water system records, Consumer Confidence Reports, NSF/ANSI standards, EPA, CDC and USGS sources.",
   "h1": "Water Data & Research Center",
   "primary_keyword": "water quality data",
   "volume": null,
@@ -122,7 +122,7 @@
  "hub-learn.dc.html": {
   "url": "/learn",
   "meta_title": "Home Water Knowledge Center: Guides, Glossaries & Checklists",
-  "meta_description": "Beginner guides, tutorials, water system diagrams, glossaries for treatment, wells and septic, and printable safety and maintenance checklists.",
+  "meta_description": "Learn home water system basics: beginner guides, diagrams, glossaries for treatment, wells and septic, and printable checklists.",
   "h1": "Educational Knowledge Center",
   "primary_keyword": "water system basics",
   "volume": null,
@@ -216,7 +216,7 @@
  "prob-bad-water-taste.dc.html": {
   "url": "/problems/bad-water-taste",
   "meta_title": "Bad Water Taste: Causes by Taste & Fixes",
-  "meta_description": "Metallic, salty, chlorine or earthy tasting water each point to different causes. Match the taste to the likely source and the right test.",
+  "meta_description": "Bad water taste? Metallic, salty, chlorine or earthy flavors each point to a different cause. Match the taste to the source and the test.",
   "h1": "Bad-Tasting Water: Metallic, Salty, Chlorine or Earthy",
   "primary_keyword": "bad water taste",
   "volume": 70,
@@ -232,7 +232,7 @@
  "prob-water-odor.dc.html": {
   "url": "/problems/water-odor",
   "meta_title": "Smelly Water: Identify the Odor & Source",
-  "meta_description": "Rotten-egg, bleach, musty, sewage or fuel-like smells come from different sources. Learn the quick checks and when a smell is urgent.",
+  "meta_description": "Find the source of a water odor: rotten egg, bleach, musty, sewage or fuel smells, the quick checks, and when a smell is urgent.",
   "h1": "Water That Smells: Identify the Odor and Its Source",
   "primary_keyword": "water odor",
   "volume": 260,
@@ -296,7 +296,7 @@
  "prob-water-filter-clogging.dc.html": {
   "url": "/problems/water-filter-clogging",
   "meta_title": "Water Filter Clogging Fast? Causes & Fixes",
-  "meta_description": "Cartridges clogging in weeks instead of months point to heavy sediment, oxidizing iron, a too-fine micron rating or an undersized housing.",
+  "meta_description": "Water filter clogging in weeks, not months? Heavy sediment, iron, a too-fine micron rating or a small housing are the usual causes.",
   "h1": "Water Filter Clogging Too Fast: Causes and Fixes",
   "primary_keyword": "water filter clogging",
   "volume": null,
@@ -311,7 +311,7 @@
  "prob-slow-ro-output.dc.html": {
   "url": "/problems/slow-ro-water-output",
   "meta_title": "Slow RO Water Output: Causes & Fixes",
-  "meta_description": "A weak RO faucet or slow refill usually means low feed pressure, cold water, clogged pre-filters, the wrong tank pressure or a fouled membrane.",
+  "meta_description": "Low reverse osmosis water output usually means low feed pressure, cold water, clogged pre-filters, wrong tank pressure or a fouled membrane.",
   "h1": "Slow Reverse Osmosis Output: Why Your RO Faucet Is Weak",
   "primary_keyword": "reverse osmosis low water output",
   "volume": 20,
@@ -326,8 +326,8 @@
  },
  "prob-ro-system-problems.dc.html": {
   "url": "/problems/reverse-osmosis-problems",
-  "meta_title": "Reverse Osmosis Problems: Symptoms & Fixes",
-  "meta_description": "RO running to drain nonstop, leaking, tasting bad or showing high TDS? Match the symptom to the part to check.",
+  "meta_title": "Reverse Osmosis Problems: Symptoms, Repair & Fixes",
+  "meta_description": "Reverse osmosis system running nonstop, leaking, tasting bad or showing high TDS? Match the symptom to the part to check or repair.",
   "h1": "Reverse Osmosis System Problems: Draining, Leaks, Taste and TDS",
   "primary_keyword": "reverse osmosis system repair",
   "volume": 2400,
@@ -342,7 +342,7 @@
  },
  "prob-water-softener-problems.dc.html": {
   "url": "/problems/water-softener-problems",
-  "meta_title": "Water Softener Problems: Causes, Fixes & When to Call",
+  "meta_title": "Water Softener Problems & Repair: When to Call",
   "meta_description": "Hard water returning, salt not dropping, brine tank full, salty taste or leaks? Causes, safe fixes, repair costs and when a softener needs a pro.",
   "h1": "Water Softener Problems: Hard Water Returns, Salt Bridges and More",
   "primary_keyword": "water softener repair",
@@ -359,7 +359,7 @@
  "prob-well-pump-problems.dc.html": {
   "url": "/problems/well-pump-problems",
   "meta_title": "Well Pump Problems: Symptoms, Safe Checks & When to Call",
-  "meta_description": "Well pump running nonstop, not starting, short-cycling or sputtering? Safe homeowner checks and when a licensed pump technician must take over.",
+  "meta_description": "Well pump problems explained: running nonstop, not starting, short-cycling or sputtering. Safe checks and when to call a pump technician.",
   "h1": "Well Pump Problems: Running Nonstop, Not Starting, Cycling or Sputtering",
   "primary_keyword": "well pump problems",
   "volume": 320,
@@ -375,7 +375,7 @@
  "prob-pressure-tank-problems.dc.html": {
   "url": "/problems/pressure-tank-problems",
   "meta_title": "Well Pressure Tank Problems: Signs & Fixes",
-  "meta_description": "A waterlogged or failed pressure tank makes the pump short-cycle and can burn it out. Learn the signs, safe checks and when to replace the tank.",
+  "meta_description": "Pressure tank problems make a well pump short-cycle and can burn it out. Learn the signs, safe checks and when to replace the tank.",
   "h1": "Pressure Tank Problems: Waterlogged Tank, Short-Cycling and Leaks",
   "primary_keyword": "pressure tank problems",
   "volume": 50,
@@ -391,7 +391,7 @@
  "prob-septic-drainage-problems.dc.html": {
   "url": "/problems/septic-drainage-problems",
   "meta_title": "Septic Drainage Problems: Slow Drains & Gurgling",
-  "meta_description": "Slow drains, gurgling toilets and wet spots can mean a full tank, a clogged effluent filter or a stressed drain field. Safe checks and next steps.",
+  "meta_description": "Slow drains, gurgling toilets or wet spots on a septic system? Tell a full tank from a clogged filter or a stressed drain field.",
   "h1": "Slow Drains and Gurgling on a Septic System: What It Means",
   "primary_keyword": "septic drainage problems",
   "volume": 20,
@@ -423,7 +423,7 @@
  "prob-septic-backup.dc.html": {
   "url": "/problems/septic-backup",
   "meta_title": "Septic Backup Into the House: What to Do Now",
-  "meta_description": "Sewage backing up from a septic system is a health hazard. Stop water use, protect your household and call a licensed septic professional.",
+  "meta_description": "Septic backup in the house is a health hazard. Stop water use, protect your household and call a licensed septic professional.",
   "h1": "Septic Backup: What to Do Right Now",
   "primary_keyword": "septic backup",
   "volume": 480,
@@ -439,7 +439,7 @@
  "prob-bacteria-positive.dc.html": {
   "url": "/problems/coliform-e-coli-positive",
   "meta_title": "Positive Coliform or E. coli Test: What to Do Now",
-  "meta_description": "A positive bacteria test on your well needs fast, careful action. Use safe water, contact your health department, find the source and retest.",
+  "meta_description": "E. coli or coliform in well water needs fast, careful action. Use safe water, call your health department, find the source and retest.",
   "h1": "Coliform or E. coli Positive Well Test: What to Do",
   "primary_keyword": "e coli in well water",
   "volume": 210,
@@ -487,7 +487,7 @@
  "tool-water-usage.dc.html": {
   "url": "/tools/household-water-usage-calculator",
   "meta_title": "Household Water Usage Calculator: Daily & Monthly Gallons",
-  "meta_description": "Estimate daily, monthly and annual household water use from showers, toilets, faucets, laundry, dishwasher and irrigation — with editable assumptions.",
+  "meta_description": "Calculate household water usage per day, month and year from showers, toilets, faucets, laundry, dishwasher and irrigation.",
   "h1": "Household Water Usage Calculator",
   "primary_keyword": "household water usage",
   "volume": 70,
@@ -503,7 +503,7 @@
  "tool-peak-flow.dc.html": {
   "url": "/tools/peak-flow-rate-calculator",
   "meta_title": "Peak Flow Rate (GPM) Calculator for Home Water Equipment",
-  "meta_description": "Estimate your home’s peak flow rate in GPM from fixtures used at the same time, check pipe velocity and size treatment equipment.",
+  "meta_description": "Peak flow rate calculator: add up fixtures used at the same time to get your home’s GPM, check pipe velocity and size equipment.",
   "h1": "Peak Flow Rate & Pipe Sizing Calculator",
   "primary_keyword": "peak flow rate calculator",
   "volume": 20,
@@ -519,7 +519,7 @@
  "tool-head-loss.dc.html": {
   "url": "/tools/water-pressure-head-loss-calculator",
   "meta_title": "Water Pressure & Head Loss Calculator (Static + Friction)",
-  "meta_description": "Calculate pressure lost to elevation (0.433 psi per foot) and pipe friction (Hazen-Williams) for your pipe size, length, fittings and flow.",
+  "meta_description": "Water pressure loss calculator for elevation (0.433 psi per foot) and pipe friction (Hazen-Williams) by pipe size, length and flow.",
   "h1": "Water Pressure & Static Head Loss Calculator",
   "primary_keyword": "water pressure loss calculator",
   "volume": 50,
@@ -551,7 +551,7 @@
  "tool-storage.dc.html": {
   "url": "/tools/well-storage-cistern-calculator",
   "meta_title": "Well Storage & Cistern Calculator for Low-Yield Wells",
-  "meta_description": "Estimate how much storage a low-yield well needs to cover peak household demand, from well recovery rate and daily use.",
+  "meta_description": "Cistern size calculator for low-yield wells: find the storage that covers peak demand from well recovery rate and daily use.",
   "h1": "Well Water Storage & Cistern Calculator",
   "primary_keyword": "cistern size calculator",
   "volume": 20,
@@ -599,7 +599,7 @@
  "tool-septic-pumping.dc.html": {
   "url": "/tools/septic-pumping-frequency-calculator",
   "meta_title": "Septic Pumping Frequency Calculator: When to Pump Next",
-  "meta_description": "Suggested septic inspection and pumping window from tank size, household size and garbage disposal use — confirmed by sludge measurement.",
+  "meta_description": "How often should a septic tank be emptied? Get a pumping window from tank size, household size and disposal use, then confirm by sludge.",
   "h1": "Septic Tank Pumping Frequency Calculator",
   "primary_keyword": "septic tank emptying",
   "volume": 27100,
@@ -615,7 +615,7 @@
  "tool-drain-field.dc.html": {
   "url": "/tools/septic-drain-field-calculator",
   "meta_title": "Septic Drain Field Size Calculator (Educational Estimate)",
-  "meta_description": "Estimate drain field absorption area and trench length from daily flow and your local code’s loading rate. Not a permit design.",
+  "meta_description": "Drain field size calculator: estimate absorption area and trench length from daily flow and your local code’s loading rate. Not a design.",
   "h1": "Septic Drain Field Sizing Calculator",
   "primary_keyword": "drain field size calculator",
   "volume": 50,
@@ -679,7 +679,7 @@
  "tool-septic-planner.dc.html": {
   "url": "/tools/septic-maintenance-planner",
   "meta_title": "Septic System Maintenance Planner + Calendar Reminders",
-  "meta_description": "Create a septic care schedule — inspections, pumping reviews, effluent filter and riser checks — from your system type and records.",
+  "meta_description": "Build a septic system maintenance schedule with inspections, pumping reviews, effluent filter and riser checks from your own records.",
   "h1": "Septic System Maintenance Planner",
   "primary_keyword": "septic system maintenance",
   "volume": 4400,
@@ -695,7 +695,7 @@
  "tool-compare.dc.html": {
   "url": "/tools/water-filter-comparison-tool",
   "meta_title": "Side-by-Side Water Filter Comparison Tool (Up to 4)",
-  "meta_description": "Compare up to four filters or softeners on flow rate, price, yearly cost and 5-year cost of ownership using the specs you enter.",
+  "meta_description": "Water filter comparison tool: put up to four filters or softeners side by side on flow, price, yearly cost and 5-year ownership cost.",
   "h1": "Side-by-Side Product Comparison Tool",
   "primary_keyword": "water filter comparison",
   "volume": 170,
@@ -742,7 +742,7 @@
  "tool-maint-planner.dc.html": {
   "url": "/tools/home-water-maintenance-planner",
   "meta_title": "Home Water Maintenance Planner: One Calendar for Everything",
-  "meta_description": "Combine maintenance for your well pump, pressure tank, softener, whole-house filter, RO system and septic tank into one household calendar.",
+  "meta_description": "One water system maintenance schedule for your well pump, pressure tank, softener, whole-house filter, RO system and septic tank.",
   "h1": "Home Water Maintenance Planner",
   "primary_keyword": "water system maintenance schedule",
   "volume": 0,
@@ -902,7 +902,7 @@
  "wq-sample-collection.dc.html": {
   "url": "/water-quality/how-to-collect-a-water-sample",
   "meta_title": "How to Collect a Water Sample Correctly",
-  "meta_description": "Step-by-step water sampling: sterile bottles for bacteria, first-draw samples for lead, timing, chilling and getting samples to the lab on time.",
+  "meta_description": "How to collect a water sample: sterile bottles for bacteria, first-draw for lead, timing, chilling and getting it to the lab on time.",
   "h1": "How to Collect a Water Sample for Lab Testing",
   "primary_keyword": "how to collect a water sample",
   "volume": 20,
@@ -950,7 +950,7 @@
  "tr-activated-carbon.dc.html": {
   "url": "/treatment/activated-carbon-filtration",
   "meta_title": "Activated Carbon Filters: GAC vs Carbon Block vs Catalytic",
-  "meta_description": "How activated carbon filtration works, granular vs carbon block vs catalytic carbon, what carbon removes and misses, breakthrough and replacement.",
+  "meta_description": "How an activated carbon filter works: granular vs carbon block vs catalytic, what carbon removes and misses, and when to replace it.",
   "h1": "Activated and Catalytic Carbon Filtration: How It Works and What It Removes",
   "primary_keyword": "activated carbon filter",
   "volume": 8100,
@@ -997,8 +997,8 @@
  },
  "tr-sediment-filtration.dc.html": {
   "url": "/treatment/sediment-filtration",
-  "meta_title": "Sediment Filters: Micron Ratings & Choosing One",
-  "meta_description": "How sediment filters work, nominal vs absolute micron ratings, spin-down screens, staged filtration and how to avoid cartridges that clog too fast.",
+  "meta_title": "Sediment Filters for Well & City Water: Micron Guide",
+  "meta_description": "Choosing a sediment filter for well or city water: nominal vs absolute microns, spin-down screens, staging and avoiding fast clogs.",
   "h1": "Sediment Filtration: Micron Ratings, Spin-Down Screens and Cartridges",
   "primary_keyword": "sediment filter for well water",
   "volume": 1900,
@@ -1094,7 +1094,7 @@
  "HubWell.dc.html": {
   "url": "/well-water",
   "meta_title": "Private Well Water Systems: Pumps, Tanks, Testing",
-  "meta_description": "How well pumps, pressure tanks and treatment work, how to test and maintain a private well, and what to do when it fails.",
+  "meta_description": "Private well water systems explained: pumps, pressure tanks, filters, yearly testing and maintenance, and what to do when a well fails.",
   "h1": "Private Well Water Systems: Pumps, Tanks, Testing",
   "primary_keyword": "well water filters",
   "volume": 2400,
@@ -1126,7 +1126,7 @@
  "Guide.dc.html": {
   "url": "/water-quality/iron-and-manganese",
   "meta_title": "Iron & Manganese in Well Water: Stains & Treatment",
-  "meta_description": "Orange and black stains come from iron and manganese. EPA guideline levels, testing and treatment options and their limits.",
+  "meta_description": "Iron and manganese in well water cause orange and black stains. See EPA levels, how to test, and which filter fits your result.",
   "h1": "Iron & Manganese in Well Water: Stains & Treatment",
   "primary_keyword": "filtered well water",
   "volume": 1600,
@@ -1173,7 +1173,7 @@
  "Methodology.dc.html": {
   "url": "/methodology",
   "meta_title": "Research & Calculation Methodology",
-  "meta_description": "How we research, prioritize sources, validate formulas, compile costs and handle corrections.",
+  "meta_description": "Our water research methodology: how we choose sources, check formulas, compile published costs, date every figure and handle corrections.",
   "h1": "Research & Calculation Methodology",
   "primary_keyword": "water research methodology",
   "volume": null,
@@ -1204,7 +1204,7 @@
  "SoftenerCalc.dc.html": {
   "url": "/tools/water-softener-sizing-calculator",
   "meta_title": "Water Softener Sizing Calculator (Grains & Resin)",
-  "meta_description": "Estimate daily grain load, capacity and resin volume from hardness, iron and household use, with every assumption shown.",
+  "meta_description": "Water softener size calculator: get daily grain load, capacity and resin volume from hardness, iron and household use.",
   "h1": "Water Softener Sizing Calculator (Grains & Resin)",
   "primary_keyword": "water softener size calculator",
   "volume": 880,
@@ -1220,7 +1220,7 @@
  "TankDrawdown.dc.html": {
   "url": "/tools/pressure-tank-drawdown-calculator",
   "meta_title": "Pressure Tank Drawdown Calculator (30/50, 40/60, 50/70)",
-  "meta_description": "Estimate usable gallons per pump cycle and run time from tank volume, switch setting and pre-charge.",
+  "meta_description": "Pressure tank drawdown calculator: usable gallons per pump cycle and run time from tank volume, switch setting and pre-charge.",
   "h1": "Pressure Tank Drawdown Calculator (30/50, 40/60, 50/70)",
   "primary_keyword": "pressure tank drawdown",
   "volume": 20,
@@ -1236,7 +1236,7 @@
  "ROAnalyzer.dc.html": {
   "url": "/tools/ro-performance-analyzer",
   "meta_title": "RO Performance & Wastewater Analyzer",
-  "meta_description": "Calculate RO TDS rejection and recovery ratio from your readings and compare with the manufacturer specification.",
+  "meta_description": "Check reverse osmosis rejection rate and recovery ratio from your own TDS and flow readings, then compare with the maker’s specification.",
   "h1": "RO Performance & Wastewater Analyzer",
   "primary_keyword": "reverse osmosis rejection rate",
   "volume": 20,
@@ -1252,7 +1252,7 @@
  "ReportAnalyzer.dc.html": {
   "url": "/tools/water-report-analyzer",
   "meta_title": "Water Quality Report Analyzer (EPA MCL & SMCL)",
-  "meta_description": "Enter or upload lab results, convert units and compare with EPA reference levels in plain language. Not a diagnosis.",
+  "meta_description": "Water test report analyzer: enter lab results, convert units and compare with EPA reference levels in plain language. Not a diagnosis.",
   "h1": "Water Quality Report Analyzer (EPA MCL & SMCL)",
   "primary_keyword": "water test report analyzer",
   "volume": null,
@@ -1267,7 +1267,7 @@
  "SystemBuilder.dc.html": {
   "url": "/tools/water-treatment-system-builder",
   "meta_title": "Water Treatment System Builder: Explained Plan",
-  "meta_description": "Get an explained, test-based treatment sequence for your well or city water — never a one-size-fits-all package.",
+  "meta_description": "Plan a whole-house water treatment system from your test results: an explained order of equipment for well or city water.",
   "h1": "Water Treatment System Builder: Explained Plan",
   "primary_keyword": "whole house water treatment system",
   "volume": 2400,
@@ -1283,7 +1283,7 @@
  "FilterFinder.dc.html": {
   "url": "/tools/filter-compatibility-finder",
   "meta_title": "Replacement Filter Cartridges: Sizes & Compatibility",
-  "meta_description": "Find the right replacement cartridge: housing sizes (2.5×10, 4.5×10, 4.5×20), OEM part numbers, micron ratings, NSF certification and change intervals.",
+  "meta_description": "Find a replacement water filter cartridge: housing sizes (2.5×10, 4.5×10, 4.5×20), part numbers, micron ratings and change intervals.",
   "h1": "Replacement Water Filter Cartridges: Sizes, Part Numbers and Compatibility",
   "primary_keyword": "replacement water filter cartridge",
   "template": "Article",
@@ -1295,7 +1295,7 @@
  "TroubleAssistant.dc.html": {
   "url": "/tools/troubleshooting-assistant",
   "meta_title": "Water System Troubleshooting Assistant",
-  "meta_description": "Pick your equipment and symptom for safe checks, possible causes and the point to call a professional.",
+  "meta_description": "Diagnose a water problem: pick your equipment and symptom to see safe checks, likely causes and the point to call a professional.",
   "h1": "Water System Troubleshooting Assistant",
   "primary_keyword": "water problem diagnosis",
   "volume": 0,
@@ -1342,7 +1342,7 @@
  "tool-hardness-map.dc.html": {
   "url": "/tools/water-hardness-map",
   "meta_title": "U.S. Water Hardness by State: Directory & Lookup",
-  "meta_description": "Look up water hardness resources by state. Values are published only from verified utility, state or USGS sources — with the area each value describes.",
+  "meta_description": "U.S. water hardness map and directory by state, using verified utility, state or USGS sources, with the area each value describes.",
   "h1": "U.S. Water Hardness Map & State Directory",
   "primary_keyword": "water hardness map",
   "volume": 1000,
@@ -1374,7 +1374,7 @@
  "tool-uv-sizing.dc.html": {
   "url": "/tools/uv-sterilizer-sizing-calculator",
   "meta_title": "UV Water Sterilizer Sizing Calculator (Flow & Pretreatment)",
-  "meta_description": "Size a UV water system by peak flow and check your water against typical pretreatment limits for iron, manganese, hardness, turbidity and UVT.",
+  "meta_description": "Size a UV water treatment system by peak flow, and check iron, manganese, hardness, turbidity and UVT against typical limits.",
   "h1": "Well Water UV Sterilizer Sizing & Flow Rate Calculator",
   "primary_keyword": "uv water treatment system",
   "volume": 3600,
@@ -1406,7 +1406,7 @@
  "tool-booster-pump.dc.html": {
   "url": "/tools/water-pressure-booster-pump-calculator",
   "meta_title": "Water Pressure Booster Pump Calculator: Boost PSI & Flow",
-  "meta_description": "Calculate how much pressure boost you need from incoming pressure, target pressure and elevation to the highest fixture, plus the flow to size for.",
+  "meta_description": "Size a water pressure booster pump: find the boost you need from incoming pressure, target pressure, elevation and flow.",
   "h1": "Water Pressure Booster Pump Sizing Calculator",
   "primary_keyword": "water pressure booster pump",
   "volume": 2900,
@@ -1422,7 +1422,7 @@
  "tool-anode-rod.dc.html": {
   "url": "/tools/water-heater-anode-rod-advisor",
   "meta_title": "Anode Rod Advisor: Odor, Softened Water & Inspection",
-  "meta_description": "Decide whether to inspect or change your water heater anode — rotten-egg hot water, softened water and heater age all matter.",
+  "meta_description": "Should you inspect or change your water heater anode rod? Use odor, softened water and heater age to decide.",
   "h1": "Water Heater Anode Rod Advisor",
   "primary_keyword": "water heater anode rod",
   "volume": 8100,
@@ -1582,7 +1582,7 @@
  "sep-safe-products.dc.html": {
   "url": "/septic/septic-safe-products",
   "meta_title": "Septic-Safe Products: What to Flush and What to Avoid",
-  "meta_description": "What is safe for septic systems: toilet paper, cleaners and detergents in normal amounts, what never goes down drains, wipes labeled flushable, and medicines.",
+  "meta_description": "Septic-safe products list: toilet paper, cleaners and detergents that are fine in normal amounts, and what should never go down a drain.",
   "h1": "Septic-Safe Habits: Products, Cleaners and What Not to Flush",
   "primary_keyword": "septic safe products",
   "volume": 210,
@@ -1774,7 +1774,7 @@
  "well-vfd.dc.html": {
   "url": "/well-water/constant-pressure-vfd-systems",
   "meta_title": "Constant Pressure Well Pump Systems (VFD) Explained",
-  "meta_description": "How constant-pressure well systems work: variable frequency drives, pressure transducers, smaller tanks, benefits and trade-offs, surge protection and service.",
+  "meta_description": "How a constant pressure well pump works: variable frequency drive, pressure sensor, smaller tank, trade-offs, surge protection and service.",
   "h1": "Constant Pressure (Variable Speed) Well Pump Systems",
   "primary_keyword": "constant pressure well pump",
   "volume": 590,
@@ -1822,7 +1822,7 @@
  "well-air-in-lines.dc.html": {
   "url": "/well-water/air-in-water-lines",
   "meta_title": "Air in Water Lines on a Well: Causes and Fixes",
-  "meta_description": "Why air spurts from faucets on a well: drawdown near the pump, drop pipe leaks, failed check valves, gases like methane, treatment equipment, and what to do.",
+  "meta_description": "Air in water lines on a well: low water level, drop pipe leaks, failed check valves, gases such as methane, and what to do about each.",
   "h1": "Air in Well Water Lines: Sputtering Faucets and Their Causes",
   "primary_keyword": "air in water lines",
   "volume": 1000,
@@ -1854,7 +1854,7 @@
  "well-annual-inspection.dc.html": {
   "url": "/well-water/annual-well-inspection-checklist",
   "meta_title": "Annual Well Inspection Checklist for Homeowners",
-  "meta_description": "A yearly private well checklist: wellhead and cap, surroundings, pump cycling, pressure tank, treatment equipment, CDC water tests and records.",
+  "meta_description": "Yearly well inspection checklist: wellhead and cap, surroundings, pump cycling, pressure tank, treatment equipment, water tests, records.",
   "h1": "Annual Private Well Inspection Checklist and Testing Schedule",
   "primary_keyword": "well inspection",
   "volume": 2400,
@@ -1998,7 +1998,7 @@
  "filt-housing-sizes.dc.html": {
   "url": "/water-filtration/filter-housing-sizes",
   "meta_title": "Water Filter Housing Sizes: Standard vs Big Blue",
-  "meta_description": "Water filter housing sizes explained: standard 2.5 inch vs big 4.5 inch diameter, 10 and 20 inch lengths, port sizes, flow and pressure drop, and choosing one.",
+  "meta_description": "Standard and Big Blue filter housing sizes compared: 2.5 vs 4.5 inch diameter, 10 and 20 inch lengths, ports, flow and pressure drop.",
   "h1": "Whole-House Filter Housing Sizes: 10\" vs 20\" and Standard vs Big Blue",
   "primary_keyword": "big blue filter housing",
   "volume": 320,
@@ -2014,7 +2014,7 @@
  "filt-cartridge-replacement.dc.html": {
   "url": "/water-filtration/replace-filter-cartridges",
   "meta_title": "How to Replace Whole House Water Filter Cartridges",
-  "meta_description": "Replace whole-house filter cartridges step by step: shut off and depressurize, use the housing wrench, clean and lubricate the O-ring, flush, check for leaks.",
+  "meta_description": "Whole house water filter replacement, step by step: shut off, release pressure, use the wrench, clean the O-ring, flush, check for leaks.",
   "h1": "How to Bypass, Sanitize and Replace Whole-House Filter Cartridges",
   "primary_keyword": "whole house water filter replacement",
   "volume": 1900,
@@ -3146,7 +3146,7 @@
  "trust-about.dc.html": {
   "url": "/about",
   "meta_title": "About us | WaterFiltrationMaintenance.com",
-  "meta_description": "An independent, free reference for US homeowners on household water, private wells and septic systems.",
+  "meta_description": "An independent, free reference for US homeowners on household water, private wells and septic systems. Who runs it and how it is funded.",
   "h1": "About us",
   "primary_keyword": "waterfiltrationmaintenance about",
   "volume": null,
@@ -3176,7 +3176,7 @@
  "trust-editorial-policy.dc.html": {
   "url": "/editorial-policy",
   "meta_title": "Editorial policy | WaterFiltrationMaintenance.com",
-  "meta_description": "How pages are written, sourced, reviewed, updated and kept free from commercial influence.",
+  "meta_description": "How pages on WaterFiltrationMaintenance.com are written, sourced, checked, dated and updated, and how we keep them free from sellers.",
   "h1": "Editorial policy",
   "primary_keyword": "waterfiltrationmaintenance editorial policy",
   "volume": null,
@@ -3191,7 +3191,7 @@
  "trust-corrections.dc.html": {
   "url": "/corrections",
   "meta_title": "Corrections policy | WaterFiltrationMaintenance.com",
-  "meta_description": "How to report an error, how we prioritize it and where corrections are shown.",
+  "meta_description": "Found a mistake? How to report an error to WaterFiltrationMaintenance.com, how we prioritize it and where corrections are shown.",
   "h1": "Corrections policy",
   "primary_keyword": "waterfiltrationmaintenance corrections",
   "volume": null,
@@ -3221,7 +3221,7 @@
  "trust-terms.dc.html": {
   "url": "/terms",
   "meta_title": "Terms of use | WaterFiltrationMaintenance.com",
-  "meta_description": "Acceptable use, the nature of estimates, external links and limitations.",
+  "meta_description": "Terms of use for WaterFiltrationMaintenance.com: acceptable use, the nature of our estimates, external links and limitations.",
   "h1": "Terms of use",
   "primary_keyword": "waterfiltrationmaintenance terms",
   "volume": null,
@@ -3927,7 +3927,7 @@
  },
  "cost-well-pump.dc.html": {
   "url": "/costs/well-pump-replacement-cost",
-  "meta_title": "Well Pump Replacement Cost (Sourced 2025 Data)",
+  "meta_title": "Well Pump Replacement Cost: Published Price Ranges",
   "meta_description": "Published well pump replacement and repair cost ranges, what pushes the price up, and what an itemized well pump quote should include.",
   "h1": "Well Pump Replacement Cost: Sourced Price Ranges and What Drives Them",
   "primary_keyword": "water pump installation price",
@@ -3972,7 +3972,7 @@
  },
  "soft-rent-vs-buy.dc.html": {
   "url": "/water-filtration/rent-vs-buy-water-softener",
-  "meta_title": "Rent vs Buy a Water Softener: Cost Comparison",
+  "meta_title": "Water Softener Rental vs Buying: Cost Comparison",
   "meta_description": "What water softener rentals cost per month, how to compare with buying and installing, and the contract terms to read before you sign.",
   "h1": "Renting vs Buying a Water Softener: Monthly Costs and Break-Even",
   "primary_keyword": "water softener rental",
@@ -4677,7 +4677,7 @@
  },
  "home-outdoor-faucets.dc.html": {
   "url": "/maintenance/outdoor-faucets-hose-bibs",
-  "meta_title": "Outdoor Faucet Repair & Frost-Free Hose Bibbs",
+  "meta_title": "Outdoor Faucet (Spigot) Repair & Frost-Free Hose Bibbs",
   "meta_description": "Outdoor faucet types, why hose connections need a vacuum breaker, how frost-free sillcocks work, and fixing a dripping outside faucet.",
   "h1": "Outdoor Faucets (Hose Bibs): Frost-Free, Anti-Siphon and Repair",
   "primary_keyword": "outdoor spigot",
@@ -5962,7 +5962,7 @@
  "cost-septic-tank-replacement.dc.html": {
   "url": "/costs/septic-tank-replacement-cost",
   "meta_title": "Septic Tank Repair & Replacement Cost (2026): By Part and Problem",
-  "meta_description": "Septic repairs run from $150 (lid) to $4,250 (lateral line); a backup typically $250–$1,000. A new tank costs about $3,000–$10,000. Costs by part, problem and material.",
+  "meta_description": "Septic tank repair costs from $150 (lid) to $4,250 (lateral line). A new tank costs about $3,000–$10,000. See costs by part and problem.",
   "h1": "Septic Tank Repair and Replacement Cost: By Part, Problem and Full System",
   "primary_keyword": "septic tank replacement cost",
   "template": "C · Cost guide",

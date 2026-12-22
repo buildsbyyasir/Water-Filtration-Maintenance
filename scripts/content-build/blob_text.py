@@ -36,6 +36,10 @@ ALT = {
  'well-water-sample-bottle': 'Gloved hands filling a clear water sample bottle at a faucet',
  'wellhead-sanitary-cap': 'Steel well casing with a bolted sanitary well cap and electrical conduit in a grassy yard',
  'whole-house-filter-housings': 'Two whole-house filter housings with bypass pipe, shutoff valves and pressure gauges',
+ 'tds-meter': 'Hand dipping a pen-style TDS meter into a glass of tap water, display blank',
+ 'uv-system': 'Labeled whole-house UV system: sediment pre-filter, stainless UV chamber and controller on a copper water line',
+ 'water-heater-expansion-tank': 'Labeled tank water heater with an expansion tank on the cold supply and a relief valve with a discharge pipe',
+ 'rainwater-tank-first-flush': 'Labeled rainwater system: gutter and downspout, first-flush diverter, covered storage tank and outlet valve',
  'filter-cartridge-replacement': 'Labeled illustration of hands swapping a sediment cartridge in a whole-house filter',
 }
 

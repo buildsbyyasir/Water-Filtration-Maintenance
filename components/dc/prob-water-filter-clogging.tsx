@@ -10,7 +10,7 @@ import { render as C_SiteFooter } from './SiteFooter';
 const NOA: Attr[] = [];
 const DEFAULTS: Scope = {};
 const A0: Attr[] = [["style", { k: 's', v: "font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh" }]];
-const A2: Attr[] = [["crumbs", { k: 's', v: "Home=Main.dc.html|Problems=hub-problems.dc.html|Problems" }], ["active", { k: 's', v: "maintenance" }]];
+const A2: Attr[] = [["crumbs", { k: 's', v: "Home=Main.dc.html|Problems=hub-problems.dc.html|Water Filter Clogging Too Fast" }], ["active", { k: 's', v: "maintenance" }]];
 const A3: Attr[] = [["page", { k: 'e', f: ((s: S) => (s.page)) }]];
 /** Renders prob-water-filter-clogging with the given props, continuing the page's render context. */
 export function render(props: Scope, ctx: Ctx): ReactNode {

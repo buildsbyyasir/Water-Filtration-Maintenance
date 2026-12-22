@@ -21,7 +21,7 @@ class Component extends DCLogic {
     if (s.age !== 'post' || s.pipe === 'galv' || s.pipe === 'unknown') P.push(['warn', 'Lead and copper at the tap.', 'Lead solder and fixtures were common before the 1986 ban; galvanized pipe can hold lead from upstream.']);
     if (s.src === 'well') { P.push([s.last === 'recent' ? 'info' : 'warn', 'Annual well tests.', 'Total coliform, nitrate, TDS and pH yearly (CDC).']); if (s.ag || s.sep) P.push(['warn', 'Nitrate and bacteria.', 'Farming or septic nearby raises the importance of these tests.']); }
     else P.push(['info', 'Read your Consumer Confidence Report.', 'Your utility tests the source; household plumbing issues are yours to check.']);
-    r = { ok: true, fields, headLabel: 'Testing priorities', headValue: P.length + ' to review', headSub: 'Priorities for testing — not a judgement that your water is safe or unsafe.', tiles: [], notes: P.map(([t, a, b]) => ({ tone: t, title: a, text: b })) };
+    r = { ok: true, fields, headLabel: 'Testing priorities', headValue: P.length + ' to review', headSub: 'Priorities for testing — not a judgment that your water is safe or unsafe.', tiles: [], notes: P.map(([t, a, b]) => ({ tone: t, title: a, text: b })) };
 
     return { calc: Object.assign({}, META, r) };
   }

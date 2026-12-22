@@ -2,7 +2,7 @@
 import math
 from reg import diagram
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 from specs_b02 import two_panel
 from specs_b03 import sep_system
 from specs_b04 import ro_fig
@@ -117,9 +117,9 @@ def _(d):
     def setup(mac):
         def draw(x, y, w):
             o = f'<rect x="{x+10}" y="{y+220}" width="{w-20}" height="14" fill="#D6D3D1"/>'
-            o += f'<path d="M{x+50} {y+120} h70 l-10 100 h-50 z" fill="#F8FAFC" stroke="{C["ink"]}" stroke-width="3"/>'
+            o += toilet(x + 28 if not mac else x + 70, y + 220, 0.82)
             if mac:
-                o += rect(x + 130, y + 170, 70, 50, C['accent'], C['ink'], 2, 8) + pipe_v(x + 190, y + 20, 150, 10)
+                o += rect(x + 22, y + 168, 50, 52, '#F1F5F9', C['ink'], 2, 8) + circle(x + 47, y + 194, 12, C['accent'], C['ink']) + pipe_v(x + 36, y + 20, 150, 10)
                 lab = 'Unit behind the toilet grinds waste and pumps it through a small pipe'
             else:
                 o += rect(x + 130, y + 234, 110, 80, '#F1F5F9', C['ink'], 3, 4) + rect(x + 160, y + 270, 50, 40, C['accent'], C['ink'], 2, 6)
@@ -177,7 +177,7 @@ def _(d):
 def _(d):
     def draw(x, y):
         cx, cy = x + 200, y + 170
-        o = circle(cx, cy, 140, '#334155') + circle(cx, cy, 40, '#F8FAFC', C['ink'], 3)
+        o = circle(cx, cy, 140, '#334155') + f'<circle cx="{cx}" cy="{cy}" r="140" fill="url(#carbon)" stroke="#0B1016" stroke-width="3"/>' + circle(cx, cy, 40, '#F8FAFC', C['ink'], 3)
         for k in range(8):
             a = k * math.pi / 4
             o += arrow(cx + 175 * math.cos(a), cy + 175 * math.sin(a), cx + 52 * math.cos(a), cy + 52 * math.sin(a), C['sky'], 3)
@@ -315,7 +315,7 @@ def _(d):
 @diagram('ro-installation-connections-under-sink', 'RO installation: the connection points')
 def _(d):
     d.figure(350, lambda x, y: ro_fig(x, y) + ''.join(badge(px, py, n + 1, C['accent']) for n, (px, py) in enumerate(
-        ((x + 60, y + 250), (x + 470, y + 100), (x + 650, y + 150), (x + 680, y + 10), (x + 105, y + 320))) ))
+        ((x + 62, y + 286), (x + 386, y + 160), (x + 640, y + 158), (x + 686, y + 48), (x + 175, y + 316))) ))
     d.steps([('Feed valve on the cold angle stop', ''), ('Drain saddle on the sink drain, above the trap', ''), ('Storage tank connection', 'Set tank air pressure first.'),
              ('Faucet through the sink or counter', 'With an air gap if your code requires it.'), ('Flush and leak-check', 'Discard the first tanks of water as the manual says.')], arrows=False)
 
@@ -330,8 +330,8 @@ def _(d):
         o += f'<path d="M{x+110} {y+360} V{y+220} H{x+400}" stroke="{C["red"]}" stroke-width="5" fill="none"/>'
         o += f'<path d="M{x+420} {y+200} V{y+430} H{x+INNER}" stroke="#64748B" stroke-width="10" fill="none"/>'
         o += f'<path d="M{x+520} {y-10} V{y+200} H{x+420}" stroke="{C["purple"]}" stroke-width="4" stroke-dasharray="9 6" fill="none"/>'
-        o += rect(x + 380, y + 230, 80, 30, '#F1F5F9', C['ink'], 2, 4) + text(x + 420, y + 280, 'Upstairs bath', 14, 700, C['navy'], 'middle')
-        o += rect(x + 300, y + 380, 90, 30, '#F1F5F9', C['ink'], 2, 4) + text(x + 345, y + 432, 'Kitchen', 14, 700, C['navy'], 'middle')
+        o += rect(x + 380, y + 230, 80, 30, '#F1F5F9', C['ink'], 2, 4) + text(x + 372, y + 251, 'Upstairs bath', 16, 700, C['navy'], 'end')
+        o += rect(x + 300, y + 380, 90, 30, '#F1F5F9', C['ink'], 2, 4) + text(x + 292, y + 401, 'Kitchen', 16, 700, C['navy'], 'end')
         o += f'<path d="M{x+345} {y+410} V{y+430} H{x+420}" stroke="#64748B" stroke-width="6" fill="none"/>'
         return o
     d.figure(450, draw)
@@ -352,7 +352,7 @@ def _(d):
         o += f'<rect x="{x}" y="{y+160}" width="{INNER}" height="140" fill="url(#soil)"/><path d="M{x} {y+160} H{x+INNER}" stroke="{C["grass"]}" stroke-width="6"/>'
         o += pipe_h(x, y + 250, 90, 34) + text(x + 8, y + 292, 'Water main', 14, 700, C['ink'])
         o += pipe_h(x + 90, y + 250, 520, 14) + pipe_v(x + 610, y + 140, 110, 14)
-        o += rect(x + 260, y + 180, 50, 60, '#E2E8F0', C['ink'], 2, 4) + text(x + 285, y + 175, 'Meter / curb stop', 13, 700, C['ink'], 'middle')
+        o += rect(x + 260, y + 180, 50, 60, '#E2E8F0', C['ink'], 2, 4) + text(x + 320, y + 216, 'Meter / curb stop', 15, 700, C['ink'])
         o += f'<path d="M{x} {y+320} H{x+285}" stroke="{C["sky"]}" stroke-width="5"/><path d="M{x+285} {y+320} H{x+INNER}" stroke="{C["accent"]}" stroke-width="5"/>'
         o += text(x + 140, y + 345, 'Often the utility', 15, 700, '#0369A1', 'middle') + text(x + 500, y + 345, 'Often the homeowner', 15, 700, '#B45309', 'middle')
         o += f'<line x1="{x+285}" y1="{y+140}" x2="{x+285}" y2="{y+330}" stroke="{C["red"]}" stroke-width="3" stroke-dasharray="7 5"/>'
@@ -504,6 +504,7 @@ def _(d):
 @diagram('radon-from-well-water-to-indoor-air', 'How radon in well water reaches indoor air')
 def _(d):
     def draw(x, y):
+        y += 26
         o = house(x + 260, y, 440, 300, door=False)
         o += f'<rect x="{x}" y="{y+300}" width="{INNER}" height="100" fill="url(#rock)"/>'
         o += pipe_v(x + 100, y + 240, 160, 18) + pipe_h(x + 100, y + 280, 220, 10)
@@ -514,9 +515,9 @@ def _(d):
             o += f'<path d="M{x+560+k*16} {y+170} q8 -20 0 -40" stroke="{C["purple"]}" stroke-width="3" fill="none" opacity=".7"/>'
         b_, _ = tblock(x + 470, y + 200, 'Shower and laundry release radon into the air', 220, 13, 700, C['purple'])
         o += b_
-        o += text(x + 10, y + 390, 'Granite and other bedrock', 14, 700, C['ink'])
+        o += text(x + 130, y + 388, 'Granite and other bedrock', 16, 700, C['ink'])
         return o
-    d.figure(400, draw)
+    d.figure(426, draw)
     d.note('Test both water and indoor air. Whole-house aeration or carbon treats radon in water; VOCs need different testing and treatment.', 'sky', 'i')
 
 
@@ -559,9 +560,9 @@ def _(d):
         o += text(x + 20, y + 350, 'Aquifer', 15, 700, '#0369A1')
         o += rect(x + 20, y + 60, 200, 60, '#D9F99D', C['ink'], 2, 6) + text(x + 120, y + 96, 'Fertilized field', 15, 700, C['ink'], 'middle')
         o += rect(x + 250, y + 60, 140, 60, '#FDE68A', C['ink'], 2, 6) + text(x + 320, y + 96, 'Livestock', 15, 700, C['ink'], 'middle')
-        o += house(x + 420, y + 20, 120, 100) + rect(x + 560, y + 140, 90, 40, '#D6D3D1', C['ink'], 2, 4) + text(x + 605, y + 135, 'Septic', 14, 700, C['ink'], 'middle')
-        for sx in (x + 120, x + 320, x + 605):
-            o += arrow(sx, y + 125, sx + 20, y + 270, C['accent'], 3)
+        o += house(x + 420, y + 20, 120, 100) + rect(x + 560, y + 140, 90, 44, '#D6D3D1', C['ink'], 2, 4) + text(x + 605, y + 168, 'Septic', 15, 700, C['ink'], 'middle')
+        for sx, sy in ((x + 120, 130), (x + 320, 130), (x + 605, 188)):
+            o += arrow(sx, y + sy, sx + 20, y + 270, C['accent'], 3)
         o += pipe_v(x + 700, y + 40, 330, 14) + text(x + 700, y + 32, 'Well', 15, 700, C['navy'], 'middle')
         return o
     d.figure(380, draw)

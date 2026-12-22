@@ -183,7 +183,7 @@ MORE = {
    P('KDF’s maker publishes its own lab results showing that its media removed more chlorine at normal shower temperatures (about 103 – 105 °F) than at cooler ones (82 – 84 °F) in the shower filter tested. Treat these as manufacturer data, not independent certification.'),
    UL('For a shower filter, the claim that matters is certification of the complete product to NSF/ANSI 177 for free chlorine.', 'Check the product’s operating temperature range; one KDF shower filter maker lists 40 – 120 °F.',
       '“Chlorine” and “chloramine” are different; ask for evidence of chloramine reduction if your utility uses it.'),
-   H('What KDF does not do'),
+   H('Where KDF falls short'),
    UL('It is not a disinfectant and does not make unsafe water safe.', 'It does not soften water.', 'Claims about skin or hair are not part of any certification.'),
   ], faq_add=[
    Q('Does KDF work in hot water?', 'The maker’s own tests show its media removing chlorine in hot shower water. Look for NSF/ANSI 177 certification of the specific filter.'),

@@ -2,7 +2,7 @@
 import glob, json, math, os
 from reg import diagram, SLOTS, ROOT
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 from specs_b02 import two_panel
 from specs_b03 import sep_system
 from specs_b04 import ro_fig
@@ -27,6 +27,7 @@ def _(d):
 def _(d):
     def setup(three):
         def draw(x, y, w):
+            x += 34 if three else 118
             o = rect(x + 20, y + 10, 80, 50, '#E2E8F0', C['ink'], 2, 6) + text(x + 60, y + 40, 'Switch', 13, 700, C['ink'], 'middle')
             if three:
                 o += rect(x + 140, y + 10, 90, 60, '#334155', C['ink'], 2, 6) + text(x + 185, y + 45, 'Control box', 12, 700, '#fff', 'middle')
@@ -39,7 +40,7 @@ def _(d):
                     o += f'<path d="M{x+50+k*12} {y+60} V{y+250}" stroke="{col}" stroke-width="4"/>'
             o += rect(x + (150 if three else 35) , y + 250, 60, 50, C['accent'], C['ink'], 2, 6)
             lab = 'Start parts in a control box above ground; three wires plus ground' if three else 'Start parts inside the motor; two wires plus ground'
-            b, _ = tblock(x + 12, y + 312, lab, w - 24, 14, 600, C['navy'])
+            b, _ = tblock(x - (34 if three else 118) + 12, y + 312, lab, w - 24, 14, 600, C['navy'])
             return o + b
         return draw
     two_panel(d, 380, [('2-wire', setup(False)), ('3-wire', setup(True))])
@@ -111,7 +112,7 @@ def _(d):
         o = rect(x + 180, y, 260, 60, '#94A3B8', C['ink'], 3, 10) + pipe_h(x + 80, y + 30, 100, 18) + pipe_h(x + 440, y + 30, 100, 18)
         o += f'<ellipse cx="{x+310}" cy="{y+80}" rx="90" ry="12" fill="none" stroke="{C["ink"]}" stroke-width="8"/>'
         o += rect(x + 230, y + 100, 160, 240, C['skyl'], '#0369A1', 3, 16)
-        for n, (px, py) in enumerate(((x + 150, y + 30), (x + 410, y + 80), (x + 310, y + 112), (x + 440, y + 260))):
+        for n, (px, py) in enumerate(((x + 150, y + 30), (x + 410, y + 80), (x + 310, y + 114), (x + 390, y + 260))):
             o += badge(px, py, n + 1, C['red'])
         return o
     d.figure(350, draw)
@@ -217,7 +218,7 @@ def _(d):
 
 @diagram('slow-ro-output-check-sequence', 'Slow RO water: checks in order')
 def _(d):
-    d.figure(350, lambda x, y: ro_fig(x, y) + ''.join(badge(px, py, n + 1, C['accent']) for n, (px, py) in enumerate(((x + 175, y + 140), (x + 400, y + 110), (x + 80, y + 120), (x + 605, y + 150)))))
+    d.figure(350, lambda x, y: ro_fig(x, y) + ''.join(badge(px, py, n + 1, C['accent']) for n, (px, py) in enumerate(((x + 175, y + 226), (x + 400, y + 112), (x + 686, y + 48), (x + 604, y + 256)))))
     d.steps([('Check filter and membrane change dates', 'Clogged pre-filters starve the membrane.'), ('Check flow from the membrane', 'Close the tank valve, open the RO faucet and watch the trickle.'),
              ('Measure feed and product TDS', ''), ('Check tank air pressure with the tank empty', 'Compare with the manual.')], arrows=False)
 
@@ -274,18 +275,26 @@ def _(d):
     d.note('Static pressure above 80 psi generally calls for a PRV under plumbing codes. A PRV makes a closed system, so the water heater needs thermal-expansion control.', 'sky', 'i')
 
 
-@diagram('frost-free-sillcock-cutaway', 'How a frost-free outdoor faucet works')
+@diagram('frost-free-sillcock-cutaway', 'Why a frost-free faucet does not freeze')
 def _(d):
     def draw(x, y):
-        o = f'<rect x="{x+300}" y="{y}" width="60" height="240" fill="url(#hatch)"/>' + text(x + 330, y + 260, 'Wall', 14, 700, C['ink'], 'middle')
-        o += f'<path d="M{x+80} {y+130} L{x+440} {y+110}" stroke="{C["ink"]}" stroke-width="22"/>'
-        o += rect(x + 80, y + 116, 40, 30, C['sky'], C['ink'], 2, 4) + rect(x + 440, y + 90, 50, 50, '#94A3B8', C['ink'], 2, 8)
-        o += rect(x + 480, y + 70, 30, 30, C['green'], C['ink'], 2, 6)
-        o += text(x + 100, y + 100, 'Valve seat inside the warm house', 14, 700, '#0369A1', 'middle')
-        o += text(x + 520, y + 60, 'Vacuum breaker', 14, 700, '#15803D', 'middle')
-        o += text(x + 260, y + 180, 'Slopes down to the outside so it drains', 14, 700, C['navy'], 'middle')
+        o = f'<rect x="{x}" y="{y}" width="{INNER*0.42:.0f}" height="250" fill="#FFF4E0"/><rect x="{x+INNER*0.58:.0f}" y="{y}" width="{INNER*0.42:.0f}" height="250" fill="#E3F1FB"/>'
+        o += text(x + 16, y + 28, 'Warm inside', 17, 700, '#B45309') + text(x + INNER - 16, y + 28, 'Freezing outside', 17, 700, '#0369A1', 'end')
+        wx = x + INNER * 0.42
+        o += rect(wx, y, 22, 250, '#F5F5F4', C['ink'], 1.6, 0) + f'<rect x="{wx+22}" y="{y}" width="74" height="250" fill="#F6D7DE"/>'
+        o += ''.join(f'<path d="M{wx+24} {y+k*22+6} q17 14 35 0 t35 0" stroke="#E3AEB9" stroke-width="3" fill="none"/>' for k in range(11))
+        o += rect(wx + 96, y, 22, 250, '#D6BC7A', C['ink'], 1.6, 0)
+        o += f'<g transform="rotate(3 {x+300} {y+120})">' + pipe_h(x + 130, y + 120, 440, 26, '#E8A33D') + rect(x + 96, y + 100, 44, 40, '#94A3B8', C['ink'], 2, 5) + '</g>'
+        o += pipe_v(x + 116, y + 136, 114, 22, '#E8A33D')
+        o += rect(x + 562, y + 104, 54, 50, '#E8A33D', C['ink'], 2, 8) + rect(x + 574, y + 152, 30, 34, '#E8A33D', C['ink'], 2, 4)
+        o += rect(x + 572, y + 78, 34, 28, '#16A34A', C['ink'], 2, 5)
+        o += rect(x + 614, y + 122, 22, 14, '#94A3B8', C['ink'], 1.6, 3) + rect(x + 634, y + 98, 14, 62, '#DC2626', C['ink'], 1.8, 7)
+        o += drops(x + 589, y + 206, 2)
+        o += leader(x + 118, y + 112, x + 70, y + 66) + text(x + 16, y + 60, 'Valve seat', 16, 700, C['navy'])
+        o += leader(x + 590, y + 84, x + 640, y + 58) + text(x + 644, y + 62, 'Vacuum', 16, 700, C['navy']) + text(x + 644, y + 81, 'breaker', 16, 700, C['navy'])
+        o += text(x + INNER / 2, y + 278, 'The tube slopes down to the outside, so it drains after every use', 17, 700, C['teal'], 'middle')
         return o
-    d.figure(270, draw)
+    d.figure(290, draw)
     d.note('Remove the hose before freezing weather: a hose left on traps water in the body and can split it inside the wall.', 'red', '!')
 
 
@@ -352,10 +361,10 @@ def _(d):
     def draw(x, y):
         o, h = ground(x, y + 100, INNER, [('', 140, 'url(#soil)'), ('', 120, 'url(#aquifer)')])
         o += rect(x + 30, y + 50, 260, 50, '#D9F99D', C['ink'], 2, 6) + text(x + 160, y + 82, 'Treated field or lawn', 15, 700, C['ink'], 'middle')
-        o += arrow(x + 160, y + 105, x + 200, y + 280, C['accent'], 3) + arrow(x + 260, y + 80, x + 470, y + 90, C['accent'], 3)
+        o += arrow(x + 160, y + 105, x + 200, y + 280, C['accent'], 3) + arrow(x + 294, y + 84, x + 486, y + 90, C['accent'], 3)
         o += pipe_v(x + 520, y + 30, 330, 16) + rect(x + 500, y + 20, 40, 14, '#475569', C['ink'], 2, 3) + text(x + 520, y + 14, 'Well', 14, 700, C['navy'], 'middle')
-        o += text(x + 360, y + 75, 'Runoff to the wellhead', 14, 700, '#B45309', 'middle') + text(x + 210, y + 200, 'Leaching', 14, 700, '#B45309')
-        o += rect(x + 600, y + 30, 120, 60, '#F8FAFC', C['ink'], 2, 8) + text(x + 660, y + 54, 'Mixing tank:', 12, 700, C['ink'], 'middle') + text(x + 660, y + 74, 'use a backflow preventer', 12, 700, C['ink'], 'middle')
+        o += text(x + 398, y + 70, 'Runoff to the wellhead', 15, 700, '#B45309', 'middle') + text(x + 210, y + 200, 'Leaching', 14, 700, '#B45309')
+        o += rect(x + 580, y + 18, 156, 74, '#F8FAFC', C['ink'], 2, 8) + text(x + 658, y + 42, 'Mixing tank:', 14, 700, C['ink'], 'middle') + text(x + 658, y + 61, 'use a backflow', 14, 600, C['ink'], 'middle') + text(x + 658, y + 80, 'preventer', 14, 600, C['ink'], 'middle')
         return o
     d.figure(370, draw)
     d.note('Mix and store pesticides well away from the wellhead, and never let a filling hose sit in the tank.', 'amber', '!')
@@ -407,13 +416,13 @@ def _(d):
 @diagram('uranium-in-granite-bedrock-wells', 'Uranium in bedrock wells')
 def _(d):
     def draw(x, y):
-        o, h = ground(x, y + 40, INNER, [('', 90, 'url(#soil)'), ('Granite bedrock', 230, 'url(#rock)')])
+        o, h = ground(x, y + 110, INNER, [('', 90, 'url(#soil)'), ('Granite bedrock', 230, 'url(#rock)')])
         for k in range(4):
-            o += f'<path d="M{x+100+k*150} {y+140} l40 60 l-20 50 l50 60" stroke="#0369A1" stroke-width="3" fill="none"/>'
-        o += pipe_v(x + 330, y + 10, 340, 16) + house(x + 450, y - 60, 200, 100)
-        o += text(x + 20, y + 345, 'Water in rock fractures picks up natural uranium', 14, 700, '#0369A1')
+            o += f'<path d="M{x+100+k*150} {y+210} l40 60 l-20 50 l50 60" stroke="#0369A1" stroke-width="3" fill="none"/>'
+        o += pipe_v(x + 330, y + 80, 340, 16) + house(x + 450, y + 10, 180, 100)
+        o += text(x + 352, y + 418, 'Water in rock fractures picks up uranium', 15, 700, '#0369A1')
         return o
-    d.figure(360, draw)
+    d.figure(430, draw)
     d.note('EPA MCL 30 µg/L. Reverse osmosis or anion exchange can reduce uranium; test with a certified lab.', 'sky', 'i')
 
 

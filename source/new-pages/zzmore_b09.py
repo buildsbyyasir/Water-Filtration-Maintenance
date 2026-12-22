@@ -83,7 +83,7 @@ MORE = {
                'American Family Insurance — How long should a sump pump last', 'Bob Vila — How long do sump pumps last']),
 
  'home-drain-sewer-pipe-types.dc.html': dict(blocks=[
-   H('How to tell what you have'),
+   H('Identify your pipe in five minutes'),
    TB(['Material', 'What it looks like (Angi)'], [
       ['PVC', 'White plastic'], ['ABS', 'Black plastic'], ['Cast iron', 'Black or rust-colored metal'],
       ['Vitrified clay', 'Smooth, terra-cotta-colored, non-metallic'], ['Orangeburg', 'Looks like a cardboard tube']]),

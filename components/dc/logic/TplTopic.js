@@ -9,6 +9,29 @@ class Component extends DCLogic {
     const who = { 'Homeowner': ['#ECFDF5','#065F46'], 'Manual-guided': ['#FFFBEB','#92400E'], 'Licensed pro': ['#FEF2F2','#991B1B'] };
     const toc = [];
     let n = 0;
+    // Key points: the direct answer is marked, and one important figure per paragraph is set in color.
+    const UNIT = '(?:mg/L|µg/L|ppm|ppb|ppt|NTU|gpg|grains per gallon|psi|gpm|gallons?(?: per (?:minute|day|hour|person))?|GPD|°F|percent|feet|ft|inch(?:es)?|minutes?|hours?|days?|weeks?|months?|years?|microns?|pCi/L|pounds?|lb|amps?|volts?|watts?)';
+    const NUM = new RegExp('(?:(?:about|at least|under|over|above|below|every|up to|within|less than|more than) )?\\$?[<>≤≥~]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:(?:\\s?[–-]\\s?|\\s(?:to|and|or)\\s)\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)?(?:\\s?%(?![\\w])|[\\s-]' + UNIT + '(?![\\w/]))');
+    const MONEY = /\$(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:\s?(?:–|-|to)\s?\$?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)?/;
+    const cut = (t, i, len, cls) => [{ t: t.slice(0, i), plain: true }, { t: t.slice(i, i + len), key: true, cls }, { t: t.slice(i + len), plain: true }].filter(x => x.t);
+    const plain = t => [{ t, plain: true }];
+    let used = 0;
+    const figure = t => {
+      if (typeof t !== 'string' || used >= 12) return plain(t);
+      const m = NUM.exec(t) || MONEY.exec(t);
+      if (!m) return plain(t);
+      used++;
+      return cut(t, m.index, m[0].length, 'wf-num');
+    };
+    const firstPoint = t => {
+      if (!t) return [];
+      const re = /[.!?](?=\s+[A-Z0-9“"])/g;
+      let m, end = 0;
+      while ((m = re.exec(t))) { if (m.index >= 45 && !/(?:\b(?:U\.S|e\.g|i\.e|vs|No|St|Dr|Inc|approx|A\. O|A)|\b[A-Z])$/.test(t.slice(0, m.index))) { end = m.index + 1; break; } }
+      if (!end) end = t.length;
+      if (end > 190) { const c = [...t.slice(0, 172).matchAll(/(?:[;:,](?=\s)|\s[—–](?=\s))/g)].map(x => x.index).filter(i => i >= 70).pop(); if (c) end = c; }
+      return cut(t, 0, end, 'wf-key');
+    };
     const FIG = [
       [/shower/, 'i', 'shower-filter', 'Inline shower filter installed between the shower arm and the showerhead'],
       [/refrigerator|fridge/, 'i', 'refrigerator-filter-change', 'Replacing the water filter cartridge inside a refrigerator'],
@@ -30,7 +53,7 @@ class Component extends DCLogic {
       [/low water pressure|pressure/, 'i', 'well-pressure-gauge', 'Water pressure gauge on a home supply line'],
       [/coliform|bacteria|e\. coli|shock chlor|wellhead|well cap|sanitary/, 'i', 'wellhead-sanitary-cap', 'Steel well casing with a bolted sanitary well cap'],
       [/aquifer|groundwater|watershed|surface water/, 'd', 'aquifer-types-cross-section', 'Cross-section of confined and unconfined aquifers'],
-      [/rain|cistern|harvest/, 'i', 'rainwater-tank-first-flush', 'Rainwater tank with first-flush diverter'],
+      [/\brain(?!age)|cistern|harvest/, 'i', 'rainwater-tank-first-flush', 'Rainwater tank with first-flush diverter'],
       [/\brv\b|camper|motorhome/, 'i', 'rv-hose-water-filter', 'Inline hose water filter connected to an RV inlet'],
       [/boil|advisory|emergency water|disaster/, 'i', 'boiling-water-pot', 'Pot of water at a rolling boil on a stove'],
       [/drain field|leach|absorption field|soil treatment/, 'i', 'drain-field-lawn', 'Septic drain field area in a residential lawn'],
@@ -39,7 +62,7 @@ class Component extends DCLogic {
       [/sewer|cleanout|main line/, 'i', 'sewer-cleanout', 'Sewer cleanout pipe with a threaded cap outside a home'],
       [/french drain|yard drain|grading|downspout/, 'i', 'french-drain-trench', 'French drain trench with gravel and perforated pipe'],
       [/sink|p-trap|clog|toilet|drain/, 'i', 'sink-p-trap', 'Under-sink P-trap removed into a bucket for cleaning'],
-      [/septic|cesspool|aerobic|effluent/, 'd', 'conventional-septic-system-cross-section', 'Conventional septic system: house sewer, two-compartment tank and drain field'],
+      [/septic|cesspool|aerobic|effluent/, 'd', 'conventional-septic-system-cross-section', 'Conventional septic system: house sewer, septic tank and drain field'],
       [/sediment|cartridge|whole-house|whole house|housing|spin-down/, 'i', 'whole-house-filter-housings', 'Two 20-inch whole-house filter housings with bypass valves'],
       [/carbon|chlorine|chloramine|taste|odor|voc|pfas|trihalomethane|pesticide|solvent|benzene/, 'i', 'activated-carbon-media', 'Granular activated carbon filter media'],
       [/test|lab|sample|analy|report|arsenic|nitrate|lead|uranium|radon|radium|contaminant|fluoride|copper|chromium|mercury|selenium|barium|cadmium/, 'i', 'well-water-sample-bottle', 'Sterile sample bottle being filled at a cold-water tap for lab testing'],
@@ -63,6 +86,8 @@ class Component extends DCLogic {
       if (o.isForm) return Object.assign(o, { title: b.title, note: b.note || '', submit: b.submit || 'Send', fields: b.fields.map((f, i) => ({ id: 'f' + i, label: f.label + (f.required ? ' *' : ''), name: f.name, isText: f.type === 'text' || f.type === 'email', isArea: f.type === 'textarea', isSelect: f.type === 'select', type: f.type, options: (f.options || []).map(v => ({ v })), required: !!f.required, hint: f.hint || '' })) });
       if (o.isH2) { const id = 's' + (++n); toc.push({ id, text: b.text }); return Object.assign(o, { id, text: b.text }); }
       if (o.isTable) return Object.assign(o, { head: b.head, rows: b.rows.map(r => ({ cells: r.map((v, i) => ({ v, w: i === 0 ? 600 : 400, f: (typeof v === 'string' && /^[<>≤≥~]?[\d.,]+(\s|$)/.test(v)) ? "'JetBrains Mono', monospace" : 'inherit' })) })) });
+      if (o.isP) return Object.assign(o, b, { parts: figure(b.text) });
+      if (o.isUl || o.isOl) { let k = 0; return Object.assign(o, b, { items: (b.items || []).map(t => { if (k >= 2) return { parts: plain(t) }; const parts = figure(t); if (parts.length > 1 || parts[0].key) k++; return { parts }; }) }); }
       if (o.isDiy) return Object.assign(o, { rows: b.rows.map(([task, w, why]) => ({ task, who: w, why, bg: (who[w] || who['Manual-guided'])[0], fg: (who[w] || who['Manual-guided'])[1] })) });
       if (o.isCallout) { const t = tone[b.tone] || tone.info; return Object.assign(o, { title: b.title || '', text: b.text, bg: t[0], border: t[1], fg: t[2] }); }
       if (o.isCta) return Object.assign(o, { title: b.title, text: b.text, links: b.links.map((l, i) => ({ label: l.label, href: l.href, cls: i === 0 ? 'wf-btn' : 'wf-btn wf-btn-o' })) });
@@ -73,7 +98,7 @@ class Component extends DCLogic {
     toc.push({ id: 'sources', text: 'Sources & methodology' });
     const chips = (src.chips || [['info', 'Guide']]).map(([k, text]) => ({ text, bg: (chipStyle[k] || chipStyle.info)[0], fg: (chipStyle[k] || chipStyle.info)[1] }));
     return { p: {
-      h1: src.h1, lead: src.lead, chips, answer: src.answer || '', hasAnswer: !!src.answer,
+      h1: src.h1, lead: src.lead, chips, answerParts: firstPoint(src.answer || ''), hasAnswer: !!src.answer,
       hasEmergency: !!src.emergency, em: src.emergency || { steps: [], doNot: '' },
       blocks, toc, faq, hasFaq: faq.length > 0, sources: src.sources || [],
       tools: src.tools || [], guides: src.guides || [],

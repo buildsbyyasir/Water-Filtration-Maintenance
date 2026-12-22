@@ -2,7 +2,7 @@
 import math
 from reg import diagram
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 from specs_b02 import two_panel
 
 
@@ -26,12 +26,13 @@ def sep_system(x, y, nums=None, field=3, tank_kw=None):
 @diagram('toilet-flange-height-and-wax-seal', 'Toilet flange and wax seal')
 def _(d):
     def draw(x, y):
-        o = f'<rect x="{x}" y="{y+200}" width="{INNER}" height="30" fill="#D6D3D1"/><rect x="{x}" y="{y+230}" width="{INNER}" height="40" fill="#E7D9C4"/>'
+        o = f'<rect x="{x}" y="{y+200}" width="{INNER}" height="30" fill="url(#concH)"/><rect x="{x}" y="{y+230}" width="{INNER}" height="40" fill="url(#woodH)" opacity=".75"/>'
         o += text(x + 10, y + 220, 'Finished floor', 15, 700, C['ink']) + text(x + 10, y + 256, 'Subfloor', 15, 700, C['ink'])
         o += pipe_v(x + 360, y + 230, 120, 70)
         o += rect(x + 300, y + 190, 120, 14, '#94A3B8', C['ink'], 2, 3)
         o += f'<ellipse cx="{x+360}" cy="{y+178}" rx="54" ry="14" fill="#FBBF24" stroke="{C["ink"]}" stroke-width="2"/>'
-        o += f'<path d="M{x+250} {y+40} H{x+470} L{x+450} {y+165} H{x+270} Z" fill="#F8FAFC" stroke="{C["ink"]}" stroke-width="3"/>'
+        o += f'<path d="M{x+236} {y+20} H{x+484} C{x+484} {y+90} {x+440} {y+112} {x+432} {y+130} C{x+430} {y+150} {x+440} {y+160} {x+448} {y+168} H{x+272} C{x+280} {y+160} {x+290} {y+150} {x+288} {y+130} C{x+280} {y+112} {x+236} {y+90} {x+236} {y+20} Z" fill="url(#pvcV)" stroke="#334155" stroke-width="2"/>'
+        o += rect(x + 226, y + 6, 268, 18, '#F1F5F9', C['ink'], 2, 9)
         o += rect(x + 335, y + 150, 50, 30, '#F8FAFC', C['ink'], 2, 6)
         o += callouts([(x + 360, y + 160, 'Toilet horn (outlet)'), (x + 400, y + 178, 'Wax ring, compressed by the toilet'),
                        (x + 410, y + 197, 'Flange top sits on or slightly above the finished floor'), (x + 360, y + 300, 'Drain pipe')], x + 520, INNER - 520, 16, y + 50, 26)
@@ -50,7 +51,7 @@ def _(d):
         for k in range(8):
             o += f'<path d="M{tx} {y+140+k*32} h180" stroke="{C["red"]}" stroke-width="4"/>'
         o += water(tx + 4, y + 130, 172, 270) + ''.join(f'<path d="M{tx+4} {y+140+k*32} h172" stroke="{C["red"]}" stroke-width="4" opacity=".75"/>' for k in range(8))
-        o += arrow(tx - 60, y + 50, tx - 4, y + 50, C['red'], 3) + text(x, y + 30, 'Warm room air in', 14, 700, C['red'])
+        o += arrow(tx - 60, y + 50, tx - 4, y + 50, C['red'], 3) + text(x - 18, y + 2, 'Warm room air in', 14, 700, C['red'])
         o += arrow(tx + 184, y + 30, tx + 240, y + 30, C['sky'], 3) + text(tx + 245, y + 35, 'Cooler air out', 14, 700, C['sky'])
         o += callouts([(tx + 50, y + 60, 'Fan pulls air over the evaporator'), (tx + 130, y + 60, 'Compressor raises the refrigerant\'s temperature'),
                        (tx + 176, y + 200, 'Hot refrigerant coil heats the tank water'), (tx + 176, y + 360, 'Backup electric elements for high demand')],
@@ -87,16 +88,20 @@ def _(d):
 @diagram('septic-tank-size-by-bedrooms', 'Tank size goes by bedrooms')
 def _(d):
     def draw(x, y):
-        o = ''
+        o, _h = ground(x, y + 120, INNER, [('', 220, 'url(#soil)')])
         for i, n in enumerate((2, 3, 4, 5)):
-            bx = x + i * (INNER / 4)
-            h = 90 + i * 45
-            o += house(bx + 40, y + 40, 90, 70)
-            o += text(bx + 85, y + 140, f'{n} bedrooms', 16, 700, C['navy'], 'middle')
-            o += rect(bx + 40, y + 330 - h, 90, h, C['effl'], C['ink'], 2, 6)
-            o += text(bx + 85, y + 350, 'State minimum', 14, 700, C['muted'], 'middle')
+            cx, w, h = x + INNER / 8 + i * INNER / 4, 92 + i * 18, 78 + i * 16
+            hw = 74 + i * 14
+            o += house(cx - hw / 2, y + 118 - hw * 0.86, hw, hw * 0.86)
+            ty = y + 178
+            for k in (-1, 1):
+                o += rect(cx + k * w * 0.26 - 11, y + 122, 22, ty - y - 120, '#16A34A', C['ink'], 1.6, 2)
+            o += rect(cx - w / 2, ty, w, h, '#A8A29E', C['ink'], 2, 5)
+            o += f'<rect x="{cx-w/2+7:.1f}" y="{ty+16}" width="{w-14}" height="{h-23}" fill="url(#effg)"/><rect x="{cx-w/2+7:.1f}" y="{ty+16}" width="{w-14}" height="9" fill="url(#scum)"/><rect x="{cx-w/2+7:.1f}" y="{ty+h-7-h*0.2:.1f}" width="{w-14}" height="{h*0.2:.1f}" fill="url(#sludge)"/>'
+            o += text(cx, y + 332, f'{n} bedrooms', 17, 700, C['navy'], 'middle')
+        o += arrow(x + 60, y + 366, x + INNER - 60, y + 366, C['teal'], 3) + text(x + INNER / 2, y + 392, 'More bedrooms, larger required tank', 17, 700, C['teal'], 'middle')
         return o
-    d.figure(360, draw)
+    d.figure(400, draw)
     d.note('Minimum tank sizes are set by state and local code, usually by bedrooms; check your county permit records for your actual tank.', 'amber', '!')
 
 
@@ -132,18 +137,25 @@ def _(d):
 def _(d):
     def mode(filtered):
         def draw(x, y, w):
-            o = f'<path d="M{x+30} {y+40} h120 v30" fill="none" stroke="{C["ink"]}" stroke-width="14"/>'
-            o += rect(x + 130, y + 70, 90, 120, C['skyl'], '#0369A1', 3, 14)
-            o += rect(x + 220, y + 90, 40, 14, C['accent'] if filtered else '#94A3B8', C['ink'], 2, 3)
+            o = rect(x + 16, y + 214, 104, 12, '#CBD5E1', C['ink'], 1.6, 3)
+            o += faucet(x + 60, y + 214, 130, 176)
+            tx, ty = x + 190, y + 72
+            o += rect(tx - 22, ty, 44, 34, '#E2E8F0', C['ink'], 2, 5)                       # adapter and diverter on the spout
+            o += rect(tx + 22, ty + 4, 26, 26, '#CBD5E1', C['ink'], 2, 4)
+            o += rect(tx + 44, ty - 34, 62, 104, '#F1F5F9', C['ink'], 2, 16)                # cartridge body beside the spout
+            o += f'<rect x="{tx+54}" y="{ty-20}" width="42" height="76" rx="8" fill="url(#carbon)" opacity="{0.95 if filtered else 0.35}"/>'
+            o += rect(tx + 66, ty + 70, 18, 14, '#94A3B8', C['ink'], 1.6, 3)
             if filtered:
-                o += arrow(x + 175, y + 190, x + 175, y + 250, C['sky'], 4)
+                o += f'<path d="M{tx-34} {ty+17} l-26 -12" stroke="#334155" stroke-width="7" stroke-linecap="round"/>'
+                o += arrow(tx + 75, ty + 86, tx + 75, ty + 146, C['sky'], 5)
             else:
-                o += arrow(x + 140, y + 80, x + 100, y + 250, C['muted'], 4)
+                o += f'<path d="M{tx-34} {ty+17} l-26 14" stroke="#334155" stroke-width="7" stroke-linecap="round"/>'
+                o += arrow(tx, ty + 36, tx, ty + 146, '#64748B', 5)
+            o += circle(tx - 32, ty + 17, 7, '#94A3B8', C['ink'])
             lab = 'Lever on filter: water passes the cartridge' if filtered else 'Lever off: unfiltered water bypasses it'
-            b, _ = tblock(x + 16, y + 262, lab, w - 32, 16, 600, C['navy'])
-            return o + b
+            return o + tblock(x + 16, y + 240, lab, w - 32, 16, 600, C['navy'])[0]
         return draw
-    two_panel(d, 345, [('Filtered', mode(True)), ('Bypass', mode(False))])
+    two_panel(d, 330, [('Filtered', mode(True)), ('Bypass', mode(False))])
     d.note('Fits most standard round faucets; pull-down, sprayer and some designer spouts may not take an adapter.', 'sky', 'i')
 
 
@@ -432,16 +444,20 @@ def _(d):
 @diagram('showerhead-filter-cartridge-cutaway', 'Inside a filtered showerhead')
 def _(d):
     def draw(x, y):
-        o = f'<path d="M{x+40} {y+60} H{x+180}" stroke="{C["ink"]}" stroke-width="16"/>'
-        o += rect(x + 170, y + 20, 160, 80, '#F1F5F9', C['ink'], 3, 14)
-        for k, f in enumerate(('#E2E8F0', 'url(#carbon)', '#FDE68A', '#E2E8F0')):
-            o += f'<rect x="{x+182+k*36}" y="{y+30}" width="32" height="60" fill="{f}"/>'
-        o += f'<ellipse cx="{x+380}" cy="{y+60}" rx="40" ry="70" fill="#F8FAFC" stroke="{C["ink"]}" stroke-width="3"/>'
-        for k in range(5):
-            o += arrow(x + 420, y + 10 + k * 25, x + 470, y + 20 + k * 30, C['sky'], 2)
-        o += callouts([(x + 198, y + 90, 'Screen'), (x + 234, y + 90, 'Carbon'), (x + 270, y + 90, 'KDF or similar media'), (x + 306, y + 90, 'Outlet screen')], x + 520, INNER - 520, 15, y + 10, 18)
+        o = rect(x, y + 74, 40, 72, '#94A3B8', C['ink'], 2, 6) + pipe_h(x + 36, y + 110, 110, 24, '#CBD5E1')
+        o += rect(x + 138, y + 92, 26, 36, '#94A3B8', C['ink'], 2, 4)
+        o += rect(x + 160, y + 62, 196, 96, '#F1F5F9', C['ink'], 2, 18)
+        for k, f in enumerate(('url(#hatch)', 'url(#carbon)', 'url(#sand)', 'url(#hatch)')):
+            o += f'<rect x="{x+176+k*42}" y="{y+74}" width="38" height="72" fill="{f}" stroke="#334155" stroke-width="1"/>'
+        o += f'<path d="M{x+356} {y+92} L{x+400} {y+34} Q{x+428} {y+110} {x+400} {y+186} L{x+356} {y+128} Z" fill="url(#steelV)" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>'
+        o += f'<path d="M{x+400} {y+34} q28 76 0 152" fill="none" stroke="#334155" stroke-width="7"/>'
+        for k in range(6):
+            o += f'<path d="M{x+420} {y+56+k*21} l64 {(k-2.5)*9:.0f}" stroke="{C["sky"]}" stroke-width="3" stroke-dasharray="10 6" stroke-linecap="round"/>'
+        for k, lab in enumerate(('Screen', 'Carbon', 'KDF or similar', 'Outlet screen')):
+            tx, lx = x + 195 + k * 42, x + 60 + k * 150
+            o += leader(tx, y + 136, lx + 20, y + 218) + text(lx + 20, y + 240, lab, 17, 700, C['navy'], 'middle')
         return o
-    d.figure(200, draw)
+    d.figure(250, draw)
     d.note('Look up the exact model on the certifier\'s listing; a media list is not a certified claim.', 'sky', 'i')
 
 

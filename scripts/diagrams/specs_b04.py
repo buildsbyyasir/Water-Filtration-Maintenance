@@ -2,7 +2,7 @@
 import math
 from reg import diagram
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 from specs_b02 import two_panel
 from specs_b03 import sep_system
 
@@ -21,12 +21,22 @@ def softener_fig(x, y, nums=True):
 
 
 def ro_fig(x, y):
-    o = f'<rect x="{x}" y="{y}" width="{INNER}" height="14" fill="#CBD5E1"/>' + rect(x, y + 14, INNER, 330, '#F8FAFC', C['ink'], 3, 6)
+    """Under-sink cabinet with a complete RO system: feed, three pre-filters, membrane, tank, faucet, drain."""
+    tube = lambda pts, col: f'<path d="M{" L".join(f"{a} {b}" for a, b in pts)}" fill="none" stroke="#334155" stroke-width="7" stroke-linejoin="round"/><path d="M{" L".join(f"{a} {b}" for a, b in pts)}" fill="none" stroke="{col}" stroke-width="4.5" stroke-linejoin="round"/>'
+    o = rect(x, y + 14, INNER, 330, '#F8FAFC', C['ink'], 3, 4) + f'<rect x="{x-8}" y="{y}" width="{INNER+16}" height="16" rx="3" fill="url(#concH)" stroke="#334155" stroke-width="1.4"/>'
+    o += rect(x + 330, y + 16, 200, 56, '#CBD5E1', C['ink'], 2, 10) + pipe_v(x + 430, y + 72, 160, 26, '#F1F5F9') + pipe_h(x + 430, y + 236, 96, 26, '#F1F5F9')   # sink bowl and drain
+    o += tube([(x + 34, y + 300), (x + 34, y + 116), (x + 100, y + 116), (x + 100, y + 138)], '#38A9E4') + rect(x + 20, y + 296, 28, 26, '#E8A33D', C['ink'], 2, 5)
+    o += tube([(x + 262, y + 140), (x + 262, y + 112), (x + 300, y + 112)], '#38A9E4')
+    o += tube([(x + 500, y + 112), (x + 604, y + 112), (x + 604, y + 160)], '#7CC98B') + tube([(x + 604, y + 112), (x + 660, y + 112), (x + 660, y + 16)], '#7CC98B')
+    o += tube([(x + 480, y + 126), (x + 480, y + 160), (x + 446, y + 160)], '#E06B5E') + rect(x + 412, y + 148, 36, 24, '#334155', C['ink'], 1.6, 4)
+    o += rect(x + 72, y + 132, 222, 18, '#94A3B8', C['ink'], 2, 4)
     for k in range(3):
-        o += rect(x + 80 + k * 70, y + 150, 50, 150, C['skyl'], '#0369A1', 2, 10)
-    o += rect(x + 300, y + 120, 200, 50, '#E0F2FE', '#0369A1', 2, 20)
-    o += tank_v(x + 560, y + 160, 90, 160, [(0.5, C['water'])])
-    o += f'<path d="M{x+640} {y+14} v-40 h30" stroke="{C["teal"]}" stroke-width="6" fill="none"/>'
+        cx = x + 80 + k * 70
+        o += rect(cx + 2, y + 146, 54, 16, '#E2E8F0', C['ink'], 1.8, 4) + rect(cx + 6, y + 160, 46, 138, '#F1F5F9', C['ink'], 2, 12)
+        o += ''.join(f'<path d="M{cx+14+i*10} {y+172} v112" stroke="#AEBBC8" stroke-width="1.6"/>' for i in range(4))
+    o += rect(x + 300, y + 92, 200, 40, '#F1F5F9', C['ink'], 2, 14) + rect(x + 292, y + 88, 26, 48, '#CBD5E1', C['ink'], 2, 6) + rect(x + 482, y + 88, 26, 48, '#CBD5E1', C['ink'], 2, 6)
+    o += tank_v(x + 556, y + 172, 96, 146, [(0.5, C['water'])]) + rect(x + 594, y + 156, 20, 20, '#94A3B8', C['ink'], 1.8, 3)
+    o += rect(x + 566, y + 318, 14, 14, '#334155', C['ink'], 1, 2) + rect(x + 628, y + 318, 14, 14, '#334155', C['ink'], 1, 2)
     return o
 
 
@@ -60,6 +70,7 @@ def _(d):
 @diagram('private-well-anatomy-cross-section', 'Anatomy of a private well')
 def _(d):
     def draw(x, y):
+        y += 48
         o, h = ground(x, y + 60, INNER, [('Soil', 80, 'url(#soil)'), ('Clay', 50, 'url(#clay)'), ('Sand and gravel', 90, 'url(#sand)'), ('Aquifer', 150, 'url(#aquifer)')])
         wx = x + 200
         o += rect(wx - 18, y + 20, 36, 410, '#E2E8F0', C['ink'], 2, 3) + rect(wx - 24, y + 12, 48, 16, '#475569', C['ink'], 2, 4)
@@ -73,7 +84,7 @@ def _(d):
         for n, (px, py) in enumerate(((wx + 40, y + 12), (wx + 80, y + 70), (wx - 50, y + 95), (wx + 60, y + 140), (wx + 40, y + 340), (wx + 40, y + 400), (x + 640, y + 120))):
             o += badge(px, py, n + 1, C['accent'])
         return o
-    d.figure(440, draw)
+    d.figure(488, draw)
     d.steps([('Sanitary well cap', 'Sealed and vented.'), ('Ground slopes away from the casing', ''), ('Grout seal around the casing', 'Blocks surface water.'),
              ('Pitless adapter', 'Connects the well to the buried house line below frost.'), ('Well screen', 'Lets water in, keeps sand out.'), ('Submersible pump', ''), ('Pressure tank', '')], arrows=False)
 
@@ -99,7 +110,7 @@ def _(d):
 @diagram('ro-system-troubleshooting-points', 'RO troubleshooting: where to look')
 def _(d):
     d.figure(350, lambda x, y: ro_fig(x, y) + ''.join(badge(px, py, n + 1, C['red']) for n, (px, py) in enumerate(
-        ((x + 470, y + 145), (x + 175, y + 190), (x + 680, y + 30), (x + 400, y + 145), (x + 605, y + 180), (x + 300, y + 60))) ))
+        ((x + 530, y + 90), (x + 262, y + 112), (x + 686, y + 48), (x + 400, y + 112), (x + 604, y + 262), (x + 430, y + 186))) ))
     d.table(['Symptom', 'Part to check', 'Typical action'], [
         ['1  Water runs to drain constantly', 'Automatic shut-off or check valve', 'Test or replace the valve per the manual'],
         ['2  Leak at a fitting', 'Push-fit connection, tubing cut', 'Recut tubing square and reseat'],
@@ -120,15 +131,15 @@ def _(d):
 def _(d):
     def box(level):
         def draw(x, y, w):
-            cx, cy = x + w / 2, y + 120
+            cx, cy = x + w / 2, y + 146
             o = rect(cx - 70, cy - 70, 140, 140, '#D6D3D1', C['ink'], 3, 6)
             o += arrow(cx - 150, cy, cx - 72, cy, C['sky'], 4)
             for k, (dx, dy) in enumerate(((0, -1), (1, 0), (0, 1))):
                 ex, ey = cx + dx * 70, cy + dy * 70
                 wdt = 4 if level else (8 if k == 2 else 1.5)
-                o += arrow(ex, ey, ex + dx * 80, ey + dy * 70, C['green'] if level or k == 2 else C['muted'], wdt)
+                o += arrow(ex, ey, ex + dx * 80, ey + dy * 58, C['green'] if level or k == 2 else C['muted'], wdt)
             lab = 'Level: effluent splits evenly' if level else 'Tilted: one trench gets most of the flow and fails first'
-            b, _ = tblock(x + 16, y + 270, lab, w - 32, 15, 600, C['navy'])
+            b, _ = tblock(x + 16, y + 290, lab, w - 32, 15, 600, C['navy'])
             return o + b
         return draw
     two_panel(d, 320, [('Level box', box(True)), ('Tilted or settled box', box(False))])
@@ -176,7 +187,7 @@ def _(d):
             o += circle(cx, cy, r, col, C['line'])
         o += circle(cx, cy, 14, '#475569', C['ink'])
         for (dx, dy, lab) in ((-150, -90, 'Septic'), (140, -110, 'Fuel / chemicals'), (-160, 110, 'Livestock'), (150, 100, 'Fertilizer')):
-            o += rect(cx + dx - 46, cy + dy - 16, 92, 32, '#fff', C['ink'], 2, 6) + text(cx + dx, cy + dy + 6, lab, 13, 700, C['ink'], 'middle')
+            o += rect(cx + dx - 62, cy + dy - 17, 124, 34, '#fff', C['ink'], 2, 6) + text(cx + dx, cy + dy + 6, lab, 14, 700, C['ink'], 'middle')
         o += text(cx, cy + 228, 'Keep hazards beyond your state\'s setback distances', 15, 700, '#B45309', 'middle')
         ix = x + 520
         o += rect(ix, y + 60, 200, 260, '#F8FAFC', C['line'], 2, 10) + text(ix + 100, y + 86, 'Sanitary cap', 16, 700, C['navy'], 'middle')
@@ -251,7 +262,7 @@ def _(d):
         def draw(x, y, w):
             o = rect(x + 20, y + 180, 60, 90, '#FCA5A5', C['ink'], 2, 8) + text(x + 50, y + 290, 'Heater', 13, 700, C['navy'], 'middle')
             o += f'<path d="M{x+50} {y+180} V{y+40} H{x+w-40}" stroke="{C["red"]}" stroke-width="5" fill="none"/>'
-            o += rect(x + w - 60, y + 40, 40, 40, '#F1F5F9', C['ink'], 2, 6) + text(x + w - 40, y + 100, 'Far fixture', 13, 700, C['navy'], 'middle')
+            o += rect(x + w - 60, y + 40, 40, 40, '#F1F5F9', C['ink'], 2, 6) + text(x + w - 70, y + 66, 'Far fixture', 14, 700, C['navy'], 'end')
             if dedicated:
                 o += f'<path d="M{x+w-40} {y+80} V{y+150} H{x+70} V{y+200}" stroke="{C["purple"]}" stroke-width="4" stroke-dasharray="8 5" fill="none"/>'
                 o += circle(x + 100, y + 150, 14, C['accent'], C['ink'])
@@ -357,8 +368,8 @@ def _(d):
         o += rect(x + 40, y + 128, 560, 24, '#fff', C['ink'], 2, 8)
         o += arrow(x - 10, y + 100, x + 40, y + 100, C['navy'], 4) + text(x, y + 88, 'Feed', 15, 700, C['navy'])
         o += arrow(x + 560, y + 100, x + 620, y + 40, C['accent'], 4) + text(x + INNER, y + 30, 'Reject (concentrate)', 15, 700, '#B45309', 'end')
-        o += arrow(x + 600, y + 140, x + 680, y + 140, C['sky'], 4) + text(x + INNER, y + 175, 'Permeate (product water)', 15, 700, '#0369A1', 'end')
-        o += text(x + 300, y + 250, 'Membrane sheets wrapped around a perforated center tube', 15, 600, C['muted'], 'middle')
+        o += arrow(x + 600, y + 140, x + 680, y + 140, C['sky'], 4) + text(x + INNER, y + 248, 'Permeate (product water)', 15, 700, '#0369A1', 'end') + f'<path d="M{x+INNER-60} {y+230} L{x+670} {y+152}" stroke="#0369A1" stroke-width="1.6"/>'
+        o += text(x + 10, y + 248, 'Membrane sheets around a perforated center tube', 15, 600, C['muted'])
         return o
     d.figure(270, draw)
 
@@ -433,14 +444,14 @@ def _(d):
         o += f'<path d="M{x} {y+40} L{x+180} {y+40} L{x+INNER} {y+200}" fill="none" stroke="{C["grass"]}" stroke-width="5"/>'
         o += f'<path d="M{x} {y+50} L{x+INNER} {y+110}" stroke="{C["red"]}" stroke-width="3" stroke-dasharray="9 6"/>'
         o += text(x + 10, y + 30, 'Recharge area (hills)', 15, 700, C['green'])
-        o += text(x + 300, y + 60, 'Pressure level', 15, 700, C['red'])
+        o += text(x + INNER, y + 98, 'Pressure level', 15, 700, C['red'], 'end')
         for wx, flow in ((x + 400, False), (x + 640, True)):
             gy = y + 40 + (wx - x - 180) * 160 / (INNER - 180)
             o += pipe_v(wx, gy - 20, (y + 300) - gy, 12)
             if flow:
-                o += f'<path d="M{wx} {gy-24} q-14 -20 -28 0 M{wx} {gy-24} q14 -20 28 0" stroke="{C["sky"]}" stroke-width="4" fill="none"/>' + text(wx, gy - 50, 'Flowing well', 14, 700, C['sky'], 'middle')
+                o += f'<path d="M{wx} {gy-24} q-14 -20 -28 0 M{wx} {gy-24} q14 -20 28 0" stroke="{C["sky"]}" stroke-width="4" fill="none"/>' + text(wx - 40, gy - 4, 'Flowing well', 15, 700, '#0369A1', 'end')
             else:
-                o += text(wx, gy - 30, 'Water rises partway', 14, 700, C['sky'], 'middle')
+                o += text(wx - 14, gy - 34, 'Water rises partway', 15, 700, '#0369A1', 'middle')
         o += text(x + 20, y + 125, 'Confined aquifer between clay layers', 15, 700, '#0369A1')
         return o
     d.figure(420, draw)
@@ -602,13 +613,13 @@ def _(d):
             cx = x + w / 2 - 70
             o = rect(cx, y, 140, 260, '#F8FAFC', C['ink'], 3, 10)
             if kind == 'ok':
-                o += f'<rect x="{cx+4}" y="{y+80}" width="132" height="176" fill="#E2E8F0"/>' + water(cx + 4, y + 200, 132, 56)
+                o += f'<rect x="{cx+4}" y="{y+80}" width="132" height="176" fill="url(#salt)"/><rect x="{cx+4}" y="{y+200}" width="132" height="56" fill="#4AA6D6" opacity=".5"/>'
                 lab = 'Salt sits loose above the water line'
             elif kind == 'bridge':
-                o += f'<rect x="{cx+4}" y="{y+60}" width="132" height="50" fill="#CBD5E1"/>' + water(cx + 4, y + 200, 132, 56)
+                o += f'<rect x="{cx+4}" y="{y+60}" width="132" height="50" fill="url(#salt)"/><path d="M{cx+4} {y+110} q33 14 66 0 t66 0" fill="none" stroke="#7E90A1" stroke-width="3"/>' + water(cx + 4, y + 200, 132, 56)
                 lab = 'Hard crust with a gap below: no brine is made'
             else:
-                o += f'<rect x="{cx+4}" y="{y+120}" width="132" height="136" fill="#E2E8F0"/><rect x="{cx+4}" y="{y+200}" width="132" height="56" fill="#A8A29E"/>' + water(cx + 4, y + 170, 132, 30)
+                o += f'<rect x="{cx+4}" y="{y+120}" width="132" height="136" fill="url(#salt)"/><rect x="{cx+4}" y="{y+200}" width="132" height="56" fill="url(#sludge)"/>' + water(cx + 4, y + 170, 132, 30)
                 lab = 'Sludge at the bottom blocks the brine well'
             o += pipe_v(cx + 30, y + 10, 246, 16)
             b, _ = tblock(x + 10, y + 272, lab, w - 20, 14, 600, C['navy'])

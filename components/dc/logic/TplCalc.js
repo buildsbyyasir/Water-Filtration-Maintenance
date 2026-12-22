@@ -63,6 +63,11 @@ function chart(ch) {
 class Component extends DCLogic {
   renderVals() {
     const FIG = [
+      [/cistern|well storage/, 'i', 'water-storage-tank-sizes-small-medium-large', 'Three polyethylene water storage tanks in different sizes'],
+      [/drain field|drain-field|leach/, 'i', 'septic-system-layout-aerial-tank-distribution-box-trenches', 'Septic tank, distribution box and drain field trenches seen from above'],
+      [/anode/, 'i', 'water-heater-anode-rod', 'Cutaway water heater with its anode rod being lifted out'],
+      [/peak flow|flow rate/, 'i', 'triple-whole-house-filter-housings-bypass-gauges', 'Three whole-house filter housings with a bypass and pressure gauges'],
+      [/household water|water usage|water use/, 'i', 'home-water-utility-room-softener-filter-water-heater', 'Home utility room with filter, softener, expansion tank and water heater'],
       [/shower/, 'i', 'shower-filter', 'Inline shower filter installed between the shower arm and the showerhead'],
       [/refrigerator|fridge/, 'i', 'refrigerator-filter-change', 'Replacing the water filter cartridge inside a refrigerator'],
       [/countertop/, 'i', 'countertop-water-filter', 'Countertop water filter beside a kitchen sink, connected to the faucet'],
@@ -83,7 +88,7 @@ class Component extends DCLogic {
       [/low water pressure|pressure/, 'i', 'well-pressure-gauge', 'Water pressure gauge on a home supply line'],
       [/coliform|bacteria|e\. coli|shock chlor|wellhead|well cap|sanitary/, 'i', 'wellhead-sanitary-cap', 'Steel well casing with a bolted sanitary well cap'],
       [/aquifer|groundwater|watershed|surface water/, 'd', 'aquifer-types-cross-section', 'Cross-section of confined and unconfined aquifers'],
-      [/rain|cistern|harvest/, 'i', 'rainwater-tank-first-flush', 'Rainwater tank with first-flush diverter'],
+      [/\brain(?!age)|cistern|harvest/, 'i', 'rainwater-tank-first-flush', 'Rainwater tank with first-flush diverter'],
       [/\brv\b|camper|motorhome/, 'i', 'rv-hose-water-filter', 'Inline hose water filter connected to an RV inlet'],
       [/boil|advisory|emergency water|disaster/, 'i', 'boiling-water-pot', 'Pot of water at a rolling boil on a stove'],
       [/drain field|leach|absorption field|soil treatment/, 'i', 'drain-field-lawn', 'Septic drain field area in a residential lawn'],
@@ -92,7 +97,7 @@ class Component extends DCLogic {
       [/sewer|cleanout|main line/, 'i', 'sewer-cleanout', 'Sewer cleanout pipe with a threaded cap outside a home'],
       [/french drain|yard drain|grading|downspout/, 'i', 'french-drain-trench', 'French drain trench with gravel and perforated pipe'],
       [/sink|p-trap|clog|toilet|drain/, 'i', 'sink-p-trap', 'Under-sink P-trap removed into a bucket for cleaning'],
-      [/septic|cesspool|aerobic|effluent/, 'd', 'conventional-septic-system-cross-section', 'Conventional septic system: house sewer, two-compartment tank and drain field'],
+      [/septic|cesspool|aerobic|effluent/, 'd', 'conventional-septic-system-cross-section', 'Conventional septic system: house sewer, septic tank and drain field'],
       [/sediment|cartridge|whole-house|whole house|housing|spin-down/, 'i', 'whole-house-filter-housings', 'Two 20-inch whole-house filter housings with bypass valves'],
       [/carbon|chlorine|chloramine|taste|odor|voc|pfas|trihalomethane|pesticide|solvent|benzene/, 'i', 'activated-carbon-media', 'Granular activated carbon filter media'],
       [/test|lab|sample|analy|report|arsenic|nitrate|lead|uranium|radon|radium|contaminant|fluoride|copper|chromium|mercury|selenium|barium|cadmium/, 'i', 'well-water-sample-bottle', 'Sterile sample bottle being filled at a cold-water tap for lab testing'],

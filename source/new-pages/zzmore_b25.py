@@ -87,7 +87,7 @@ MORE = {
       ['Demand-initiated (metered) regeneration', 'Brine volume follows water use'],
       ['Correct hardness setting', 'Overstated hardness wastes salt'],
       ['Follow local code', 'Some places restrict softener discharge to septic']]),
-   H('Garbage disposals'),
+   H('Using a disposal with a septic tank'),
    P('Disposals add solids, so codes size up. Minnesota’s rule, for example, requires at least 50% more tank capacity when a disposal is installed, and New Mexico State University Extension advises pumping more often in homes that use one.'),
    SEPTIC_SAFETY,
   ], faq_add=[

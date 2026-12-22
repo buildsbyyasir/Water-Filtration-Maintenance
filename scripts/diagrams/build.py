@@ -13,7 +13,7 @@ sys.path.insert(0, HERE)
 import lib  # noqa: E402
 import art  # noqa: E402,F401  (sets pattern defs)
 
-from reg import SLOTS, REG, ROOT  # noqa: E402
+from reg import SLOTS, REG, ROOT, MAIN  # noqa: E402
 
 
 def main():
@@ -33,7 +33,7 @@ def main():
         lib.save(d, out)
         if png:
             subprocess.run(['rsvg-convert', '-w', '800', '-o', os.path.join(png, name + '.png'), out], check=True)
-    titles = {n: {'title': t, 'subtitle': sub or ''} for n, (t, sub, _) in REG.items()}
+    titles = {n: {'title': t, 'subtitle': sub or ''} for n, (t, sub, _) in REG.items() if n not in MAIN}
     tp = os.path.join(ROOT, 'source', 'diagrams', '_titles.json')
     old = json.load(open(tp)) if os.path.exists(tp) else {}
     old.update(titles)

@@ -1,7 +1,7 @@
 """Batch 1 diagrams (slots 1-40)."""
 from reg import diagram
 from lib import C, PAD, INNER, W, TONES, rect, circle, text, tblock, arrow, polyarrow, badge, mark, leader, tw
-from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge
+from art import ground, tank_v, septic, house, pipe_h, pipe_v, callouts, water, drops, gauge, toilet, faucet
 
 
 @diagram('water-softener-ion-exchange-how-it-works', 'How a water softener works')
@@ -170,8 +170,8 @@ def _(d):
         o += arrow(x + 20, y + 170, mx - 30, y + 170, C['navy'], 4)
         o += text(x + 20, y + 335, 'Feed water under pressure', 18, 700, C['navy'])
         o += text(mx + 30, y + 335, 'Permeate: treated water', 18, 700, '#0369A1')
-        o += arrow(x + 120, y + 300, x + 120, y + 360, C['accent'], 3)
-        o += text(x + 140, y + 375, 'Concentrate (salts, contaminants) to drain', 17, 700, '#B45309')
+        o += arrow(x + 300, y + 312, x + 300, y + 352, C['accent'], 3)
+        o += text(x + 20, y + 375, 'Concentrate (salts, contaminants) to drain', 17, 700, '#B45309')
         return o
     d.figure(385, draw)
     d.legend([('Water molecules', C['sky']), ('Dissolved salts and contaminants', C['accent'])])
@@ -508,7 +508,7 @@ def _(d):
         o += pipe_h(x + 150, y + 300, 500, 22)
         o += circle(x + 230, y + 200, 16, C['accent']) + text(x + 230, y + 206, '1', 15, 700, '#fff', 'middle')
         o += circle(x + 620, y + 300, 18, C['red']) + text(x + 620, y + 306, '2', 15, 700, '#fff', 'middle')
-        o += text(x + 120, y + 345, '1 = branch clog    2 = main line clog', 17, 600, C['muted'])
+        o += text(x + 120, y + 345, '1: clog in one branch   ·   2: clog in the main line', 17, 600, C['muted'])
         return o
     d.figure(355, draw)
 
@@ -596,7 +596,7 @@ def _(d):
         o += rect(x + 470, y + 360, 120, 46, '#fff', C['ink'], 2, 6) + text(x + 530, y + 389, 'Treatment', 15, 700, C['ink'], 'middle')
         o += arrow(x + 440, y + 330, x + 470, y + 375, C['sky'])
         o += house(x + 640, y + 345, 70, 60) + arrow(x + 590, y + 383, x + 636, y + 383, C['sky'])
-        o += text(x + 675, y + 420, 'Your tap', 15, 700, C['navy'], 'middle')
+        o += text(x + 675, y + 338, 'Your tap', 15, 700, C['navy'], 'middle')
         return o
     d.figure(430, draw)
     d.note('Rain that falls anywhere inside the ridge line drains to the same stream and reservoir — so land use upstream affects your water.', 'sky', 'i')
