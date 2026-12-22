@@ -661,4 +661,4 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Fixed: report analyzer unit display (340 mg/L showed as 34), thousands commas, "<" results above the limit; septic planner now uses a yearly inspection for pumped, aerobic and mound systems (EPA); oversize septic and storage tanks no longer show NaN; undersized softeners are flagged; whole-house filter interval uses 82 gal/person/day (EPA WaterSense).
 - Report analyzer reads pasted text or .txt/.csv in the browser; My Water Records saves to the visitor's browser and exports CSV and .ics.
 - Wrongly aimed links on /learn, /research, /maintenance, /problems/no-water-from-well and the troubleshooting assistant now open the page they name.
-- Contact form needs SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS in Vercel. Until they are set, visitors are offered the contact address.
+- Contact form sends through the Hostinger Mail API (MAIL_API_TOKEN, MAIL_API_MAILBOX in Vercel, token limited to the contact mailbox).
