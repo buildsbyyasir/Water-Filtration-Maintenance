@@ -28,30 +28,45 @@ input,select,button{font:inherit}
 <p style="margin: 0; font-size: 16px; color: #475569">Equipment, water tests, maintenance and reminders for your home — optional and free.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<button type="button" onClick="{{ toggleEmpty }}" style="min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">{{ emptyLabel }}</button>
-<button type="button" style="min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Export history (PDF / CSV)</button>
-<button type="button" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">+ Add equipment</button>
+<sc-if value="{{ full }}" hint-placeholder-val="{{ false }}"><a href="{{ csv }}" download="my-water-records.csv" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; text-decoration: none">Export as CSV</a></sc-if>
+<sc-if value="{{ hasDated }}" hint-placeholder-val="{{ false }}"><a href="{{ icsAll }}" download="water-maintenance-reminders.ics" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; text-decoration: none">All reminders (.ics)</a></sc-if>
+<button type="button" onClick="{{ openForm }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">+ Add equipment</button>
 </div>
 </div>
-<p role="note" style="margin: 0; padding: 12px 16px; border-radius: 10px; background: #F0F9FF; border: 1px solid #BAE6FD; font-size: 14px; line-height: 1.55; color: #075985"><b>Stored only on this device.</b> Records stay in your browser; there is no account and no copy on our servers. Nothing here is used for advertising. This page is <span style="font-family: 'JetBrains Mono', monospace">noindex</span>. <a href="Methodology.dc.html" style="color: #075985; font-weight: 600">Privacy &amp; deletion</a></p>
+<p role="note" style="margin: 0; padding: 12px 16px; border-radius: 10px; background: #F0F9FF; border: 1px solid #BAE6FD; font-size: 14px; line-height: 1.55; color: #075985"><b>Stored only on this device.</b> Records stay in your browser; there is no account and no copy on our servers. Clearing your browser data removes them, so export a copy now and then. <a href="trust-privacy.dc.html" style="color: #075985; font-weight: 600">Privacy policy</a></p>
+<sc-if value="{{ warn }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 0; padding: 12px 16px; border-radius: 10px; background: #FFFBEB; border: 1px solid #FDE68A; font-size: 14px; color: #92400E">{{ warn }}</p></sc-if>
+<sc-if value="{{ formOpen }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="add-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<h2 id="add-h" style="margin: 0; font-size: 19px; font-weight: 700">Add equipment or a test</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">What is it?<select value="{{ f.type }}" onChange="{{ onF.type }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; width: 100%"><sc-for list="{{ types }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Model, size or part number<input value="{{ f.model }}" onChange="{{ onF.model }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Installed or last done<input type="date" value="{{ f.done }}" onChange="{{ onF.done }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Next job<input value="{{ f.task }}" onChange="{{ onF.task }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Repeat every<select value="{{ f.every }}" onChange="{{ onF.every }}" style="height: 46px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; width: 100%"><option value="1">1 month</option><option value="2">2 months</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">1 year</option><option value="36">3 years</option><option value="60">5 years</option></select></label>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #64748B">{{ hint }}</p>
+<sc-if value="{{ formErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 0; padding: 10px 12px; border-radius: 8px; background: #FEF2F2; color: #991B1B; font-size: 14px">{{ formErr }}</p></sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" onClick="{{ save }}" style="min-height: 46px; padding: 0 20px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; cursor: pointer">Save</button><button type="button" onClick="{{ closeForm }}" style="min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Cancel</button></div>
+</section>
+</sc-if>
 
 <sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}">
 <div style="padding: 48px 24px; background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 14px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
 <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="38" rx="4" stroke="#94A3B8" stroke-width="2.5" fill="none"/><path d="M16 18 H32 M16 26 H32 M16 34 H24" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/></svg>
 <figure class="wf-auto-fig" style="margin: 0 0 24px; padding: 14px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 8px"><img src="/images/home-water-systems-hero.webp" alt="Home water systems: filtration, softening, well equipment and plumbing" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: 10px"><figcaption style="font-size: 13.5px; line-height: 1.5; color: #475569">Home water systems: filtration, softening, well equipment and plumbing.</figcaption></figure>
 <h2 style="margin: 0; font-size: 20px; font-weight: 800">No equipment saved yet</h2>
-<p style="margin: 0; max-width: 520px; font-size: 15px; line-height: 1.6; color: #475569">Add your well pump, pressure tank, softener, filters, RO system or septic tank to build one maintenance calendar. You can also start from a water test.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><button type="button" style="min-height: 46px; padding: 0 18px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">Add first equipment</button><a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Add a water test</a></div>
+<p style="margin: 0; max-width: 520px; font-size: 15px; line-height: 1.6; color: #475569">Add your well pump, pressure tank, softener, filters, RO system or septic tank to build one maintenance calendar. Everything is saved in this browser only.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><button type="button" onClick="{{ openForm }}" style="min-height: 46px; padding: 0 18px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">Add first equipment</button><a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Check a water test result</a></div>
 </div>
 </sc-if>
 
 <sc-if value="{{ full }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: 12.5px; font-weight: 600; color: #64748B; text-transform: uppercase; letter-spacing: 0.06em">Sample records</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
-<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Equipment tracked</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 26px; font-weight: 700">5</span></div>
-<div style="padding: 18px; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #92400E">Next due</span><span style="font-size: 17px; font-weight: 800; color: #78350F">Sediment cartridge · in 12 days</span></div>
-<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Last water test</span><span style="font-size: 17px; font-weight: 800">Mar 2026 · 1 value above reference</span></div>
-<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Septic last pumped</span><span style="font-size: 17px; font-weight: 800">Jun 2024 · inspection due 2027</span></div>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Items tracked</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 26px; font-weight: 700">{{ count }}</span></div>
+<div style="padding: 18px; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #92400E">Next due</span><span style="font-size: 17px; font-weight: 800; color: #78350F">{{ nextDue }}</span></div>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Overdue</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 26px; font-weight: 700">{{ overdue }}</span></div>
+<div style="padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px"><span style="display: block; font-size: 13px; font-weight: 600; color: #475569">Due in the next 30 days</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 26px; font-weight: 700">{{ soon }}</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
 <section aria-labelledby="eq-h" style="flex: 999 1 560px; min-width: 0; padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
@@ -61,20 +76,20 @@ input,select,button{font:inherit}
 <thead><tr>
 <th scope="col" style="width: 26%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Equipment</th>
 <th scope="col" style="width: 24%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Model / part</th>
-<th scope="col" style="width: 18%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Installed</th>
-<th scope="col" style="width: 32%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Next action</th>
+<th scope="col" style="width: 18%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Last done</th>
+<th scope="col" style="width: 32%; text-align: left; padding: 10px 12px; background: #F8FAFC; color: #475569; font-size: 12.5px">Next job</th>
 </tr></thead>
 <tbody>
-<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Submersible well pump</th><td style="padding: 10px 12px">Add brand &amp; model</td><td style="padding: 10px 12px">2018</td><td style="padding: 10px 12px">Annual well check · Oct</td></tr>
-<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Pressure tank</th><td style="padding: 10px 12px">Add model · 44 gal total</td><td style="padding: 10px 12px">2018</td><td style="padding: 10px 12px">Check pre-charge (manual)</td></tr>
-<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Sediment filter</th><td style="padding: 10px 12px">Add part no. · 10" × 4.5"</td><td style="padding: 10px 12px">Sep 2026</td><td style="padding: 10px 12px"><span style="padding: 3px 8px; border-radius: 6px; background: #FFFBEB; color: #92400E; font-size: 12.5px; font-weight: 700">Replace · 12 days</span></td></tr>
-<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Water softener</th><td style="padding: 10px 12px">Add model · 1.5 ft³</td><td style="padding: 10px 12px">2021</td><td style="padding: 10px 12px">Salt check monthly</td></tr>
-<tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">Septic tank</th><td style="padding: 10px 12px">1,000 gal · effluent filter</td><td style="padding: 10px 12px">2009</td><td style="padding: 10px 12px">Professional inspection 2027</td></tr>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="3"><tr><th scope="row" style="text-align: left; padding: 10px 12px; font-weight: 600">{{ r.type }}</th><td style="padding: 10px 12px; overflow-wrap: anywhere">{{ r.model }}</td><td style="padding: 10px 12px">{{ r.doneText }}</td><td style="padding: 10px 12px"><span style="display: block; margin-bottom: 6px">{{ r.task }}</span><span style="display: inline-block; padding: 3px 8px; border-radius: 6px; background: {{ r.bg }}; color: {{ r.fg }}; font-size: 12.5px; font-weight: 700">{{ r.dueText }}</span><span style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px"><button type="button" onClick="{{ r.markDone }}" style="min-height: 36px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; font-size: 13px; cursor: pointer">Done today</button><button type="button" onClick="{{ r.remove }}" aria-label="Remove {{ r.type }}" style="min-height: 36px; padding: 0 12px; border: 1px solid #FECACA; border-radius: 8px; background: #FFFFFF; color: #991B1B; font-weight: 600; font-size: 13px; cursor: pointer">Remove</button></span></td></tr></sc-for>
 </tbody>
 </table>
 </div>
 </section>
-<section aria-labelledby="rm-h" style="flex: 1 1 320px; min-width: 0; padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
+
+</div>
+
+</sc-if>
+<section aria-labelledby="rm-h" style="min-width: 0; padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
 <h2 id="rm-h" style="margin: 0; font-size: 19px; font-weight: 700">Filter replacement reminder</h2>
 <p style="margin: 0; font-size: 13.5px; color: #475569">No account needed. Works with Google Calendar and Apple Calendar.</p>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Filter or part<input value="{{ s.name }}" onChange="{{ on.name }}" style="height: 44px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px"></label>
@@ -87,10 +102,9 @@ input,select,button{font:inherit}
 <a href="{{ ics }}" download="{{ fileName }}" style="display: inline-flex; justify-content: center; align-items: center; min-height: 46px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Download .ics reminder</a>
 </sc-if>
 <sc-if value="{{ invalid }}" hint-placeholder-val="{{ false }}">
-<p role="alert" style="margin: 0; padding: 10px 12px; border-radius: 8px; background: #FEF2F2; color: #991B1B; font-size: 14px">Add a filter name and a due date to create the reminder.</p>
+<p role="status" style="margin: 0; padding: 10px 12px; border-radius: 8px; background: #F0F9FF; color: #0C4A6E; font-size: 14px">Add a filter name and a due date to create the reminder.</p>
 </sc-if>
 </section>
-</div>
 <section aria-labelledby="cal-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center"><h2 id="cal-h" style="margin: 0; font-size: 19px; font-weight: 700">Household maintenance calendar</h2><span style="font-size: 13px; color: #64748B">Manufacturer and authority schedules take priority</span></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px">
@@ -100,34 +114,80 @@ input,select,button{font:inherit}
 <div style="padding: 14px; border-radius: 10px; border: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #0369A1">WINTER</span><span style="font-size: 14px; line-height: 1.5">Protect exposed pipes and equipment from freezing · plan septic inspection</span></div>
 </div>
 </section>
-</sc-if>
 </main>
 <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2200}}'>
+// General intervals named on this site: CDC (yearly well test), EPA (septic inspection about every 3 years). The rest start from "check your manual".
+const TYPES = {
+  'Well water test': ['Test for coliform, nitrate, TDS and pH', '12', 'CDC recommends testing a private well at least once a year.'],
+  'Well pump': ['Yearly well checkup', '12', 'NGWA recommends a yearly well checkup by a qualified contractor.'],
+  'Pressure tank': ['Check the pre-charge (tank drained, power off)', '12', 'Follow the tank manual for the pre-charge check.'],
+  'Sediment or carbon filter': ['Replace the cartridge', '6', 'Use the months or gallons printed on your cartridge, whichever comes first.'],
+  'Water softener': ['Check the salt level and look for a salt bridge', '1', 'Your valve manual gives the exact service schedule.'],
+  'Reverse osmosis system': ['Change the pre- and post-filters', '6', 'Use the schedule in your RO manual; the membrane has its own, longer one.'],
+  'UV system': ['Replace the lamp and clean the sleeve', '12', 'Most maker manuals call for a new lamp every year, even if it still lights.'],
+  'Water heater': ['Flush the tank and check the anode', '12', 'Your heater manual gives the interval. Anode work is often a job for a plumber.'],
+  'Septic tank': ['Professional inspection', '36', 'EPA: inspect about every 3 years, or yearly for systems with pumps or mechanical parts.'],
+  'Sump pump': ['Test the pump and float', '3', 'Use the test interval in your pump manual.'],
+  'Other': ['', '12', 'Use the interval in the maker’s manual.']
+};
+const KEY = 'wfm-records-v1';
+const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const isDate = (t) => /^\d{4}-\d{2}-\d{2}$/.test(t || '') && !isNaN(new Date(t + 'T12:00:00'));
+// Adds months and keeps the end of the month (31 Aug + 6 months = 28 Feb).
+const plus = (t, m) => { const d = new Date(t + 'T12:00:00'), day = d.getDate(); d.setDate(1); d.setMonth(d.getMonth() + Number(m)); d.setDate(Math.min(day, new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate())); return iso(d); };
+const nice = (t) => new Date(t + 'T12:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+const esc = (t) => String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, ' ');
+const uid = (t) => Math.abs(t.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7));
+const cal = (events) => {
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WaterFiltrationMaintenance.com//Maintenance Reminder//EN', 'CALSCALE:GREGORIAN'];
+  events.forEach(e => { const d = e.date.replace(/-/g, ''); L.push('BEGIN:VEVENT', 'UID:' + d + '-' + uid(e.title + e.id) + '@waterfiltrationmaintenance.com', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + d, 'RRULE:FREQ=MONTHLY;INTERVAL=' + e.months, 'SUMMARY:' + esc(e.title), 'DESCRIPTION:' + esc('Check the manufacturer manual for the exact interval.'), 'BEGIN:VALARM', 'TRIGGER:-P3D', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(e.title + ' in 3 days'), 'END:VALARM', 'END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(L.join('\r\n'));
+};
+const blank = () => ({ type: 'Sediment or carbon filter', model: '', done: iso(new Date()), task: 'Replace the cartridge', every: '6' });
 class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { empty: false, name: 'Sediment cartridge — kitchen whole-house filter', date: '2026-12-26', months: '6' }; }
+  constructor(p) {
+    super(p);
+    let items = [], warn = '';
+    try { const t = window.localStorage.getItem(KEY); const a = t ? JSON.parse(t) : []; if (Array.isArray(a)) items = a.filter(x => x && x.type && isDate(x.done) && Number(x.every) > 0); }
+    catch (e) { if (typeof window !== 'undefined') warn = 'This browser is blocking storage, so records will disappear when you close the page. Export a CSV copy to keep them.'; }
+    this.state = { items, warn, open: false, err: '', f: blank(), name: '', date: plus(iso(new Date()), 6), months: '6' };
+  }
+  keep(items, more) {
+    let warn = this.state.warn;
+    try { window.localStorage.setItem(KEY, JSON.stringify(items)); warn = ''; }
+    catch (e) { warn = 'This browser could not save your records. Export a CSV copy to keep them.'; }
+    this.setState(Object.assign({ items, warn }, more || {}));
+  }
   renderVals() {
-    const s = this.state;
-    const on = {}; ['name','date','months'].forEach(k => on[k] = (e) => this.setState({ [k]: e.target.value }));
-    const valid = !!(s.name && s.name.trim() && /^\d{4}-\d{2}-\d{2}$/.test(s.date));
-    let ics = '#';
-    if (valid) {
-      const d = s.date.replace(/-/g, '');
-      const esc = (t) => t.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,');
-      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-      const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//WaterFiltrationMaintenance.com//Filter Reminder//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT',
-        'UID:' + d + '-' + Math.abs(s.name.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7)) + '@waterfiltrationmaintenance.com',
-        'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + d, 'RRULE:FREQ=MONTHLY;INTERVAL=' + s.months,
-        'SUMMARY:' + esc('Replace: ' + s.name),
-        'DESCRIPTION:' + esc('Check the manufacturer manual for the exact interval. Log the change in My Water Records.'),
-        'BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:' + esc('Filter replacement in 3 days'),'END:VALARM','END:VEVENT','END:VCALENDAR'];
-      ics = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
-    }
-    return { s, on, valid, invalid: !valid, ics, fileName: 'filter-replacement-reminder.ics',
-      empty: s.empty, full: !s.empty, emptyLabel: s.empty ? 'Show sample records' : 'Preview empty state',
-      toggleEmpty: () => this.setState({ empty: !this.state.empty }) };
+    const s = this.state, today = iso(new Date());
+    const on = {}; ['name', 'date', 'months'].forEach(k => on[k] = (e) => this.setState({ [k]: e.target.value }));
+    const setF = (o) => this.setState({ f: Object.assign({}, this.state.f, o), err: '' });
+    const onF = {}; ['model', 'done', 'task', 'every'].forEach(k => onF[k] = (e) => setF({ [k]: e.target.value }));
+    onF.type = (e) => { const t = e.target.value, d = TYPES[t] || TYPES.Other; setF({ type: t, task: d[0], every: d[1] }); };
+    const list = s.items.map(x => Object.assign({}, x, { due: plus(x.done, x.every) })).sort((a, b) => a.due < b.due ? -1 : 1);
+    const days = (t) => Math.round((new Date(t + 'T12:00:00') - new Date(today + 'T12:00:00')) / 864e5);
+    const say = (n) => n < 0 ? 'overdue by ' + (-n) + (n === -1 ? ' day' : ' days') : n === 0 ? 'due today' : 'in ' + n + (n === 1 ? ' day' : ' days');
+    const rows = list.map(x => { const n = days(x.due); return { type: x.type, model: x.model || '—', doneText: nice(x.done), task: x.task || 'Check the manual', dueText: nice(x.due) + ' · ' + say(n),
+      bg: n < 0 ? '#FEF2F2' : n <= 30 ? '#FFFBEB' : '#ECFDF5', fg: n < 0 ? '#991B1B' : n <= 30 ? '#92400E' : '#065F46',
+      markDone: () => this.keep(this.state.items.map(y => y.id === x.id ? Object.assign({}, y, { done: iso(new Date()) }) : y)),
+      remove: () => this.keep(this.state.items.filter(y => y.id !== x.id)) }; });
+    const q = (t) => { let v = String(t == null ? '' : t); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+    const csv = 'data:text/csv;charset=utf-8,' + encodeURIComponent('\ufeff' + [['Item', 'Model or part', 'Last done', 'Next job', 'Repeat (months)', 'Next due']].concat(list.map(x => [x.type, x.model, x.done, x.task, x.every, x.due])).map(r => r.map(q).join(',')).join('\r\n'));
+    const valid = !!(s.name && s.name.trim() && isDate(s.date));
+    const full = list.length > 0;
+    return { s, on, f: s.f, onF, rows, full, empty: !full && !s.open, hasDated: full, warn: s.warn, formOpen: s.open, formErr: s.err, types: Object.keys(TYPES), hint: (TYPES[s.f.type] || TYPES.Other)[2],
+      openForm: () => this.setState({ open: true, err: '', f: blank() }), closeForm: () => this.setState({ open: false, err: '' }),
+      save: () => { const f = this.state.f; if (!isDate(f.done)) return this.setState({ err: 'Enter the date it was installed or last done.' }); if (!f.task.trim()) return this.setState({ err: 'Write what needs doing next.' });
+        this.keep(this.state.items.concat([{ id: Date.now() + '-' + this.state.items.length, type: f.type, model: f.model.trim().slice(0, 120), done: f.done, task: f.task.trim().slice(0, 160), every: f.every }]), { open: false, err: '' }); },
+      count: String(list.length), overdue: String(list.filter(x => days(x.due) < 0).length), soon: String(list.filter(x => days(x.due) >= 0 && days(x.due) <= 30).length),
+      nextDue: full ? list[0].type + ' · ' + say(days(list[0].due)) : '', csv,
+      icsAll: full ? cal(list.map(x => ({ id: x.id, date: x.due < today ? today : x.due, months: x.every, title: x.type + ': ' + (x.task || 'check the manual') }))) : '#',
+      valid, invalid: !valid, ics: valid ? cal([{ id: '', date: s.date, months: s.months, title: 'Replace: ' + s.name }]) : '#', fileName: 'filter-replacement-reminder.ics' };
   }
 }
 </script>

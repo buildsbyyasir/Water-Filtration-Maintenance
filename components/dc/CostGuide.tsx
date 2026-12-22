@@ -9,7 +9,7 @@ import { render as C_SiteFooter } from './SiteFooter';
 const NOA: Attr[] = [];
 const DEFAULTS: Scope = {};
 const A0: Attr[] = [["style", { k: 's', v: "font-family: Inter, system-ui, sans-serif; color: #1E293B; background: #F8FAFC; min-height: 100vh" }]];
-const A2: Attr[] = [["crumbs", { k: 's', v: "Home=Main.dc.html|Water Filtration=BuyingGuide.dc.html|Costs|Water softener installation cost" }], ["active", { k: 's', v: "filtration" }]];
+const A2: Attr[] = [["crumbs", { k: 's', v: "Home=Main.dc.html|Water Filtration=hub-water-filtration.dc.html|Costs=hub-costs.dc.html|Water softener installation cost" }], ["active", { k: 's', v: "filtration" }]];
 const A3: Attr[] = [["id", { k: 's', v: "main" }], ["style", { k: 's', v: "max-width: 1200px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-direction: column; gap: 26px" }]];
 const A5: Attr[] = [["style", { k: 's', v: "display: flex; flex-direction: column; gap: 12px; max-width: 860px" }]];
 const A7: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 13px; font-weight: 700; color: #0369A1; text-transform: uppercase; letter-spacing: 0.06em" }]];

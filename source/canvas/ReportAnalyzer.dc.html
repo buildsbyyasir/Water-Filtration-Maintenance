@@ -25,8 +25,8 @@ input,select,button,textarea{font:inherit}
 
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
 <h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Water Quality Report Analyzer</h1>
-<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">Enter or upload your lab results. We convert units, compare each value with the matching EPA reference level, and explain what it means and what to test or ask next.</p>
-<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Reference levels last checked [date] · Not a medical diagnosis · Does not declare water safe</p>
+<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">Type in or paste your lab results. We convert units, compare each value with the matching EPA reference level, and explain what it means and what to test or ask next.</p>
+<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Reference levels checked December 2026 · Not a medical diagnosis · Does not declare water safe</p>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; align-items: stretch">
@@ -44,29 +44,32 @@ input,select,button,textarea{font:inherit}
 </div>
 </section>
 <section aria-labelledby="up-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
-<h2 id="up-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Or upload a report</h2>
-<label for="up" style="flex: 1; min-height: 120px; border: 2px dashed #94A3B8; border-radius: 12px; background: #F8FAFC; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; cursor: pointer">
-<span style="font-size: 15px; font-weight: 700; color: #1F4E5F">Choose a PDF, image or text file</span>
-<span style="font-size: 13px; color: #475569">Values are extracted for you to confirm before any comparison. Files are processed for this session and not used for advertising.</span>
-</label>
-<input id="up" type="file" accept=".pdf,.png,.jpg,.jpeg,.txt,.csv" style="position: absolute; width: 1px; height: 1px; opacity: 0">
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Low-confidence readings are highlighted for you to check against the original report.</p>
+<h2 id="up-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Or paste your report</h2>
+<label style="flex: 1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Copy the results from your PDF or email and paste them here<textarea rows="5" value="{{ paste }}" onChange="{{ setPaste }}" placeholder="Nitrate (as N)   4.2 mg/L" style="flex: 1; min-height: 120px; padding: 10px 12px; border: 2px dashed #94A3B8; border-radius: 12px; background: #F8FAFC; font: inherit; font-weight: 400; font-size: 14px; resize: vertical">{{ paste }}</textarea></label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{ readPaste }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">Fill the table</button>
+<label for="up" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; color: #1F4E5F; font-weight: 600; font-size: 14px; cursor: pointer">Open a .txt or .csv file</label>
+<input id="up" type="file" accept=".txt,.csv" onChange="{{ readFile }}" style="position: absolute; width: 1px; height: 1px; opacity: 0">
+</div>
+<sc-if value="{{ readMsg }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 10px 12px; border-radius: 8px; background: #F0F9FF; border: 1px solid #BAE6FD; font-size: 13.5px; line-height: 1.55; color: #0C4A6E">{{ readMsg }}</p></sc-if>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">The text is read in your browser and never sent to us. Always check the filled values against your original report.</p>
+
 </section>
 </div>
 
 <section aria-labelledby="res-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px">
 <h2 id="res-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">2. Results and comparison</h2>
-<button type="button" onClick="{{ loadExample }}" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Load sample values</button>
+<button type="button" onClick="{{ loadExample }}" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">{{ exLabel }}</button>
 </div>
 <div aria-live="polite" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
-<div style="padding: 12px 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.above }}</span><span style="font-size: 13px; font-weight: 600">Above reference</span></div>
+<div style="padding: 12px 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.above }}</span><span style="font-size: 13px; font-weight: 600">Outside reference</span></div>
 <div style="padding: 12px 14px; border-radius: 10px; background: #ECFDF5; color: #065F46"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.within }}</span><span style="font-size: 13px; font-weight: 600">Within reference</span></div>
 <div style="padding: 12px 14px; border-radius: 10px; background: #FFFBEB; color: #92400E"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.nc }}</span><span style="font-size: 13px; font-weight: 600">Not comparable</span></div>
 <div style="padding: 12px 14px; border-radius: 10px; background: #F1F5F9; color: #334155"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">{{ sum.missing }}</span><span style="font-size: 13px; font-weight: 600">Missing</span></div>
 </div>
 <sc-if value="{{ bacteria }}" hint-placeholder-val="{{ false }}">
-<div role="alert" style="padding: 16px 18px; border-radius: 12px; background: #FEF2F2; border: 2px solid #B91C1C; color: #7F1D1D; font-size: 15px; line-height: 1.55"><b>Bacteria detected.</b> Do not drink the water untreated. Use bottled water, contact your local or state health department, and follow its instructions. Boiling (1 minute at a rolling boil) addresses microbes only — it does not remove chemicals such as nitrate, arsenic or lead, and can concentrate them. <a href="Troubleshoot.dc.html" style="font-weight: 700; color: #7F1D1D">First 15 minutes guide</a></div>
+<div role="alert" style="padding: 16px 18px; border-radius: 12px; background: #FEF2F2; border: 2px solid #B91C1C; color: #7F1D1D; font-size: 15px; line-height: 1.55"><b>Bacteria detected.</b> Do not drink the water untreated. Use bottled water, contact your local or state health department, and follow its instructions. Boiling (1 minute at a rolling boil) addresses microbes only — it does not remove chemicals such as nitrate, arsenic or lead, and can concentrate them. <a href="prob-bacteria-positive.dc.html" style="font-weight: 700; color: #7F1D1D">What to do after a positive bacteria test</a></div>
 </sc-if>
 <div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 12px">
 <table class="t" style="width: 100%; min-width: 900px; font-size: 14px">
@@ -122,7 +125,7 @@ input,select,button,textarea{font:inherit}
 <section data-wfm-guide="1" aria-labelledby="wg1-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg1-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">How to read a lab report</h2><ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.7; color: #334155"><li>Check units first: mg/L, µg/L, ppm or ppb.</li><li>Note “&lt;” results — the contaminant was below the lab’s reporting limit.</li><li>Nitrate may be reported “as N” or “as NO₃” — they are not the same number.</li><li>Compare with EPA MCLs for health and SMCLs for taste and staining.</li></ul></section>
 <section data-wfm-guide="1" aria-labelledby="wg2-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg2-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">What this tool does not do</h2><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155">It compares your numbers with published federal standards and points you to next steps. It does not diagnose illness or declare your water safe — only a certified lab result interpreted with your health department or a professional can support that decision.</p></section>
 <section data-wfm-guide="1" aria-labelledby="wg3-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg3-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Frequently asked questions</h2><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155"><b>What if my result is above the MCL?</b><br>Stop using the water for drinking and cooking, retest with a certified lab, and contact your local health department for advice.</p><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155"><b>Is a result just under the limit okay?</b><br>Limits are regulatory lines, not safety guarantees; consider retesting and how often you drink the water.</p></section>
-<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>Sources:</b> US EPA National Primary Drinking Water Regulations; US EPA Secondary Drinking Water Standards; US EPA Lead and Copper Rule Improvements (action level change when compliance begins — status checked [date]); CDC private well testing guidance. This tool does not diagnose medical conditions, does not declare water safe and does not replace your laboratory's interpretation or public-health instructions.</p>
+<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>Sources:</b> US EPA National Primary Drinking Water Regulations; US EPA Secondary Drinking Water Standards; US EPA Lead and Copper Rule Improvements (lead action level drops from 15 to 10 ppb on November 1, 2027 — checked December 2026); CDC private well testing guidance. This tool does not diagnose medical conditions, does not declare water safe and does not replace your laboratory's interpretation or public-health instructions.</p>
 </main>
 <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
 </div>
@@ -131,7 +134,38 @@ input,select,button,textarea{font:inherit}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { src: 'well', vals: { tc:'Absent', ec:'Absent', no3:'4.2', as:'14', pb:'', fe:'0.8', mn:'0.03', ph:'6.2', tds:'340', hd:'15' }, units: { as:'ppb', pb:'ppb', hd:'gpg' } };
+    this.state = { src: 'well', vals: {}, units: { as:'ppb', pb:'ppb', hd:'gpg' }, paste: '', msg: '' };
+  }
+  // Reads "name  result  unit" lines. A value is filled only when its unit is on the same line, so nothing is guessed.
+  read(text) {
+    const KEYS = [['ec', /\be\.?\s?coli\b/i], ['tc', /\b(total )?coliforms?\b/i], ['no3', /\bnitrate\b/i], ['as', /\barsenic\b/i], ['pb', /\blead\b/i], ['fe', /\biron\b/i], ['mn', /\bmanganese\b/i], ['ph', /\bpH\b/], ['tds', /\b(total dissolved solids|TDS)\b/i], ['hd', /\b(total )?hardness\b/i]];
+    const NAME = { ec: 'E. coli', tc: 'total coliform', no3: 'nitrate', as: 'arsenic', pb: 'lead', fe: 'iron', mn: 'manganese', ph: 'pH', tds: 'TDS', hd: 'hardness' };
+    const vals = Object.assign({}, this.state.vals), units = Object.assign({}, this.state.units), got = [], skip = [];
+    String(text || '').split(/\r?\n/).forEach(line => {
+      const l = line.replace(/\b(EPA|SM|ASTM|Method)\s*[#:]?\s*[\w.-]*\d[\w.-]*/gi, ' ').replace(/["\t;|]/g, ' ').replace(/,(?!\d{3}(\D|$))/g, ' ').replace(/\bug\s*\/\s*L\b/gi, 'µg/L').replace(/μ/g, 'µ');
+      const hit = KEYS.find(([, re]) => re.test(l)); if (!hit) return;
+      const id = hit[0]; if (got.includes(id)) return;
+      const rest = l.slice(l.search(hit[1])).replace(hit[1], ' ');
+      const word = rest.match(/\b(absent|present|negative|positive|not detected|none detected|non-?detect|ND|BDL|TNTC)\b/i);
+      if (id === 'ec' || id === 'tc') {
+        const n = rest.replace(/\/?\s*100\s*mL/gi, ' ').match(/(<\s*)?\d+(\.\d+)?/);
+        if (word) { vals[id] = word[0]; units[id] = 'P/A'; got.push(id); } else if (n) { vals[id] = n[0].replace(/\s/g, ''); units[id] = 'CFU/100mL'; got.push(id); } else skip.push(NAME[id]);
+        return;
+      }
+      if (id === 'no3' && (/NO3(?!\s*-?\s*N)/i.test(rest) || /nitrite/i.test(rest))) { skip.push('nitrate (enter the “as N” figure by hand)'); return; }
+      const val = rest.replace(/\bas\s+(CaCO3|N)\b/gi, ' ').replace(/CaCO3/gi, ' ').match(/(<\s*)?(\d{1,3}(,\d{3})+|\d+)?(\.\d+)?(?=\s|$|[a-zµ])/gi);
+      const first = (val || []).map(x => x.trim()).find(x => /\d/.test(x));
+      const um = rest.match(/mg\s*\/\s*L|µg\s*\/\s*L|\bppm\b|\bppb\b|\bgpg\b|grains?\s*(per|\/)\s*gal/i);
+      const unit = um ? (/grain|gpg/i.test(um[0]) ? 'gpg' : /µg/i.test(um[0]) ? 'µg/L' : /mg/i.test(um[0]) ? 'mg/L' : um[0].toLowerCase()) : '';
+      const OK = { no3: ['mg/L','ppm','ppb'], as: ['ppb','µg/L','mg/L','ppm'], pb: ['ppb','µg/L','mg/L','ppm'], fe: ['mg/L','ppm','ppb'], mn: ['mg/L','ppm','ppb'], tds: ['mg/L','ppm'], hd: ['gpg','mg/L','ppm'] };
+      if (id === 'ph') { if (first) { vals.ph = first; got.push(id); } else skip.push('pH'); return; }
+      const u = unit === 'µg/L' && !OK[id].includes('µg/L') ? 'ppb' : unit;
+      if (word && !first) { vals[id] = 'ND'; got.push(id); }
+      else if (first && OK[id].includes(u)) { vals[id] = first.replace(/\s/g, ''); units[id] = u; got.push(id); }
+      else skip.push(NAME[id] + (first ? ' (no unit on that line)' : ''));
+    });
+    const msg = !String(text || '').trim() ? 'Paste some results first.' : !got.length && !skip.length ? 'No known test names were found. Type the values into the table below.' : (got.length ? 'Filled: ' + got.map(i => NAME[i]).join(', ') + '. ' : '') + (skip.length ? 'Please enter by hand: ' + skip.join(', ') + '. ' : '') + 'Check every value against your report.';
+    this.setState({ vals, units, msg });
   }
   renderVals() {
     const P = [
@@ -139,7 +173,7 @@ class Component extends DCLogic {
       { id:'ec', name:'E. coli', kind:'Health · MCL', units:['P/A','CFU/100mL'], type:'pa', ref:'Absent', note:'Indicates fecal contamination. Any positive needs immediate action.' },
       { id:'no3', name:'Nitrate (as N)', kind:'Health · MCL', units:['mg/L','ppm','ppb'], type:'max', lim:10, ref:'10 mg/L', note:'Of particular concern for infants. Sources include fertilizer and septic systems.' },
       { id:'as', name:'Arsenic', kind:'Health · MCL', units:['ppb','µg/L','mg/L','ppm'], type:'max', lim:0.010, ref:'0.010 mg/L (10 ppb)', note:'Usually naturally occurring in groundwater. Treatment depends on arsenic form.' },
-      { id:'pb', name:'Lead', kind:'Health · action level', units:['ppb','µg/L','mg/L','ppm'], type:'max', lim:0.015, ref:'0.015 mg/L (15 ppb)*', note:'Usually from plumbing, not the source. *Action level is lowering to 10 ppb under the LCRI — check status.' },
+      { id:'pb', name:'Lead', kind:'Health · action level', units:['ppb','µg/L','mg/L','ppm'], type:'max', lim:0.015, ref:'0.015 mg/L (15 ppb)*', note:'Usually from plumbing, not the source. *Drops to 10 ppb on November 1, 2027. No level of lead is known to be safe.' },
       { id:'fe', name:'Iron', kind:'Aesthetic · SMCL', units:['mg/L','ppm','ppb'], type:'max', lim:0.3, ref:'0.3 mg/L', note:'Orange staining and metallic taste.' },
       { id:'mn', name:'Manganese', kind:'Aesthetic · SMCL', units:['mg/L','ppm','ppb'], type:'max', lim:0.05, ref:'0.05 mg/L', note:'Black staining. EPA also publishes a separate health advisory level.' },
       { id:'ph', name:'pH', kind:'Aesthetic · SMCL', units:['pH'], type:'range', lo:6.5, hi:8.5, ref:'6.5 – 8.5', note:'Low pH can corrode plumbing and raise lead and copper.' },
@@ -148,8 +182,11 @@ class Component extends DCLogic {
     ];
     const s = this.state;
     const toMgL = (v, u) => (u === 'ppb' || u === 'µg/L') ? v / 1000 : (u === 'mg/L' || u === 'ppm') ? v : NaN;
-    const fmt = (n) => (n >= 100 ? n.toFixed(0) : n >= 1 ? n.toFixed(2) : n.toFixed(4)).replace(/\.?0+$/, '');
-    const ST = { within: ['Within reference','#ECFDF5','#065F46'], above: ['Above reference','#FEF2F2','#991B1B'], missing: ['Missing','#F1F5F9','#334155'], nc: ['Not directly comparable','#FFFBEB','#92400E'], pro: ['Needs professional interpretation','#EEF2FF','#3730A3'] };
+    const fmt = (n) => String(Number(n >= 100 ? n.toFixed(0) : n >= 1 ? n.toFixed(2) : n.toFixed(5)));
+    // Lab numbers: thousands commas are allowed, anything else that is not a number stays a non-number.
+    const num = (t) => { const c = String(t).replace(/[<>\s]/g, '').replace(/,(?=\d{3}(\D|$))/g, ''); return /^\d*\.?\d+$/.test(c) ? parseFloat(c) : NaN; };
+    const ND = /^(nd|bdl|bql|non-?detect(ed)?|not detected|none detected|absent)$/i;
+    const ST = { within: ['Within reference','#ECFDF5','#065F46'], above: ['Above reference','#FEF2F2','#991B1B'], out: ['Outside range','#FEF2F2','#991B1B'], missing: ['Missing','#F1F5F9','#334155'], unit: ['Reporting limit too high','#FFFBEB','#92400E'], nc: ['Not directly comparable','#FFFBEB','#92400E'], pro: ['Needs professional interpretation','#EEF2FF','#3730A3'] };
     const sum = { above:0, within:0, nc:0, missing:0 };
     let bacteria = false;
     const rows = P.map(p => {
@@ -159,27 +196,28 @@ class Component extends DCLogic {
       if (raw !== '') {
         if (p.type === 'pa') {
           const r = raw.toLowerCase();
-          const n = parseFloat(raw);
-          if (u === 'P/A' && /^(absent|a|negative|neg|not detected|nd|<1)$/.test(r)) st = 'within';
-          else if (u === 'P/A' && /^(present|p|positive|pos|detected)$/.test(r)) { st = 'above'; bacteria = true; }
-          else if (u === 'CFU/100mL' && isFinite(n)) { st = n > 0 ? 'above' : 'within'; if (n > 0) bacteria = true; conv = n + ' CFU/100 mL'; }
+          const n = num(raw);
+          if (/^(absent|a|negative|neg|not detected|none detected|nd|<\s*1(\.0)?|0)$/.test(r)) st = 'within';
+          else if (/^(present|p|positive|pos|detected|tntc|too numerous to count)$/.test(r)) { st = 'above'; bacteria = true; }
+          else if (isFinite(n)) { st = n > 0 ? 'above' : 'within'; if (n > 0) bacteria = true; conv = n + ' per 100 mL'; }
           else st = 'pro';
         } else if (p.type === 'range') {
-          const n = parseFloat(raw);
-          if (!isFinite(n) || n < 0 || n > 14) st = 'nc'; else st = (n < p.lo || n > p.hi) ? 'above' : 'within';
-          if (st === 'above' && n < p.lo) conv = 'below range';
+          const n = num(raw);
+          if (!isFinite(n) || n < 0 || n > 14) st = 'nc'; else st = (n < p.lo || n > p.hi) ? 'out' : 'within';
+          if (st === 'out') conv = n < p.lo ? 'below 6.5' : 'above 8.5';
         } else if (p.type === 'hard') {
-          const n = parseFloat(raw);
+          const n = num(raw);
           if (!isFinite(n)) st = 'nc'; else { const g = u === 'gpg' ? n : n / 17.1; st = 'within'; conv = fmt(g) + ' gpg · ' + fmt(g * 17.1) + ' mg/L'; }
         } else {
-          const n = parseFloat(raw.replace('<',''));
+          const n = num(raw);
           const m = toMgL(n, u);
-          if (raw.startsWith('<')) { st = 'within'; conv = 'below lab reporting limit'; }
+          if (ND.test(raw)) { st = 'within'; conv = 'not detected by the lab'; }
+          else if (raw.startsWith('<') && isFinite(m)) { st = m <= p.lim ? 'within' : 'unit'; conv = m <= p.lim ? 'below the lab’s reporting limit' : 'the lab’s limit is above the reference level; ask for a lower one'; }
           else if (!isFinite(m)) st = 'nc';
           else { st = m > p.lim ? 'above' : 'within'; conv = '= ' + fmt(m) + ' mg/L'; }
         }
       }
-      if (st === 'above') sum.above++; else if (st === 'within') sum.within++; else if (st === 'missing') sum.missing++; else sum.nc++;
+      if (st === 'above' || st === 'out') sum.above++; else if (st === 'within') sum.within++; else if (st === 'missing') sum.missing++; else sum.nc++;
       const kindColor = p.kind.startsWith('Health') ? '#991B1B' : '#64748B';
       return { name: p.name, kind: p.kind, kindColor, units: p.units, v: raw, u, ref: p.ref, note: p.note, status: ST[st][0], sBg: ST[st][1], sFg: ST[st][2], conv,
         setV: (e) => this.setState({ vals: Object.assign({}, this.state.vals, { [p.id]: e.target.value }) }),
@@ -193,7 +231,10 @@ class Component extends DCLogic {
       cityBorder: well ? '#E2E8F0' : '#1F4E5F', cityBg: well ? '#FFFFFF' : '#F0F9FF',
       srcNote: well ? 'Private wells are not regulated under the Safe Drinking Water Act. EPA levels are shown as reference benchmarks; your state may have its own guidance.' : 'Your utility must meet EPA MCLs at the treatment plant. Compare with its annual Consumer Confidence Report; lead and copper often come from household plumbing.',
       pickWell: () => this.setState({ src: 'well' }), pickCity: () => this.setState({ src: 'city' }),
-      loadExample: () => this.setState({ vals: { tc:'Absent', ec:'Absent', no3:'4.2', as:'14', pb:'<1', fe:'0.8', mn:'0.03', ph:'6.2', tds:'340', hd:'15' }, units: { as:'ppb', pb:'ppb', hd:'gpg' } })
+      exLabel: Object.values(s.vals).some(v => String(v || '').trim()) ? 'Clear all values' : 'Show how it works',
+      loadExample: () => Object.values(this.state.vals).some(v => String(v || '').trim()) ? this.setState({ vals: {}, units: { as:'ppb', pb:'ppb', hd:'gpg' }, msg: '', paste: '' }) : this.setState({ vals: { tc:'Absent', ec:'Absent', no3:'4.2', as:'14', pb:'<1', fe:'0.8', mn:'0.03', ph:'6.2', tds:'340', hd:'15' }, units: { as:'ppb', pb:'ppb', hd:'gpg' }, msg: 'These are made-up numbers to show how the table reads. Clear them before you enter your own.' }),
+      paste: s.paste, readMsg: s.msg, setPaste: (e) => this.setState({ paste: e.target.value }), readPaste: () => this.read(this.state.paste),
+      readFile: (e) => { const f = e.target.files && e.target.files[0]; if (!f) return; if (f.size > 500000) return this.setState({ msg: 'That file is too large. Copy the results lines and paste them instead.' }); const r = new FileReader(); r.onload = () => { this.setState({ paste: String(r.result).slice(0, 20000) }); this.read(String(r.result)); }; r.readAsText(f); e.target.value = ''; }
     };
   }
 }

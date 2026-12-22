@@ -43,10 +43,11 @@ class Component extends DCLogic {
     else {
       const sup = R * 60 * h, short = Math.max(0, P - sup), need = short + res, dayCap = R * 1440;
       const sizes = [300, 500, 1000, 1500, 2500, 5000, 10000];
-      const pick = sizes.find(z => z >= need * 1.25) || 'larger than 10,000';
+      const pick = sizes.find(z => z >= need * 1.25);
       const notes = [];
+      if (P > Dd) notes.push({ tone: 'warn', title: 'Check the two water figures.', text: 'The peak use you entered is larger than the whole day’s demand.' });
       if (dayCap < Dd) notes.push({ tone: 'danger', title: 'The well cannot meet daily demand.', text: 'Even pumping 24 hours, recovery supplies less than you use. Storage alone will not fix this — talk to a well professional about yield and conservation.' });
-      r = { ok: true, fields, headLabel: 'Storage needed for the peak', headValue: fmt(need) + ' gal', headSub: 'A tank of about ' + fmt(pick) + ' gal gives roughly 25% margin. Final size depends on pump controls and local practice.',
+      r = { ok: true, fields, headLabel: 'Storage needed for the peak', headValue: need > 0 ? fmt(need) + ' gal' : 'None', headSub: !(need > 0) ? 'The well supplies the whole peak by itself at this recovery rate. Add a reserve if you want water during a power cut.' : (pick ? 'A ' + fmt(pick) + '-gallon tank covers this with at least 25% margin.' : 'With a 25% margin this is above 10,000 gallons, so it needs a custom design.') + ' Final size depends on pump controls and local practice.',
         tiles: [{ label: 'Well supplies during peak', value: fmt(sup) + ' gal' }, { label: 'Peak shortfall', value: fmt(short) + ' gal' }, { label: 'Max daily well supply', value: fmt(dayCap) + ' gal' }],
         steps: ['Supply during peak = ' + R + ' GPM × 60 × ' + h + ' h = ' + fmt(sup) + ' gal', 'Shortfall = max(0, ' + P + ' − ' + fmt(sup) + ') = ' + fmt(short) + ' gal', 'Storage = shortfall + reserve = ' + fmt(need) + ' gal'], notes };
     }

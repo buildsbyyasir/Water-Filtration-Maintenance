@@ -23,9 +23,9 @@ class Component extends DCLogic {
       const recOk = isFinite(c) && c >= a && c <= b && m > 0;
       const pct = recOk ? (b - c) / dd * 100 : null;
       r = { ok: true, fields, headLabel: 'Specific capacity', headValue: sc.toFixed(2) + ' GPM per ft of drawdown', headSub: 'Drawdown ' + fmt(dd) + ' ft after pumping ' + fmt(vol) + ' gal' + (recOk ? ' · ' + fmt(pct) + '% recovered in ' + m + ' min' : ''),
-        tiles: [{ label: 'Drawdown', value: fmt(dd) + ' ft' }, { label: 'Water pumped', value: fmt(vol) + ' gal' }, { label: 'Recovery', value: recOk ? fmt(pct) + '%' : 'enter level' }],
+        tiles: [{ label: 'Drawdown', value: fmt(dd) + ' ft' }, { label: 'Water pumped', value: fmt(vol) + ' gal' }, { label: 'Recovery', value: recOk ? fmt(pct) + '%' : isFinite(c) ? 'check level' : 'enter level' }],
         steps: ['Drawdown = pumping level − static level = ' + fmt(dd) + ' ft', 'Specific capacity = ' + q + ' ÷ ' + fmt(dd) + ' = ' + sc.toFixed(2) + ' GPM/ft', 'Recovery % = (pumping level − level after recovery) ÷ drawdown'],
-        notes: [{ tone: 'warn', title: 'Not a certified yield test.', text: 'Sustainable yield needs a longer, properly measured pumping test by a licensed well professional, following your state’s procedure — often required for home sales or permits.' }] };
+        notes: (isFinite(c) && !recOk ? [{ tone: 'warn', title: 'Check the recovery reading.', text: 'The level after recovery should sit between the static level (' + a + ' ft) and the pumping level (' + b + ' ft), with a recovery time above 0.' }] : []).concat([{ tone: 'warn', title: 'Not a certified yield test.', text: 'Sustainable yield needs a longer, properly measured pumping test by a licensed well professional, following your state’s procedure — often required for home sales or permits.' }]) };
     }
     r.fields = r.fields || fields;
 

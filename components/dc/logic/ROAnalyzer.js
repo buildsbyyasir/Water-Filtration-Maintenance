@@ -9,6 +9,7 @@ class Component extends DCLogic {
     const f = parseFloat(s.feed), p = parseFloat(s.prod), pv = parseFloat(s.pv), cv = parseFloat(s.cv), use = parseFloat(s.use), spec = parseFloat(s.spec);
     let msg = '';
     if (!(f > 0)) msg = 'Feed TDS must be greater than 0.';
+    else if (!(spec >= 0 && spec <= 100) && s.spec !== '') msg = 'Rated rejection is a percentage, from 0 to 100.';
     else if (!(p >= 0)) msg = 'Enter the product water TDS.';
     else if (p >= f) msg = 'Product TDS is equal to or higher than feed TDS — re-check readings, meter calibration and which tap you sampled.';
     else if (!(pv > 0 && cv >= 0)) msg = 'Enter the product and drain volumes collected over the same time.';

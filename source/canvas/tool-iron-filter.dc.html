@@ -37,7 +37,7 @@ class Component extends DCLogic {
     const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
     let r = { ok: false, bad: false };
 
-    const fields = [F('gpm', 'Peak flow', 'GPM'), F('svc', 'Media service rate (data sheet)', 'GPM/ft²'), F('bw', 'Media backwash rate (data sheet)', 'GPM/ft²'), F('well', 'Well pump output', 'GPM'), F('fe', 'Iron', 'mg/L'), F('h2s', 'Hydrogen sulfide', 'mg/L'), F('ph', 'pH', '')];
+    const fields = [F('gpm', 'Peak flow', 'GPM'), F('svc', 'Media service rate (data sheet)', 'GPM/ft²'), F('bw', 'Media backwash rate (data sheet)', 'GPM/ft²'), F('well', 'Well pump output', 'GPM'), F('fe', 'Iron + manganese', 'mg/L', { help: 'From your lab report.' }), F('h2s', 'Hydrogen sulfide', 'mg/L'), F('ph', 'pH', '')];
     const q = n('gpm'), sv = n('svc'), bw = n('bw'), w = n('well');
     if (!(q > 0 && sv > 0 && bw > 0)) r = { bad: true, error: 'Enter peak flow and the service and backwash rates from your media’s data sheet.', fields };
     else {
@@ -49,7 +49,13 @@ class Component extends DCLogic {
         const A = area(d), bwq = A * bw;
         const notes = [];
         if (isFinite(w) && w < bwq) notes.push({ tone: 'danger', title: 'Backwash flow too high for your well.', text: 'The tank needs ' + bwq.toFixed(1) + ' GPM to backwash but the pump supplies ' + w + ' GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.' });
-        notes.push({ tone: 'info', title: 'Check pH:', text: 'each media has a working pH range. Your pH is ' + s.ph + '; confirm it is inside the media’s range.' });
+        if (!isFinite(w)) notes.push({ tone: 'warn', title: 'Add your well pump output.', text: 'Without it, this page cannot tell whether the well can backwash this tank.' });
+        const fe = n('fe'), h2 = n('h2s'), ph = n('ph');
+        if (fe > 15) notes.push({ tone: 'danger', title: 'Iron and manganese ' + s.fe + ' mg/L —', text: 'above the roughly 15 mg/L that Virginia Extension and Connecticut DPH give for oxidizing filters. Ask about oxidation followed by filtration.' });
+        else if (fe > 10) notes.push({ tone: 'warn', title: 'Iron and manganese ' + s.fe + ' mg/L —', text: 'Penn State Extension calls oxidation followed by filtration the most effective option above 10 mg/L combined. Compare it with a single oxidizing filter.' });
+        else if (fe > 0) notes.push({ tone: 'ok', title: 'Iron and manganese ' + s.fe + ' mg/L —', text: 'within the range extension guides give for an oxidizing filter (up to about 15 mg/L combined).' });
+        if (h2 > 0) notes.push({ tone: 'info', title: 'Hydrogen sulfide ' + s.h2s + ' mg/L —', text: 'check that the media’s data sheet lists a limit above this figure; not every iron media is rated for sulfur.' });
+        notes.push({ tone: 'info', title: 'Check pH:', text: isFinite(ph) ? 'your pH is ' + s.ph + '. Confirm it is inside the working range on the media’s data sheet.' : 'each media has a working pH range. Add your test result and compare it with the data sheet.' });
         r = { ok: true, fields, headLabel: 'Minimum tank diameter', headValue: d + '-inch tank', headSub: 'Bed area ' + A.toFixed(2) + ' ft² · service capacity ' + (A * sv).toFixed(1) + ' GPM · backwash ' + bwq.toFixed(1) + ' GPM',
           tiles: [{ label: 'Bed area', value: A.toFixed(2) + ' ft²' }, { label: 'Service capacity', value: (A * sv).toFixed(1) + ' GPM' }, { label: 'Backwash flow needed', value: bwq.toFixed(1) + ' GPM' }], notes,
           steps: ['Area = π × (d ÷ 12)² ÷ 4', 'Smallest tank where area × service rate ≥ peak flow', 'Backwash flow = area × backwash rate; compare with well output'] };

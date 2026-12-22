@@ -66,7 +66,7 @@ T = {
  '/water-filtration/rent-vs-buy-water-softener': 'Water Softener Rental vs Buying: Cost Comparison',
  '/treatment/sediment-filtration': 'Sediment Filters for Well & City Water: Micron Guide',
 }
-US = {'discoloured': 'discolored', 'discolouration': 'discoloration', 'colour': 'color', 'coloured': 'colored', 'colours': 'colors', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'judgement': 'judgment', 'behaviour': 'behavior',
+US = {'enquiries': 'inquiries', 'enquiry': 'inquiry', 'licence': 'license', 'discoloured': 'discolored', 'discolouration': 'discoloration', 'colour': 'color', 'coloured': 'colored', 'colours': 'colors', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'judgement': 'judgment', 'behaviour': 'behavior',
       'organisations': 'organizations', 'mould': 'mold', 'tyre': 'tire', 'programme': 'program', 'labelled': 'labeled'}
 
 

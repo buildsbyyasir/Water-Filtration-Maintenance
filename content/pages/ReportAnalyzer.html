@@ -54,8 +54,8 @@
 
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
 <h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">Water Quality Report Analyzer</h1>
-<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">Enter or upload your lab results. We convert units, compare each value with the matching EPA reference level, and explain what it means and what to test or ask next.</p>
-<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Reference levels last checked December 2026 · Not a medical diagnosis · Does not declare water safe</p>
+<p style="margin: 0; max-width: 780px; font-size: 18px; line-height: 1.6; color: #475569">Type in or paste your lab results. We convert units, compare each value with the matching EPA reference level, and explain what it means and what to test or ask next.</p>
+<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Reference levels checked December 2026 · Not a medical diagnosis · Does not declare water safe</p>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; align-items: stretch">
@@ -73,26 +73,29 @@
 </div>
 </section>
 <section aria-labelledby="up-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px">
-<h2 id="up-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Or upload a report</h2>
-<label for="up" style="flex: 1; min-height: 120px; border: 2px dashed #94A3B8; border-radius: 12px; background: #F8FAFC; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; cursor: pointer">
-<span style="font-size: 15px; font-weight: 700; color: #1F4E5F">Choose a PDF, image or text file</span>
-<span style="font-size: 13px; color: #475569">Values are extracted for you to confirm before any comparison. Files are processed for this session and not used for advertising.</span>
-</label>
-<input id="up" type="file" accept=".pdf,.png,.jpg,.jpeg,.txt,.csv" style="position: absolute; width: 1px; height: 1px; opacity: 0">
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Low-confidence readings are highlighted for you to check against the original report.</p>
+<h2 id="up-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Or paste your report</h2>
+<label style="flex: 1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #334155">Copy the results from your PDF or email and paste them here<textarea rows="5" data-dc-change="3" placeholder="Nitrate (as N)   4.2 mg/L" style="flex: 1; min-height: 120px; padding: 10px 12px; border: 2px dashed #94A3B8; border-radius: 12px; background: #F8FAFC; font: inherit; font-weight: 400; font-size: 14px; resize: vertical"></textarea></label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" data-dc-click="4" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; cursor: pointer">Fill the table</button>
+<label for="up" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; color: #1F4E5F; font-weight: 600; font-size: 14px; cursor: pointer">Open a .txt or .csv file</label>
+<input id="up" type="file" accept=".txt,.csv" data-dc-change="5" style="position: absolute; width: 1px; height: 1px; opacity: 0">
+</div>
+
+<p style="margin: 0; font-size: 12.5px; color: #64748B">The text is read in your browser and never sent to us. Always check the filled values against your original report.</p>
+
 </section>
 </div>
 
 <section aria-labelledby="res-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px">
 <h2 id="res-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">2. Results and comparison</h2>
-<button type="button" data-dc-click="3" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Load sample values</button>
+<button type="button" data-dc-click="6" style="min-height: 40px; padding: 0 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer">Show how it works</button>
 </div>
 <div aria-live="polite" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
-<div style="padding: 12px 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">3</span><span style="font-size: 13px; font-weight: 600">Above reference</span></div>
-<div style="padding: 12px 14px; border-radius: 10px; background: #ECFDF5; color: #065F46"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">6</span><span style="font-size: 13px; font-weight: 600">Within reference</span></div>
+<div style="padding: 12px 14px; border-radius: 10px; background: #FEF2F2; color: #991B1B"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">0</span><span style="font-size: 13px; font-weight: 600">Outside reference</span></div>
+<div style="padding: 12px 14px; border-radius: 10px; background: #ECFDF5; color: #065F46"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">0</span><span style="font-size: 13px; font-weight: 600">Within reference</span></div>
 <div style="padding: 12px 14px; border-radius: 10px; background: #FFFBEB; color: #92400E"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">0</span><span style="font-size: 13px; font-weight: 600">Not comparable</span></div>
-<div style="padding: 12px 14px; border-radius: 10px; background: #F1F5F9; color: #334155"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">1</span><span style="font-size: 13px; font-weight: 600">Missing</span></div>
+<div style="padding: 12px 14px; border-radius: 10px; background: #F1F5F9; color: #334155"><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 24px; font-weight: 700">10</span><span style="font-size: 13px; font-weight: 600">Missing</span></div>
 </div>
 
 <div style="overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 12px">
@@ -109,91 +112,91 @@
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Total coliform<span style="font-size: 11.5px; font-weight: 600; color: #991B1B">Health · indicator</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Total coliform result" value="Absent" data-dc-change="4" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Total coliform unit" data-dc-change="5" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="P/A" selected>P/A</option><option value="CFU/100mL">CFU/100mL</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Total coliform result" value="" data-dc-change="7" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Total coliform unit" data-dc-change="8" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="P/A" selected>P/A</option><option value="CFU/100mL">CFU/100mL</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">Absent</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Indicator that surface water or contamination may be reaching the well.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">E. coli<span style="font-size: 11.5px; font-weight: 600; color: #991B1B">Health · MCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="E. coli result" value="Absent" data-dc-change="6" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="E. coli unit" data-dc-change="7" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="P/A" selected>P/A</option><option value="CFU/100mL">CFU/100mL</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="E. coli result" value="" data-dc-change="9" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="E. coli unit" data-dc-change="10" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="P/A" selected>P/A</option><option value="CFU/100mL">CFU/100mL</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">Absent</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Indicates fecal contamination. Any positive needs immediate action.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Nitrate (as N)<span style="font-size: 11.5px; font-weight: 600; color: #991B1B">Health · MCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Nitrate (as N) result" value="4.2" data-dc-change="8" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Nitrate (as N) unit" data-dc-change="9" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Nitrate (as N) result" value="" data-dc-change="11" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Nitrate (as N) unit" data-dc-change="12" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">10 mg/L</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">= 4.2 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Of particular concern for infants. Sources include fertilizer and septic systems.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Arsenic<span style="font-size: 11.5px; font-weight: 600; color: #991B1B">Health · MCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Arsenic result" value="14" data-dc-change="10" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Arsenic unit" data-dc-change="11" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="ppb" selected>ppb</option><option value="µg/L">µg/L</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Arsenic result" value="" data-dc-change="13" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Arsenic unit" data-dc-change="14" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="ppb" selected>ppb</option><option value="µg/L">µg/L</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">0.010 mg/L (10 ppb)</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #FEF2F2; color: #991B1B">Above reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">= 0.014 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Usually naturally occurring in groundwater. Treatment depends on arsenic form.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Lead<span style="font-size: 11.5px; font-weight: 600; color: #991B1B">Health · action level</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Lead result" value="" data-dc-change="12" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Lead unit" data-dc-change="13" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="ppb" selected>ppb</option><option value="µg/L">µg/L</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Lead result" value="" data-dc-change="15" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Lead unit" data-dc-change="16" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="ppb" selected>ppb</option><option value="µg/L">µg/L</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">0.015 mg/L (15 ppb)*</td>
 <td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
-<td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Usually from plumbing, not the source. *Action level is lowering to 10 ppb under the LCRI — check status.</td>
+<td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Usually from plumbing, not the source. *Drops to 10 ppb on November 1, 2027. No level of lead is known to be safe.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Iron<span style="font-size: 11.5px; font-weight: 600; color: #64748B">Aesthetic · SMCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Iron result" value="0.8" data-dc-change="14" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Iron unit" data-dc-change="15" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Iron result" value="" data-dc-change="17" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Iron unit" data-dc-change="18" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">0.3 mg/L</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #FEF2F2; color: #991B1B">Above reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">= 0.8 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Orange staining and metallic taste.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Manganese<span style="font-size: 11.5px; font-weight: 600; color: #64748B">Aesthetic · SMCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Manganese result" value="0.03" data-dc-change="16" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Manganese unit" data-dc-change="17" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Manganese result" value="" data-dc-change="19" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Manganese unit" data-dc-change="20" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option><option value="ppb">ppb</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">0.05 mg/L</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">= 0.03 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Black staining. EPA also publishes a separate health advisory level.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">pH<span style="font-size: 11.5px; font-weight: 600; color: #64748B">Aesthetic · SMCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="pH result" value="6.2" data-dc-change="18" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="pH unit" data-dc-change="19" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="pH" selected>pH</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="pH result" value="" data-dc-change="21" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="pH unit" data-dc-change="22" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="pH" selected>pH</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">6.5 – 8.5</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #FEF2F2; color: #991B1B">Above reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">below range</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Low pH can corrode plumbing and raise lead and copper.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Total dissolved solids<span style="font-size: 11.5px; font-weight: 600; color: #64748B">Aesthetic · SMCL</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Total dissolved solids result" value="340" data-dc-change="20" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Total dissolved solids unit" data-dc-change="21" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Total dissolved solids result" value="" data-dc-change="23" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Total dissolved solids unit" data-dc-change="24" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="mg/L" selected>mg/L</option><option value="ppm">ppm</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">500 mg/L</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">= 34 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">General mineral content; a TDS meter does not identify which minerals.</td>
 </tr>
 
 <tr>
 <th scope="row" style="text-align: left; padding: 12px 14px; font-weight: 600; vertical-align: top"><span style="display: flex; flex-direction: column; gap: 3px">Hardness<span style="font-size: 11.5px; font-weight: 600; color: #64748B">No federal limit</span></span></th>
-<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Hardness result" value="15" data-dc-change="22" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
-<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Hardness unit" data-dc-change="23" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="gpg" selected>gpg</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
+<td style="padding: 12px 14px; vertical-align: top"><input aria-label="Hardness result" value="" data-dc-change="25" placeholder="—" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px"></td>
+<td style="padding: 12px 14px; vertical-align: top"><select aria-label="Hardness unit" data-dc-change="26" style="width: 100%; height: 38px; padding: 0 6px; border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF"><option value="gpg" selected>gpg</option><option value="mg/L">mg/L</option><option value="ppm">ppm</option></select></td>
 <td style="padding: 12px 14px; vertical-align: top; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #334155">Classification only</td>
-<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #ECFDF5; color: #065F46">Within reference</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B">15 gpg · 257 mg/L</span></td>
+<td style="padding: 12px 14px; vertical-align: top"><span style="display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12.5px; font-weight: 700; background: #F1F5F9; color: #334155">Missing</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #64748B"></span></td>
 <td style="padding: 12px 14px; vertical-align: top; font-size: 13px; line-height: 1.5; color: #475569">Scaling and soap use. 1 gpg = 17.1 mg/L as CaCO₃.</td>
 </tr>
 
@@ -230,7 +233,7 @@
 <section data-wfm-guide="1" aria-labelledby="wg1-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg1-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">How to read a lab report</h2><ul style="margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 1.7; color: #334155"><li>Check units first: mg/L, µg/L, ppm or ppb.</li><li>Note “&lt;” results — the contaminant was below the lab’s reporting limit.</li><li>Nitrate may be reported “as N” or “as NO₃” — they are not the same number.</li><li>Compare with EPA MCLs for health and SMCLs for taste and staining.</li></ul></section>
 <section data-wfm-guide="1" aria-labelledby="wg2-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg2-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">What this tool does not do</h2><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155">It compares your numbers with published federal standards and points you to next steps. It does not diagnose illness or declare your water safe — only a certified lab result interpreted with your health department or a professional can support that decision.</p></section>
 <section data-wfm-guide="1" aria-labelledby="wg3-h" style="padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg3-h" style="margin: 0; font-size: 18px; font-weight: 700; color: #0F172A">Frequently asked questions</h2><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155"><b>What if my result is above the MCL?</b><br>Stop using the water for drinking and cooking, retest with a certified lab, and contact your local health department for advice.</p><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155"><b>Is a result just under the limit okay?</b><br>Limits are regulatory lines, not safety guarantees; consider retesting and how often you drink the water.</p></section>
-<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>Sources:</b> US EPA National Primary Drinking Water Regulations; US EPA Secondary Drinking Water Standards; US EPA Lead and Copper Rule Improvements (action level change when compliance begins — status checked December 2026); CDC private well testing guidance. This tool does not diagnose medical conditions, does not declare water safe and does not replace your laboratory's interpretation or public-health instructions.</p>
+<p style="margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155"><b>Sources:</b> US EPA National Primary Drinking Water Regulations; US EPA Secondary Drinking Water Standards; US EPA Lead and Copper Rule Improvements (lead action level drops from 15 to 10 ppb on November 1, 2027 — checked December 2026); CDC private well testing guidance. This tool does not diagnose medical conditions, does not declare water safe and does not replace your laboratory's interpretation or public-health instructions.</p>
 </main>
 
 

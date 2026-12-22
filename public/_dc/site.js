@@ -36,6 +36,14 @@
           (ok ? 'background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46' : 'background:#FEF2F2;border:1px solid #FECACA;color:#991B1B');
         note.textContent = text;
       };
+      // If the server cannot send, the visitor still gets a way to reach us, with the message already filled in.
+      var byEmail = function () {
+        show(false, 'The form could not send your message just now. Please email us instead: ');
+        var a = document.createElement('a'), to = 'contact@waterfiltrationmaintenance.com';
+        a.href = 'mailto:' + to + '?subject=' + encodeURIComponent('[Website] ' + (data.topic || data._form || 'Message')) + '&body=' + encodeURIComponent(data.message + '\n\nPage: ' + (data.page || data._url));
+        a.textContent = to; a.style.cssText = 'color:inherit;font-weight:700;overflow-wrap:anywhere';
+        note.appendChild(a);
+      };
       var data = {};
       Array.prototype.forEach.call(f.elements, function (el) { if (el.name && el.type !== 'submit') data[el.name] = el.value; });
       if (!data.email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) { show(false, 'Please enter a valid email address so we can reply.'); return; }
@@ -49,9 +57,9 @@
         .then(function (j) {
           if (j && j.ok) { show(true, 'Thank you — your message was sent. We reply by email, usually within 5 business days.'); f.reset(); }
           else if (j && j.error === 'rate_limited') show(false, 'Too many messages in a short time. Please try again in a few minutes.');
-          else show(false, 'Your message could not be sent just now. Please try again shortly.');
+          else byEmail();
         })
-        .catch(function () { show(false, 'Your message could not be sent just now. Please check your connection and try again.'); })
+        .catch(byEmail)
         .then(function () { if (btn) btn.disabled = false; });
     }
   }, true);

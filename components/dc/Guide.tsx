@@ -78,7 +78,7 @@ const A140: Attr[] = [["id", { k: 's', v: "src" }], ["aria-labelledby", { k: 's'
 const A142: Attr[] = [["id", { k: 's', v: "sr-h" }], ["style", { k: 's', v: "margin: 0 0 6px; font-size: 17px; font-weight: 700; color: #0F172A" }]];
 const A144: Attr[] = [["style", { k: 's', v: "margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7" }]];
 const A150: Attr[] = [["style", { k: 's', v: "margin: 8px 0 0; font-size: 13.5px" }]];
-const A152: Attr[] = [["href", { k: 's', v: "Methodology.dc.html" }]];
+const A152: Attr[] = [["href", { k: 's', v: "trust-corrections.dc.html" }]];
 /** Renders Guide with the given props, continuing the page's render context. */
 export function render(props: Scope, ctx: Ctx): ReactNode {
   const s = scopeOf(DEFAULTS, props, Logic);

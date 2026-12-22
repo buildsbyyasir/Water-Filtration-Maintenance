@@ -23,8 +23,8 @@ class Component extends DCLogic {
       let w = ratio <= 2 ? [4, 5] : ratio <= 3 ? [3, 4] : ratio <= 4 ? [2, 3] : [1, 2];
       if (s.disp) w = [Math.max(1, w[0] - 1), Math.max(1, w[1] - 1)];
       const status = y >= w[1] ? ['danger', 'Overdue for a check.', 'Schedule an inspection and likely pumping.'] : y >= w[0] ? ['warn', 'Due for a check.', 'Book an inspection to measure sludge and scum.'] : ['ok', 'Within the suggested window.', 'Keep EPA’s three-year inspection rhythm.'];
-      r = { ok: true, fields, headLabel: 'Suggested review window', headValue: 'every ' + w[0] + '–' + w[1] + ' years', headSub: 'Pump when inspection shows it is needed — that measurement overrides this estimate.',
-        tiles: [{ label: 'People per 1,000 gal', value: fmt(ratio, 1) }, { label: 'Since last pumping', value: y + ' years' }, { label: 'Inspection', value: y >= 3 ? 'due now' : 'in ' + (3 - y) + ' yr' }],
+      r = { ok: true, fields, headLabel: 'Suggested review window', headValue: w[0] === w[1] ? 'every year' : 'every ' + w[0] + '–' + w[1] + ' years', headSub: 'Pump when inspection shows it is needed — that measurement overrides this estimate.',
+        tiles: [{ label: 'People per 1,000 gal', value: fmt(ratio, 1) }, { label: 'Since last pumping', value: fmt(y, 1) + (y === 1 ? ' year' : ' years') }, { label: 'Inspection', value: y >= 3 ? 'due now' : 'in ' + fmt(3 - y, 1) + ' yr' }],
         steps: ['Occupancy ratio = ' + o + ' ÷ (' + g + ' ÷ 1,000) = ' + fmt(ratio, 2), 'Window from ratio, shortened by 1 year with a garbage disposal', 'EPA: inspect at least every 3 years; pump typically every 3–5 years'],
         notes: [{ tone: status[0], title: status[1], text: status[2] }, { tone: 'info', title: 'How pros decide:', text: 'EPA says a tank needs pumping if the scum bottom is within 6 inches of the outlet or the sludge top is within 12 inches of it.' }] };
     }

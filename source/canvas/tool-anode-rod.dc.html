@@ -46,8 +46,8 @@ class Component extends DCLogic {
       if (s.soft) notes.push({ tone: 'info', title: 'Softened water:', text: 'can consume anodes faster. Follow the manufacturer’s inspection interval for softened water if one is given.' });
       if (s.last !== 'recent') notes.push({ tone: 'warn', title: 'Inspection due:', text: 'a depleted anode leaves the steel tank unprotected.' });
       notes.push({ tone: 'info', title: 'Safety:', text: 'turn off power or gas and cold supply, relieve pressure and let water cool before any anode work; anodes are often seized — a plumber may be best.' });
-      r = { ok: true, fields, headLabel: 'Recommendation', headValue: s.smell ? 'Inspect anode — odor fix possible' : (s.last !== 'recent' ? 'Inspect the anode' : 'Keep to the manual’s schedule'), headSub: age > n('war') ? 'Beyond warranty: weigh anode replacement against the heater’s remaining life.' : 'Within warranty: confirm any anode change is permitted.',
-        tiles: [{ label: 'Heater age', value: age + ' yrs' }, { label: 'Warranty', value: s.war + ' yrs' }], notes };
+      r = { ok: true, fields, headLabel: 'Recommendation', headValue: s.smell ? 'Inspect anode — odor fix possible' : (s.last !== 'recent' ? 'Inspect the anode' : 'Keep to the manual’s schedule'), headSub: !isFinite(n('war')) ? 'Add the warranty length from your manual to compare it with the heater’s age.' : age > n('war') ? 'Beyond warranty: weigh anode replacement against the heater’s remaining life.' : 'Within warranty: confirm any anode change is permitted.',
+        tiles: [{ label: 'Heater age', value: age + ' yrs' }, { label: 'Warranty', value: isFinite(n('war')) ? n('war') + ' yrs' : 'not entered' }], notes };
     }
     r.fields = r.fields || fields;
 

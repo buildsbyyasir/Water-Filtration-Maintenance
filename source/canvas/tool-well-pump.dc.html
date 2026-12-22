@@ -37,7 +37,7 @@ class Component extends DCLogic {
     const money = (x) => '$' + Number(x).toLocaleString('en-US', { maximumFractionDigits: 0 });
     let r = { ok: false, bad: false };
 
-    const fields = [F('pwl', 'Pumping water level', 'ft', { help: 'Depth to water while pumping — not total well depth.' }), F('lift', 'Elevation from wellhead to pressure tank', 'ft'), F('fric', 'Friction loss in pipe', 'ft', { help: 'From the head loss calculator (psi × 2.31).' }), F('psi', 'Pressure switch cut-out', 'psi'), F('gpm', 'Required flow', 'GPM')];
+    const fields = [F('pwl', 'Pumping water level', 'ft', { help: 'Depth to water while pumping — not total well depth.' }), F('lift', 'Elevation from wellhead to pressure tank', 'ft', { neg: true, help: 'Negative if the tank sits lower than the wellhead.' }), F('fric', 'Friction loss in pipe', 'ft', { help: 'From the head loss calculator (psi × 2.31).' }), F('psi', 'Pressure switch cut-out', 'psi'), F('gpm', 'Required flow', 'GPM')];
     const a = n('pwl'), b = n('lift'), f = n('fric'), p = n('psi'), q = n('gpm');
     if (!(a >= 0 && f >= 0 && p > 0 && q > 0 && isFinite(b))) r = { bad: true, error: 'Enter a pumping water level, friction loss, cut-out pressure and required flow.', fields };
     else {

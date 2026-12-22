@@ -41,7 +41,7 @@ class Component extends DCLogic {
     const v = (k) => (isFinite(n(k)) ? n(k) : 0);
     const items = [['Drilling', v('depth') * v('drill')], ['Casing', v('casft') * v('cas')], ['Pump & install', v('pump')], ['Pressure tank', v('tank')], ['Trenching', v('trft') * v('tr')], ['Permits', v('permit')], ['Testing', v('test')]];
     const tot = items.reduce((t, [, x]) => t + x, 0);
-    if (!(tot > 0)) r = { bad: true, error: 'Enter prices from your written quotes or local contractors. We do not insert generic national prices.', fields };
+    if (!(tot > 0)) r = { bad: true, wait: true, error: 'Enter prices from your written quotes or local contractors. We do not insert generic national prices.', fields };
     else r = { ok: true, fields, headLabel: 'Itemized estimate', headValue: money(tot), headSub: 'Based only on the rates you entered. Ask each contractor what is excluded.',
       tiles: items.map(([l, x]) => ({ label: l, value: money(x) })), steps: ['Drilling = depth × $/ft; casing = casing ft × $/ft; trenching = ft × $/ft', 'Total = sum of all line items'],
       notes: items.some(([, x]) => x === 0) ? [{ tone: 'info', title: 'Some lines are $0.', text: 'Check whether those items are included elsewhere in the quote or excluded.' }] : [] };

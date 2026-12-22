@@ -22,7 +22,7 @@ input,select,button{font:inherit}
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
 <h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #0F172A">RO Performance &amp; Wastewater Analyzer</h1>
 <p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.6; color: #475569">Check your reverse osmosis system's TDS rejection and recovery ratio from your own meter readings, and compare them with the manufacturer's specification.</p>
-<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Combines tools #14 and #21 · Formula v1.0 · Last verified [date]</p>
+<p style="margin: 0; padding: 6px 14px; border-radius: 999px; background: #EEF2F6; font-size: 13px; color: #334155">Rejection, recovery and drain water in one check · Formula v1.0 · Last verified [date]</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; align-items: start">
 <form onSubmit="{{ noSubmit }}" aria-labelledby="i-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 16px">
@@ -81,6 +81,7 @@ class Component extends DCLogic {
     const f = parseFloat(s.feed), p = parseFloat(s.prod), pv = parseFloat(s.pv), cv = parseFloat(s.cv), use = parseFloat(s.use), spec = parseFloat(s.spec);
     let msg = '';
     if (!(f > 0)) msg = 'Feed TDS must be greater than 0.';
+    else if (!(spec >= 0 && spec <= 100) && s.spec !== '') msg = 'Rated rejection is a percentage, from 0 to 100.';
     else if (!(p >= 0)) msg = 'Enter the product water TDS.';
     else if (p >= f) msg = 'Product TDS is equal to or higher than feed TDS — re-check readings, meter calibration and which tap you sampled.';
     else if (!(pv > 0 && cv >= 0)) msg = 'Enter the product and drain volumes collected over the same time.';

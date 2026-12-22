@@ -73,7 +73,7 @@ input,select,button{font:inherit}
 <div style="padding: 20px; border-radius: 12px; background: #1F4E5F; color: #FFFFFF; display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 13px; font-weight: 600; color: #BAE6FD; text-transform: uppercase; letter-spacing: 0.06em">Capacity needed between regenerations</span>
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 38px; font-weight: 700">{{ r.cap }} grains</span>
-<span style="font-size: 14.5px; color: #E2E8F0">Suggested resin volume: <b style="font-family: 'JetBrains Mono', monospace">{{ r.resinPick }} ft³</b> at {{ r.dose }} lb/ft³ salt — often marketed as a {{ r.nominal }}-grain unit</span>
+<span style="font-size: 14.5px; color: #E2E8F0">Suggested resin volume: <b style="font-family: 'JetBrains Mono', monospace">{{ r.resinPick }} ft³</b> at {{ r.dose }} lb/ft³ salt — often marketed as a {{ r.nominal }} unit</span>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
 <div style="padding: 14px; border: 1px solid #E2E8F0; border-radius: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12.5px; font-weight: 600; color: #475569">Compensated hardness</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: #0F172A">{{ r.comp }} gpg</span></div>
@@ -96,13 +96,13 @@ input,select,button{font:inherit}
 </sc-if>
 <p style="margin: 0; font-size: 13px; line-height: 1.55; color: #475569">Planning estimate only. Final selection should follow the manufacturer's sizing tables, your peak flow rate (GPM) and a certified laboratory hardness result.</p>
 <div style="padding: 18px; border-radius: 12px; border: 1px solid #E2E8F0; background: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #0F172A">Next steps for a {{ r.nominal }}-grain class softener</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #0F172A">Next steps for a {{ r.nominal }} softener</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<a href="BuyingGuide.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px; text-decoration: none">Compare softeners in this range</a>
-<a href="TankDrawdown.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px; text-decoration: none">Check peak flow rate</a>
+<a href="bg-water-softeners.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px; text-decoration: none">Compare softeners in this range</a>
+<a href="tool-peak-flow.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px; text-decoration: none">Check peak flow rate</a>
 <a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; font-size: 14px; text-decoration: none">Get local installation quotes</a>
 </div>
-<p style="margin: 0; font-size: 12.5px; color: #64748B">Disclosure: product and quote links may be affiliate or referral links. Recommendations never depend on them. <a href="Methodology.dc.html">How we make money</a></p>
+<p style="margin: 0; font-size: 12.5px; color: #64748B">Disclosure: product and quote links may be affiliate or referral links. Recommendations never depend on them. <a href="trust-affiliate-disclosure.dc.html">How we make money</a></p>
 </div>
 </section>
 </div>
@@ -145,7 +145,7 @@ input,select,button{font:inherit}
 <li>Does not size for peak flow (GPM), tannins, very high iron, or hydrogen sulfide.</li>
 </ul>
 <p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #475569"><b>Sources to cite on launch:</b> Water Quality Association hardness scale; USGS "Hardness of Water"; resin manufacturer capacity data sheets; softener manufacturer sizing tables. Each source shows its publication date and our last-checked date.</p>
-<p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.55; color: #334155"><b>Editorial status:</b> Written by the WaterFiltrationMaintenance.com editorial team. Formula checked against the published sources listed below. <a href="Methodology.dc.html">Report a correction</a></p>
+<p style="margin: 0; padding: 12px 14px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.55; color: #334155"><b>Editorial status:</b> Written by the WaterFiltrationMaintenance.com editorial team. Formula checked against the published sources listed below. <a href="trust-corrections.dc.html">Report a correction</a></p>
 </section>
 </div>
 <section data-wfm-guide="1" aria-labelledby="wg1-h" style="padding: 26px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px"><h2 id="wg1-h" style="margin: 0; font-size: 20px; font-weight: 700; color: #0F172A">Worked example (our arithmetic)</h2><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #334155">A household of 4 using 75 gallons per person per day with 15 gpg hardness needs to remove 4 × 75 × 15 = 4,500 grains a day. Over 7 days between regenerations that is 31,500 grains — so a softener rated around 32,000 grains at its chosen salt setting would fit. The calculator above runs the same steps with your numbers.</p></section>
@@ -170,6 +170,7 @@ class Component extends DCLogic {
     if (!(people >= 1 && people <= 20 && Number.isInteger(people))) { bad = 'Enter the number of people as a whole number from 1 to 20.'; err.peopleMsg = 'Enter a whole number from 1 to 20.'; err.peopleColor = '#B91C1C'; err.peopleBorder = '#B91C1C'; }
     if (!(hard > 0 && hard <= 120)) { bad = bad || 'Enter a measured hardness greater than 0 (up to 120 gpg).'; err.hardMsg = 'Enter a hardness value greater than 0.'; err.hardColor = '#B91C1C'; err.hardBorder = '#B91C1C'; }
     if (!(gpd >= 20 && gpd <= 200)) bad = bad || 'Gallons per person per day should be between 20 and 200.';
+    if (fe < 0 || mn < 0 || fac < 0) bad = bad || 'Iron, manganese and the compensation factor cannot be below zero.';
     if (!(days >= 2 && days <= 14)) bad = bad || 'Days between regenerations should be between 2 and 14.';
     const perFt3 = dose === 6 ? 20000 : dose === 15 ? 30000 : 25000;
     const fmt = (n) => Math.round(n).toLocaleString('en-US');
@@ -184,7 +185,7 @@ class Component extends DCLogic {
       const pick = sizes.find(z => z >= resinMin) || null;
       r = Object.assign(r, {
         comp: comp.toFixed(1), gal: fmt(gal), daily: fmt(daily), cap: fmt(cap), resinMin: resinMin.toFixed(2),
-        resinPick: pick ? String(pick) : '> 5', nominal: pick ? fmt(pick * 32000) : 'commercial', dose: String(dose),
+        resinPick: pick ? String(pick) : '> 5', nominal: pick ? fmt(pick * 32000) + '-grain' : 'commercial-size', dose: String(dose),
         ironWarn: (fe + mn) > 1,
         s1: 'Hardness ' + hard.toFixed(1) + ' gpg + ' + fac + ' × (' + fe + ' + ' + mn + ') = ' + comp.toFixed(1) + ' gpg',
         s2: people + ' people × ' + gpd + ' gal = ' + fmt(gal) + ' gal/day',

@@ -25,9 +25,11 @@ class Component extends DCLogic {
       const days = Math.max(1, Math.min(14, Math.floor(capDose / daily)));
       const perRegen = ft3 * Number(s.dose), month = perRegen * 30.4 / days, year = month * 12, bags = Math.ceil(year / 40);
       const notes = [];
+      if (capDose / daily < 1) notes.push({ tone: 'danger', title: 'This softener is too small for the load.', text: 'It would use up its capacity in less than a day, so the real salt use would be higher than shown. Check the numbers or size a larger unit.' });
+      else if (capDose / daily < 3) notes.push({ tone: 'warn', title: 'Frequent regeneration.', text: 'At this load it regenerates every ' + days + (days === 1 ? ' day' : ' days') + '. A larger resin tank would regenerate less often.' });
       if (capDose / daily > 14) notes.push({ tone: 'info', title: 'Note:', text: 'At this usage the resin could last more than two weeks; many valves regenerate at least every 7–14 days regardless. Check your valve settings.' });
       r = { ok: true, fields, headLabel: 'Estimated salt use', headValue: fmt(month, 0) + ' lb / month', headSub: fmt(year, 0) + ' lb per year · about ' + bags + ' × 40-lb bags',
-        tiles: [{ label: 'Regenerates every', value: days + ' days' }, { label: 'Salt per regeneration', value: fmt(perRegen, 1) + ' lb' }, { label: 'Daily hardness load', value: fmt(daily) + ' gr' }, { label: 'Annual salt cost', value: price > 0 ? money(bags * price) : 'enter price' }],
+        tiles: [{ label: 'Regenerates every', value: days + (days === 1 ? ' day' : ' days') }, { label: 'Salt per regeneration', value: fmt(perRegen, 1) + ' lb' }, { label: 'Daily hardness load', value: fmt(daily) + ' gr' }, { label: 'Annual salt cost', value: price > 0 ? money(bags * price) : 'enter price' }],
         steps: ['Resin ≈ ' + fmt(cap) + ' ÷ 32,000 = ' + fmt(ft3, 2) + ' ft³', 'Capacity at ' + s.dose + ' lb/ft³ ≈ ' + fmt(capDose) + ' gr', 'Daily load = ' + ppl + ' × ' + gpd + ' × ' + hard + ' = ' + fmt(daily) + ' gr', 'Days between regenerations = ' + days, 'Salt / month = ' + fmt(perRegen, 1) + ' lb × 30.4 ÷ ' + days + ' = ' + fmt(month, 0) + ' lb'], notes };
     }
     r.fields = r.fields || fields;

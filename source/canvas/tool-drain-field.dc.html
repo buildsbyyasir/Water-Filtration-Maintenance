@@ -40,7 +40,7 @@ class Component extends DCLogic {
     const fields = [F('flow', 'Daily design flow', 'gal/day'), F('rate', 'Application (loading) rate from your code', 'gal/day/ft²', { help: 'Look this up for your soil’s percolation result.' }), F('w', 'Trench width', 'ft'), F('perc', 'Percolation test result (for your records)', 'min/inch')];
     const q = n('flow'), a = n('rate'), w = n('w');
     if (!(q > 0 && w > 0)) r = { bad: true, error: 'Enter a daily design flow and trench width.', fields };
-    else if (!(a > 0)) r = { bad: true, error: 'Enter the application rate from your state or local code for your soil’s percolation result. We do not guess loading rates.', fields };
+    else if (!(a > 0)) r = { bad: true, wait: !(a < 0), error: 'Enter the application rate from your state or local code for your soil’s percolation result. We do not guess loading rates.', fields };
     else { const area = q / a; r = { ok: true, fields, headLabel: 'Preliminary absorption area', headValue: fmt(area) + ' ft²', headSub: 'About ' + fmt(area / w) + ' ft of ' + w + '-ft-wide trench, before any code adjustments.',
       tiles: [{ label: 'Trench length', value: fmt(area / w) + ' ft' }, { label: 'Loading rate used', value: a + ' gal/day/ft²' }],
       steps: ['Area = ' + q + ' gal/day ÷ ' + a + ' gal/day/ft² = ' + fmt(area) + ' ft²', 'Trench length = area ÷ width = ' + fmt(area / w) + ' ft'],

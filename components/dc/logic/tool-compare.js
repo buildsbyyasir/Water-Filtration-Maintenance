@@ -18,7 +18,7 @@ class Component extends DCLogic {
     const fields = [F('need', 'Your peak flow requirement', 'GPM', { wide: true, help: 'From the peak flow calculator.' })];
     [1, 2, 3, 4].forEach(i => { fields.push({ type: 'text', label: 'Product ' + i + ' name', value: s['n' + i], onChange: (e) => this.setState({ ['n' + i]: e.target.value }) }); fields.push(F('p' + i, 'Price', '$')); fields.push(F('y' + i, 'Yearly consumables', '$')); fields.push(F('g' + i, 'Rated flow', 'GPM')); });
     const prods = [1, 2, 3, 4].filter(i => (s['n' + i] || '').trim() && isFinite(n('p' + i))).map(i => ({ name: s['n' + i], tco: n('p' + i) + (isFinite(n('y' + i)) ? n('y' + i) : 0) * 5, gpm: n('g' + i) }));
-    if (prods.length < 2) r = { bad: true, error: 'Enter a name and price for at least two products, from manufacturer specifications.', fields };
+    if (prods.length < 2) r = { bad: true, wait: true, error: 'Enter a name and price for at least two products, from manufacturer specifications.', fields };
     else {
       const best = prods.reduce((a, b) => (b.tco < a.tco ? b : a)); const need = n('need');
       r = { ok: true, fields, headLabel: 'Lowest 5-year cost of ownership', headValue: best.name + ' · ' + money(best.tco), headSub: 'Cost is one factor. Check certification scope for your contaminants and that flow meets demand.',

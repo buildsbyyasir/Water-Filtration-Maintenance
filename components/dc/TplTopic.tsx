@@ -102,7 +102,7 @@ const A220: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 16px; font-w
 const A223: Attr[] = [["href", { k: 'e', f: ((s: S) => (s.l.href)) }], ["style", { k: 's', v: "font-size: 14.5px; color: #1F4E5F" }]];
 const A225: Attr[] = [["style", { k: 's', v: "padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 12px" }]];
 const A227: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 16px; font-weight: 700" }]];
-const A229: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }], ["class", { k: 's', v: "wf-btn wf-btn-block" }]];
+const A229: Attr[] = [["href", { k: 'e', f: ((s: S) => (s.p.proHref)) }], ["class", { k: 's', v: "wf-btn wf-btn-block" }]];
 const A231: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 12.5px; line-height: 1.5; color: #64748B" }]];
 /** Renders TplTopic with the given props, continuing the page's render context. */
 export function render(props: Scope, ctx: Ctx): ReactNode {

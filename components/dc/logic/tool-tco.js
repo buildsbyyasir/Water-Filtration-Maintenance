@@ -21,11 +21,12 @@ class Component extends DCLogic {
     if (!(gy > 0)) r = { bad: true, error: 'Enter how many people drink and how much per day.', fields };
     else {
       const o = [['Bottled delivery', (y) => v('bot') * gy * y, v('bot') > 0], ['Filter pitcher', (y) => v('pit') + (v('pg') > 0 ? Math.ceil(gy * y / v('pg')) * v('pf') : 0), v('pit') + v('pf') > 0], ['Under-sink RO', (y) => v('ro') + v('roi') + v('roy') * y, v('ro') > 0], ['Whole-house', (y) => v('wh') + v('whi') + v('why') * y, v('wh') > 0]].filter(x => x[2]);
-      if (o.length < 2) r = { bad: true, error: 'Enter prices for at least two options. Use your local, dated prices — we do not insert market prices.', fields };
-      else { const best = o.reduce((a, b) => (b[1](10) < a[1](10) ? b : a));
+      if (o.length < 2) r = { bad: true, wait: true, error: 'Enter prices for at least two options. Use your local, dated prices — we do not insert market prices.', fields };
+      else { const even = (f) => { for (let m = 1; m <= 120; m++) if (f(m / 12) <= v('bot') * gy * m / 12) return m === 1 ? 'within 1 month' : 'after about ' + m + ' months'; return 'not within 10 years'; };
+        const best = o.reduce((a, b) => (b[1](10) < a[1](10) ? b : a));
         r = { ok: true, fields, headLabel: 'Lowest 10-year cost for drinking water', headValue: best[0] + ' · ' + money(best[1](10)), headSub: fmt(gy) + ' gallons of drinking water per year',
-          tiles: o.map(([l, f]) => ({ label: l + ' — 5 yr / 10 yr', value: money(f(5)) + ' / ' + money(f(10)) })),
-          steps: ['Drinking water per year = people × gal/day × 365 = ' + fmt(gy), 'Bottled = $/gal × gallons × years', 'Pitcher = pitcher + filters needed × filter price', 'RO / whole-house = price + install + yearly × years'],
+          tiles: o.map(([l, f]) => ({ label: l + ' — 5 yr / 10 yr', value: money(f(5)) + ' / ' + money(f(10)) })).concat(v('bot') > 0 ? o.filter(x => x[0] !== 'Bottled delivery').map(([l, f]) => ({ label: l + ' — cheaper than bottled', value: even(f) })) : []),
+          steps: ['Drinking water per year = people × gal/day × 365 = ' + fmt(gy), 'Bottled = $/gal × gallons × years', 'Pitcher = pitcher + filters needed × filter price', 'RO / whole-house = price + install + yearly × years', 'Break-even = first month the option’s running total is at or below bottled water'],
           chart: { kind: 'line', title: 'Cumulative cost over 10 years', unit: '$', labels: [1,2,3,4,5,6,7,8,9,10].map(y => 'Year ' + y), series: o.map(([l, f], i) => ({ name: l, values: [1,2,3,4,5,6,7,8,9,10].map(y => f(y)), color: ['#DC2626', '#E8A33D', '#1F4E5F', '#2E9E6A'][['Bottled delivery','Filter pitcher','Under-sink RO','Whole-house'].indexOf(l)] })), note: 'Each line is your own prices × years. Hover a point for its value.' },
           notes: [{ tone: 'info', title: 'Not like-for-like:', text: 'whole-house systems treat every tap, while the others cover drinking water only, and each removes different contaminants.' }] }; }
     }

@@ -40,7 +40,7 @@ class Component extends DCLogic {
     const fields = [F('buy', 'Purchase price', '$'), F('inst', 'Installation', '$'), F('cart', 'Replacement cartridge set', '$'), F('per', 'Cartridge changes per year', ''), F('maint', 'Other yearly maintenance', '$'), F('gpd', 'Gallons treated per day', 'gal'), F('war', 'Warranty', 'years')];
     const v = (k) => (isFinite(n(k)) ? n(k) : 0);
     const up = v('buy') + v('inst'), yr = v('cart') * v('per') + v('maint'), g = v('gpd');
-    if (!(up + yr > 0 && g > 0)) r = { bad: true, error: 'Enter at least a purchase price or yearly cost, and gallons treated per day.', fields };
+    if (!(up + yr > 0 && g > 0)) r = { bad: true, wait: up + yr === 0, error: 'Enter at least a purchase price or yearly cost, and gallons treated per day.', fields };
     else { const t = (y) => up + yr * y; r = { ok: true, fields, headLabel: '10-year total cost of ownership', headValue: money(t(10)), headSub: fmt(t(10) / (g * 3650) * 100, 2) + '¢ per gallon over 10 years (' + fmt(g * 3650) + ' gal)',
       tiles: [{ label: '1-year TCO', value: money(t(1)) }, { label: '5-year TCO', value: money(t(5)) }, { label: '10-year TCO', value: money(t(10)) }, { label: 'Yearly running cost', value: money(yr) }],
       steps: ['Upfront = purchase + installation = ' + money(up), 'Yearly = cartridges × changes + maintenance = ' + money(yr), 'TCO(n) = upfront + yearly × n', 'Cost per gallon = TCO ÷ (gal/day × 365 × years)'],

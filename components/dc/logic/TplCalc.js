@@ -106,9 +106,14 @@ class Component extends DCLogic {
       [/./, 'i', 'home-water-systems-hero', 'Home water systems: filtration, softening, well equipment and plumbing']
     ];
     const pickFig = (o, title) => { if (o.diagram) return o; const hay = ((o.h1 || '') + ' ' + (o.lead || '') + ' ' + (o.eyebrow || '')).toLowerCase(); const hit = FIG.find(r => r[0].test(hay)); return Object.assign({}, o, { diagram: { title, src: hit[1] === 'd' ? '/diagrams/' + hit[2] + '.svg' : '/images/' + hit[2] + '.webp', alt: hit[3], caption: hit[3] + '.' } }); };
-    const s = pickFig(this.props.calc || { h1: 'Calculator', lead: 'Tool pages pass inputs, results and methodology into this template.', fields: [], ok: false, bad: false, method: [], sources: [], related: [], next: [] }, 'How it works');
+    let s = pickFig(this.props.calc || { h1: 'Calculator', lead: 'Tool pages pass inputs, results and methodology into this template.', fields: [], ok: false, bad: false, method: [], sources: [], related: [], next: [] }, 'How it works');
     const toneMap = { warn: ['#FFFBEB','#E8A33D','#92400E'], danger: ['#FEF2F2','#DC2626','#991B1B'], ok: ['#ECFDF5','#16A34A','#065F46'], info: ['#F0F9FF','#0284C7','#0C4A6E'] };
+    // One rule for every tool: a quantity below zero is never a valid entry unless the field allows it.
+    const isNeg = f => (f.type || 'number') === 'number' && !f.neg && parseFloat(f.value) < 0;
+    const negs = (s.fields || []).filter(isNeg);
+    if (negs.length) s = Object.assign({}, s, { ok: false, bad: true, wait: false, error: negs[0].label + ' cannot be below zero.' });
     const fields = (s.fields || []).map(f => {
+      if (isNeg(f)) f = Object.assign({}, f, { error: 'Enter 0 or more.' });
       const type = f.type || 'number';
       return { label: f.label, unit: f.unit || '', value: f.value, onChange: f.onChange, options: f.options || [], checked: !!f.checked,
         isNum: type === 'number', isText: type === 'text', isDate: type === 'date', isSelect: type === 'select', isCheck: type === 'check',
@@ -121,7 +126,7 @@ class Component extends DCLogic {
       h1: s.h1, lead: s.lead, badge: s.badge || 'Formula v1.0 · Sources cited below · Updated December 2026',
       inTitle: s.inTitle || '1. Enter your details', outTitle: s.outTitle || '2. Your result', fields,
       calcLabel: s.calcLabel || 'Calculate', hasAssume: !!s.assume, assume: s.assume || '',
-      ok: !!s.ok, bad: !!s.bad, error: s.error || '', headLabel: s.headLabel || '', headValue: s.headValue || '', headSub: s.headSub || '',
+      ok: !!s.ok, bad: !!s.bad, error: s.error || '', badRole: s.wait ? 'status' : 'alert', badTitle: s.wait ? 'Your result will show here.' : 'Check your inputs.', badStyle: s.wait ? 'background: #F0F9FF; border-color: #BAE6FD; color: #0C4A6E' : '', headLabel: s.headLabel || '', headValue: s.headValue || '', headSub: s.headSub || '',
       tiles: s.tiles || [], hasTiles: (s.tiles || []).length > 0, steps: s.steps || [], hasSteps: (s.steps || []).length > 0,
       notes: (s.notes || []).map(n => { const t = toneMap[n.tone] || toneMap.warn; return { title: n.title || '', text: n.text, bg: t[0], border: t[1], fg: t[2] }; }),
       limit: s.limit || 'Planning estimate only.',
