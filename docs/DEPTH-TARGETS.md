@@ -657,7 +657,7 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Text: `meta_polish.py` sets 54 clearer descriptions and 6 titles and keeps US spelling. Breadcrumbs on 18 problem pages show the page name.
 
 ## Calculator and tool check (Dec 22, 2026)
-- All 33 tools tested in a browser: 60 worked cases compared with separately computed answers, plus 751 odd inputs (blank, zero, negative, very large). No NaN, Infinity or script errors.
+- All 31 interactive tools tested in a browser: 60 worked cases compared with separately computed answers, plus 751 odd inputs (blank, zero, negative, very large). No NaN, Infinity or script errors.
 - Fixed: report analyzer unit display (340 mg/L showed as 34), thousands commas, "<" results above the limit; septic planner now uses a yearly inspection for pumped, aerobic and mound systems (EPA); oversize septic and storage tanks no longer show NaN; undersized softeners are flagged; whole-house filter interval uses 82 gal/person/day (EPA WaterSense).
 - Report analyzer reads pasted text or .txt/.csv in the browser; My Water Records saves to the visitor's browser and exports CSV and .ics.
 - Wrongly aimed links on /learn, /research, /maintenance, /problems/no-water-from-well and the troubleshooting assistant now open the page they name.
