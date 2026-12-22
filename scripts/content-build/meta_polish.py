@@ -62,9 +62,22 @@ T = {
  '/costs/well-pump-replacement-cost': 'Well Pump Replacement Cost: Published Price Ranges',
  '/maintenance/outdoor-faucets-hose-bibs': 'Outdoor Faucet (Spigot) Repair & Frost-Free Hose Bibbs',
  '/problems/reverse-osmosis-problems': 'Reverse Osmosis Problems: Symptoms, Repair & Fixes',
- '/problems/water-softener-problems': 'Water Softener Problems & Repair: When to Call',
+ '/problems/water-softener-problems': 'Water Softener Problems: Causes, Checks & Fixes',
+ '/well-water/low-yield-well-solutions': 'Low-Yield Well Solutions: Storage Tanks & Booster Pumps',
+ '/maintenance/water-heater-size-guide': 'Water Heater Size Guide: First-Hour Rating by Household',
+ '/water-filtration/refrigerator-water-filter-by-brand': 'Refrigerator Water Filter by Brand: Find the Right Number',
  '/water-filtration/rent-vs-buy-water-softener': 'Water Softener Rental vs Buying: Cost Comparison',
  '/treatment/sediment-filtration': 'Sediment Filters for Well & City Water: Micron Guide',
+}
+_L = 'Semrush US — All Keywords Final (2,230), supplied by owner'
+K = {  # url: (main keyword, volume, KD). Two pages must not chase the same phrase. None = not in the supplied keyword list
+ '/well-water/low-yield-well-solutions': ('low yield well', None, None),
+ '/maintenance/water-heater-size-guide': ('40 gallon hot water heater', 3600, 24),
+ '/water-filtration/faucet-mount-water-filters': ('water faucet filter', 1000, 29),
+ '/water-quality/arsenic-in-water': ('arsenic in well water', None, None),
+ '/problems/water-softener-problems': ('water softener problems', None, None),
+ '/water-filtration/refrigerator-water-filter-by-brand': ('refrigerator water filter', 12100, 6),
+ '/reviews': ('water filter buying guide', None, None),
 }
 US = {'enquiries': 'inquiries', 'enquiry': 'inquiry', 'licence': 'license', 'discoloured': 'discolored', 'discolouration': 'discoloration', 'colour': 'color', 'coloured': 'colored', 'colours': 'colors', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'judgement': 'judgment', 'behaviour': 'behavior',
       'organisations': 'organizations', 'mould': 'mold', 'tyre': 'tire', 'programme': 'program', 'labelled': 'labeled'}
@@ -84,6 +97,9 @@ def main():
             assert len(T[u]) <= 62
             m['meta_title'] = T[u]
             seen.add(u)
+        if u in K:
+            m['primary_keyword'], m['volume'], m['kd'] = K[u]
+            m['metric_source'] = _L if K[u][1] else 'not in supplied files — unverified'
     assert seen == set(D) | set(T), (set(D) | set(T)) - seen
     rx = re.compile(r'\b(' + '|'.join(sorted(US, key=len, reverse=True)) + r')\b', re.I)
 

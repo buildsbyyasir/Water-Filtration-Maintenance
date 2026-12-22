@@ -674,3 +674,10 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - `MORE` entries now accept `faq_drop` to remove questions that repeat another one on the page.
 - Facts on the 25 pages added earlier the same day were checked against sources: water heater circuit (NEC 422.13), state arsenic limits, FDA daily values, fluoride notice (40 CFR 141.208), school lead sampling, Red Lion pump figures.
 - Time-sensitive, recheck: PFAS proposals (not final in early Dec 2026), Berkey case (Sept 18, 2026 ruling), chromium decision due Aug 1, 2027.
+
+## Next 30 short pages deepened, highest-search keywords first (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b36.py`, `zzmore_b37.py`. One new diagram per page: `scripts/diagrams/specs_b09.py`.
+- Counted words went from about 560-690 to about 1,020-1,230 per page.
+- `meta_polish.py` has a new `K` table: seven pages that shared a main keyword with another page now have their own. `None` volume means the phrase is not in the owner's keyword list.
+- Recheck later: HUD property standards draft (well and septic distances), state rules on second safety devices in septic risers.
+- About 132 topic pages are still under 700 counted words.

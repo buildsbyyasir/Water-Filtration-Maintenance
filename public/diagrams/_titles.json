@@ -1606,5 +1606,125 @@
  "kdf-backwash-flow-comparison": {
   "title": "Backwash flow needed in a 10-inch tank",
   "subtitle": ""
+ },
+ "home-filter-by-household": {
+  "title": "Where to start, by household",
+  "subtitle": ""
+ },
+ "free-water-test-red-flags": {
+  "title": "At the kitchen table: should you wait?",
+  "subtitle": ""
+ },
+ "softener-repair-decision": {
+  "title": "My softener is not softening",
+  "subtitle": ""
+ },
+ "softener-size-by-people-and-hardness": {
+  "title": "Grains to remove in a week",
+  "subtitle": ""
+ },
+ "under-sink-filter-fit-check": {
+  "title": "Measure these five before you buy",
+  "subtitle": ""
+ },
+ "hardness-drop-test-steps": {
+  "title": "Drop test, step by step",
+  "subtitle": ""
+ },
+ "tds-meter-factor-comparison": {
+  "title": "One glass of water, three readings",
+  "subtitle": ""
+ },
+ "storage-tank-days-of-supply": {
+  "title": "How many days will it last?",
+  "subtitle": ""
+ },
+ "shower-filter-expectations": {
+  "title": "What to expect from a shower filter",
+  "subtitle": ""
+ },
+ "portable-filter-by-trip": {
+  "title": "Which filter for which trip?",
+  "subtitle": ""
+ },
+ "rv-water-pressure-scale": {
+  "title": "RV water pressure (psi)",
+  "subtitle": ""
+ },
+ "carbon-contact-time-examples": {
+  "title": "How long does water stay in the carbon?",
+  "subtitle": ""
+ },
+ "pitcher-or-another-filter": {
+  "title": "Is a pitcher enough?",
+  "subtitle": ""
+ },
+ "three-well-water-layouts": {
+  "title": "Three wells, three answers",
+  "subtitle": ""
+ },
+ "hard-soft-room-by-room": {
+  "title": "Hard or soft: who wins where?",
+  "subtitle": ""
+ },
+ "septic-riser-two-barriers": {
+  "title": "Two barriers in a septic riser",
+  "subtitle": ""
+ },
+ "ro-tank-size-and-refill": {
+  "title": "Hours to refill 3 gallons",
+  "subtitle": ""
+ },
+ "rainwater-system-levels": {
+  "title": "Three levels of rainwater collection",
+  "subtitle": ""
+ },
+ "basement-pump-out-time": {
+  "title": "How long will the pump need?",
+  "subtitle": ""
+ },
+ "softener-salt-per-year-by-efficiency": {
+  "title": "Pounds of salt in a year",
+  "subtitle": ""
+ },
+ "septic-inspection-timeline": {
+  "title": "From offer to closing",
+  "subtitle": ""
+ },
+ "rainwater-drinking-treatment-options": {
+  "title": "From roof to glass: two options",
+  "subtitle": ""
+ },
+ "toilet-base-leak-decision": {
+  "title": "Water around the toilet: where from?",
+  "subtitle": ""
+ },
+ "tap-water-safety-scorecard": {
+  "title": "City water: a ten-minute check",
+  "subtitle": ""
+ },
+ "find-the-cleanout-steps": {
+  "title": "How to find your sewer cleanout",
+  "subtitle": ""
+ },
+ "countertop-filter-chooser": {
+  "title": "Which countertop filter?",
+  "subtitle": ""
+ },
+ "sink-clog-decision": {
+  "title": "Where is the clog?",
+  "subtitle": ""
+ },
+ "tankless-ro-tds-creep": {
+  "title": "The first glass reads higher",
+  "subtitle": ""
+ },
+ "inline-filter-fridge-decision": {
+  "title": "Does my refrigerator need an inline filter?",
+  "subtitle": ""
+ },
+ "hard-water-options-results": {
+  "title": "What will each option change?",
+  "subtitle": ""
  }
 }

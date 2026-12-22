@@ -550,6 +550,26 @@
   "caption": "Ten minutes a year for city water. A lab kit a year for a well."
  },
  {
+  "page": "soft-best-water-softener.dc.html",
+  "url": "/water-filtration/best-water-softener",
+  "after": "Size by numbers, not by “people”",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-size-by-people-and-hardness",
+  "alt": "Table of grains needed per week for two, four and six people at 10, 15, 20 and 25 grains per gallon",
+  "caption": "Our arithmetic: people × 75 gallons × hardness × 7 days. Add about 5 grains of hardness for each 1 ppm of iron."
+ },
+ {
+  "page": "soft-repair-cost.dc.html",
+  "url": "/water-filtration/water-softener-repair",
+  "after": "Diagnose it in fifteen minutes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-repair-decision",
+  "alt": "Decision chart for a softener that is not softening: bypass, salt bridge, clock, water level, manual regeneration",
+  "caption": "Work through it before you pay for a visit."
+ },
+ {
   "page": "bg-water-softeners.dc.html",
   "url": "/products/water-softeners",
   "after": "How a water softener works",
@@ -790,6 +810,16 @@
   "brief": "Real-looking photo lineup on a neutral background: pitcher, faucet filter, under-sink canister, RO unit, big blue whole-house housing. No brand names or logos."
  },
  {
+  "page": "filt-point-of-use-types.dc.html",
+  "url": "/water-filtration/best-water-filtration-system-for-home",
+  "after": "Match the system to the home",
+  "filled": true,
+  "kind": "diagram",
+  "name": "home-filter-by-household",
+  "alt": "Cards matching renters, city homes, older homes, private wells and large families with a starting filter setup",
+  "caption": "Starting points only. Your water test can change any of them."
+ },
+ {
   "page": "bg-septic-components.dc.html",
   "url": "/products/septic-components",
   "after": "The parts and what they do",
@@ -848,6 +878,16 @@
   "name": "homeowner-comparing-water-softener-quotes",
   "alt": "Homeowner at a kitchen table comparing two printed water softener quotes with a test report",
   "brief": "Real-looking photo: two printed quotes and a lab report on a table, a hand with a pen highlighting lines. No company names or logos."
+ },
+ {
+  "page": "filt-choose-company.dc.html",
+  "url": "/water-filtration/choosing-a-water-treatment-company",
+  "after": "What the free water test can and cannot show",
+  "filled": true,
+  "kind": "diagram",
+  "name": "free-water-test-red-flags",
+  "alt": "Decision chart for a free in-home water test: lab result, precipitation trick, pressure, certified model, written price",
+  "caption": "If you answer yes to any of these, take a day before you decide."
  },
  {
   "page": "sep-emergency-pumping.dc.html",
@@ -1230,6 +1270,16 @@
   "brief": "Real-looking photo: open cabinet with a twin-canister under-sink filter, braided supply lines, small chrome faucet on counter above. No logos."
  },
  {
+  "page": "filt-under-sink-carbon.dc.html",
+  "url": "/water-filtration/under-sink-water-filters",
+  "after": "Will it fit your cabinet?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "under-sink-filter-fit-check",
+  "alt": "Cards listing what to measure before buying an under-sink filter: height, valve thread, faucet, power, shut-off",
+  "caption": "Five minutes with a tape measure prevents most returns."
+ },
+ {
   "page": "wq-test-kits-vs-labs.dc.html",
   "url": "/water-quality/water-test-kits-vs-lab-testing",
   "after": "Which test for which question",
@@ -1310,6 +1360,16 @@
   "brief": "Real-looking photo: small sample vial, reagent dropper bottle and color change from pink to blue; kitchen counter. No brand."
  },
  {
+  "page": "wq-hardness-test-kits.dc.html",
+  "url": "/water-quality/water-hardness-test-kit",
+  "after": "How to run a drop test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hardness-drop-test-steps",
+  "alt": "Steps for a titration drop kit: rinse, fill, add buffer, add indicator, count drops, repeat",
+  "caption": "Count aloud. Losing count is the most common mistake."
+ },
+ {
   "page": "well-pressure-switch.dc.html",
   "url": "/well-water/pressure-switch-settings",
   "after": "Common settings",
@@ -1348,6 +1408,16 @@
   "name": "tds-meter-testing-glass-of-water",
   "alt": "Pen-style TDS meter measuring a glass of tap water",
   "brief": "Real-looking close-up: digital pen TDS meter dipped in a clear glass of water, display visible but no brand."
+ },
+ {
+  "page": "wq-tds.dc.html",
+  "url": "/water-quality/total-dissolved-solids",
+  "after": "Why two meters never agree",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tds-meter-factor-comparison",
+  "alt": "Bars showing the same water at 500 microsiemens reading 250, 300 and 350 on meters using factors of 0.5, 0.6 and 0.7",
+  "caption": "One glass of water, three readings. The factor is in the manual."
  },
  {
   "page": "wq-aquifers.dc.html",
@@ -1490,6 +1560,16 @@
   "brief": "Real-looking photo: chrome or white inline filter on a shower arm, tiled wall, water off. No brand marks."
  },
  {
+  "page": "filt-shower-filters.dc.html",
+  "url": "/water-filtration/shower-filters",
+  "after": "Will it help your skin or hair?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-filter-expectations",
+  "alt": "Table of what a shower filter can and cannot be expected to do",
+  "caption": "What to expect, claim by claim."
+ },
+ {
   "page": "filt-portable.dc.html",
   "url": "/water-filtration/portable-water-filters",
   "after": "Types compared",
@@ -1510,6 +1590,16 @@
   "brief": "Real-looking outdoor photo: hanging dirty-water bag, inline hollow-fiber filter, clean reservoir below; forest backdrop. No logos."
  },
  {
+  "page": "filt-portable.dc.html",
+  "url": "/water-filtration/portable-water-filters",
+  "after": "Pick by trip",
+  "filled": true,
+  "kind": "diagram",
+  "name": "portable-filter-by-trip",
+  "alt": "Cards matching day hikes, group camps, foreign travel, floods and freezing trips with a type of portable filter",
+  "caption": "Match the filter to the water and the people, not to the brand."
+ },
+ {
   "page": "well-storage-tanks.dc.html",
   "url": "/well-water/water-storage-tanks",
   "after": "Sizing",
@@ -1528,6 +1618,16 @@
   "name": "potable-water-storage-tank-booster-pump",
   "alt": "White potable water storage tank with booster pump and pressure tank in a utility room",
   "brief": "Real-looking photo: large poly tank, booster pump, pressure tank, labeled pipes. No logos."
+ },
+ {
+  "page": "well-storage-tanks.dc.html",
+  "url": "/well-water/water-storage-tanks",
+  "after": "How long will a tank last you?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "storage-tank-days-of-supply",
+  "alt": "Bars showing days of supply for a family of four from 500, 1,000, 1,500 and 2,500 gallon tanks at 240 gallons a day",
+  "caption": "A family of four at 60 gallons each per day (our arithmetic)."
  },
  {
   "page": "filt-treatment-train.dc.html",
@@ -1570,6 +1670,16 @@
   "brief": "Real-looking outdoor photo: campground spigot with brass regulator, blue inline filter, white hose to RV. No brand names."
  },
  {
+  "page": "filt-rv.dc.html",
+  "url": "/water-filtration/rv-water-filters",
+  "after": "Set the pressure before the filter",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rv-water-pressure-scale",
+  "alt": "Color scale of water pressure for RVs: under 40 weak, 40 to 55 comfortable, 55 to 60 near the limit, over 60 risk",
+  "caption": "Fit the regulator at the campground spigot, so it protects the hose and filter too."
+ },
+ {
   "page": "home-retention-detention-ponds.dc.html",
   "url": "/maintenance/retention-vs-detention-ponds",
   "after": "If one is near your home",
@@ -1608,6 +1718,16 @@
   "name": "granular-activated-carbon-vs-carbon-block-cartridge",
   "alt": "Granular activated carbon in a dish beside a carbon block filter cartridge",
   "brief": "Real-looking studio photo: black carbon granules in a glass dish next to a cylindrical carbon block. No brand."
+ },
+ {
+  "page": "tr-activated-carbon.dc.html",
+  "url": "/treatment/activated-carbon-filtration",
+  "after": "Contact time, with numbers",
+  "filled": true,
+  "kind": "diagram",
+  "name": "carbon-contact-time-examples",
+  "alt": "Formula for empty bed contact time and examples for a 1.5 cubic foot home tank at 3, 5 and 10 gallons per minute",
+  "caption": "Same tank, three flows. Our arithmetic, with 7.48 gallons in a cubic foot."
  },
  {
   "page": "home-sump-pumps.dc.html",
@@ -1690,6 +1810,16 @@
   "brief": "Real-looking photo: generic filter pitcher in a fridge door, filled with water. No brand."
  },
  {
+  "page": "filt-pitcher-filters.dc.html",
+  "url": "/water-filtration/water-filter-pitchers",
+  "after": "Is a pitcher right for you?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pitcher-or-another-filter",
+  "alt": "Decision chart for choosing a pitcher filter or another type: contaminants, household size, faucet, refrigerator space",
+  "caption": "A pitcher is a good first filter. It is not the last word for every home."
+ },
+ {
   "page": "wq-hard-vs-soft.dc.html",
   "url": "/water-quality/hard-water-vs-soft-water",
   "after": "Hardness levels",
@@ -1708,6 +1838,16 @@
   "name": "hard-water-scale-on-faucet-and-showerhead",
   "alt": "White mineral scale crusted on a faucet aerator and showerhead from hard water",
   "brief": "Real-looking macro photo: chalky white deposits on chrome faucet and showerhead nozzles. No brand."
+ },
+ {
+  "page": "wq-hard-vs-soft.dc.html",
+  "url": "/water-quality/hard-water-vs-soft-water",
+  "after": "Side by side, room by room",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hard-soft-room-by-room",
+  "alt": "Table comparing hard and soft water in the shower, laundry, kitchen, water heater, garden and coffee",
+  "caption": "Soft water wins indoors, hard water in the garden."
  },
  {
   "page": "sep-risers-lids.dc.html",
@@ -1730,6 +1870,16 @@
   "brief": "Real-looking photo: two round green lids with screw fasteners at lawn level. No logos."
  },
  {
+  "page": "sep-risers-lids.dc.html",
+  "url": "/septic/septic-tank-risers-and-lids",
+  "after": "The second barrier under the lid",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-riser-two-barriers",
+  "alt": "Cross-section of a septic tank riser with a screwed outer lid and a safety screen below it",
+  "caption": "Two barriers: the lid you see and the screen you do not."
+ },
+ {
   "page": "bg-well-water-filtration.dc.html",
   "url": "/water-filtration/well-water-filtration-systems",
   "after": "Treatment by problem",
@@ -1748,6 +1898,16 @@
   "name": "well-water-filtration-system-uv-softener-basement",
   "alt": "Well water filtration system in a basement: sediment filter, softener and UV unit near the pressure tank",
   "brief": "Real-looking photo: pressure tank, sediment housing, softener + brine tank, UV chamber on wall. No logos."
+ },
+ {
+  "page": "bg-well-water-filtration.dc.html",
+  "url": "/water-filtration/well-water-filtration-systems",
+  "after": "Three real-world layouts",
+  "filled": true,
+  "kind": "diagram",
+  "name": "three-well-water-layouts",
+  "alt": "Three treatment trains for wells: hard with some iron, sulfur smell with bacteria, clear water with nitrate",
+  "caption": "Each home got only the stages its lab report called for."
  },
  {
   "page": "home-dry-wells.dc.html",
@@ -1870,6 +2030,16 @@
   "brief": "Real-looking photo: open sink cabinet with RO housings, tank, tubing neatly routed. No brand marks."
  },
  {
+  "page": "filt-under-sink-ro.dc.html",
+  "url": "/water-filtration/under-sink-reverse-osmosis",
+  "after": "How much water do you really need from it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ro-tank-size-and-refill",
+  "alt": "Bars showing hours to refill a 3 gallon tank with membranes making 12, 25, 50 and 75 gallons a day",
+  "caption": "Our arithmetic: 3 gallons ÷ gallons per day × 24 hours."
+ },
+ {
   "page": "tr-ion-exchange-softening.dc.html",
   "url": "/treatment/water-softening-ion-exchange",
   "after": "Ion exchange step by step",
@@ -1908,6 +2078,16 @@
   "name": "submersible-utility-pump-draining-window-well",
   "alt": "Small submersible utility pump draining water from a window well through a garden hose",
   "brief": "Real-looking photo: compact pump in shallow water with hose leading away. No logos."
+ },
+ {
+  "page": "home-portable-water-pumps.dc.html",
+  "url": "/maintenance/portable-and-small-water-pumps",
+  "after": "How long will it take?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "basement-pump-out-time",
+  "alt": "Formula for gallons of water on a floor with hours to pump out at 10, 20 and 40 gallons a minute",
+  "caption": "Example: a 1,000 square foot basement with 6 inches of water."
  },
  {
   "page": "soft-portable.dc.html",
@@ -1960,6 +2140,16 @@
   "brief": "Real-looking close-up of a generic softener control head with LCD screen. No brand."
  },
  {
+  "page": "soft-high-efficiency.dc.html",
+  "url": "/water-filtration/high-efficiency-water-softeners",
+  "after": "What efficiency saves in salt",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-salt-per-year-by-efficiency",
+  "alt": "Bars showing pounds of salt a year at 2,000, 3,350, 4,000 and 4,800 grains per pound",
+  "caption": "Our arithmetic for 350 gallons a day at 15 grains per gallon."
+ },
+ {
   "page": "filt-rainwater-harvesting.dc.html",
   "url": "/water-filtration/rainwater-harvesting-systems",
   "after": "System parts",
@@ -1978,6 +2168,16 @@
   "name": "rain-barrel-downspout-first-flush-diverter",
   "alt": "Rain barrel connected to a downspout with a first-flush diverter and screened lid",
   "brief": "Real-looking photo: dark rain barrel on stand by a house, diverter pipe, mesh lid. No logos."
+ },
+ {
+  "page": "filt-rainwater-harvesting.dc.html",
+  "url": "/water-filtration/rainwater-harvesting-systems",
+  "after": "Barrel, big tank or whole-house system?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rainwater-system-levels",
+  "alt": "Cards comparing a rain barrel, a garden tank and a whole-house rainwater system by size, parts, permits and effort",
+  "caption": "Start small. A barrel teaches you how your roof behaves."
  },
  {
   "page": "bg-pressure-tanks.dc.html",
@@ -2120,6 +2320,16 @@
   "brief": "Real-looking photo: clear measuring tube held above an open riser, inspector from outside the tank. No logos, face not visible."
  },
  {
+  "page": "sep-home-buying.dc.html",
+  "url": "/septic/septic-inspection-home-buying",
+  "after": "Distances your lender may check",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-inspection-timeline",
+  "alt": "Steps in a home purchase for the septic inspection: offer, records, inspection, results, repair or credit, closing",
+  "caption": "Book early. Good inspectors are busy in spring and summer."
+ },
+ {
   "page": "filt-countertop.dc.html",
   "url": "/water-filtration/countertop-water-filters",
   "after": "Types compared",
@@ -2138,6 +2348,16 @@
   "name": "countertop-gravity-water-filter-kitchen",
   "alt": "Countertop gravity water filter dispenser on a kitchen counter",
   "brief": "Real-looking photo: stainless or clear gravity filter with spigot, glass below. No brand."
+ },
+ {
+  "page": "filt-countertop.dc.html",
+  "url": "/water-filtration/countertop-water-filters",
+  "after": "Which kind suits your kitchen?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "countertop-filter-chooser",
+  "alt": "Decision chart for countertop filters: pull-down faucet, lead or taste, nitrate, no counter space",
+  "caption": "The faucet you have decides half of it."
  },
  {
   "page": "wq-tap-water-safety.dc.html",
@@ -2160,6 +2380,16 @@
   "brief": "Real-looking photo: clear glass under running faucet, bright kitchen. No brand."
  },
  {
+  "page": "wq-tap-water-safety.dc.html",
+  "url": "/water-quality/is-tap-water-safe",
+  "after": "What the national record shows",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tap-water-safety-scorecard",
+  "alt": "Checklist for city water: yearly report, violations, service line, home age, notices",
+  "caption": "Ten minutes with your utility’s website answers most of it."
+ },
+ {
   "page": "filt-rainwater.dc.html",
   "url": "/water-filtration/rainwater-filtration",
   "after": "Treatment train for household use",
@@ -2178,6 +2408,16 @@
   "name": "rainwater-cistern-pump-filters-uv",
   "alt": "Rainwater cistern system with pump, filter housings and UV unit",
   "brief": "Real-looking photo: shed wall with pump, two filter housings, UV chamber; tank outside. No logos."
+ },
+ {
+  "page": "filt-rainwater.dc.html",
+  "url": "/water-filtration/rainwater-filtration",
+  "after": "Two treatment recipes from Texas",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rainwater-drinking-treatment-options",
+  "alt": "Two side-by-side treatment trains for drinking rainwater based on Texas guidance",
+  "caption": "Both start with a clean roof and a first-flush diverter."
  },
  {
   "page": "filt-tankless-ro.dc.html",
@@ -2200,6 +2440,16 @@
   "brief": "Real-looking photo: slim box-shaped RO unit in cabinet, power cord, tubing. No brand marks."
  },
  {
+  "page": "filt-tankless-ro.dc.html",
+  "url": "/water-filtration/tankless-reverse-osmosis",
+  "after": "The first glass of the day",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-ro-tds-creep",
+  "alt": "Bars showing an example of TDS readings after a tankless RO system has been idle: first cup, after 10 seconds, after 30 seconds, steady",
+  "caption": "These numbers illustrate the pattern and are not from a test. Yours will differ."
+ },
+ {
   "page": "home-unclog-sink.dc.html",
   "url": "/maintenance/unclog-a-sink-septic-safe",
   "after": "Step by step",
@@ -2220,6 +2470,16 @@
   "brief": "Real-looking photo: hands loosening a white PVC slip nut, bucket below, tools nearby. No faces, no logos."
  },
  {
+  "page": "home-unclog-sink.dc.html",
+  "url": "/maintenance/unclog-a-sink-septic-safe",
+  "after": "What kind of clog is it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sink-clog-decision",
+  "alt": "Decision chart for a clogged sink: both bowls, disposal hum, dishwasher backup, other drains slow",
+  "caption": "Ten seconds of looking saves an hour of plunging."
+ },
+ {
   "page": "home-toilet-flange.dc.html",
   "url": "/maintenance/toilet-flanges",
   "after": "Flange types",
@@ -2238,6 +2498,16 @@
   "name": "toilet-flange-with-closet-bolts-floor",
   "alt": "Toilet flange with closet bolts set in a bathroom floor after the toilet is removed",
   "brief": "Real-looking photo: PVC flange with brass bolts on tile floor, rag nearby. No logos."
+ },
+ {
+  "page": "home-toilet-flange.dc.html",
+  "url": "/maintenance/toilet-flanges",
+  "after": "Is it really the flange?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-base-leak-decision",
+  "alt": "Decision chart for water around a toilet: condensation, supply line, tank bolts, wax ring, broken flange",
+  "caption": "Dry the floor, then put colored toilet paper around the base and wait."
  },
  {
   "page": "home-high-efficiency-water-heaters.dc.html",
@@ -2278,6 +2548,16 @@
   "name": "outdoor-sewer-cleanout-cap-yard",
   "alt": "Outdoor sewer cleanout with white PVC cap near a house foundation",
   "brief": "Real-looking photo: PVC riser with threaded cap in mulch bed by foundation. No logos."
+ },
+ {
+  "page": "home-cleanouts.dc.html",
+  "url": "/maintenance/plumbing-cleanouts",
+  "after": "Find yours before you need it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "find-the-cleanout-steps",
+  "alt": "Steps to find a sewer cleanout: outside wall, line to the street, basement, records, plumber with a camera",
+  "caption": "Do this on a dry Saturday, not during a backup."
  },
  {
   "page": "sep-how-it-works.dc.html",
@@ -2368,6 +2648,16 @@
   "name": "inline-water-filter-refrigerator-line",
   "alt": "Inline water filter installed on a refrigerator water supply line behind the fridge",
   "brief": "Real-looking photo: white cylindrical inline filter with tubing clipped to wall. No brand."
+ },
+ {
+  "page": "filt-inline.dc.html",
+  "url": "/water-filtration/inline-water-filters",
+  "after": "Choosing one for a refrigerator",
+  "filled": true,
+  "kind": "diagram",
+  "name": "inline-filter-fridge-decision",
+  "alt": "Decision chart for adding an inline filter to a refrigerator: built-in filter, pressure, lead concern, space behind the fridge",
+  "caption": "If the refrigerator already filters well, a second filter rarely helps."
  },
  {
   "page": "filt-faucet-mount.dc.html",
@@ -2498,6 +2788,16 @@
   "name": "water-softener-and-brine-tank-utility-room",
   "alt": "Water softener and brine tank installed in a utility room",
   "brief": "Real-looking photo: single resin tank and brine tank on concrete floor with plumbing. No brand."
+ },
+ {
+  "page": "filt-hard-water-treatment.dc.html",
+  "url": "/water-filtration/how-to-treat-hard-water",
+  "after": "What each option changes in your home",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hard-water-options-results",
+  "alt": "Table showing whether a softener, salt-free conditioner, RO tap and descaling fix scale, spots, soap and drinking water",
+  "caption": "Decide which of these four you really want to fix."
  },
  {
   "page": "sep-alternative-systems.dc.html",
@@ -6208,6 +6508,16 @@
   "name": "water-softener-sizing-hardness-test-and-calculator",
   "alt": "Hardness test strip, notepad and calculator for sizing a water softener",
   "brief": "Real-looking photo: strip, notes with “gpg” and calculator on counter. No brand."
+ },
+ {
+  "page": "soft-best-water-softener.dc.html",
+  "url": "/water-filtration/best-water-softener",
+  "after": "Size by numbers, not by “people”",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-size-by-people-and-hardness",
+  "alt": "Table of grains needed per week for two, four and six people at 10, 15, 20 and 25 grains per gallon",
+  "caption": "Our arithmetic: people × 75 gallons × hardness × 7 days. Add about 5 grains of hardness for each 1 ppm of iron."
  },
  {
   "page": "state-alabama.dc.html",
