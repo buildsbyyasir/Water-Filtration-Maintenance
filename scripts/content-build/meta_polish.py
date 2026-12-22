@@ -66,7 +66,7 @@ T = {
  '/water-filtration/rent-vs-buy-water-softener': 'Water Softener Rental vs Buying: Cost Comparison',
  '/treatment/sediment-filtration': 'Sediment Filters for Well & City Water: Micron Guide',
 }
-US = {'colour': 'color', 'coloured': 'colored', 'colours': 'colors', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'judgement': 'judgment', 'behaviour': 'behavior',
+US = {'discoloured': 'discolored', 'discolouration': 'discoloration', 'colour': 'color', 'coloured': 'colored', 'colours': 'colors', 'neighbours': 'neighbors', 'neighbour': 'neighbor', 'judgement': 'judgment', 'behaviour': 'behavior',
       'organisations': 'organizations', 'mould': 'mold', 'tyre': 'tire', 'programme': 'program', 'labelled': 'labeled'}
 
 
@@ -85,12 +85,16 @@ def main():
             m['meta_title'] = T[u]
             seen.add(u)
     assert seen == set(D) | set(T), (set(D) | set(T)) - seen
-    json.dump(man, open(p, 'w'), ensure_ascii=False, indent=1)
     rx = re.compile(r'\b(' + '|'.join(sorted(US, key=len, reverse=True)) + r')\b', re.I)
 
     def fix(m):
         w = US[m[1].lower()]
         return w.capitalize() if m[1][0].isupper() else w
+    for m in man.values():  # titles, headings and descriptions too
+        for k in ('meta_title', 'meta_description', 'h1'):
+            if m.get(k):
+                m[k] = rx.sub(fix, m[k])
+    json.dump(man, open(p, 'w'), ensure_ascii=False, indent=1)
     n = 0
     for f in glob.glob(os.path.join(ROOT, 'source', 'canvas', '*.dc.html')):
         s = open(f, encoding='utf-8').read()
