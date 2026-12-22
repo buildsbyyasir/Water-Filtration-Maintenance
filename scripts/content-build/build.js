@@ -211,7 +211,7 @@ const seenCss = new Set();
 for (const h of helmetAll.keys()) for (const m of h.matchAll(/<style>([\s\S]*?)<\/style>/g)) {
   const block = m[1].trim(); if (!seenCss.has(block)) { seenCss.add(block); css += block + '\n'; }
 }
-fs.writeFileSync(path.join(OUT, 'app', 'globals.css'), '/* Generated from the canvas components by sitebuild/build.js */\n' + css);
+fs.writeFileSync(path.join(OUT, 'app', 'globals.css'), '/* Generated from the canvas components by sitebuild/build.js */\n' + css + fs.readFileSync(path.join(__dirname, 'src', 'phone-tables.css'), 'utf8'));
 fs.copyFileSync(path.join(__dirname, 'src', 'site.js'), path.join(OUT, 'public', '_dc', 'site.js'));
 fs.writeFileSync(path.join(OUT, 'content', 'manifest.json'), JSON.stringify(out));
 // public assets

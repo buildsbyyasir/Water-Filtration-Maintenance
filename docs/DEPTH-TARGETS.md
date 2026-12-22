@@ -688,3 +688,8 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - `gen_pages.py` now keeps one answer per question (the newest) and `faq_drop` also removes questions added by earlier files. This removed repeated questions on 23 older pages; countertop reverse osmosis had one 16 times.
 - About 102 topic pages are still under 700 counted words.
 - Recheck later: Consumer Confidence Report rule from Jan 1, 2027; insurance add-on prices (checked Dec 22, 2026).
+
+## Tables on phones (Dec 22, 2026)
+- `scripts/content-build/src/phone-tables.css` is added to `app/globals.css` by `build.js`. Do not edit globals.css by hand; the build rewrites it.
+- Only screens up to 640 px: tables with 2 or 3 columns fit the screen. Tables with 4 or more columns still scroll and show a shadow at the hidden edge.
+- Checked: 1,171 tables with 2-3 columns; 4 still scroll at 390 px because of long web addresses or model numbers. Desktop screenshots unchanged.

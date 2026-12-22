@@ -1,0 +1,13 @@
+/* Phones: tables with 2 or 3 columns fit the screen; wider ones still scroll and show a shadow at the hidden edge */
+@media (max-width:640px){
+table:not(:has(tr>:nth-child(4))){min-width:0!important}
+table:not(:has(tr>:nth-child(4))) :is(th,td){padding:10px 9px!important;font-family:inherit!important;overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:9 4 4}
+table:not(:has(tr>:nth-child(4))) td>span[style*="border-radius"]{display:inline-block;hyphens:manual}
+table:has(tr>:nth-child(3)):not(:has(tr>:nth-child(4))){font-size:13px!important}
+table:has(tr>:nth-child(3)):not(:has(tr>:nth-child(4))) :is(th,td){padding:9px 7px!important}
+div:has(>table){background:linear-gradient(90deg,#fff 40%,rgba(255,255,255,0)) left/36px 100% no-repeat local,linear-gradient(270deg,#fff 40%,rgba(255,255,255,0)) right/36px 100% no-repeat local,linear-gradient(90deg,rgba(15,34,51,.16),rgba(15,34,51,0)) left/12px 100% no-repeat scroll,linear-gradient(270deg,rgba(15,34,51,.16),rgba(15,34,51,0)) right/12px 100% no-repeat scroll,#fff!important}
+}
+@media (max-width:380px){
+table:has(tr>:nth-child(3)):not(:has(tr>:nth-child(4))){font-size:12.5px!important}
+table:has(tr>:nth-child(3)):not(:has(tr>:nth-child(4))) :is(th,td){padding:9px 5px!important}
+}
