@@ -3870,6 +3870,16 @@
   "brief": "Real-looking photo: sterile bottles, cooler, form on counter. No lab name."
  },
  {
+  "page": "wq-find-lab.dc.html",
+  "url": "/water-quality/find-a-certified-water-testing-lab",
+  "after": "What a test costs: real examples",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-test-fee-examples",
+  "alt": "Bars showing published fees for single well water tests at one Minnesota county health department",
+  "caption": "Fees published by one county. Yours will differ, but the pattern is similar."
+ },
+ {
   "page": "sep-distribution-box.dc.html",
   "url": "/septic/septic-distribution-box",
   "after": "What a professional does",
@@ -4010,6 +4020,16 @@
   "brief": "Real-looking close-up: aluminum or plastic cap bolted to steel casing, conduit entering. No brand."
  },
  {
+  "page": "well-cap-wellhead.dc.html",
+  "url": "/well-water/well-cap-and-wellhead-protection",
+  "after": "Measure before you order a cap",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-cap-measure-and-choose",
+  "alt": "Table of outside diameters of common well casings and what else to check when buying a well cap",
+  "caption": "Caps are sold by the outside of the casing, not by the name on it."
+ },
+ {
   "page": "tr-sediment-filtration.dc.html",
   "url": "/treatment/sediment-filtration",
   "after": "Sizing tips",
@@ -4058,6 +4078,16 @@
   "name": "soggy-lawn-over-failing-septic-field",
   "alt": "Soggy lawn with standing water and lush grass over a failing septic drain field",
   "brief": "Real-looking photo: wet patch in backyard lawn, darker green stripes. No people."
+ },
+ {
+  "page": "sep-drain-field-failure.dc.html",
+  "url": "/septic/drain-field-failure",
+  "after": "Is it really the field?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drain-field-or-something-else",
+  "alt": "Decision chart separating a drain field failure from a clogged filter, pipe, pump or distribution box",
+  "caption": "Cheap causes first. Many “failed” fields are something else."
  },
  {
   "page": "filt-cartridge-replacement.dc.html",
@@ -4130,6 +4160,16 @@
   "brief": "Real-looking photo: tall mineral tank with control head and drain line. No brand."
  },
  {
+  "page": "filt-birm.dc.html",
+  "url": "/water-filtration/birm-filter-media",
+  "after": "Will Birm work on your water?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "birm-suitability-decision",
+  "alt": "Decision chart for Birm media: sulfur smell, pH, iron bacteria, oil and backwash flow",
+  "caption": "One “yes” is enough to choose another media or add a step first."
+ },
+ {
   "page": "home-recirculation-pumps.dc.html",
   "url": "/maintenance/hot-water-recirculation-pumps",
   "after": "Install types",
@@ -4150,6 +4190,16 @@
   "brief": "Real-looking photo: small circulator pump with timer on copper pipe above tank heater. No brand."
  },
  {
+  "page": "home-recirculation-pumps.dc.html",
+  "url": "/maintenance/hot-water-recirculation-pumps",
+  "after": "How much water do you waste now?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hot-water-wait-calculator",
+  "alt": "Table of gallons and seconds of waiting for hot water by pipe size and length",
+  "caption": "Our arithmetic at 2 gallons a minute. Real waits are longer, because the pipe itself must warm up."
+ },
+ {
   "page": "sep-rv-septic.dc.html",
   "url": "/septic/rv-septic-systems",
   "after": "Long-term RV living",
@@ -4168,6 +4218,16 @@
   "name": "rv-at-dump-station-sewer-hose",
   "alt": "RV connected to a dump station with a sewer hose",
   "brief": "Real-looking photo: RV side, gray sewer hose to ground inlet, rinse hose labeled non-potable. No people faces."
+ },
+ {
+  "page": "sep-rv-septic.dc.html",
+  "url": "/septic/rv-septic-systems",
+  "after": "How much waste is one tank?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rv-tank-vs-septic-day",
+  "alt": "Bars comparing gallons from an RV black tank, a gray tank and a day of water use in a home",
+  "caption": "Our arithmetic with round tank sizes. Look up your own in the RV manual."
  },
  {
   "page": "home-water-heater-brands.dc.html",
@@ -4208,6 +4268,16 @@
   "name": "shallow-well-jet-pump-pump-house",
   "alt": "Shallow well jet pump with pressure tank in a small pump house",
   "brief": "Real-looking photo: cast iron jet pump on concrete, pipe, small tank. No brand."
+ },
+ {
+  "page": "well-submersible-vs-jet.dc.html",
+  "url": "/well-water/submersible-vs-jet-pumps",
+  "after": "Why 25 feet is the wall",
+  "filled": true,
+  "kind": "diagram",
+  "name": "jet-or-submersible-decision",
+  "alt": "Decision chart choosing a shallow-well jet, deep-well jet or submersible pump by water depth, casing size and access",
+  "caption": "Measure to the water while pumping, not when it is at rest."
  },
  {
   "page": "filt-kdf.dc.html",
@@ -4260,6 +4330,16 @@
   "brief": "Real-looking photo: gray switch with cover on, gauge reading low. No brand."
  },
  {
+  "page": "well-pump-restart.dc.html",
+  "url": "/well-water/well-pump-lifespan-and-restart",
+  "after": "After the power comes back",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-pump-restart-steps",
+  "alt": "Steps to restart a well pump after a power cut, with a stop point if pressure does not build",
+  "caption": "One reset, one try. Then call."
+ },
+ {
   "page": "filt-ro-membranes-tanks.dc.html",
   "url": "/water-filtration/ro-membrane-and-tank-replacement",
   "after": "Sanitize",
@@ -4280,6 +4360,16 @@
   "brief": "Real-looking photo: hands sliding membrane element into housing, towel below. No brand."
  },
  {
+  "page": "filt-ro-membranes-tanks.dc.html",
+  "url": "/water-filtration/ro-membrane-and-tank-replacement",
+  "after": "Clean, adjust or replace?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ro-membrane-or-tank-decision",
+  "alt": "Decision chart showing whether RO trouble is caused by filters, the membrane, the storage tank or the shut-off valve",
+  "caption": "Two quick checks, TDS and tank weight, sort out most cases."
+ },
+ {
   "page": "well-contractor.dc.html",
   "url": "/well-water/choosing-a-well-contractor",
   "after": "Records to keep",
@@ -4298,6 +4388,16 @@
   "name": "water-well-drilling-rig-residential",
   "alt": "Water well drilling rig set up in a residential yard",
   "brief": "Real-looking photo: truck-mounted drilling rig with mast raised, pipe rack. No company names, no faces."
+ },
+ {
+  "page": "well-contractor.dc.html",
+  "url": "/well-water/choosing-a-well-contractor",
+  "after": "Get ready before you call",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-quote-comparison",
+  "alt": "Table for comparing three well drilling quotes line by line",
+  "caption": "Copy these lines and fill them in for each company."
  },
  {
   "page": "brand-frigidaire-puresource.dc.html",
@@ -4358,6 +4458,16 @@
   "name": "lead-service-line-at-water-meter",
   "alt": "Dull gray lead service pipe entering a home next to the water meter",
   "brief": "Real-looking photo: soft gray pipe with bulb-shaped joint at basement meter. No brand."
+ },
+ {
+  "page": "wq-lead.dc.html",
+  "url": "/water-quality/lead-in-water",
+  "after": "Is your service line lead? A two-minute check",
+  "filled": true,
+  "kind": "diagram",
+  "name": "service-line-scratch-test",
+  "alt": "Decision chart for identifying a water service line with a magnet and a coin: lead, galvanized steel, copper or plastic",
+  "caption": "Look at the pipe where it enters the house, before the meter or main valve."
  },
  {
   "page": "filt-acid-neutralizer.dc.html",
@@ -4430,6 +4540,16 @@
   "brief": "Real-looking photo: pipe from ground with steady water flow into a channel. No people."
  },
  {
+  "page": "well-artesian.dc.html",
+  "url": "/well-water/artesian-wells",
+  "after": "Think of a full garden hose",
+  "filled": true,
+  "kind": "diagram",
+  "name": "artesian-or-flowing-well",
+  "alt": "Decision chart distinguishing a water-table well, an artesian well and a flowing artesian well",
+  "caption": "Every flowing well is artesian, but not every artesian well flows."
+ },
+ {
   "page": "sep-permits-diy.dc.html",
   "url": "/septic/septic-permits-and-diy-installation",
   "after": "Permit process",
@@ -4448,6 +4568,16 @@
   "name": "septic-installation-excavator-site",
   "alt": "Excavator digging for a new septic system on a residential lot",
   "brief": "Real-looking photo: mini excavator, open trench, tank on site. No logos, no faces."
+ },
+ {
+  "page": "sep-permits-diy.dc.html",
+  "url": "/septic/septic-permits-and-diy-installation",
+  "after": "Should you do it yourself?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "diy-septic-go-or-no-go",
+  "alt": "Decision chart for homeowners considering a DIY septic system: law, soil, pump, machine, helpers",
+  "caption": "One “no” in the first two rows ends the idea."
  },
  {
   "page": "sep-effluent-filter.dc.html",
@@ -4470,6 +4600,16 @@
   "brief": "Real-looking photo: gloved hands holding a slotted filter above a riser, hose spray. No faces."
  },
  {
+  "page": "sep-effluent-filter.dc.html",
+  "url": "/septic/two-compartment-tanks-and-effluent-filters",
+  "after": "How the filter saves the field",
+  "filled": true,
+  "kind": "diagram",
+  "name": "effluent-filter-clog-reasons",
+  "alt": "Table of reasons an effluent filter clogs early and what each one points to",
+  "caption": "A filter that clogs early is a message, not a fault."
+ },
+ {
   "page": "soft-parts.dc.html",
   "url": "/water-filtration/water-softener-parts",
   "after": "",
@@ -4488,6 +4628,16 @@
   "name": "water-softener-control-valve-parts-kit",
   "alt": "Water softener control valve seal and spacer kit laid out on a workbench",
   "brief": "Real-looking photo: piston, seals, spacers and O-rings beside a valve body. No brand."
+ },
+ {
+  "page": "soft-parts.dc.html",
+  "url": "/water-filtration/water-softener-parts",
+  "after": "Name the valve first, then the part",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-part-finder",
+  "alt": "Decision chart that leads from a symptom to a water softener part: no brine draw, constant drain, no display, resin beads, overflow",
+  "caption": "One symptom, one likely part. Check it before you order."
  },
  {
   "page": "wq-microbiology.dc.html",
@@ -4510,6 +4660,16 @@
   "brief": "Real-looking photo: small sterile bottle under faucet, gloved hand. No lab name."
  },
  {
+  "page": "wq-microbiology.dc.html",
+  "url": "/water-quality/water-microbiology-basics",
+  "after": "A positive test: the first week",
+  "filled": true,
+  "kind": "diagram",
+  "name": "positive-bacteria-test-week",
+  "alt": "Steps for the first week after a positive well bacteria test: stop, boil, inspect, disinfect, flush, retest",
+  "caption": "Do not skip the inspection. Chlorine cannot repair a cracked cap."
+ },
+ {
   "page": "home-yard-storm-drains.dc.html",
   "url": "/maintenance/yard-and-storm-drains",
   "after": "Call a professional when",
@@ -4528,6 +4688,16 @@
   "name": "yard-catch-basin-grate-cleaning",
   "alt": "Cleaning leaves from a yard catch basin grate",
   "brief": "Real-looking photo: square plastic grate lifted, debris basket, lawn. No people faces."
+ },
+ {
+  "page": "home-yard-storm-drains.dc.html",
+  "url": "/maintenance/yard-and-storm-drains",
+  "after": "How much rain must it carry?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "roof-runoff-flow-chart",
+  "alt": "Table of gallons a minute from different roof sizes at one, two and four inches of rain an hour",
+  "caption": "Our arithmetic: 1 inch of rain on 1,000 square feet is about 623 gallons."
  },
  {
   "page": "filt-pfas.dc.html",
@@ -4550,6 +4720,16 @@
   "brief": "Real-looking photo: RO system with clear housings and tank. No brand."
  },
  {
+  "page": "filt-pfas.dc.html",
+  "url": "/water-filtration/pfas-filters",
+  "after": "How small is 4 parts per trillion?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pfas-filter-choice",
+  "alt": "Decision chart for choosing a PFAS filter: test result, whole house or tap, waste water, budget",
+  "caption": "Drinking and cooking water come first."
+ },
+ {
   "page": "sep-types-of-systems.dc.html",
   "url": "/septic/types-of-septic-systems",
   "after": "Septic tank types",
@@ -4568,6 +4748,16 @@
   "name": "septic-mound-system-raised-lawn",
   "alt": "Septic mound system as a raised grassy berm in a back yard",
   "brief": "Real-looking photo: long grassy mound with inspection pipes. No people."
+ },
+ {
+  "page": "sep-types-of-systems.dc.html",
+  "url": "/septic/types-of-septic-systems",
+  "after": "Read your lot like a designer",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-type-by-soil-and-space",
+  "alt": "Table matching soil depth, groundwater, space, slope and climate with common septic system types",
+  "caption": "A soil test and the county decide. This table shows why they decide as they do."
  },
  {
   "page": "sep-find-tank.dc.html",
@@ -4590,6 +4780,16 @@
   "brief": "Real-looking photo: T-handle probe in grass, flag markers. No faces."
  },
  {
+  "page": "sep-find-tank.dc.html",
+  "url": "/septic/how-to-find-your-septic-tank",
+  "after": "Start with paper, not with a shovel",
+  "filled": true,
+  "kind": "diagram",
+  "name": "find-septic-tank-order",
+  "alt": "Steps to find a septic tank in order of effort: records, neighbors, house pipe, yard signs, locator, digging",
+  "caption": "Most tanks are found at step one or two."
+ },
+ {
   "page": "home-tankless-water-heaters.dc.html",
   "url": "/maintenance/tankless-water-heaters",
   "after": "Descaling",
@@ -4610,6 +4810,16 @@
   "brief": "Real-looking photo: white tankless unit on wall, service valves with hose ports below. No brand."
  },
  {
+  "page": "home-tankless-water-heaters.dc.html",
+  "url": "/maintenance/tankless-water-heaters",
+  "after": "Do the winter math",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-winter-flow",
+  "alt": "Table of temperature rise and electric power needed for 2, 4 and 6 gallons a minute in cold, mild and warm climates",
+  "caption": "Our arithmetic: gallons a minute × degrees of rise × 0.1465 = kilowatts."
+ },
+ {
   "page": "sep-lifespan.dc.html",
   "url": "/septic/how-long-does-a-septic-system-last",
   "after": "Planning a replacement",
@@ -4628,6 +4838,16 @@
   "name": "well-kept-septic-lids-and-lawn",
   "alt": "Septic riser lids in a well-kept lawn with no trees or traffic over the drain field",
   "brief": "Real-looking photo: two green lids in neat grass, open space beyond. No people."
+ },
+ {
+  "page": "sep-lifespan.dc.html",
+  "url": "/septic/how-long-does-a-septic-system-last",
+  "after": "Guess the remaining years by part",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-age-health-check",
+  "alt": "Color scale of septic system age with what to check at under 10, 10 to 20, 20 to 30 and over 30 years",
+  "caption": "Age opens the question. An inspection answers it."
  },
  {
   "page": "brand-ispring.dc.html",
@@ -4720,6 +4940,16 @@
   "brief": "Real-looking photo: milky water in clear glass beside faucet. No brand."
  },
  {
+  "page": "prob-cloudy-water.dc.html",
+  "url": "/problems/cloudy-water",
+  "after": "Three glasses tell the story",
+  "filled": true,
+  "kind": "diagram",
+  "name": "cloudy-water-three-glass-test",
+  "alt": "Decision chart comparing a cold glass, a hot glass and an outside tap to locate the cause of cloudy water",
+  "caption": "Same time, same light, three clear glasses."
+ },
+ {
   "page": "filt-brine-tank.dc.html",
   "url": "/water-filtration/brine-tank-maintenance",
   "after": "Prevention",
@@ -4738,6 +4968,16 @@
   "name": "breaking-salt-bridge-brine-tank-broom-handle",
   "alt": "Breaking a salt bridge in a water softener brine tank with a broom handle",
   "brief": "Real-looking photo: wooden handle pushing into crusted salt in open tank. No brand."
+ },
+ {
+  "page": "filt-brine-tank.dc.html",
+  "url": "/water-filtration/brine-tank-maintenance",
+  "after": "How much water should be in there?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "brine-tank-water-level-decision",
+  "alt": "Decision chart for the water level in a brine tank: dry, normal, half full, overflowing",
+  "caption": "Take the lid off just before and just after a regeneration."
  },
  {
   "page": "filt-sand-filters.dc.html",
@@ -4778,6 +5018,16 @@
   "name": "iron-test-strip-orange-water-sample",
   "alt": "Iron test strip next to a cup of slightly orange well water",
   "brief": "Real-looking photo: strip with color pads beside cup and chart. No brand."
+ },
+ {
+  "page": "wq-test-iron.dc.html",
+  "url": "/water-quality/how-to-test-iron-in-water",
+  "after": "Two glasses and a night: a free first test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "iron-glass-test-timeline",
+  "alt": "Steps of a free iron test: fill two clear glasses, watch at once, after an hour, and next morning",
+  "caption": "It tells you the type of iron. A kit or lab tells you how much."
  },
  {
   "page": "wq-purified-vs-tap.dc.html",
@@ -4840,6 +5090,16 @@
   "brief": "Real-looking photo: compact pump unit on main line with unions and valves. No brand."
  },
  {
+  "page": "home-booster-pumps.dc.html",
+  "url": "/maintenance/water-pressure-booster-pumps",
+  "after": "Test before you spend",
+  "filled": true,
+  "kind": "diagram",
+  "name": "booster-pump-needed-decision",
+  "alt": "Decision chart for low water pressure at home: static gauge reading, flow drop, filters, valve, height, before buying a booster pump",
+  "caption": "A booster cures low pressure. It cannot cure a blocked pipe."
+ },
+ {
   "page": "wq-test-chlorine.dc.html",
   "url": "/water-quality/how-to-test-chlorine-in-water",
   "after": "Steps (DPD kit)",
@@ -4858,6 +5118,16 @@
   "name": "dpd-chlorine-test-kit-pink-sample",
   "alt": "DPD chlorine test kit with a pink water sample in a comparator",
   "brief": "Real-looking photo: small vial with pink tint and color comparator. No brand."
+ },
+ {
+  "page": "wq-test-chlorine.dc.html",
+  "url": "/water-quality/how-to-test-chlorine-in-water",
+  "after": "Pick the right test for the question",
+  "filled": true,
+  "kind": "diagram",
+  "name": "chlorine-test-by-purpose",
+  "alt": "Table matching purpose with free or total chlorine test and what result to look for",
+  "caption": "Decide what you want to know, then buy the kit."
  },
  {
   "page": "soft-service.dc.html",
@@ -4898,6 +5168,16 @@
   "name": "septic-aerator-compressor-housing-yard",
   "alt": "Septic aerator compressor housing beside aerobic unit lids in a yard",
   "brief": "Real-looking photo: small vented compressor box on ground, lids nearby. No logos."
+ },
+ {
+  "page": "sep-aerators.dc.html",
+  "url": "/septic/septic-aerators-and-aerobic-units",
+  "after": "Is the air pump dead? Check from outside",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aerator-alarm-decision",
+  "alt": "Decision chart for a septic aerator alarm: power, breaker, sound, air filter, smell, high water",
+  "caption": "Everything here can be done without opening a lid."
  },
  {
   "page": "well-records-lookup.dc.html",
@@ -4958,6 +5238,16 @@
   "name": "upflush-toilet-basement-bathroom",
   "alt": "Upflush toilet with macerating unit behind it in a basement bathroom",
   "brief": "Real-looking photo: toilet with box behind, small discharge pipe up the wall. No brand."
+ },
+ {
+  "page": "home-basement-toilet-pumps.dc.html",
+  "url": "/maintenance/basement-toilet-and-laundry-pumps",
+  "after": "Up and across: will it reach?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "upflush-or-ejector-decision",
+  "alt": "Decision chart choosing gravity, macerating toilet, gray water pump or ejector pit for a basement bathroom",
+  "caption": "If gravity can do the job, let it. It never breaks down."
  },
  {
   "page": "prob-yellow-water.dc.html",
@@ -5088,6 +5378,16 @@
   "name": "two-water-filter-pitchers-side-by-side",
   "alt": "Two water filter pitchers side by side on a kitchen counter",
   "brief": "Real-looking photo: two generic pitchers, one filled. No brand."
+ },
+ {
+  "page": "brand-brita-vs-pur.dc.html",
+  "url": "/products/brands/brita-vs-pur",
+  "after": "Compare two boxes in the store",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pitcher-cost-per-gallon-method",
+  "alt": "Formula for cost per gallon and a table with sample prices for 40, 100 and 120 gallon cartridges",
+  "caption": "Sample prices to show the method. Use the price on your shelf."
  },
  {
   "page": "wq-tannins.dc.html",

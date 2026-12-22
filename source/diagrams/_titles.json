@@ -1846,5 +1846,125 @@
  "raindrop-to-tap-paths": {
   "title": "Two paths to your tap",
   "subtitle": ""
+ },
+ "water-test-fee-examples": {
+  "title": "One county’s fees for well tests",
+  "subtitle": ""
+ },
+ "well-cap-measure-and-choose": {
+  "title": "Casing name and real outside size",
+  "subtitle": ""
+ },
+ "well-quote-comparison": {
+  "title": "Compare three quotes, line by line",
+  "subtitle": ""
+ },
+ "rv-tank-vs-septic-day": {
+  "title": "One dump compared with one day at home",
+  "subtitle": ""
+ },
+ "birm-suitability-decision": {
+  "title": "Will Birm work here?",
+  "subtitle": ""
+ },
+ "service-line-scratch-test": {
+  "title": "What is my service line made of?",
+  "subtitle": ""
+ },
+ "drain-field-or-something-else": {
+  "title": "Is it really the drain field?",
+  "subtitle": ""
+ },
+ "well-pump-restart-steps": {
+  "title": "Restart after a power cut",
+  "subtitle": ""
+ },
+ "ro-membrane-or-tank-decision": {
+  "title": "Membrane, tank or something else?",
+  "subtitle": ""
+ },
+ "hot-water-wait-calculator": {
+  "title": "Cold water sitting in the pipe",
+  "subtitle": ""
+ },
+ "jet-or-submersible-decision": {
+  "title": "Which well pump fits?",
+  "subtitle": ""
+ },
+ "positive-bacteria-test-week": {
+  "title": "Positive test: your first week",
+  "subtitle": ""
+ },
+ "effluent-filter-clog-reasons": {
+  "title": "Why did the filter clog so soon?",
+  "subtitle": ""
+ },
+ "artesian-or-flowing-well": {
+  "title": "Artesian, flowing or neither?",
+  "subtitle": ""
+ },
+ "roof-runoff-flow-chart": {
+  "title": "Gallons a minute from a roof",
+  "subtitle": ""
+ },
+ "find-septic-tank-order": {
+  "title": "Find the tank: easiest first",
+  "subtitle": ""
+ },
+ "septic-age-health-check": {
+  "title": "What to look at, by age",
+  "subtitle": ""
+ },
+ "septic-type-by-soil-and-space": {
+  "title": "What your lot has, and what fits",
+  "subtitle": ""
+ },
+ "tankless-winter-flow": {
+  "title": "Electric power needed for hot water (kW)",
+  "subtitle": ""
+ },
+ "softener-part-finder": {
+  "title": "Which softener part is it?",
+  "subtitle": ""
+ },
+ "cloudy-water-three-glass-test": {
+  "title": "The three-glass test",
+  "subtitle": ""
+ },
+ "pfas-filter-choice": {
+  "title": "Which PFAS filter?",
+  "subtitle": ""
+ },
+ "diy-septic-go-or-no-go": {
+  "title": "DIY septic: go or no go?",
+  "subtitle": ""
+ },
+ "pitcher-cost-per-gallon-method": {
+  "title": "What does a gallon really cost?",
+  "subtitle": ""
+ },
+ "booster-pump-needed-decision": {
+  "title": "Do you need a booster pump?",
+  "subtitle": ""
+ },
+ "aerator-alarm-decision": {
+  "title": "Aerator alarm: what you can check",
+  "subtitle": ""
+ },
+ "chlorine-test-by-purpose": {
+  "title": "Which chlorine test do you need?",
+  "subtitle": ""
+ },
+ "iron-glass-test-timeline": {
+  "title": "The overnight glass test",
+  "subtitle": ""
+ },
+ "brine-tank-water-level-decision": {
+  "title": "Is the water level right?",
+  "subtitle": ""
+ },
+ "upflush-or-ejector-decision": {
+  "title": "Which basement system?",
+  "subtitle": ""
  }
 }

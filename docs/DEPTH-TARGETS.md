@@ -693,3 +693,8 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - `scripts/content-build/src/phone-tables.css` is added to `app/globals.css` by `build.js`. Do not edit globals.css by hand; the build rewrites it.
 - Only screens up to 640 px: tables with 2 or 3 columns fit the screen. Tables with 4 or more columns still scroll and show a shadow at the hidden edge.
 - Checked: 1,171 tables with 2-3 columns; 4 still scroll at 390 px because of long web addresses or model numbers. Desktop screenshots unchanged.
+
+## Fourth batch of 30 short pages deepened (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b40.py`, `zzmore_b41.py`. One new diagram per page: `scripts/diagrams/specs_b11.py`.
+- About 72 topic pages are still under 700 counted words.
+- Recheck later: Lead and Copper Rule Improvements (Nov 1, 2027 date; court case pending in late 2026), Washington County MN and New Jersey well test prices (checked Dec 22, 2026).
