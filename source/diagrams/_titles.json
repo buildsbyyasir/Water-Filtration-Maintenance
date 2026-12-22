@@ -1726,5 +1726,125 @@
  "hard-water-options-results": {
   "title": "What will each option change?",
   "subtitle": ""
+ },
+ "distiller-or-not-decision": {
+  "title": "Should you buy a distiller?",
+  "subtitle": ""
+ },
+ "septic-tank-weight-compared": {
+  "title": "Empty weight of a 1,000-gallon tank",
+  "subtitle": ""
+ },
+ "bypass-valve-check-decision": {
+  "title": "Is the bypass really closed?",
+  "subtitle": ""
+ },
+ "alkaline-claims-checked": {
+  "title": "Alkaline water: claims and answers",
+  "subtitle": ""
+ },
+ "alternative-septic-by-site-problem": {
+  "title": "What is your lot missing?",
+  "subtitle": ""
+ },
+ "shower-softener-capacity-math": {
+  "title": "How many showers until it is full?",
+  "subtitle": ""
+ },
+ "one-flush-timeline": {
+  "title": "The journey of one flush",
+  "subtitle": ""
+ },
+ "drain-tool-by-drain": {
+  "title": "First tool for each drain",
+  "subtitle": ""
+ },
+ "which-water-tester-to-buy": {
+  "title": "Which tester do you need?",
+  "subtitle": ""
+ },
+ "water-tank-material-by-use": {
+  "title": "Which tank for which use?",
+  "subtitle": ""
+ },
+ "softener-five-year-cost-compare": {
+  "title": "Five years: rent or buy?",
+  "subtitle": ""
+ },
+ "hard-water-clue-check": {
+  "title": "Six places to look",
+  "subtitle": ""
+ },
+ "sewage-cleanup-keep-or-throw": {
+  "title": "After a sewer backup: keep or throw away?",
+  "subtitle": ""
+ },
+ "two-week-water-for-four": {
+  "title": "56 gallons: what does it look like?",
+  "subtitle": ""
+ },
+ "iron-filter-backwash-check": {
+  "title": "Can your well wash the filter?",
+  "subtitle": ""
+ },
+ "commercial-water-first-step": {
+  "title": "Small business: where to start",
+  "subtitle": ""
+ },
+ "trap-to-vent-distance-chart": {
+  "title": "Longest distance from trap to vent (IPC)",
+  "subtitle": ""
+ },
+ "drain-fixture-unit-example": {
+  "title": "Adding up one house",
+  "subtitle": ""
+ },
+ "ph-everyday-scale": {
+  "title": "pH in everyday life",
+  "subtitle": ""
+ },
+ "ccr-line-explained": {
+  "title": "One line from a report, explained",
+  "subtitle": ""
+ },
+ "float-valve-type-decision": {
+  "title": "Which float valve?",
+  "subtitle": ""
+ },
+ "holding-tank-pumping-cost": {
+  "title": "How many pumping visits a year?",
+  "subtitle": ""
+ },
+ "drain-field-size-by-soil": {
+  "title": "Same house, three soils",
+  "subtitle": ""
+ },
+ "ro-slow-flow-decision": {
+  "title": "RO is slow: lift the tank",
+  "subtitle": ""
+ },
+ "resin-volume-by-softener-size": {
+  "title": "How much resin does it hold?",
+  "subtitle": ""
+ },
+ "hardness-pounds-of-rock": {
+  "title": "Pounds of mineral in a year of water",
+  "subtitle": ""
+ },
+ "softener-age-what-to-do": {
+  "title": "What to expect by age",
+  "subtitle": ""
+ },
+ "well-log-line-by-line": {
+  "title": "A driller’s report, line by line",
+  "subtitle": ""
+ },
+ "main-sewer-clog-timeline": {
+  "title": "From first gurgle to a clear pipe",
+  "subtitle": ""
+ },
+ "raindrop-to-tap-paths": {
+  "title": "Two paths to your tap",
+  "subtitle": ""
  }
 }

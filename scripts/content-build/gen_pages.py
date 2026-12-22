@@ -167,8 +167,13 @@ def add_more(target, blocks, page, man, slots, last_h2):
         page['faq'] = [x for x in page.get('faq', []) if x['q'] not in drop]
     for k in ('faq', 'sources'):
         add = [x for x in mo.get(k + '_add', []) if x not in page.get(k, [])]
+        if k == 'faq':  # the same question added twice: keep the newest answer
+            last = {x['q']: i for i, x in enumerate(add)}
+            add = [x for i, x in enumerate(add) if last[x['q']] == i]
         if add:
             page[k] = page.get(k, []) + add
+    last = {x['q'].lower(): i for i, x in enumerate(page.get('faq', []))}  # one answer per question: keep the newest
+    page['faq'] = [x for i, x in enumerate(page.get('faq', [])) if last[x['q'].lower()] == i]
     return blocks
 
 
@@ -289,6 +294,8 @@ def main():
         mods.append(mod)
         for t, mo in getattr(mod, 'MORE', {}).items():
             MORE.setdefault(t, {'blocks': [], 'faq_add': [], 'sources_add': [], 'fix': [], 'faq_drop': []})
+            gone = set(mo.get('faq_drop', []))  # also drops questions that an earlier file added
+            MORE[t]['faq_add'] = [x for x in MORE[t]['faq_add'] if x['q'] not in gone]
             for k in ('blocks', 'faq_add', 'sources_add', 'fix', 'faq_drop'):
                 MORE[t][k] += mo.get(k, [])
     for mod in mods:

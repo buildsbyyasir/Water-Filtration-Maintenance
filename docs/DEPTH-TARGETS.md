@@ -681,3 +681,10 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - `meta_polish.py` has a new `K` table: seven pages that shared a main keyword with another page now have their own. `None` volume means the phrase is not in the owner's keyword list.
 - Recheck later: HUD property standards draft (well and septic distances), state rules on second safety devices in septic risers.
 - About 132 topic pages are still under 700 counted words.
+
+## Third batch of 30 short pages deepened (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b38.py`, `zzmore_b39.py`. One new diagram per page: `scripts/diagrams/specs_b10.py`.
+- Counted words went from about 600-700 to about 1,070-1,190 per page.
+- `gen_pages.py` now keeps one answer per question (the newest) and `faq_drop` also removes questions added by earlier files. This removed repeated questions on 23 older pages; countertop reverse osmosis had one 16 times.
+- About 102 topic pages are still under 700 counted words.
+- Recheck later: Consumer Confidence Report rule from Jan 1, 2027; insurance add-on prices (checked Dec 22, 2026).
