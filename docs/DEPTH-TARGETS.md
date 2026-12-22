@@ -698,3 +698,8 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - Text: `source/new-pages/zzmore_b40.py`, `zzmore_b41.py`. One new diagram per page: `scripts/diagrams/specs_b11.py`.
 - About 72 topic pages are still under 700 counted words.
 - Recheck later: Lead and Copper Rule Improvements (Nov 1, 2027 date; court case pending in late 2026), Washington County MN and New Jersey well test prices (checked Dec 22, 2026).
+
+## Fifth batch of 30 short pages deepened (Dec 22, 2026)
+- Text: `source/new-pages/zzmore_b42.py`, `zzmore_b43.py`. One new diagram per page: `scripts/diagrams/specs_b12.py`.
+- 42 topic pages are still under 700 counted words.
+- Recheck later: water and sewer bill averages (Teodoro 2025, Bluefield 2025, North Carolina 2026) and the bottled water price (IBWA 2025).

@@ -1966,5 +1966,125 @@
  "upflush-or-ejector-decision": {
   "title": "Which basement system?",
   "subtitle": ""
+ },
+ "sand-point-site-decision": {
+  "title": "Will a sand point work here?",
+  "subtitle": ""
+ },
+ "septic-full-overfull-decision": {
+  "title": "What does “full” mean in your tank?",
+  "subtitle": ""
+ },
+ "water-cost-per-gallon-compared": {
+  "title": "Cost of one gallon of drinking water",
+  "subtitle": ""
+ },
+ "which-sand-filter": {
+  "title": "Four machines called “sand filter”",
+  "subtitle": ""
+ },
+ "well-record-search-order": {
+  "title": "Where to look for a well record",
+  "subtitle": ""
+ },
+ "leak-location-decision": {
+  "title": "Where is the hidden leak?",
+  "subtitle": ""
+ },
+ "faucet-mount-fit-check": {
+  "title": "Will a faucet filter fit?",
+  "subtitle": ""
+ },
+ "sewer-and-water-share": {
+  "title": "An average combined monthly bill",
+  "subtitle": ""
+ },
+ "supply-vs-drain-pipes": {
+  "title": "Supply pipe or drain pipe?",
+  "subtitle": ""
+ },
+ "hardness-lookup-next-step": {
+  "title": "You have looked up the number. Now what?",
+  "subtitle": ""
+ },
+ "tannin-or-iron-test": {
+  "title": "Yellow or brown water: tannins or iron?",
+  "subtitle": ""
+ },
+ "ro-diy-or-plumber": {
+  "title": "Install RO yourself, or call someone?",
+  "subtitle": ""
+ },
+ "tub-stopper-types": {
+  "title": "What holds your tub stopper?",
+  "subtitle": ""
+ },
+ "uv-ready-checklist": {
+  "title": "Is the water clear enough for UV?",
+  "subtitle": ""
+ },
+ "service-line-leak-test": {
+  "title": "Is the leak in the yard line?",
+  "subtitle": ""
+ },
+ "air-in-water-clock": {
+  "title": "When does the tap spit?",
+  "subtitle": ""
+ },
+ "aquarium-water-choice": {
+  "title": "Which water for your tank?",
+  "subtitle": ""
+ },
+ "heater-scale-by-hardness": {
+  "title": "How often to clean the heater",
+  "subtitle": ""
+ },
+ "radon-air-then-water": {
+  "title": "Radon: test air first, then water",
+  "subtitle": ""
+ },
+ "vfd-worth-it-decision": {
+  "title": "Is a constant pressure system worth it?",
+  "subtitle": ""
+ },
+ "apartment-filter-picker": {
+  "title": "Which filter for your apartment?",
+  "subtitle": ""
+ },
+ "softener-for-iron-decision": {
+  "title": "Can the softener handle this iron?",
+  "subtitle": ""
+ },
+ "nitrate-result-action-scale": {
+  "title": "Your nitrate result, in mg/L as nitrogen",
+  "subtitle": ""
+ },
+ "housing-size-by-bathrooms": {
+  "title": "Which filter housing for the main line?",
+  "subtitle": ""
+ },
+ "greensand-or-other-media": {
+  "title": "Greensand, or something simpler?",
+  "subtitle": ""
+ },
+ "water-odor-where-when": {
+  "title": "Where does the smell come from?",
+  "subtitle": ""
+ },
+ "septic-label-reader": {
+  "title": "Words on the bottle, in septic terms",
+  "subtitle": ""
+ },
+ "which-limit-what-action": {
+  "title": "Over a limit: how fast to act?",
+  "subtitle": ""
+ },
+ "two-wire-three-wire-identify": {
+  "title": "2-wire or 3-wire pump?",
+  "subtitle": ""
+ },
+ "disposal-and-softener-load": {
+  "title": "Gallons a week into the septic tank",
+  "subtitle": ""
  }
 }

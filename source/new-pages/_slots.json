@@ -2690,6 +2690,16 @@
   "brief": "Real-looking photo: white filter unit on chrome faucet, water flowing into glass. No brand."
  },
  {
+  "page": "filt-faucet-mount.dc.html",
+  "url": "/water-filtration/faucet-mount-water-filters",
+  "after": "Check the fit in one minute",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-mount-fit-check",
+  "alt": "Decision chart for whether a faucet-mount filter fits: pull-down head, removable aerator, thread, clearance",
+  "caption": "Unscrew the aerator before you go to the store."
+ },
+ {
   "page": "filt-softener-bypass.dc.html",
   "url": "/water-filtration/water-softener-bypass-valve",
   "after": "Bypass styles",
@@ -5000,6 +5010,16 @@
   "brief": "Real-looking photo: clear cylinder with graded gravel and sand layers. No text."
  },
  {
+  "page": "filt-sand-filters.dc.html",
+  "url": "/water-filtration/sand-filters",
+  "after": "Four things people call a “sand filter”",
+  "filled": true,
+  "kind": "diagram",
+  "name": "which-sand-filter",
+  "alt": "Table comparing slow sand, biosand, pressure sand and pool sand filters by flow, cleaning and use",
+  "caption": "Same material, four very different machines."
+ },
+ {
   "page": "wq-test-iron.dc.html",
   "url": "/water-quality/how-to-test-iron-in-water",
   "after": "Home test steps",
@@ -5050,6 +5070,16 @@
   "brief": "Real-looking photo: glass under faucet and unlabeled plastic bottle. No brand."
  },
  {
+  "page": "wq-purified-vs-tap.dc.html",
+  "url": "/water-quality/purified-vs-tap-water",
+  "after": "What a gallon costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-cost-per-gallon-compared",
+  "alt": "Bars comparing the cost of a gallon of tap water, filtered tap water and bottled water",
+  "caption": "Sources and arithmetic are in the text below."
+ },
+ {
   "page": "sep-is-tank-full.dc.html",
   "url": "/septic/is-my-septic-tank-full",
   "after": "What sets your pumping interval",
@@ -5068,6 +5098,16 @@
   "name": "septic-sludge-judge-sample-tube",
   "alt": "Clear sludge judge tube showing sludge and liquid layers from a septic tank",
   "brief": "Real-looking photo: clear tube held vertically, dark layer at bottom. No faces."
+ },
+ {
+  "page": "sep-is-tank-full.dc.html",
+  "url": "/septic/is-my-septic-tank-full",
+  "after": "Full, overfull or blocked?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-full-overfull-decision",
+  "alt": "Decision chart separating a normal full tank, a tank that needs pumping, a clogged outlet and a failing field",
+  "caption": "People say “full” for four different things."
  },
  {
   "page": "home-booster-pumps.dc.html",
@@ -5200,6 +5240,16 @@
   "brief": "Real-looking photo: generic form (unreadable text) with gauge and pen. No state names."
  },
  {
+  "page": "well-records-lookup.dc.html",
+  "url": "/well-water/find-well-records",
+  "after": "Where to look, in order",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-record-search-order",
+  "alt": "Steps to find a well record: papers at home, tag on the casing, state database, county, driller, neighbors",
+  "caption": "Fifteen minutes online often saves a day of guessing."
+ },
+ {
   "page": "well-drop-pipe.dc.html",
   "url": "/well-water/well-drop-pipe-and-wiring",
   "after": "Symptoms that point here",
@@ -5298,6 +5348,16 @@
   "name": "hand-pitcher-pump-on-shallow-well",
   "alt": "Cast iron pitcher pump on a shallow driven well in a yard",
   "brief": "Real-looking photo: old-style hand pump on pipe in garden. No people."
+ },
+ {
+  "page": "well-sand-point-shallow.dc.html",
+  "url": "/well-water/sand-point-and-shallow-wells",
+  "after": "Will a sand point work on your land?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sand-point-site-decision",
+  "alt": "Decision chart for a driven sand point well: soil, water depth, rock, septic distance and use",
+  "caption": "Your soil decides. The hammer cannot argue with rock."
  },
  {
   "page": "brand-bosch-filter.dc.html",
@@ -5410,6 +5470,16 @@
   "brief": "Real-looking photo: white tub with light brown water. No brand."
  },
  {
+  "page": "wq-tannins.dc.html",
+  "url": "/water-quality/tannins-in-water",
+  "after": "Three home tests before you spend money",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tannin-or-iron-test",
+  "alt": "Decision chart to tell tannins from iron: overnight settling, bleach, white bucket and season",
+  "caption": "Do all three. One alone can fool you."
+ },
+ {
   "page": "well-air-in-lines.dc.html",
   "url": "/well-water/air-in-water-lines",
   "after": "Next steps",
@@ -5428,6 +5498,16 @@
   "name": "faucet-sputtering-air-and-water",
   "alt": "Kitchen faucet sputtering a mix of air and water",
   "brief": "Real-looking photo: irregular spray from faucet with splashes. No brand."
+ },
+ {
+  "page": "well-air-in-lines.dc.html",
+  "url": "/well-water/air-in-water-lines",
+  "after": "Keep an air diary for three days",
+  "filled": true,
+  "kind": "diagram",
+  "name": "air-in-water-clock",
+  "alt": "Table linking the time when air appears in well water to its likely cause",
+  "caption": "The clock tells you more than the faucet."
  },
  {
   "page": "soft-regeneration.dc.html",
@@ -5480,6 +5560,16 @@
   "brief": "Real-looking photo: wall-mounted RODI with clear housings, hose to bucket, aquarium in background. No brand."
  },
  {
+  "page": "filt-ro-aquarium.dc.html",
+  "url": "/water-filtration/ro-water-for-aquariums",
+  "after": "Do your fish need it at all?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aquarium-water-choice",
+  "alt": "Decision chart for choosing tap, mixed RO or RO/DI water for an aquarium",
+  "caption": "Know your tap water first. Many tanks do well without RO."
+ },
+ {
   "page": "filt-microplastics.dc.html",
   "url": "/water-filtration/microplastics-water-filters",
   "after": "How to check a claim",
@@ -5530,6 +5620,16 @@
   "brief": "Real-looking photo: steel UV chamber on wall with ballast and filter housings. No brand."
  },
  {
+  "page": "tr-uv-disinfection.dc.html",
+  "url": "/treatment/uv-disinfection",
+  "after": "Is your water ready for UV?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "uv-ready-checklist",
+  "alt": "Table of limits for iron, hardness, manganese, turbidity and UV transmittance that UV makers commonly ask for",
+  "caption": "Common limits in UV manuals. Yours has the last word."
+ },
+ {
   "page": "home-leaking-pipes.dc.html",
   "url": "/maintenance/leaking-pipes",
   "after": "When a pipe is leaking",
@@ -5548,6 +5648,16 @@
   "name": "pipe-repair-clamp-on-copper-pipe",
   "alt": "Pipe repair clamp installed over a pinhole leak on a copper pipe",
   "brief": "Real-looking photo: stainless clamp on copper pipe in basement. No brand."
+ },
+ {
+  "page": "home-leaking-pipes.dc.html",
+  "url": "/maintenance/leaking-pipes",
+  "after": "Whose leak is it? Three valves tell you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "leak-location-decision",
+  "alt": "Decision chart to locate a hidden water leak using the main valve, toilet valves and outdoor valve",
+  "caption": "Watch the small red or blue dial on the meter while you close valves."
  },
  {
   "page": "home-sewer-bills.dc.html",
@@ -5570,6 +5680,16 @@
   "brief": "Real-looking photo: generic bill (unreadable figures) with calculator and pen. No utility name."
  },
  {
+  "page": "home-sewer-bills.dc.html",
+  "url": "/maintenance/sewer-bills-and-sewer-charges",
+  "after": "What do others pay?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sewer-and-water-share",
+  "alt": "Bars showing the split of an average combined water and sewer bill between sewer and water",
+  "caption": "Share from Bluefield Research; total from the Teodoro survey for 2025; split is our arithmetic."
+ },
+ {
   "page": "home-tub-bathroom-drains.dc.html",
   "url": "/maintenance/unclog-tub-and-bathroom-sink-drains",
   "after": "Signs the clog is deep",
@@ -5588,6 +5708,16 @@
   "name": "tub-drain-hair-catcher",
   "alt": "Tub drain hair catcher installed over a bathtub drain",
   "brief": "Real-looking photo: silicone or steel hair catcher in tub. No brand."
+ },
+ {
+  "page": "home-tub-bathroom-drains.dc.html",
+  "url": "/maintenance/unclog-tub-and-bathroom-sink-drains",
+  "after": "Which stopper do you have?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tub-stopper-types",
+  "alt": "Table of tub drain stopper types and how to remove each one",
+  "caption": "Most struggles begin with not knowing the stopper."
  },
  {
   "page": "filt-ro-installation.dc.html",
@@ -5610,6 +5740,16 @@
   "brief": "Real-looking close-up: saddle clamp with tubing on white PVC tailpiece. No brand."
  },
  {
+  "page": "filt-ro-installation.dc.html",
+  "url": "/water-filtration/reverse-osmosis-installation",
+  "after": "Can you do it yourself?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ro-diy-or-plumber",
+  "alt": "Decision chart for installing an RO system yourself: faucet hole, valve, drain, countertop material, lease",
+  "caption": "Plan two to four hours for a first installation."
+ },
+ {
   "page": "home-plumbing-diagrams.dc.html",
   "url": "/maintenance/home-plumbing-diagrams",
   "after": "Kitchen sink",
@@ -5628,6 +5768,16 @@
   "name": "main-water-shutoff-valve-basement",
   "alt": "Main water shutoff valve on the incoming line in a basement",
   "brief": "Real-looking photo: ball valve with red/yellow handle on copper line near meter. No brand."
+ },
+ {
+  "page": "home-plumbing-diagrams.dc.html",
+  "url": "/maintenance/home-plumbing-diagrams",
+  "after": "Two systems that never meet",
+  "filled": true,
+  "kind": "diagram",
+  "name": "supply-vs-drain-pipes",
+  "alt": "Table comparing supply pipes and drain pipes by pressure, size, slope, material and failure",
+  "caption": "Is the pipe full or empty? That tells you which system you are looking at."
  },
  {
   "page": "wq-boil-water.dc.html",
@@ -5678,6 +5828,16 @@
   "name": "trench-for-new-water-service-line",
   "alt": "Trench dug across a yard for a new water service line with blue PEX pipe",
   "brief": "Real-looking photo: narrow trench, blue pipe, soil pile. No people faces."
+ },
+ {
+  "page": "home-water-main-line.dc.html",
+  "url": "/maintenance/main-water-line-repair",
+  "after": "Prove the leak is in the yard",
+  "filled": true,
+  "kind": "diagram",
+  "name": "service-line-leak-test",
+  "alt": "Steps to test whether a leak is in the service line between the meter and the house",
+  "caption": "Ten minutes with the meter lid open."
  },
  {
   "page": "brand-pelican.dc.html",
@@ -5820,6 +5980,16 @@
   "brief": "Real-looking photo: small pump in bucket with hoses to wall unit. No brand."
  },
  {
+  "page": "home-wh-maintenance.dc.html",
+  "url": "/maintenance/water-heater-maintenance-hard-water",
+  "after": "What scale does inside",
+  "filled": true,
+  "kind": "diagram",
+  "name": "heater-scale-by-hardness",
+  "alt": "Table of suggested flush and descale intervals for tank and tankless heaters by water hardness",
+  "caption": "Our planning guide. The manual for your heater comes first."
+ },
+ {
   "page": "wq-chlorine.dc.html",
   "url": "/water-quality/chlorine-and-chloramine",
   "after": "Who needs to remove it",
@@ -5890,6 +6060,16 @@
   "brief": "Real-looking photo: gray drive box with display, conduit, small tank on tee. No brand."
  },
  {
+  "page": "well-vfd.dc.html",
+  "url": "/well-water/constant-pressure-vfd-systems",
+  "after": "Will it fix what bothers you?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "vfd-worth-it-decision",
+  "alt": "Decision chart for whether a constant pressure well system fits: low yield, pressure drop, tank, pump age, power quality",
+  "caption": "It smooths pressure. It does not make water."
+ },
+ {
   "page": "filt-apartment.dc.html",
   "url": "/water-filtration/water-filters-for-apartments",
   "after": "Steps",
@@ -5908,6 +6088,16 @@
   "name": "apartment-kitchen-faucet-mount-filter",
   "alt": "Small apartment kitchen with a faucet-mount water filter and pitcher",
   "brief": "Real-looking photo: compact kitchen sink, faucet filter, pitcher on counter. No brand."
+ },
+ {
+  "page": "filt-apartment.dc.html",
+  "url": "/water-filtration/water-filters-for-apartments",
+  "after": "Pick by kitchen, not by catalog",
+  "filled": true,
+  "kind": "diagram",
+  "name": "apartment-filter-picker",
+  "alt": "Decision chart for renters choosing a filter: faucet type, counter space, lead or nitrate, landlord permission",
+  "caption": "Four questions, one answer."
  },
  {
   "page": "wq-radon-voc.dc.html",
@@ -5930,6 +6120,16 @@
   "brief": "Real-looking photo: plastic aeration tank with fan and vent pipe. No brand."
  },
  {
+  "page": "wq-radon-voc.dc.html",
+  "url": "/water-quality/radon-and-vocs-in-well-water",
+  "after": "Air first, then water",
+  "filled": true,
+  "kind": "diagram",
+  "name": "radon-air-then-water",
+  "alt": "Decision chart for radon: test air, test well water, compare with 4 pCi/L and 4,000 pCi/L, choose treatment",
+  "caption": "An air test costs little and comes first."
+ },
+ {
   "page": "soft-iron-manganese.dc.html",
   "url": "/water-filtration/water-softeners-for-iron-and-manganese",
   "after": "If you soften iron water",
@@ -5948,6 +6148,16 @@
   "name": "iron-fouled-softener-resin-sample",
   "alt": "Sample of iron-fouled water softener resin with orange-brown coating",
   "brief": "Real-looking macro: resin beads with rusty coating in a cup. No brand."
+ },
+ {
+  "page": "soft-iron-manganese.dc.html",
+  "url": "/water-filtration/water-softeners-for-iron-and-manganese",
+  "after": "Softener alone, or filter first?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-for-iron-decision",
+  "alt": "Decision chart for whether a softener alone can treat iron: color at the tap, iron level, slime, manganese, pH",
+  "caption": "One “filter first” is enough."
  },
  {
   "page": "wq-alkalinity-lsi.dc.html",
@@ -6020,6 +6230,16 @@
   "brief": "Real-looking photo: farmhouse, wellhead in yard, crop field beyond. No people."
  },
  {
+  "page": "wq-nitrate.dc.html",
+  "url": "/water-quality/nitrates-in-water",
+  "after": "From test result to action",
+  "filled": true,
+  "kind": "diagram",
+  "name": "nitrate-result-action-scale",
+  "alt": "Color scale of nitrate-nitrogen levels from under 1 to over 10 mg/L with what each suggests",
+  "caption": "Nitrate as nitrogen. If your lab writes “nitrate” or NO3, divide by 4.4 first."
+ },
+ {
   "page": "wq-turbidity.dc.html",
   "url": "/water-quality/turbidity",
   "after": "What to do",
@@ -6080,6 +6300,16 @@
   "brief": "Real-looking photo: cartridge on bench with tape measure along length. No brand."
  },
  {
+  "page": "filt-housing-sizes.dc.html",
+  "url": "/water-filtration/filter-housing-sizes",
+  "after": "Pick by flow and dirt",
+  "filled": true,
+  "kind": "diagram",
+  "name": "housing-size-by-bathrooms",
+  "alt": "Table matching home size and flow with filter housing size and port size",
+  "caption": "For a sediment cartridge of 5 to 20 microns on ordinary water."
+ },
+ {
   "page": "prob-well-pump-problems.dc.html",
   "url": "/problems/well-pump-problems",
   "after": "DIY or professional?",
@@ -6130,6 +6360,16 @@
   "brief": "Real-looking photo: mineral tank with control head and small solution tank. No brand."
  },
  {
+  "page": "filt-greensand.dc.html",
+  "url": "/water-filtration/greensand-iron-filters",
+  "after": "Is greensand the right tool?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "greensand-or-other-media",
+  "alt": "Decision chart choosing greensand, air injection, softener or another filter from iron, manganese, sulfur, flow and upkeep",
+  "caption": "Greensand earns its place when manganese or arsenic joins the iron."
+ },
+ {
   "page": "prob-water-odor.dc.html",
   "url": "/problems/water-odor",
   "after": "DIY or professional?",
@@ -6150,6 +6390,16 @@
   "brief": "Real-looking photo: hand holding glass near nose, sink in background; face not identifiable. No brand."
  },
  {
+  "page": "prob-water-odor.dc.html",
+  "url": "/problems/water-odor",
+  "after": "Follow your nose in five steps",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-odor-where-when",
+  "alt": "Decision chart for water odor: only at the sink, hot only, one tap, morning only, all water",
+  "caption": "Where and when tell you more than what it smells like."
+ },
+ {
   "page": "sep-safe-products.dc.html",
   "url": "/septic/septic-safe-products",
   "after": "Use in moderation",
@@ -6168,6 +6418,16 @@
   "name": "septic-safe-toilet-paper-bathroom",
   "alt": "Roll of toilet paper and trash can for wipes in a bathroom on a septic system",
   "brief": "Real-looking photo: toilet paper holder, small lidded bin labeled for wipes. No brand."
+ },
+ {
+  "page": "sep-safe-products.dc.html",
+  "url": "/septic/septic-safe-products",
+  "after": "Read the label like a septic owner",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-label-reader",
+  "alt": "Table of words on cleaning product labels and what they mean for a septic system",
+  "caption": "“Septic safe” is a claim by the seller. No federal agency tests it."
  },
  {
   "page": "prob-bacteria-positive.dc.html",
@@ -6210,6 +6470,16 @@
   "brief": "Real-looking photo: white sink with orange and black staining. No brand."
  },
  {
+  "page": "wq-mcl-vs-smcl.dc.html",
+  "url": "/water-quality/mcl-vs-smcl",
+  "after": "Your number is over a line. Now what?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "which-limit-what-action",
+  "alt": "Decision chart for a water test result over an MCL, action level, SMCL, health advisory or goal",
+  "caption": "First ask which kind of line it is."
+ },
+ {
   "page": "well-2wire-3wire.dc.html",
   "url": "/well-water/2-wire-vs-3-wire-well-pumps",
   "after": "How to tell",
@@ -6230,6 +6500,16 @@
   "brief": "Real-looking photo: gray metal box on wall with conduit to switch. No brand."
  },
  {
+  "page": "well-2wire-3wire.dc.html",
+  "url": "/well-water/2-wire-vs-3-wire-well-pumps",
+  "after": "Tell them apart without opening anything",
+  "filled": true,
+  "kind": "diagram",
+  "name": "two-wire-three-wire-identify",
+  "alt": "Decision chart to identify a 2-wire or 3-wire well pump from outside: control box, label, paperwork, horsepower",
+  "caption": "Look at the wall, the label and the papers. Leave the covers on."
+ },
+ {
   "page": "sep-disposal-softener.dc.html",
   "url": "/septic/garbage-disposal-and-water-softener-septic",
   "after": "Softener regeneration water",
@@ -6248,6 +6528,16 @@
   "name": "kitchen-sink-garbage-disposal-unit",
   "alt": "Garbage disposal unit under a kitchen sink",
   "brief": "Real-looking photo: disposal unit with drain connections in cabinet. No brand."
+ },
+ {
+  "page": "sep-disposal-softener.dc.html",
+  "url": "/septic/garbage-disposal-and-water-softener-septic",
+  "after": "Add it up for your own tank",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-and-softener-load",
+  "alt": "Bars comparing gallons a week from softener regeneration, disposal water, a leaking toilet and laundry in a home on septic",
+  "caption": "Our arithmetic with typical figures. The leaking toilet is the giant."
  },
  {
   "page": "brand-viqua.dc.html",
@@ -8158,5 +8448,15 @@
   "name": "hardness-test-strip-and-map",
   "alt": "Hardness test strip beside a printed regional map",
   "brief": "Real-looking photo: test strip next to generic map print on a table. No brand, no real data."
+ },
+ {
+  "page": "tool-zip-hardness.dc.html",
+  "url": "/tools/water-hardness-by-zip",
+  "after": "How to use the result",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hardness-lookup-next-step",
+  "alt": "Decision chart showing what to do after a ZIP code hardness lookup for city water, wells and homes with a softener",
+  "caption": "The lookup starts the job. Your own tap finishes it."
  }
 ]
