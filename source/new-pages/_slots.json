@@ -640,6 +640,816 @@
   "caption": "Ten minutes a year for city water. A lab kit a year for a well."
  },
  {
+  "page": "home-unclog-toilet.dc.html",
+  "url": "/maintenance/unclog-a-toilet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-clog-location",
+  "alt": "Cutaway of a toilet showing the bowl, the inside bend where most clogs sit, the floor flange and the drain pipe below",
+  "caption": "Most clogs sit in the bend inside the bowl, only a foot or so from where you stand."
+ },
+ {
+  "page": "home-unclog-toilet.dc.html",
+  "url": "/maintenance/unclog-a-toilet",
+  "after": "Is it the toilet or the sewer line?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-clog-or-main-line",
+  "alt": "Decision chart that separates a clog in the toilet from a clog in the main sewer line",
+  "caption": "Look at the other drains before you plunge."
+ },
+ {
+  "page": "home-unclog-toilet.dc.html",
+  "url": "/maintenance/unclog-a-toilet",
+  "after": "How to unclog a toilet without a plunger",
+  "filled": true,
+  "kind": "diagram",
+  "name": "unclog-toilet-no-plunger-steps",
+  "alt": "Six steps to unclog a toilet with dish soap and hot water",
+  "caption": "The no-plunger method in order. Patience does most of the work."
+ },
+ {
+  "page": "home-unclog-toilet.dc.html",
+  "url": "/maintenance/unclog-a-toilet",
+  "after": "How to snake a toilet with an auger",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-unclog-tool-reach",
+  "alt": "Bars comparing how far soap and water, a plunger, a toilet auger and a drain machine reach",
+  "caption": "How far each method reaches. If the clog is beyond the auger, the toilet has to come up or the line needs a machine."
+ },
+ {
+  "page": "home-toilet-fill-valve.dc.html",
+  "url": "/maintenance/toilet-fill-valve",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-tank-parts",
+  "alt": "Inside of a toilet tank with fill valve, float cup, refill tube, overflow pipe, flapper, chain and handle",
+  "caption": "The parts in a normal tank. The fill valve is on the left, the flapper is in the middle."
+ },
+ {
+  "page": "home-toilet-fill-valve.dc.html",
+  "url": "/maintenance/toilet-fill-valve",
+  "after": "Is it really the fill valve?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fill-valve-or-flapper",
+  "alt": "Decision chart to tell a bad fill valve from a leaking flapper",
+  "caption": "Water at the top of the pipe means fill valve. Water that sinks means flapper."
+ },
+ {
+  "page": "home-toilet-fill-valve.dc.html",
+  "url": "/maintenance/toilet-fill-valve",
+  "after": "Adjust the water level",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fill-valve-heights",
+  "alt": "Heights inside a toilet tank: water half an inch below the overflow pipe, critical level mark one inch above it, valve cap about three inches above it",
+  "caption": "Three heights to check with a ruler."
+ },
+ {
+  "page": "home-toilet-fill-valve.dc.html",
+  "url": "/maintenance/toilet-fill-valve",
+  "after": "How to replace a toilet fill valve",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-fill-valve-steps",
+  "alt": "Eight steps to replace a toilet fill valve",
+  "caption": "The whole job in eight steps."
+ },
+ {
+  "page": "home-toilet-fill-valve.dc.html",
+  "url": "/maintenance/toilet-fill-valve",
+  "after": "How much water a bad valve wastes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "open-fill-valve-water-waste",
+  "alt": "Bars of gallons lost per day from small, medium and large toilet leaks and an open fill valve",
+  "caption": "Figures published by New York City’s Department of Environmental Protection."
+ },
+ {
+  "page": "home-toilet-running.dc.html",
+  "url": "/maintenance/toilet-keeps-running",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "running-toilet-decision",
+  "alt": "Decision chart for a running toilet: chain, overflow, dye test, fill valve",
+  "caption": "Four looks inside the tank, in the order that finds the fault fastest."
+ },
+ {
+  "page": "home-toilet-running.dc.html",
+  "url": "/maintenance/toilet-keeps-running",
+  "after": "Why does it run on and off by itself?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ghost-flush-timing",
+  "alt": "Table that turns the minutes between ghost flushes into gallons lost per day",
+  "caption": "Our arithmetic, for a tank that refills about half a gallon each time."
+ },
+ {
+  "page": "home-toilet-running.dc.html",
+  "url": "/maintenance/toilet-keeps-running",
+  "after": "Replace a flapper",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-flapper-steps",
+  "alt": "Six steps to replace a toilet flapper",
+  "caption": "Fifteen minutes, no tools in most cases."
+ },
+ {
+  "page": "home-toilet-running.dc.html",
+  "url": "/maintenance/toilet-keeps-running",
+  "after": "What a running toilet wastes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "running-toilet-water-cost",
+  "alt": "Bars of gallons lost per day from toilet leaks of different size",
+  "caption": "Gallons per day, from New York City’s leak chart and state conservation pages."
+ },
+ {
+  "page": "home-toilet-weak-flush.dc.html",
+  "url": "/maintenance/toilet-wont-flush",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "bucket-test-weak-flush",
+  "alt": "Bucket test for a weak toilet flush, with the result for a strong and a weak bucket flush",
+  "caption": "The bucket test splits the problem in half in one minute."
+ },
+ {
+  "page": "home-toilet-weak-flush.dc.html",
+  "url": "/maintenance/toilet-wont-flush",
+  "after": "It flushes, but not all the way",
+  "filled": true,
+  "kind": "diagram",
+  "name": "weak-flush-causes-table",
+  "alt": "Table of weak flush signs with the matching cause and the fix",
+  "caption": "Match what you see in the tank and bowl to the cause."
+ },
+ {
+  "page": "home-toilet-weak-flush.dc.html",
+  "url": "/maintenance/toilet-wont-flush",
+  "after": "Clean the rim holes and the siphon jet",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-rim-jets-and-siphon-jet",
+  "alt": "Toilet bowl cutaway with rim holes, siphon jet and trapway marked",
+  "caption": "Where the water enters. Scale closes these holes a little more each year."
+ },
+ {
+  "page": "home-toilet-weak-flush.dc.html",
+  "url": "/maintenance/toilet-wont-flush",
+  "after": "How to flush a toilet without running water or power",
+  "filled": true,
+  "kind": "diagram",
+  "name": "flush-without-water",
+  "alt": "Two ways to flush when the water is off: fill the tank, or pour a bucket into the bowl",
+  "caption": "Both ways work with rain, pool or used bath water."
+ },
+ {
+  "page": "home-toilet-leaking.dc.html",
+  "url": "/maintenance/toilet-leaking-at-base",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-five-leak-points",
+  "alt": "Toilet with five leak points: supply hose, fill valve nut, tank bolts, tank sweat and the wax seal under the base",
+  "caption": "Five places a toilet can leak. Water always runs down, so the puddle is rarely where the leak is."
+ },
+ {
+  "page": "home-toilet-leaking.dc.html",
+  "url": "/maintenance/toilet-leaking-at-base",
+  "after": "Ten-minute paper test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-leak-paper-test",
+  "alt": "Decision chart for the paper test: wet before the flush or after the flush, tank color or bowl color",
+  "caption": "When the paper gets wet, and in which color, tells you the part."
+ },
+ {
+  "page": "home-toilet-leaking.dc.html",
+  "url": "/maintenance/toilet-leaking-at-base",
+  "after": "Replace the wax ring",
+  "filled": true,
+  "kind": "diagram",
+  "name": "wax-ring-replacement-steps",
+  "alt": "Seven steps to replace a toilet wax ring",
+  "caption": "Two people and about two hours. The toilet weighs 70 to 120 pounds."
+ },
+ {
+  "page": "home-toilet-not-filling.dc.html",
+  "url": "/maintenance/toilet-not-filling",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-not-filling-decision",
+  "alt": "Decision chart for a toilet that does not fill: supply, float, valve, refill tube",
+  "caption": "Start at the wall and follow the water."
+ },
+ {
+  "page": "home-toilet-not-filling.dc.html",
+  "url": "/maintenance/toilet-not-filling",
+  "after": "The tank fills slowly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-refill-time-scale",
+  "alt": "Scale of toilet tank refill times from normal to a blocked valve",
+  "caption": "Time it with a phone. The ranges are our planning guide for a 1.28 to 1.6 gallon tank."
+ },
+ {
+  "page": "home-toilet-not-filling.dc.html",
+  "url": "/maintenance/toilet-not-filling",
+  "after": "The bowl water is too low",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tank-and-bowl-water-paths",
+  "alt": "Drawing of the two paths of water after a flush: into the tank and through the refill tube into the bowl",
+  "caption": "The thin refill tube is what fills the bowl. It is also the part most often knocked loose."
+ },
+ {
+  "page": "home-toilet-not-filling.dc.html",
+  "url": "/maintenance/toilet-not-filling",
+  "after": "The bowl fills, then the level drops",
+  "filled": true,
+  "kind": "diagram",
+  "name": "bowl-level-drops-decision",
+  "alt": "Decision chart for a toilet bowl that loses water between flushes",
+  "caption": "Three quiet ways a bowl can empty itself."
+ },
+ {
+  "page": "home-toilet-stains.dc.html",
+  "url": "/maintenance/hard-water-stains-in-toilet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-stain-color-guide",
+  "alt": "Table matching toilet stain color to its cause and the cleaner that works",
+  "caption": "Read the color first. It tells you which cleaner has a chance."
+ },
+ {
+  "page": "home-toilet-stains.dc.html",
+  "url": "/maintenance/hard-water-stains-in-toilet",
+  "after": "Read this before you open a bottle",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-cleaner-never-mix",
+  "alt": "Table of toilet cleaners that must not be combined",
+  "caption": "Two safe products can make one dangerous gas."
+ },
+ {
+  "page": "home-toilet-stains.dc.html",
+  "url": "/maintenance/hard-water-stains-in-toilet",
+  "after": "How to remove hard water stains with vinegar",
+  "filled": true,
+  "kind": "diagram",
+  "name": "remove-toilet-scale-steps",
+  "alt": "Six steps to remove hard water stains from a toilet bowl",
+  "caption": "The order that saves scrubbing."
+ },
+ {
+  "page": "home-toilet-stains.dc.html",
+  "url": "/maintenance/hard-water-stains-in-toilet",
+  "after": "Why the ring always forms at the water line",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hardness-grains-toilet-scale",
+  "alt": "Scale of water hardness in grains per gallon with the cleaning rhythm it brings",
+  "caption": "Hardness classes are from the US Geological Survey. The cleaning rhythm is our planning guide."
+ },
+ {
+  "page": "home-toilet-types.dc.html",
+  "url": "/maintenance/toilet-types",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "how-a-toilet-works",
+  "alt": "Four stages of a gravity toilet flush: rest, tank empties, siphon starts, refill",
+  "caption": "One flush in four stages. The siphon, and not the falling water, does the real work."
+ },
+ {
+  "page": "home-toilet-types.dc.html",
+  "url": "/maintenance/toilet-types",
+  "after": "The main types",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-types-compared",
+  "alt": "Comparison of gravity, pressure-assisted, dual-flush, tankless and upflush toilets",
+  "caption": "Five types, side by side."
+ },
+ {
+  "page": "home-toilet-types.dc.html",
+  "url": "/maintenance/toilet-types",
+  "after": "Gallons per flush: what the numbers mean",
+  "filled": true,
+  "kind": "diagram",
+  "name": "gallons-per-flush-by-era",
+  "alt": "Bars of gallons per flush for toilets from before 1980 to WaterSense models",
+  "caption": "From as much as 6 gallons in old toilets to 1.28 or less today."
+ },
+ {
+  "page": "home-toilet-types.dc.html",
+  "url": "/maintenance/toilet-types",
+  "after": "Flushing power: the MaP score",
+  "filled": true,
+  "kind": "diagram",
+  "name": "map-score-scale",
+  "alt": "Scale of MaP flush scores in grams with what each range means for a home",
+  "caption": "Our reading guide for the MaP list. A higher score means fewer second flushes."
+ },
+ {
+  "page": "home-replace-toilet.dc.html",
+  "url": "/maintenance/replace-a-toilet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-replacement-cost-bars",
+  "alt": "Bars of published toilet replacement costs from three sources",
+  "caption": "Three published ranges for the same job. Compare your quote with all of them."
+ },
+ {
+  "page": "home-replace-toilet.dc.html",
+  "url": "/maintenance/replace-a-toilet",
+  "after": "Repair or replace?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-repair-or-replace",
+  "alt": "Decision chart for repairing or replacing an old toilet",
+  "caption": "Parts in the tank are cheap. A crack is final."
+ },
+ {
+  "page": "home-replace-toilet.dc.html",
+  "url": "/maintenance/replace-a-toilet",
+  "after": "How to remove the old toilet",
+  "filled": true,
+  "kind": "diagram",
+  "name": "remove-toilet-steps",
+  "alt": "Six steps to remove a toilet",
+  "caption": "Take your time with the water. A wet floor is slippery and the toilet is heavy."
+ },
+ {
+  "page": "home-replace-toilet.dc.html",
+  "url": "/maintenance/replace-a-toilet",
+  "after": "How to install the new one",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-toilet-steps",
+  "alt": "Seven steps to install a new toilet",
+  "caption": "Set it once. Wax that has been pressed and lifted does not seal."
+ },
+ {
+  "page": "home-replace-toilet.dc.html",
+  "url": "/maintenance/replace-a-toilet",
+  "after": "How long does the new one pay back?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-swap-water-saved",
+  "alt": "Bars of yearly toilet water use for a home with 15 flushes a day at 3.5, 1.6 and 1.28 gallons",
+  "caption": "Gallons a year at 15 flushes a day. Our arithmetic."
+ },
+ {
+  "page": "home-toilet-gurgling.dc.html",
+  "url": "/maintenance/toilet-gurgling-and-backing-up",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "gurgling-toilet-decision",
+  "alt": "Decision chart for a gurgling toilet: one fixture, several fixtures, water rising in the tub",
+  "caption": "Three questions place the blockage."
+ },
+ {
+  "page": "home-toilet-gurgling.dc.html",
+  "url": "/maintenance/toilet-gurgling-and-backing-up",
+  "after": "Why does it gurgle at all?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "air-paths-gurgling",
+  "alt": "House cutaway with the two ways air reaches the toilet bowl: pushed back by a clog, or pulled in by a blocked vent",
+  "caption": "Pushed air bubbles up. Pulled air lowers the bowl with a gulp."
+ },
+ {
+  "page": "home-toilet-gurgling.dc.html",
+  "url": "/maintenance/toilet-gurgling-and-backing-up",
+  "after": "Toilet backing up into the tub",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-tub-shared-drain",
+  "alt": "Section of a bathroom floor with toilet and tub joining one drain, and the clog beyond the joint",
+  "caption": "Why flushing fills the tub: both share one pipe, and the tub is lower."
+ },
+ {
+  "page": "home-toilet-gurgling.dc.html",
+  "url": "/maintenance/toilet-gurgling-and-backing-up",
+  "after": "Why does my toilet keep clogging?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "toilet-keeps-clogging-causes",
+  "alt": "Table of reasons a toilet clogs again and again, with the check for each",
+  "caption": "From the free checks to the expensive one."
+ },
+ {
+  "page": "home-shutoff-valves.dc.html",
+  "url": "/maintenance/water-shutoff-valves",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "where-is-main-shutoff",
+  "alt": "House plan with the usual places of the main water shutoff: meter box, basement wall, crawl space, garage, water heater, well pressure tank",
+  "caption": "Follow the pipe from the street or well. The main valve is on the first few feet inside."
+ },
+ {
+  "page": "home-shutoff-valves.dc.html",
+  "url": "/maintenance/water-shutoff-valves",
+  "after": "Which way do I turn it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "gate-valve-vs-ball-valve",
+  "alt": "Gate valve with a round handle and ball valve with a lever, shown open and closed",
+  "caption": "A lever in line with the pipe is open. A lever across the pipe is closed."
+ },
+ {
+  "page": "home-shutoff-valves.dc.html",
+  "url": "/maintenance/water-shutoff-valves",
+  "after": "The valve is stuck: how to free it without breaking it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "free-stuck-valve-steps",
+  "alt": "Six steps to free a stuck water valve gently",
+  "caption": "Small movements both ways. Force is what breaks it."
+ },
+ {
+  "page": "home-shutoff-valves.dc.html",
+  "url": "/maintenance/water-shutoff-valves",
+  "after": "Exercise your valves once a year",
+  "filled": true,
+  "kind": "diagram",
+  "name": "yearly-valve-check-table",
+  "alt": "Table for a yearly valve check: main, toilets, sinks, washer, heater, outdoor taps",
+  "caption": "Ten minutes, once a year."
+ },
+ {
+  "page": "home-sewer-smell.dc.html",
+  "url": "/maintenance/sewer-smell-in-house",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sewer-smell-decision",
+  "alt": "Decision chart for a sewer smell: gas leak, dry trap, toilet seal, drain slime, vent, sewer line",
+  "caption": "Work from the free checks to the ones that need a plumber."
+ },
+ {
+  "page": "home-sewer-smell.dc.html",
+  "url": "/maintenance/sewer-smell-in-house",
+  "after": "Step 1: refill every trap",
+  "filled": true,
+  "kind": "diagram",
+  "name": "p-trap-water-seal",
+  "alt": "Section of a full trap and a dry trap, with sewer gas held back or passing through",
+  "caption": "A full trap blocks the gas. A dry one is an open pipe."
+ },
+ {
+  "page": "home-sewer-smell.dc.html",
+  "url": "/maintenance/sewer-smell-in-house",
+  "after": "Kitchen sink smells",
+  "filled": true,
+  "kind": "diagram",
+  "name": "smell-water-or-drain-test",
+  "alt": "Glass test to tell smelly water from a smelly drain",
+  "caption": "Take a glass of water outside and smell it there."
+ },
+ {
+  "page": "home-sewer-smell.dc.html",
+  "url": "/maintenance/sewer-smell-in-house",
+  "after": "How a plumber finds it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "smoke-test-sewer-leak",
+  "alt": "Steps of a plumbing smoke test: plug, fill with smoke, look for leaks",
+  "caption": "A smoke test shows the leak that no nose can place."
+ },
+ {
+  "page": "home-baking-soda-drain.dc.html",
+  "url": "/maintenance/baking-soda-and-vinegar-drain-cleaner",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "baking-soda-vinegar-reaction",
+  "alt": "What baking soda and vinegar turn into: carbon dioxide gas, water and sodium acetate",
+  "caption": "Strong fizz, weak leftovers. The cleaning power is used up in the reaction."
+ },
+ {
+  "page": "home-baking-soda-drain.dc.html",
+  "url": "/maintenance/baking-soda-and-vinegar-drain-cleaner",
+  "after": "What happens in the pipe",
+  "filled": true,
+  "kind": "diagram",
+  "name": "baking-soda-vinegar-amounts",
+  "alt": "Bars of how much vinegar half a cup of baking soda needs against the usual recipe",
+  "caption": "Why the popular recipe leaves most of the powder unused. Our arithmetic from the reaction."
+ },
+ {
+  "page": "home-baking-soda-drain.dc.html",
+  "url": "/maintenance/baking-soda-and-vinegar-drain-cleaner",
+  "after": "How to do it properly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "baking-soda-vinegar-steps",
+  "alt": "Six steps to freshen a drain with baking soda and vinegar",
+  "caption": "Good for upkeep. Not a clog remover."
+ },
+ {
+  "page": "home-baking-soda-drain.dc.html",
+  "url": "/maintenance/baking-soda-and-vinegar-drain-cleaner",
+  "after": "What to use instead",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clog-type-tool-match",
+  "alt": "Table matching bathroom, shower, kitchen and floor drain clogs to the first tool",
+  "caption": "Match the tool to the clog and most drains open in ten minutes."
+ },
+ {
+  "page": "home-baking-soda-drain.dc.html",
+  "url": "/maintenance/baking-soda-and-vinegar-drain-cleaner",
+  "after": "A monthly routine that prevents clogs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "monthly-drain-routine",
+  "alt": "Monthly drain care in five steps",
+  "caption": "Five minutes a month beats any drain opener."
+ },
+ {
+  "page": "home-tub-drains.dc.html",
+  "url": "/maintenance/bathtub-drain-stoppers-and-parts",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tub-drain-parts-section",
+  "alt": "Section through a bathtub drain: stopper, strainer, shoe, overflow plate, gasket, waste pipe, tee and trap",
+  "caption": "What sits under the tub. The strainer screws into the shoe; the overflow pipe joins it below."
+ },
+ {
+  "page": "home-tub-drains.dc.html",
+  "url": "/maintenance/bathtub-drain-stoppers-and-parts",
+  "after": "Measure before you buy",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tub-drain-thread-sizes",
+  "alt": "Table of the two bathtub drain thread sizes and the two stopper post sizes",
+  "caption": "Two thread sizes for the drain body and two for the post cover nearly every American tub."
+ },
+ {
+  "page": "home-tub-drains.dc.html",
+  "url": "/maintenance/bathtub-drain-stoppers-and-parts",
+  "after": "Remove a stuck drain",
+  "filled": true,
+  "kind": "diagram",
+  "name": "remove-tub-drain-steps",
+  "alt": "Six steps to remove a stuck bathtub drain",
+  "caption": "Heat, patience and the right wrench. The pipe below must not turn with it."
+ },
+ {
+  "page": "home-tub-drains.dc.html",
+  "url": "/maintenance/bathtub-drain-stoppers-and-parts",
+  "after": "The overflow: a leak nobody sees",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tub-leak-test-decision",
+  "alt": "Decision chart to locate a bathtub leak: drain, overflow, supply or wall",
+  "caption": "Test one part at a time and look below after each."
+ },
+ {
+  "page": "home-air-admittance-valves.dc.html",
+  "url": "/maintenance/air-admittance-valves",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aav-under-sink-installation",
+  "alt": "Air admittance valve on a riser under a kitchen sink, with the four-inch height above the trap arm",
+  "caption": "The usual place: on a riser behind the trap, as high as the cabinet allows."
+ },
+ {
+  "page": "home-air-admittance-valves.dc.html",
+  "url": "/maintenance/air-admittance-valves",
+  "after": "What does it do?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aav-open-and-closed",
+  "alt": "Section of an air admittance valve open while water flows and closed at rest",
+  "caption": "Air goes in. Nothing should come out."
+ },
+ {
+  "page": "home-air-admittance-valves.dc.html",
+  "url": "/maintenance/air-admittance-valves",
+  "after": "Is it allowed where you live?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aav-can-i-use-one",
+  "alt": "Decision chart: is an air admittance valve a good choice here",
+  "caption": "Four questions before you buy one."
+ },
+ {
+  "page": "home-air-admittance-valves.dc.html",
+  "url": "/maintenance/air-admittance-valves",
+  "after": "How an AAV goes in under a sink",
+  "filled": true,
+  "kind": "diagram",
+  "name": "aav-install-steps",
+  "alt": "Six steps of an air admittance valve installation under a sink",
+  "caption": "The order that keeps the seal clean and the inspector happy."
+ },
+ {
+  "page": "home-leaky-faucet.dc.html",
+  "url": "/maintenance/fix-a-leaky-faucet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-leak-location",
+  "alt": "Faucet with leak points at spout, handle, base and below the sink, and the part behind each",
+  "caption": "Read the leak before you buy a part."
+ },
+ {
+  "page": "home-leaky-faucet.dc.html",
+  "url": "/maintenance/fix-a-leaky-faucet",
+  "after": "Which type of faucet do you have?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-type-identify",
+  "alt": "Table to identify four faucet types by handle and movement",
+  "caption": "Two handles that you screw down: compression. Everything else has no washer."
+ },
+ {
+  "page": "home-leaky-faucet.dc.html",
+  "url": "/maintenance/fix-a-leaky-faucet",
+  "after": "Cartridge faucet: replace the cartridge",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-faucet-cartridge-steps",
+  "alt": "Six steps to replace a faucet cartridge",
+  "caption": "The direction of the old cartridge matters. Mark it."
+ },
+ {
+  "page": "home-leaky-faucet.dc.html",
+  "url": "/maintenance/fix-a-leaky-faucet",
+  "after": "What a drip costs you",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-drip-waste-bars",
+  "alt": "Bars of gallons a year for a faucet at one drip a second and a showerhead at ten drips a minute",
+  "caption": "EPA WaterSense figures."
+ },
+ {
+  "page": "home-leaking-shower.dc.html",
+  "url": "/maintenance/leaking-shower-head-and-valve",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-leak-decision",
+  "alt": "Decision chart for a leaking shower: drip after use, constant drip, spray at the neck, wet wall",
+  "caption": "Four different leaks, four different repairs."
+ },
+ {
+  "page": "home-leaking-shower.dc.html",
+  "url": "/maintenance/leaking-shower-head-and-valve",
+  "after": "How the valve works",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-valve-cartridge-section",
+  "alt": "Section of a single-handle shower valve with hot and cold inlets, cartridge, pressure balance and outlets to shower and tub",
+  "caption": "The cartridge opens, closes, mixes, and in newer valves protects you from scalding."
+ },
+ {
+  "page": "home-leaking-shower.dc.html",
+  "url": "/maintenance/leaking-shower-head-and-valve",
+  "after": "Replace the cartridge",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-shower-cartridge-steps",
+  "alt": "Seven steps to replace a shower valve cartridge",
+  "caption": "An hour if it slides out, an afternoon if hard water has glued it in."
+ },
+ {
+  "page": "home-leaking-shower.dc.html",
+  "url": "/maintenance/leaking-shower-head-and-valve",
+  "after": "Replace the cartridge",
+  "filled": true,
+  "kind": "diagram",
+  "name": "scald-time-scale",
+  "alt": "Scale of water temperature at the shower and how fast it can burn an adult",
+  "caption": "Burn times published by the US Consumer Product Safety Commission."
+ },
+ {
+  "page": "home-leaking-sink.dc.html",
+  "url": "/maintenance/leak-under-sink",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "under-sink-leak-points",
+  "alt": "Cabinet under a sink with supply valves, hoses, faucet nut, strainer, tailpiece, slip nuts, trap and dishwasher hose marked",
+  "caption": "Nine places to look. Start at the top, because water runs down."
+ },
+ {
+  "page": "home-leaking-sink.dc.html",
+  "url": "/maintenance/leak-under-sink",
+  "after": "The paper test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sink-leak-test-order",
+  "alt": "Test order for a leak under a sink: standing, faucet running, bowl draining, dishwasher",
+  "caption": "Four tests in this order. Stop at the first one that wets the paper."
+ },
+ {
+  "page": "home-leaking-sink.dc.html",
+  "url": "/maintenance/leak-under-sink",
+  "after": "Drain side: strainer, tailpiece and trap",
+  "filled": true,
+  "kind": "diagram",
+  "name": "slip-joint-washer",
+  "alt": "Section of a slip joint: nut, slanted washer and pipe, with the washer the right and the wrong way round",
+  "caption": "The slanted side of the washer points toward the joint. The wrong way round it leaks, however tight the nut is."
+ },
+ {
+  "page": "home-outdoor-faucet-leaks.dc.html",
+  "url": "/maintenance/leaking-outdoor-faucet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-faucet-leak-guide",
+  "alt": "Outdoor faucet with leak points at spout, handle, vacuum breaker cap, hose thread and inside the wall",
+  "caption": "Five places, five meanings. Only the last one is an emergency."
+ },
+ {
+  "page": "home-outdoor-faucet-leaks.dc.html",
+  "url": "/maintenance/leaking-outdoor-faucet",
+  "after": "Stop a drip from the spout: standard faucet",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-faucet-washer-steps",
+  "alt": "Six steps to replace the washer in an outdoor faucet",
+  "caption": "Half an hour. The washer at the end of the stem is the part."
+ },
+ {
+  "page": "home-outdoor-faucet-leaks.dc.html",
+  "url": "/maintenance/leaking-outdoor-faucet",
+  "after": "Why frost-free faucets burst",
+  "filled": true,
+  "kind": "diagram",
+  "name": "frost-free-hose-left-on",
+  "alt": "Frost-free faucet with the hose removed and drained, and with the hose left on and water trapped",
+  "caption": "With the hose off, the tube is empty. With the hose on, it is a closed bottle of water."
+ },
+ {
+  "page": "home-outdoor-faucet-leaks.dc.html",
+  "url": "/maintenance/leaking-outdoor-faucet",
+  "after": "Do outdoor faucet covers work?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-freeze-protection-compare",
+  "alt": "Table comparing foam covers, drained lines, frost-free faucets and heat cable",
+  "caption": "What each kind of protection can and cannot do."
+ },
+ {
+  "page": "home-yard-hydrants.dc.html",
+  "url": "/maintenance/yard-hydrants",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "yard-hydrant-cutaway",
+  "alt": "Yard hydrant cutaway with handle, rod, standpipe, plunger, valve body below the frost line, drain hole and gravel bed",
+  "caption": "Open: water rises. Closed: the pipe drains into the gravel."
+ },
+ {
+  "page": "home-yard-hydrants.dc.html",
+  "url": "/maintenance/yard-hydrants",
+  "after": "How deep must it be buried?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hydrant-bury-depth-scale",
+  "alt": "Scale for choosing a yard hydrant bury depth from the local frost depth",
+  "caption": "Bury depth from frost depth, with a foot to spare. Ask the building department for your number."
+ },
+ {
+  "page": "home-yard-hydrants.dc.html",
+  "url": "/maintenance/yard-hydrants",
+  "after": "How to install it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-yard-hydrant-steps",
+  "alt": "Seven steps to install a yard hydrant",
+  "caption": "Do not fill the hole before you have seen it drain."
+ },
+ {
+  "page": "home-yard-hydrants.dc.html",
+  "url": "/maintenance/yard-hydrants",
+  "after": "Repair: what is wrong?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "yard-hydrant-problem-table",
+  "alt": "Table of yard hydrant problems, causes and fixes",
+  "caption": "Most repairs are made from the top, without digging."
+ },
+ {
   "page": "soft-best-water-softener.dc.html",
   "url": "/water-filtration/best-water-softener",
   "after": "Size by numbers, not by “people”",

@@ -2222,5 +2222,329 @@
  "sump-pump-fault-decision": {
   "title": "Sump pump: find the fault",
   "subtitle": ""
+ },
+ "toilet-clog-location": {
+  "title": "Where a toilet clog sits",
+  "subtitle": ""
+ },
+ "toilet-tank-parts": {
+  "title": "Inside the toilet tank",
+  "subtitle": ""
+ },
+ "fill-valve-heights": {
+  "title": "Three heights to set",
+  "subtitle": ""
+ },
+ "toilet-rim-jets-and-siphon-jet": {
+  "title": "Rim holes, siphon jet and bend",
+  "subtitle": ""
+ },
+ "toilet-five-leak-points": {
+  "title": "Five places a toilet can leak",
+  "subtitle": ""
+ },
+ "tank-and-bowl-water-paths": {
+  "title": "Two paths after every flush",
+  "subtitle": ""
+ },
+ "air-paths-gurgling": {
+  "title": "Two ways air reaches the bowl",
+  "subtitle": ""
+ },
+ "toilet-tub-shared-drain": {
+  "title": "Why the tub fills when you flush",
+  "subtitle": ""
+ },
+ "gate-valve-vs-ball-valve": {
+  "title": "Read a valve at a glance",
+  "subtitle": ""
+ },
+ "p-trap-water-seal": {
+  "title": "Full trap, dry trap",
+  "subtitle": ""
+ },
+ "tub-drain-parts-section": {
+  "title": "What sits under a bathtub",
+  "subtitle": ""
+ },
+ "aav-under-sink-installation": {
+  "title": "Air admittance valve under a sink",
+  "subtitle": ""
+ },
+ "aav-open-and-closed": {
+  "title": "Open while water runs, closed at rest",
+  "subtitle": ""
+ },
+ "faucet-leak-location": {
+  "title": "Where it leaks tells you the part",
+  "subtitle": ""
+ },
+ "shower-valve-cartridge-section": {
+  "title": "Inside a single-handle shower valve",
+  "subtitle": ""
+ },
+ "under-sink-leak-points": {
+  "title": "Nine places to look under a sink",
+  "subtitle": ""
+ },
+ "slip-joint-washer": {
+  "title": "Which way round does the washer go?",
+  "subtitle": ""
+ },
+ "outdoor-faucet-leak-guide": {
+  "title": "Where does your outdoor faucet leak?",
+  "subtitle": ""
+ },
+ "frost-free-hose-left-on": {
+  "title": "Hose off, hose on",
+  "subtitle": ""
+ },
+ "yard-hydrant-cutaway": {
+  "title": "How a yard hydrant stays ice-free",
+  "subtitle": ""
+ },
+ "toilet-clog-or-main-line": {
+  "title": "Toilet clog or main line?",
+  "subtitle": ""
+ },
+ "unclog-toilet-no-plunger-steps": {
+  "title": "Unclog it without a plunger",
+  "subtitle": ""
+ },
+ "toilet-unclog-tool-reach": {
+  "title": "How far does each method reach?",
+  "subtitle": ""
+ },
+ "fill-valve-or-flapper": {
+  "title": "Fill valve or flapper?",
+  "subtitle": ""
+ },
+ "replace-fill-valve-steps": {
+  "title": "Replace a fill valve in eight steps",
+  "subtitle": ""
+ },
+ "open-fill-valve-water-waste": {
+  "title": "What a leak in the tank wastes",
+  "subtitle": ""
+ },
+ "running-toilet-decision": {
+  "title": "Why does it keep running?",
+  "subtitle": ""
+ },
+ "ghost-flush-timing": {
+  "title": "How big is the leak? Time the refills",
+  "subtitle": ""
+ },
+ "replace-flapper-steps": {
+  "title": "Change a flapper",
+  "subtitle": ""
+ },
+ "running-toilet-water-cost": {
+  "title": "Gallons lost each day",
+  "subtitle": ""
+ },
+ "bucket-test-weak-flush": {
+  "title": "The bucket test",
+  "subtitle": ""
+ },
+ "weak-flush-causes-table": {
+  "title": "Weak flush: match the sign",
+  "subtitle": ""
+ },
+ "flush-without-water": {
+  "title": "Water off? Two ways to flush",
+  "subtitle": ""
+ },
+ "toilet-leak-paper-test": {
+  "title": "Read the paper test",
+  "subtitle": ""
+ },
+ "wax-ring-replacement-steps": {
+  "title": "Set a toilet on a new seal",
+  "subtitle": ""
+ },
+ "toilet-not-filling-decision": {
+  "title": "Tank does not fill",
+  "subtitle": ""
+ },
+ "toilet-refill-time-scale": {
+  "title": "How long should the tank take?",
+  "subtitle": ""
+ },
+ "bowl-level-drops-decision": {
+  "title": "The bowl loses water",
+  "subtitle": ""
+ },
+ "toilet-stain-color-guide": {
+  "title": "The color names the stain",
+  "subtitle": ""
+ },
+ "toilet-cleaner-never-mix": {
+  "title": "Never together",
+  "subtitle": ""
+ },
+ "remove-toilet-scale-steps": {
+  "title": "Take off a hard water ring",
+  "subtitle": ""
+ },
+ "hardness-grains-toilet-scale": {
+  "title": "Hardness and your toilet",
+  "subtitle": ""
+ },
+ "how-a-toilet-works": {
+  "title": "One flush, four stages",
+  "subtitle": ""
+ },
+ "toilet-types-compared": {
+  "title": "Toilet types side by side",
+  "subtitle": ""
+ },
+ "gallons-per-flush-by-era": {
+  "title": "Gallons for one flush",
+  "subtitle": ""
+ },
+ "map-score-scale": {
+  "title": "Reading a MaP score",
+  "subtitle": ""
+ },
+ "toilet-replacement-cost-bars": {
+  "title": "Toilet installed: what is published",
+  "subtitle": ""
+ },
+ "toilet-repair-or-replace": {
+  "title": "Repair or replace?",
+  "subtitle": ""
+ },
+ "remove-toilet-steps": {
+  "title": "Take the old toilet out",
+  "subtitle": ""
+ },
+ "install-toilet-steps": {
+  "title": "Set the new toilet",
+  "subtitle": ""
+ },
+ "toilet-swap-water-saved": {
+  "title": "Gallons a year for flushing",
+  "subtitle": ""
+ },
+ "gurgling-toilet-decision": {
+  "title": "What does the gurgle mean?",
+  "subtitle": ""
+ },
+ "toilet-keeps-clogging-causes": {
+  "title": "Clogs again and again",
+  "subtitle": ""
+ },
+ "where-is-main-shutoff": {
+  "title": "Where to look for the main valve",
+  "subtitle": ""
+ },
+ "free-stuck-valve-steps": {
+  "title": "Free a stuck valve gently",
+  "subtitle": ""
+ },
+ "yearly-valve-check-table": {
+  "title": "Ten minutes a year",
+  "subtitle": ""
+ },
+ "sewer-smell-decision": {
+  "title": "Track down a sewer smell",
+  "subtitle": ""
+ },
+ "smell-water-or-drain-test": {
+  "title": "Smelly water or smelly drain?",
+  "subtitle": ""
+ },
+ "smoke-test-sewer-leak": {
+  "title": "How a smoke test works",
+  "subtitle": ""
+ },
+ "baking-soda-vinegar-reaction": {
+  "title": "What the fizz turns into",
+  "subtitle": ""
+ },
+ "baking-soda-vinegar-amounts": {
+  "title": "Vinegar needed for half a cup of soda",
+  "subtitle": ""
+ },
+ "baking-soda-vinegar-steps": {
+  "title": "Freshen a slow or smelly drain",
+  "subtitle": ""
+ },
+ "clog-type-tool-match": {
+  "title": "What is stuck, and what gets it out",
+  "subtitle": ""
+ },
+ "monthly-drain-routine": {
+  "title": "Five minutes a month",
+  "subtitle": ""
+ },
+ "tub-drain-thread-sizes": {
+  "title": "Two drain threads, two posts",
+  "subtitle": ""
+ },
+ "remove-tub-drain-steps": {
+  "title": "Take out a stuck tub drain",
+  "subtitle": ""
+ },
+ "tub-leak-test-decision": {
+  "title": "Where does the tub leak?",
+  "subtitle": ""
+ },
+ "aav-can-i-use-one": {
+  "title": "Is an AAV right here?",
+  "subtitle": ""
+ },
+ "aav-install-steps": {
+  "title": "A correct AAV installation",
+  "subtitle": ""
+ },
+ "faucet-type-identify": {
+  "title": "Name your faucet",
+  "subtitle": ""
+ },
+ "replace-faucet-cartridge-steps": {
+  "title": "Change a faucet cartridge",
+  "subtitle": ""
+ },
+ "faucet-drip-waste-bars": {
+  "title": "Small drips, whole years",
+  "subtitle": ""
+ },
+ "shower-leak-decision": {
+  "title": "Which shower leak is it?",
+  "subtitle": ""
+ },
+ "replace-shower-cartridge-steps": {
+  "title": "Change a shower cartridge",
+  "subtitle": ""
+ },
+ "scald-time-scale": {
+  "title": "How fast hot water burns",
+  "subtitle": ""
+ },
+ "sink-leak-test-order": {
+  "title": "Four tests, in this order",
+  "subtitle": ""
+ },
+ "outdoor-faucet-washer-steps": {
+  "title": "New washer in an outdoor faucet",
+  "subtitle": ""
+ },
+ "faucet-freeze-protection-compare": {
+  "title": "What really stops freezing?",
+  "subtitle": ""
+ },
+ "hydrant-bury-depth-scale": {
+  "title": "From frost depth to bury depth",
+  "subtitle": ""
+ },
+ "install-yard-hydrant-steps": {
+  "title": "Install a yard hydrant",
+  "subtitle": ""
+ },
+ "yard-hydrant-problem-table": {
+  "title": "Yard hydrant: sign and repair",
+  "subtitle": ""
  }
 }

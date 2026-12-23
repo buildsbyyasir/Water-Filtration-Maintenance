@@ -17,7 +17,7 @@ PAGES = [
   lead='Two tanks with the same capacity can have very different shapes. Before you order, check the diameter, the height, the full weight and the path to the pad.',
   answer='A common 500 gallon vertical water tank is about 48 inches across and 73 inches tall. A 1,000 gallon tank is about 72 × 65 inches or 60 × 89 inches, and a 2,500 gallon tank about 95 × 91 inches. Water adds about 8.34 pounds per gallon, so a full 500 gallon tank holds roughly 4,170 pounds of water.',
   blocks=[
-   IMG('water-storage-tank-sizes-small-medium-large', 'Three green vertical water storage tanks of different sizes on a gravel pad beside a house', 'Small, medium and large vertical tanks. Illustration; sizes are not to scale with the table.'),
+   IMG('water-storage-tank-sizes-small-medium-large', 'Three green vertical water storage tanks of different sizes on a gravel pad beside a house', 'Small, medium and large vertical tanks. Sizes are not to scale with the table.'),
    H('Dimensions by size'),
    T(['Capacity', 'Diameter × height', 'Maker and source'],
      ['500 gal', '48 × 73 in', 'Norwesco (NTO Tank listing)'], ['500 gal, low', '72 × 38 in', 'Dura-Cast (NTO Tank listing)'], ['500 gal, slim', '69 long × 29 wide × 78 in tall', 'Bushman Slimline (NTO Tank listing)'],
@@ -81,7 +81,7 @@ PAGES = [
   lead='The gray Square D switch by your pressure tank starts and stops the well pump. The letters on its cover tell you exactly which replacement to buy.',
   answer='On a Square D 9013 switch, the J code gives the factory setting: J20 is 20–40 psi, J21 is 30–50 psi and J24 is 40–60 psi. M4 means a low-pressure cutoff that shuts the pump off roughly 10 psi below cut-in. Match the full number, and leave wiring and adjustment to a qualified person, since the contacts carry pump voltage.',
   blocks=[
-   IMG('well-pressure-tank-switch', 'Well pressure tank with a gauge and a gray pressure switch on the tank tee', 'The switch usually sits on the tank tee next to the gauge. Illustration.'),
+   IMG('well-pressure-tank-switch', 'Well pressure tank with a gauge and a gray pressure switch on the tank tee', 'The switch usually sits on the tank tee next to the gauge.'),
    N('Shock hazard:', 'the terminals under the cover carry the pump’s full voltage, often 230 V. Reading the label with the cover on is a homeowner job. Opening, adjusting or replacing the switch is work for a licensed electrician or pump contractor.', 'warn'),
    H('Decode the number'),
    T(['Part of the code', 'Example', 'Meaning'], ['Series', '9013', 'Commercial/Pumptrol pressure switch'], ['Type', 'FSG or FYG', 'Range and duty of the switch'], ['Connection', '2', '1/4-inch internal thread'], ['Setting', 'J21', 'Factory cut-in and cut-out pressure'], ['Option', 'M4', 'Low-pressure cutoff with reset lever'], ['Option', 'M1', 'Manual cut-out lever']),
@@ -145,7 +145,7 @@ PAGES = [
   lead='Two white PVC elbows can look the same and still belong to different systems. The first thing to check is not the size. It is whether the fitting is for pressure or for drainage.',
   answer='PVC fittings come in two families. Schedule 40 pressure fittings (ASTM D2466) carry cold water under pressure. DWV fittings (ASTM D2665) are only for drain, waste and vent lines. Charlotte Pipe lists both for systems that will not exceed 140°F, joined with primer and solvent cement. Never use DWV fittings on a pressurized line.',
   blocks=[
-   IMG('pvc-pipe-fittings-elbows-coupling-cross-adapters', 'White PVC pipe fittings on a workbench: elbows, coupling, cross, cap and threaded adapters', 'Common shapes: elbows, coupling, cross, cap and threaded adapters. Illustration.'),
+   IMG('pvc-pipe-fittings-elbows-coupling-cross-adapters', 'White PVC pipe fittings on a workbench: elbows, coupling, cross, cap and threaded adapters', 'Common shapes: elbows, coupling, cross, cap and threaded adapters.'),
    H('Pressure or DWV: the check that matters'),
    T(['', 'Schedule 40 pressure', 'DWV'], ['Used for', 'Cold water lines, irrigation', 'Drain, waste and vent'], ['Standard on the fitting', 'ASTM D2466', 'ASTM D2665'], ['Flow shape', 'Tighter turns', 'Longer sweeps so solids keep moving'], ['Holds pressure', 'Yes, within its rating', 'No'], ['Joined with', 'Primer and cement', 'Primer and cement']),
    P('Some pipe is dual marked for both uses, but the fittings are not. If you use dual-marked pipe with DWV fittings, Charlotte Pipe says the finished system is not pressure rated.'),
@@ -178,7 +178,7 @@ PAGES = [
   lead='A hand pump gives you water when the power is out. Whether a cheap pitcher pump will do, or you need a deep well pump, depends on one number: how far down your water sits.',
   answer='Find your static water level, not your well depth. If the water is within about 20–25 feet of the pump, a pitcher or other suction pump can lift it. Deeper than that you need a deep well hand pump with a cylinder below the water. Makers such as Simple Pump and Bison list models for water levels of about 300 feet or more, and some fit beside a submersible pump.',
   blocks=[
-   IMG('cast-iron-pitcher-hand-pump-filling-bucket', 'Green cast iron pitcher hand pump filling a metal bucket', 'A pitcher pump works by suction, so it only suits shallow water. Illustration.'),
+   IMG('cast-iron-pitcher-hand-pump-filling-bucket', 'Green cast iron pitcher hand pump filling a metal bucket', 'A pitcher pump works by suction, so it only suits shallow water.'),
    H('Start with the static water level'),
    P('Static water level is the distance from the ground to the water surface when the pump has been off. Your well may be 200 feet deep with water standing at 15 feet, or the other way round. Look for it on the well log, or have a well contractor measure it.'),
    T(['Static water level', 'Pump type'], ['0–20 ft', 'Pitcher or other shallow suction pump'], ['20–25 ft', 'Borderline; suction may fail in dry months'], ['Over 25 ft', 'Deep well hand pump']),
@@ -212,7 +212,7 @@ PAGES = [
   lead='In a home, a clog is an annoyance. In a kitchen or a shared building it can stop service, break a city rule and flood a neighbor. A schedule costs less than an emergency.',
   answer='Plan commercial drain cleaning around what goes down the drain. Kitchens need grease traps cleaned before grease and solids pass about 25% of capacity, the rule many US cities use, plus regular line cleaning. Offices and shared buildings need camera checks of the main and faster response. Put frequency, method and records in a written contract.',
   blocks=[
-   IMG('commercial-kitchen-floor-drain-grate', 'Stainless steel floor drain grate in a red tile commercial kitchen floor', 'Floor drains collect grease and food even when sinks look clear. Illustration.'),
+   IMG('commercial-kitchen-floor-drain-grate', 'Stainless steel floor drain grate in a red tile commercial kitchen floor', 'Floor drains collect grease and food even when sinks look clear.'),
    H('Match the plan to the building'),
    T(['Building', 'What clogs it', 'Focus'], ['Restaurant, bakery', 'Fat, oil, grease, flour', 'Grease trap, kitchen branch lines, floor drains'], ['Salon, gym', 'Hair, soap', 'Strainers, branch lines'], ['Office, shop', 'Paper towels, wipes', 'Restroom stacks, signs, bins'], ['Apartments', 'Kitchen grease from many units, wipes', 'Vertical stacks and main line'], ['Laundry', 'Lint, detergent', 'Lint interceptor, main'], ['Medical, lab', 'Regulated waste', 'Follow the permit; use a specialist']),
    H('The 25% rule for grease traps'),

@@ -345,7 +345,7 @@ add('wq', 'wq-well-vs-city', '/water-quality/well-water-vs-city-water', 'well wa
   H('Is city water safe?'),
   P('Most of the time, yes. EPA sets limits for more than 90 contaminants, and utilities must publish a yearly report. But the report describes water in the system, not at your sink. Lead can enter from the service line or the pipes in your home. Older mains can shed rust.'),
   P('Neither side is free of newer pollutants. A 2023 USGS study tested 716 taps, 269 on private wells and 447 on public supplies, and found similar PFAS levels in both.'),
-  IMG('private-well-system-diagram-well-cap-casing-submersible-pump', 'Private well system with well cap, casing and submersible pump', 'With a well, everything in this picture belongs to you. Illustration, not a photo of a real installation or test.'),
+  IMG('private-well-system-diagram-well-cap-casing-submersible-pump', 'Private well system with well cap, casing and submersible pump', 'With a well, everything in this picture belongs to you.'),
   H('What does each one cost?'),
   T(['Cost', 'Well', 'City'],
     ['To start', 'Drilling, pump and tank, or included in the house price', 'Connection fee if the house is not connected'],

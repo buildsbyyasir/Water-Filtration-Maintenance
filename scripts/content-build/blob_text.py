@@ -3,7 +3,6 @@ import glob, json, re
 # Alt text and captions for the base images that were replaced. The earlier text described
 # labels on the old drawings, so it is rewritten here to match the pictures now on the site.
 _BLOBS = __import__('json').load(open('source/image-blobs.json'))
-_NOTE = 'Illustration, not a photo of a real installation or test.'
 ALT = {
  'activated-carbon-media': 'Granular activated carbon pouring from a metal scoop into a glass beaker',
  'boiling-water-pot': 'Pot of water at a rolling boil on a gas stove',
@@ -40,7 +39,7 @@ ALT = {
  'uv-system': 'Labeled whole-house UV system: sediment pre-filter, stainless UV chamber and controller on a copper water line',
  'water-heater-expansion-tank': 'Labeled tank water heater with an expansion tank on the cold supply and a relief valve with a discharge pipe',
  'rainwater-tank-first-flush': 'Labeled rainwater system: gutter and downspout, first-flush diverter, covered storage tank and outlet valve',
- 'filter-cartridge-replacement': 'Labeled illustration of hands swapping a sediment cartridge in a whole-house filter',
+ 'filter-cartridge-replacement': 'Labeled drawing of hands swapping a sediment cartridge in a whole-house filter',
 }
 
 
@@ -50,14 +49,14 @@ def retext(text):
         if src not in text:
             continue
         a = json.dumps(alt)[1:-1]
-        cap = json.dumps(alt + '. ' + _NOTE)[1:-1]
+        cap = json.dumps(alt + '.')[1:-1]
         s = re.escape(src)
         text = re.sub(r'("src": "%s", "alt": ")(?:[^"\\]|\\.)*(")' % s, lambda m: m[1] + a + m[2], text)
         text = re.sub(r'("src": "%s", "alt": "(?:[^"\\]|\\.)*", "caption": ")(?:[^"\\]|\\.)*(")' % s, lambda m: m[1] + cap + m[2], text)
         text = re.sub(r'("imgSrc": "%s", "imgAlt": ")(?:[^"\\]|\\.)*(", "imgCap": ")(?:[^"\\]|\\.)*(")' % s,
                       lambda m: m[1] + a + m[2] + cap + m[3], text)
         text = re.sub(r'(<img src="%s" alt=")[^"]*(")' % s, lambda m: m[1] + alt + m[2], text)
-        text = re.sub(r'(<img src="%s"[^>]*><figcaption[^>]*>)[^<]*(</figcaption>)' % s, lambda m: m[1] + alt + '. ' + _NOTE + m[2], text)
+        text = re.sub(r'(<img src="%s"[^>]*><figcaption[^>]*>)[^<]*(</figcaption>)' % s, lambda m: m[1] + alt + '.' + m[2], text)
     return text
 
 

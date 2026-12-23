@@ -1,0 +1,23 @@
+"""Pictures for the 20 toilet, drain and faucet pages (Dec 23, 2026). Captions say only what the picture shows."""
+FINAL = [
+ ('home-toilet-stains.dc.html', 'Why the ring always forms at the water line', 'toilet-bowl-hard-water-ring',
+  'Brown hard water ring at the water line of a white toilet bowl with a nylon brush', 'A tan to brown ring marks the water line. That is where water dries and leaves its minerals behind.'),
+ ('home-leaky-faucet.dc.html', 'What a drip costs you', 'kitchen-faucet-drip-scale',
+  'Water drop hanging from a chrome kitchen faucet with white scale around the aerator', 'A slow drip with white scale around the aerator. Scale also wears the seals inside.'),
+ ('home-baking-soda-drain.dc.html', 'How to do it properly', 'baking-soda-vinegar-drain-brush',
+  'Baking soda in a bowl, a bottle of vinegar, a measuring cup, a drain brush and a removed sink stopper', 'What you need: baking soda, vinegar, a brush and the stopper out of the drain.'),
+ ('home-leaking-shower.dc.html', 'What the drip wastes', 'dripping-shower-head-valve',
+  'Chrome shower head dripping above a single-handle shower valve on white tile', 'Drops from the head usually come from the valve behind the round plate, not from the head.'),
+ ('home-sewer-smell.dc.html', 'Step 1: refill every trap', 'pouring-water-floor-drain-trap',
+  'Clear water poured from a jug into a round floor drain in a basement', 'A quart or two of water refills the trap under a floor drain and blocks sewer gas.'),
+ ('home-leaking-sink.dc.html', 'Drain side: strainer, tailpiece and trap', 'sink-p-trap',
+  'Hands removing a white P-trap over a bucket under a kitchen sink', 'Put a bucket below before you loosen the slip nuts. The trap is always full of water.'),
+ ('home-outdoor-faucet-leaks.dc.html', 'Standard or frost-free? Know before you buy parts', 'frost-free-outdoor-faucet-sillcock-cutaway',
+  'Cutaway of a frost-free sillcock with its valve seat inside the heated wall', 'In a frost-free faucet the water stops inside the wall, at the far end of the long stem.'),
+ ('home-shutoff-valves.dc.html', 'Which way do I turn it?', 'water-pressure-reducing-valve-main-line',
+  'Main shutoff ball valve, pressure reducing valve and gauge on a copper main line', 'The main ball valve with its lever along the pipe is open. A pressure reducing valve often sits right after it.'),
+ ('home-toilet-gurgling.dc.html', 'Toilet backing up into the tub', 'main-sewer-line-clog-tree-roots-diagram',
+  'House sewer line with a cleanout and tree roots growing into the pipe before the street main', 'Roots in the line to the street are a common reason for a backup at the lowest drain of the house.'),
+ ('home-unclog-toilet.dc.html', 'What a plumber does that you cannot', 'sewer-cleanout-auger',
+  'Drain machine cable going down an outdoor cleanout to a blockage in the main sewer line', 'If the clog sits in the main line, a plumber clears it from the cleanout, not through the toilet.'),
+]

@@ -19,7 +19,7 @@ def lab(cx, y, s, width=150, size=17, weight=600, fill=None):
 def bars(d, rows, top, note=None, lw=250, tone=None):
     """rows: (label, value, shown text, color)."""
     def draw(x, y):
-        o, room = '', INNER - lw - 124
+        o, room = '', INNER - lw - max(124, 24 + 10.8 * max(len(r[2]) for r in rows))  # the longest value must fit after its bar
         for i, (l, v, s, col) in enumerate(rows):
             yy = y + i * 62
             b, h = tblock(x, yy, l, lw - 14, 18, 600, C['navy'])

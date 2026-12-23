@@ -715,3 +715,10 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 - `scripts/content-build/dedupe.py`: last step of gen_pages; removes tables and questions that repeat another one on the same page.
 - `scripts/content-build/lastmod.py`: run after gen_pages. Writes `source/lastmod.json`; the sitemap and dateModified now show the real day a page changed.
 - Google Search Console, Dec 17, 2026 report: 253 of 452 pages indexed.
+
+## Batch 33 (Dec 23, 2026)
+
+20 new pages on toilets, drains and faucets (`gap26_a` to `gap26_x`), each 2,100 to 2,450 words with 3 to 5 diagrams.
+Drawings: `specs_b14.py` (20) and `specs_b15.py` (61). Pictures: `zzzz_gap26_images.py`.
+"Illustration" captions removed from older pages; the Editorial Policy and Methodology pages say how pictures are made.
+Next: 46 topics from the Dec 23 keyword list.

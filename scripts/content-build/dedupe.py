@@ -1,5 +1,6 @@
 """Last content step: remove tables and questions that repeat another one on the same page.
 Runs on every build, after all text files were applied, so repeated runs give the same result."""
+import glob
 import json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -94,6 +95,22 @@ def main():
         js = json.dumps(p, ensure_ascii=False).replace('</', '<\\/')
         open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + js + s[m.end(1):])
     print('repeats removed: tables', nt, 'questions', nq)
+    # A box title runs straight into its text, so it must end like a sentence.
+    n = 0
+    for path in glob.glob(os.path.join(ROOT, 'source', 'canvas', '*.html')):
+        s = open(path, encoding='utf-8').read()
+        m = re.search(r'renderVals\(\) \{ return \{ page: (\{[\s\S]*\}) \}; \}', s)
+        if not m:
+            continue
+        p, k = json.loads(m.group(1)), 0
+        for b in p.get('blocks', []):
+            if b['t'] == 'callout' and b.get('title') and b['title'].rstrip()[-1] not in '.:?!':
+                b['title'], k = b['title'].rstrip() + '.', k + 1
+        if k:
+            n += k
+            js = json.dumps(p, ensure_ascii=False).replace('</', '<\\/')
+            open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + js + s[m.end(1):])
+    print('box titles closed:', n)
 
 
 if __name__ == '__main__':
