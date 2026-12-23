@@ -80,8 +80,8 @@
 "h": "9c5ac4350091ce74"
 },
 "/costs/tankless-water-heater-cost": {
-"d": "2026-12-22",
-"h": "04c2e58f73c54dab"
+"d": "2026-12-23",
+"h": "44c2c6b123d2bfd7"
 },
 "/costs/water-heater-replacement-cost": {
 "d": "2026-12-22",
@@ -129,15 +129,23 @@
 },
 "/maintenance": {
 "d": "2026-12-23",
-"h": "cc49e06be6133537"
+"h": "4f5784d0d771d7b9"
 },
 "/maintenance/air-admittance-valves": {
 "d": "2026-12-23",
 "h": "a715edc8fb9e0d4c"
 },
+"/maintenance/backflow-preventers": {
+"d": "2026-12-23",
+"h": "eef627cda85aae73"
+},
 "/maintenance/baking-soda-and-vinegar-drain-cleaner": {
 "d": "2026-12-23",
 "h": "803d5d49a84c5ef3"
+},
+"/maintenance/basement-floor-drain": {
+"d": "2026-12-23",
+"h": "2402c47fd7c15eb3"
 },
 "/maintenance/basement-toilet-and-laundry-pumps": {
 "d": "2026-12-23",
@@ -152,8 +160,8 @@
 "h": "f8310ba4467beee5"
 },
 "/maintenance/boiler-expansion-tank": {
-"d": "2026-12-22",
-"h": "e9d8305203412fe4"
+"d": "2026-12-23",
+"h": "35aa0215b5ef8fe6"
 },
 "/maintenance/commercial-drain-cleaning": {
 "d": "2026-12-23",
@@ -171,17 +179,21 @@
 "d": "2026-12-22",
 "h": "c24d092ee8631735"
 },
+"/maintenance/drip-irrigation": {
+"d": "2026-12-23",
+"h": "03a96813d0d332ba"
+},
 "/maintenance/dry-wells": {
 "d": "2026-12-17",
 "h": "ca9bb1afd8321c57"
 },
 "/maintenance/electric-water-heaters": {
-"d": "2026-12-22",
-"h": "2d3f6dae3d682f19"
+"d": "2026-12-23",
+"h": "84faeb927d6f7f32"
 },
 "/maintenance/fix-a-leaky-faucet": {
 "d": "2026-12-23",
-"h": "f487f53c4fe4be14"
+"h": "db0ca89437e5a708"
 },
 "/maintenance/float-valves": {
 "d": "2026-12-23",
@@ -212,12 +224,28 @@
 "h": "f5f5f5f7b636cbb1"
 },
 "/maintenance/hot-water-recirculation-pumps": {
-"d": "2026-12-22",
-"h": "549ad5be822bed3f"
+"d": "2026-12-23",
+"h": "e8dd63e3d75cfdc4"
+},
+"/maintenance/how-to-clean-a-humidifier": {
+"d": "2026-12-23",
+"h": "23a7b5c33412bb9d"
+},
+"/maintenance/humidifier-types-and-water": {
+"d": "2026-12-23",
+"h": "309326a15b9720cb"
+},
+"/maintenance/install-a-faucet": {
+"d": "2026-12-23",
+"h": "9521e2499575611d"
+},
+"/maintenance/instant-hot-water-under-sink": {
+"d": "2026-12-23",
+"h": "ff67777326973966"
 },
 "/maintenance/leak-under-sink": {
 "d": "2026-12-23",
-"h": "8c1fecfeb6d20ef8"
+"h": "2f36c384ba94872d"
 },
 "/maintenance/leaking-outdoor-faucet": {
 "d": "2026-12-23",
@@ -225,7 +253,7 @@
 },
 "/maintenance/leaking-pipes": {
 "d": "2026-12-23",
-"h": "8b216343e6c56c78"
+"h": "f9f114a1f0ad9cee"
 },
 "/maintenance/leaking-shower-head-and-valve": {
 "d": "2026-12-23",
@@ -233,15 +261,19 @@
 },
 "/maintenance/main-sewer-line-clog": {
 "d": "2026-12-23",
-"h": "090e2bf963da5849"
+"h": "e06043d3e7408c6f"
 },
 "/maintenance/main-water-line-repair": {
 "d": "2026-12-23",
-"h": "d84826b20bc36f8c"
+"h": "6376b51af038811e"
 },
 "/maintenance/outdoor-faucets-hose-bibs": {
 "d": "2026-12-23",
-"h": "7f897dd337a5f3e6"
+"h": "1c00a258518fe116"
+},
+"/maintenance/outdoor-tankless-water-heater": {
+"d": "2026-12-23",
+"h": "5cd02a66dff36705"
 },
 "/maintenance/plumbing-cleanouts": {
 "d": "2026-12-22",
@@ -257,7 +289,7 @@
 },
 "/maintenance/pressure-reducing-valves": {
 "d": "2026-12-23",
-"h": "8519e5a53afb2064"
+"h": "8b1dea2cc37393ae"
 },
 "/maintenance/propane-tankless-water-heaters": {
 "d": "2026-12-22",
@@ -275,6 +307,10 @@
 "d": "2026-12-23",
 "h": "440385ef4a461394"
 },
+"/maintenance/refrigerator-water-line": {
+"d": "2026-12-23",
+"h": "6127f15196fb07b5"
+},
 "/maintenance/replace-a-toilet": {
 "d": "2026-12-23",
 "h": "b2ab27ee74f62941"
@@ -289,7 +325,7 @@
 },
 "/maintenance/sewer-backup-what-to-do": {
 "d": "2026-12-23",
-"h": "c0709f71f425c477"
+"h": "fed3aa9e3a2a0963"
 },
 "/maintenance/sewer-bills-and-sewer-charges": {
 "d": "2026-12-23",
@@ -309,11 +345,19 @@
 },
 "/maintenance/sewer-smell-in-house": {
 "d": "2026-12-23",
-"h": "cfce4b66780576e4"
+"h": "9cdf6695558dfd21"
 },
 "/maintenance/small-and-mobile-home-water-heaters": {
-"d": "2026-12-22",
-"h": "35f29104f64a49c2"
+"d": "2026-12-23",
+"h": "7e6761fb7326f291"
+},
+"/maintenance/smart-water-shutoff-valves": {
+"d": "2026-12-23",
+"h": "e3c0823e1c4f2226"
+},
+"/maintenance/sprinkler-system-repair": {
+"d": "2026-12-23",
+"h": "3eed6bc7e9107678"
 },
 "/maintenance/sump-pump-repair": {
 "d": "2026-12-22",
@@ -325,7 +369,7 @@
 },
 "/maintenance/sump-pumps": {
 "d": "2026-12-23",
-"h": "99a53887c16a5bc0"
+"h": "9cc50f8f14efa3f2"
 },
 "/maintenance/tank-vs-tankless-water-heater": {
 "d": "2026-12-22",
@@ -336,8 +380,8 @@
 "h": "f41116caa8ae464f"
 },
 "/maintenance/tankless-water-heaters": {
-"d": "2026-12-22",
-"h": "7f944b3a78b0523d"
+"d": "2026-12-23",
+"h": "1c8a5f1672418dee"
 },
 "/maintenance/toilet-fill-valve": {
 "d": "2026-12-23",
@@ -391,25 +435,53 @@
 "d": "2026-12-22",
 "h": "7b2768c7ebb5f5c2"
 },
+"/maintenance/vacuum-breakers": {
+"d": "2026-12-23",
+"h": "5f5e0d50b473ef47"
+},
+"/maintenance/washing-machine-hoses-and-valves": {
+"d": "2026-12-23",
+"h": "445844b49ac036f7"
+},
+"/maintenance/water-hammer": {
+"d": "2026-12-23",
+"h": "6575ed9f1dd33493"
+},
 "/maintenance/water-heater-brands": {
 "d": "2026-12-21",
 "h": "a148bc6fec6eb915"
 },
+"/maintenance/water-heater-dip-tube": {
+"d": "2026-12-23",
+"h": "e1de5d37f3b85d1d"
+},
 "/maintenance/water-heater-expansion-tanks": {
 "d": "2026-12-23",
-"h": "0cef8589be315315"
+"h": "9576fceb7f060565"
 },
 "/maintenance/water-heater-maintenance-hard-water": {
 "d": "2026-12-23",
-"h": "d06b019f7c55036e"
+"h": "05e67a797ba6d6ce"
+},
+"/maintenance/water-heater-relief-valve": {
+"d": "2026-12-23",
+"h": "c8675dbeeb7a17d0"
 },
 "/maintenance/water-heater-repair": {
-"d": "2026-12-22",
-"h": "88bcc0b4983756c3"
+"d": "2026-12-23",
+"h": "7435ba551b0743e6"
 },
 "/maintenance/water-heater-size-guide": {
 "d": "2026-12-22",
 "h": "31c338c3e22caca6"
+},
+"/maintenance/water-heater-tripping-breaker": {
+"d": "2026-12-23",
+"h": "78b618f450fcdb80"
+},
+"/maintenance/water-leak-detectors": {
+"d": "2026-12-23",
+"h": "e3907bf98e875cc7"
 },
 "/maintenance/water-pressure-booster-pumps": {
 "d": "2026-12-22",
@@ -417,7 +489,11 @@
 },
 "/maintenance/water-shutoff-valves": {
 "d": "2026-12-23",
-"h": "204f6a10896ba687"
+"h": "ffb34b9ab480f15f"
+},
+"/maintenance/whole-house-humidifier": {
+"d": "2026-12-23",
+"h": "0ba7254e5de967b8"
 },
 "/maintenance/yard-and-storm-drains": {
 "d": "2026-12-23",
@@ -425,7 +501,7 @@
 },
 "/maintenance/yard-hydrants": {
 "d": "2026-12-23",
-"h": "f46ef8ecc3565595"
+"h": "9eb731b6cfe25ffd"
 },
 "/methodology": {
 "d": "2026-12-23",
@@ -461,7 +537,7 @@
 },
 "/problems/hard-water-deposits": {
 "d": "2026-12-23",
-"h": "812980fd7ac7be3e"
+"h": "a4a28ee98555a5db"
 },
 "/problems/low-water-pressure": {
 "d": "2026-12-23",
@@ -508,12 +584,12 @@
 "h": "c9b756ec61b01348"
 },
 "/problems/water-heater-leaking": {
-"d": "2026-12-22",
-"h": "4e7a08cd74fe825a"
+"d": "2026-12-23",
+"h": "6ad18cd69ba4dd08"
 },
 "/problems/water-heater-no-hot-water": {
-"d": "2026-12-22",
-"h": "1072739517076210"
+"d": "2026-12-23",
+"h": "cd507ad3bb295a08"
 },
 "/problems/water-odor": {
 "d": "2026-12-22",
@@ -664,8 +740,8 @@
 "h": "4ca53789279b60e9"
 },
 "/products/reverse-osmosis-systems": {
-"d": "2026-12-22",
-"h": "d3d610a6f0e1c3bd"
+"d": "2026-12-23",
+"h": "55d18bc61a8bc69b"
 },
 "/products/septic-components": {
 "d": "2026-12-23",
@@ -1241,7 +1317,7 @@
 },
 "/water-filtration": {
 "d": "2026-12-23",
-"h": "bf3a9e345a653628"
+"h": "fbe61aa72b785962"
 },
 "/water-filtration/3-stage-water-filter": {
 "d": "2026-12-22",
@@ -1301,7 +1377,7 @@
 },
 "/water-filtration/countertop-water-filters": {
 "d": "2026-12-23",
-"h": "bafcc3fa49d45df4"
+"h": "eb5d8230a0a86599"
 },
 "/water-filtration/emergency-and-backcountry-water-purification": {
 "d": "2026-12-22",
@@ -1401,7 +1477,7 @@
 },
 "/water-filtration/rainwater-filtration": {
 "d": "2026-12-23",
-"h": "1444c6af691d222b"
+"h": "ee4ef421aa91de9e"
 },
 "/water-filtration/rainwater-harvesting-systems": {
 "d": "2026-12-23",
@@ -1409,11 +1485,11 @@
 },
 "/water-filtration/refrigerator-water-filter-by-brand": {
 "d": "2026-12-23",
-"h": "e75568f9ae84bcf3"
+"h": "795bba78b7ce651f"
 },
 "/water-filtration/refrigerator-water-filters": {
-"d": "2026-12-22",
-"h": "5deadd94c73aab36"
+"d": "2026-12-23",
+"h": "6c7b9712699800aa"
 },
 "/water-filtration/rent-vs-buy-water-softener": {
 "d": "2026-12-22",
@@ -1470,6 +1546,10 @@
 "/water-filtration/under-sink-water-filters": {
 "d": "2026-12-23",
 "h": "56884eb9c62aee6b"
+},
+"/water-filtration/water-coolers-and-dispensers": {
+"d": "2026-12-23",
+"h": "de5b4e5554ab4dcd"
 },
 "/water-filtration/water-filter-for-tankless-water-heater": {
 "d": "2026-12-22",

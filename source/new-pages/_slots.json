@@ -1450,6 +1450,646 @@
   "caption": "Most repairs are made from the top, without digging."
  },
  {
+  "page": "home-water-hammer.dc.html",
+  "url": "/maintenance/water-hammer",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-hammer-shock-wave",
+  "alt": "Pipe drawing in two stages: water flowing toward an open valve, then the valve closed with a pressure wave running back",
+  "caption": "Open: water moves. Closed in an instant: the push turns into a shock that runs back along the pipe."
+ },
+ {
+  "page": "home-water-hammer.dc.html",
+  "url": "/maintenance/water-hammer",
+  "after": "Which noise do you have?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pipe-noise-decision",
+  "alt": "Decision chart that matches pipe noises to water hammer, expansion, pressure or the water heater",
+  "caption": "Match the sound first. An arrestor cures only the first kind."
+ },
+ {
+  "page": "home-water-hammer.dc.html",
+  "url": "/maintenance/water-hammer",
+  "after": "Step 3: put an arrestor in the right place",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hammer-arrestor-locations",
+  "alt": "House drawing with arrestor positions at the washer, dishwasher, toilet, ice maker and sprinkler valve",
+  "caption": "One arrestor belongs at each fast valve, hot and cold."
+ },
+ {
+  "page": "home-backflow-preventers.dc.html",
+  "url": "/maintenance/backflow-preventers",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "backflow-siphon-and-pressure",
+  "alt": "Two drawings: a street main break sucking hose water back, and a boiler pushing water back into the supply",
+  "caption": "Water can be sucked back or pushed back. The device has to match the risk."
+ },
+ {
+  "page": "home-backflow-preventers.dc.html",
+  "url": "/maintenance/backflow-preventers",
+  "after": "The types, compared",
+  "filled": true,
+  "kind": "diagram",
+  "name": "backflow-device-selector",
+  "alt": "Decision chart that leads from the use of the water to the right backflow device",
+  "caption": "Start with what could flow back. Your water supplier has the last word."
+ },
+ {
+  "page": "home-backflow-preventers.dc.html",
+  "url": "/maintenance/backflow-preventers",
+  "after": "It leaks: which part, and is it urgent?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "backflow-leak-guide",
+  "alt": "Table of backflow preventer leaks: where the water comes from, the likely cause and the repair",
+  "caption": "Where the water comes out tells you which part is at fault."
+ },
+ {
+  "page": "home-vacuum-breakers.dc.html",
+  "url": "/maintenance/vacuum-breakers",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "vacuum-breaker-open-closed",
+  "alt": "Two cutaways of a vacuum breaker: water flowing with the vent shut, and suction with the vent open and air entering",
+  "caption": "Water pressure holds the disk on the air holes. When the pressure drops, the disk lets go and air rushes in."
+ },
+ {
+  "page": "home-vacuum-breakers.dc.html",
+  "url": "/maintenance/vacuum-breakers",
+  "after": "The types and where each belongs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "vacuum-breaker-heights",
+  "alt": "Bars showing the height a vacuum breaker must stand above the highest outlet: 6 inches for atmospheric, 12 for pressure type",
+  "caption": "Measure from the highest sprinkler head or pipe downstream, not from the ground at the device."
+ },
+ {
+  "page": "home-vacuum-breakers.dc.html",
+  "url": "/maintenance/vacuum-breakers",
+  "after": "Hose bib vacuum breaker leaking? Read the leak",
+  "filled": true,
+  "kind": "diagram",
+  "name": "vacuum-breaker-leak-decision",
+  "alt": "Decision chart for a leaking hose vacuum breaker: when it is normal, when it needs a washer and when it must be replaced",
+  "caption": "Some spitting is normal. Steady spray while the water runs is not."
+ },
+ {
+  "page": "home-sprinkler-repair.dc.html",
+  "url": "/maintenance/sprinkler-system-repair",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sprinkler-system-layout",
+  "alt": "Yard drawing with shutoff, backflow device, controller, valve box and heads, with numbers in the order of water flow",
+  "caption": "Water passes the shutoff, the backflow device, one valve per zone and then the heads."
+ },
+ {
+  "page": "home-sprinkler-repair.dc.html",
+  "url": "/maintenance/sprinkler-system-repair",
+  "after": "Start here: five minutes with the controller",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sprinkler-zone-decision",
+  "alt": "Decision chart for a sprinkler zone that will not start, from opening the valve by hand to testing the solenoid",
+  "caption": "The manual test splits water faults from electrical faults in one minute."
+ },
+ {
+  "page": "home-sprinkler-repair.dc.html",
+  "url": "/maintenance/sprinkler-system-repair",
+  "after": "Change a sprinkler head",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-sprinkler-head-steps",
+  "alt": "Six steps to replace a pop-up sprinkler head",
+  "caption": "The most common repair of all. Dirt in the pipe is what spoils it."
+ },
+ {
+  "page": "home-drip-irrigation.dc.html",
+  "url": "/maintenance/drip-irrigation",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drip-system-layout",
+  "alt": "Garden drawing with faucet, timer, backflow preventer, filter, regulator, half-inch tubing and emitters at plants and a tree",
+  "caption": "The parts at the faucet, the main tubing and the emitters."
+ },
+ {
+  "page": "home-drip-irrigation.dc.html",
+  "url": "/maintenance/drip-irrigation",
+  "after": "The 200/200 rule",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drip-200-rule-bars",
+  "alt": "Bars showing how many emitters of half, one and two gallons per hour fit on one half-inch line",
+  "caption": "How many emitters fit on one half-inch line of up to 200 feet."
+ },
+ {
+  "page": "home-drip-irrigation.dc.html",
+  "url": "/maintenance/drip-irrigation",
+  "after": "Let the soil set the spacing",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drip-soil-wetting",
+  "alt": "Three soil cross-sections showing a wide wet zone in clay, a medium one in loam and a narrow deep one in sand",
+  "caption": "The same emitter in three soils."
+ },
+ {
+  "page": "home-leak-detectors.dc.html",
+  "url": "/maintenance/water-leak-detectors",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "leak-sensor-placement",
+  "alt": "House drawing with numbered sensor positions at the water heater, washer, dishwasher, sinks, toilet, fridge and sump",
+  "caption": "The places where home leaks start. Number one is the water heater."
+ },
+ {
+  "page": "home-leak-detectors.dc.html",
+  "url": "/maintenance/water-leak-detectors",
+  "after": "The four types",
+  "filled": true,
+  "kind": "diagram",
+  "name": "leak-detector-chooser",
+  "alt": "Decision chart that leads from who is at home and what is at risk to the right type of leak detector",
+  "caption": "Two questions decide it: is someone at home, and can the water go far?"
+ },
+ {
+  "page": "home-leak-detectors.dc.html",
+  "url": "/maintenance/water-leak-detectors",
+  "after": "How to test a water leak detector",
+  "filled": true,
+  "kind": "diagram",
+  "name": "leak-detector-test-steps",
+  "alt": "Five steps to test a water leak detector with a damp cloth, the app and the battery date",
+  "caption": "Two minutes per sensor. Do it when you change the clocks."
+ },
+ {
+  "page": "home-smart-shutoff.dc.html",
+  "url": "/maintenance/smart-water-shutoff-valves",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "smart-shutoff-position",
+  "alt": "Pipe drawing with the order of parts: meter, main shutoff, pressure reducing valve, smart shutoff, then the house; and well, tank, filters, smart shutoff",
+  "caption": "City water above, private well below. The order matters."
+ },
+ {
+  "page": "home-smart-shutoff.dc.html",
+  "url": "/maintenance/smart-water-shutoff-valves",
+  "after": "How it finds a leak",
+  "filled": true,
+  "kind": "diagram",
+  "name": "smart-shutoff-timeline",
+  "alt": "Four stages from normal use to unusual flow, phone alert and automatic closing",
+  "caption": "You get a warning first. The valve closes only if you do not answer or if the flow is large."
+ },
+ {
+  "page": "home-smart-shutoff.dc.html",
+  "url": "/maintenance/smart-water-shutoff-valves",
+  "after": "Moen Flo by the numbers",
+  "filled": true,
+  "kind": "diagram",
+  "name": "smart-shutoff-cost-bars",
+  "alt": "Bars comparing the cost over three years: bought at Ace, by subscription, and Moen list price",
+  "caption": "Device only. Installation comes on top."
+ },
+ {
+  "page": "home-relief-valve.dc.html",
+  "url": "/maintenance/water-heater-relief-valve",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "relief-valve-cutaway",
+  "alt": "Cutaway of a T&P relief valve on a tank, with the spring, seat, temperature probe in the hot water, test lever and discharge pipe",
+  "caption": "Pressure lifts the spring. Heat makes the probe push the valve open."
+ },
+ {
+  "page": "home-relief-valve.dc.html",
+  "url": "/maintenance/water-heater-relief-valve",
+  "after": "Which kind of leak is it?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "relief-valve-leak-decision",
+  "alt": "Decision chart for a leaking relief valve: steam, drip after heating, steady drip, or water at the threads",
+  "caption": "The timing of the drip points to the cause."
+ },
+ {
+  "page": "home-relief-valve.dc.html",
+  "url": "/maintenance/water-heater-relief-valve",
+  "after": "Replacing the valve: what is involved",
+  "filled": true,
+  "kind": "diagram",
+  "name": "relief-valve-replacement-steps",
+  "alt": "Seven stages of a relief valve replacement, from heat off and cooling to a test",
+  "caption": "What a proper replacement includes. Scalding is the main risk."
+ },
+ {
+  "page": "home-dip-tube.dc.html",
+  "url": "/maintenance/water-heater-dip-tube",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dip-tube-good-broken",
+  "alt": "Two water heater cutaways: a whole dip tube sending cold water to the bottom, and a broken one mixing cold water at the top",
+  "caption": "Left: cold stays below, hot leaves at the top. Right: they mix, and the shower cools down."
+ },
+ {
+  "page": "home-dip-tube.dc.html",
+  "url": "/maintenance/water-heater-dip-tube",
+  "after": "Signs of a bad dip tube",
+  "filled": true,
+  "kind": "diagram",
+  "name": "short-hot-water-decision",
+  "alt": "Decision chart for hot water that runs out too soon: dip tube, element, thermostat, sediment or a mixing valve",
+  "caption": "Five reasons for a short hot shower. Check them in this order."
+ },
+ {
+  "page": "home-dip-tube.dc.html",
+  "url": "/maintenance/water-heater-dip-tube",
+  "after": "How a dip tube is replaced",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-dip-tube-steps",
+  "alt": "Eight steps to replace a water heater dip tube",
+  "caption": "Most of the work is getting the cold connection apart."
+ },
+ {
+  "page": "home-instant-hot-water.dc.html",
+  "url": "/maintenance/instant-hot-water-under-sink",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "instant-hot-water-three-types",
+  "alt": "Three sink cabinets side by side: dispenser tank with small tap, mini tank on the supply line, tankless box with heavy cable",
+  "caption": "Same place, three different jobs."
+ },
+ {
+  "page": "home-instant-hot-water.dc.html",
+  "url": "/maintenance/instant-hot-water-under-sink",
+  "after": "Which one do you need?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "instant-hot-water-chooser",
+  "alt": "Decision chart that leads from tea, hand washing or shower use to the right under-sink heater",
+  "caption": "Begin with the use. The wiring decides the rest."
+ },
+ {
+  "page": "home-instant-hot-water.dc.html",
+  "url": "/maintenance/instant-hot-water-under-sink",
+  "after": "Tankless units: do the electrical sum first",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-kw-by-flow",
+  "alt": "Bars with the power needed at a 60 degree rise: 0.35, 0.5, 1.0 and 1.5 gallons per minute",
+  "caption": "Power for a 60°F rise. A normal 120-volt outlet gives about 1.8 kilowatts at most."
+ },
+ {
+  "page": "home-outdoor-tankless.dc.html",
+  "url": "/maintenance/outdoor-tankless-water-heater",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-tankless-wall",
+  "alt": "Exterior wall drawing with the heater, insulated pipes with heat cable, service valves, gas line with shutoff, outlet and clearances",
+  "caption": "What belongs on the wall. The pipes need as much care as the heater."
+ },
+ {
+  "page": "home-outdoor-tankless.dc.html",
+  "url": "/maintenance/outdoor-tankless-water-heater",
+  "after": "Is it right for your house?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-tankless-decision",
+  "alt": "Decision chart: winter lows, power outages, wall position and electric or gas",
+  "caption": "Four questions before you ask for a quote."
+ },
+ {
+  "page": "home-outdoor-tankless.dc.html",
+  "url": "/maintenance/outdoor-tankless-water-heater",
+  "after": "Freeze protection: what the numbers mean",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-tankless-freeze-scale",
+  "alt": "Temperature scale showing when frost protection starts to matter and the published limits of two makers",
+  "caption": "Limits printed by the makers, with power on and shelter from wind."
+ },
+ {
+  "page": "home-outdoor-tankless.dc.html",
+  "url": "/maintenance/outdoor-tankless-water-heater",
+  "after": "The power goes out in a freeze",
+  "filled": true,
+  "kind": "diagram",
+  "name": "outdoor-tankless-drain-steps",
+  "alt": "Six steps to drain an outdoor tankless heater when the power fails in a freeze",
+  "caption": "Practice it once in summer. It takes about ten minutes."
+ },
+ {
+  "page": "home-wh-breaker.dc.html",
+  "url": "/maintenance/water-heater-tripping-breaker",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-heater-electric-parts",
+  "alt": "Cutaway of an electric water heater with two elements, two thermostats, the red reset button, wires and the double breaker",
+  "caption": "Two elements, two thermostats, one safety button and one double breaker."
+ },
+ {
+  "page": "home-wh-breaker.dc.html",
+  "url": "/maintenance/water-heater-tripping-breaker",
+  "after": "Read the clock: how long until it trips?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "breaker-trip-timing",
+  "alt": "Table that links the time until the breaker trips with the probable cause",
+  "caption": "Reset once and look at your watch."
+ },
+ {
+  "page": "home-wh-breaker.dc.html",
+  "url": "/maintenance/water-heater-tripping-breaker",
+  "after": "Is the breaker the right size?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-heater-breaker-size",
+  "alt": "Bars comparing the current of 3500, 4500 and 5500 watt elements with a 30 amp breaker",
+  "caption": "Current drawn, and what the circuit needs with the 25 percent reserve."
+ },
+ {
+  "page": "home-clean-humidifier.dc.html",
+  "url": "/maintenance/how-to-clean-a-humidifier",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clean-humidifier-steps",
+  "alt": "Seven steps to clean a humidifier with vinegar: unplug, empty, soak, brush, rinse, dry, refill",
+  "caption": "The routine for every third day."
+ },
+ {
+  "page": "home-clean-humidifier.dc.html",
+  "url": "/maintenance/how-to-clean-a-humidifier",
+  "after": "Disinfect it with bleach",
+  "filled": true,
+  "kind": "diagram",
+  "name": "humidifier-vinegar-or-bleach",
+  "alt": "Table of cleaning agents for a humidifier and what each removes: scale, slime, germs",
+  "caption": "Each product does one job. None does all three."
+ },
+ {
+  "page": "home-clean-humidifier.dc.html",
+  "url": "/maintenance/how-to-clean-a-humidifier",
+  "after": "Why it gets dirty so quickly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "humidifier-mineral-load",
+  "alt": "Bars with the grams of mineral left by 30 gallons of distilled, soft, average and hard tap water",
+  "caption": "Minerals left after 30 gallons. Harder water means more cleaning."
+ },
+ {
+  "page": "home-whole-house-humidifier.dc.html",
+  "url": "/maintenance/whole-house-humidifier",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "whole-house-humidifier-flow",
+  "alt": "Furnace drawing with a humidifier on the supply duct, water valve, wet pad, drain tube and return air",
+  "caption": "Warm air passes a wet pad. What does not evaporate goes to the drain, and takes minerals with it."
+ },
+ {
+  "page": "home-whole-house-humidifier.dc.html",
+  "url": "/maintenance/whole-house-humidifier",
+  "after": "The three types compared",
+  "filled": true,
+  "kind": "diagram",
+  "name": "whole-house-humidifier-output",
+  "alt": "Bars with the output in gallons per day of small bypass, large bypass, fan-powered and steam humidifiers",
+  "caption": "Highest output per day, published by Carrier. Real output is lower when the furnace rests."
+ },
+ {
+  "page": "home-whole-house-humidifier.dc.html",
+  "url": "/maintenance/whole-house-humidifier",
+  "after": "The right setting depends on the outdoor temperature",
+  "filled": true,
+  "kind": "diagram",
+  "name": "indoor-humidity-by-outdoor-temp",
+  "alt": "Scale with the recommended indoor humidity from 45 percent at 40 degrees outside down to 15 percent at minus 20",
+  "caption": "Lower the setting when it gets colder. Fog on the glass is the signal."
+ },
+ {
+  "page": "home-whole-house-humidifier.dc.html",
+  "url": "/maintenance/whole-house-humidifier",
+  "after": "Yearly care",
+  "filled": true,
+  "kind": "diagram",
+  "name": "whole-house-humidifier-care-steps",
+  "alt": "Seven steps of yearly care: power off, water off, new pad, clean tray, clear drain, check valve, test",
+  "caption": "Half an hour in the fall."
+ },
+ {
+  "page": "home-humidifier-types.dc.html",
+  "url": "/maintenance/humidifier-types-and-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "humidifier-types-how-they-work",
+  "alt": "Three cutaways: ultrasonic disk making mist, fan blowing through a wet wick, and a heater boiling water",
+  "caption": "What leaves the machine is different in each of them."
+ },
+ {
+  "page": "home-humidifier-types.dc.html",
+  "url": "/maintenance/humidifier-types-and-water",
+  "after": "What is the white dust?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "white-dust-by-water",
+  "alt": "Bars with the milligrams of mineral released from one gallon of distilled, reverse osmosis, average tap and hard tap water",
+  "caption": "What one gallon puts into the air of an ultrasonic unit."
+ },
+ {
+  "page": "home-humidifier-types.dc.html",
+  "url": "/maintenance/humidifier-types-and-water",
+  "after": "Which water for which machine?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "humidifier-water-chooser",
+  "alt": "Table of water types and humidifier types with yes, no or partly",
+  "caption": "Match the water to the machine."
+ },
+ {
+  "page": "filt-water-coolers.dc.html",
+  "url": "/water-filtration/water-coolers-and-dispensers",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-cooler-types",
+  "alt": "Drawings of a top-load bottle cooler, a bottom-load cooler, a countertop dispenser and a bottleless cooler on a water line",
+  "caption": "Four forms. The last one never needs a jug."
+ },
+ {
+  "page": "filt-water-coolers.dc.html",
+  "url": "/water-filtration/water-coolers-and-dispensers",
+  "after": "What it really costs per month",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-cooler-monthly-cost",
+  "alt": "Bars with the monthly cost of jugs for one, two, four and ten people",
+  "caption": "Jugs only, at $7 for 5 gallons and half a gallon per person per day."
+ },
+ {
+  "page": "filt-water-coolers.dc.html",
+  "url": "/water-filtration/water-coolers-and-dispensers",
+  "after": "What it really costs per month",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-cooler-chooser",
+  "alt": "Decision chart: can you reach a water line, is the water safe, how many people drink, can you lift a jug",
+  "caption": "Four questions lead to the type that fits."
+ },
+ {
+  "page": "filt-water-coolers.dc.html",
+  "url": "/water-filtration/water-coolers-and-dispensers",
+  "after": "How to clean a water cooler",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clean-water-cooler-steps",
+  "alt": "Eight steps to clean and sanitize a water cooler",
+  "caption": "Every six to twelve weeks, and after every long break."
+ },
+ {
+  "page": "home-install-faucet.dc.html",
+  "url": "/maintenance/install-a-faucet",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-install-parts",
+  "alt": "Sink cutaway from the side with faucet, gasket, mounting nut, hoses, stop valves and the pull-down hose weight",
+  "caption": "What sits above the deck and what sits below it."
+ },
+ {
+  "page": "home-install-faucet.dc.html",
+  "url": "/maintenance/install-a-faucet",
+  "after": "Before you buy: four things to measure",
+  "filled": true,
+  "kind": "diagram",
+  "name": "faucet-hole-patterns",
+  "alt": "Top view of sink decks with one hole, three holes at 4 inches, and three to four holes at 8 inches",
+  "caption": "Count the holes from below before you order."
+ },
+ {
+  "page": "home-install-faucet.dc.html",
+  "url": "/maintenance/install-a-faucet",
+  "after": "Set the new one",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-faucet-steps",
+  "alt": "Eight steps to install a kitchen faucet, from the gasket to the flush",
+  "caption": "The order that avoids most leaks."
+ },
+ {
+  "page": "home-floor-drain.dc.html",
+  "url": "/maintenance/basement-floor-drain",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "floor-drain-cross-section",
+  "alt": "Cross-section of a basement floor drain with grate, bowl, cleanout plug, water-filled trap and the pipe to the sewer",
+  "caption": "Below the grate: a bowl, a trap full of water, and a cleanout plug that goes around the trap."
+ },
+ {
+  "page": "home-floor-drain.dc.html",
+  "url": "/maintenance/basement-floor-drain",
+  "after": "Which problem do you have?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "floor-drain-decision",
+  "alt": "Decision chart for a floor drain: backs up when water runs, backs up in rain, smells, or drains slowly",
+  "caption": "When it happens tells you where the fault is."
+ },
+ {
+  "page": "home-floor-drain.dc.html",
+  "url": "/maintenance/basement-floor-drain",
+  "after": "Clean a slow floor drain",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clean-floor-drain-steps",
+  "alt": "Seven steps to clean a basement floor drain, from the grate to the flush test",
+  "caption": "Gloves and glasses on. What comes out is dirty."
+ },
+ {
+  "page": "home-fridge-water-line.dc.html",
+  "url": "/maintenance/refrigerator-water-line",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-water-line-route",
+  "alt": "Kitchen drawing with the tee and shutoff under the sink, the tube through cabinets and the coil behind the fridge",
+  "caption": "From the cold pipe under the sink to the fridge, with a coil so that the fridge can roll out."
+ },
+ {
+  "page": "home-fridge-water-line.dc.html",
+  "url": "/maintenance/refrigerator-water-line",
+  "after": "Which tube is best?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-line-material-chooser",
+  "alt": "Table that matches the situation to the tube: short run, long run, mice, reverse osmosis water, acidic well",
+  "caption": "Choose the tube by the route and by the water."
+ },
+ {
+  "page": "home-fridge-water-line.dc.html",
+  "url": "/maintenance/refrigerator-water-line",
+  "after": "Install a new line",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-fridge-line-steps",
+  "alt": "Eight steps to install a refrigerator water line",
+  "caption": "About two hours, if the route is short."
+ },
+ {
+  "page": "home-washer-hoses.dc.html",
+  "url": "/maintenance/washing-machine-hoses-and-valves",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-connections",
+  "alt": "Rear view of a washing machine with outlet box, hot and cold valves, arrestors, hoses, inlet screens, drain hose, standpipe and pan",
+  "caption": "Everything behind the washer that carries water."
+ },
+ {
+  "page": "home-washer-hoses.dc.html",
+  "url": "/maintenance/washing-machine-hoses-and-valves",
+  "after": "Why this is worth ten minutes",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-hose-check",
+  "alt": "Decision chart for washer hoses: age, bulge, rust at the crimp, kink, wet spot",
+  "caption": "One yes is enough to change both hoses."
+ },
+ {
+  "page": "home-washer-hoses.dc.html",
+  "url": "/maintenance/washing-machine-hoses-and-valves",
+  "after": "Change the hoses",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-washer-hoses-steps",
+  "alt": "Eight steps to replace washing machine hoses",
+  "caption": "Half an hour. Buy the hoses first, with new flat washers."
+ },
+ {
+  "page": "home-washer-hoses.dc.html",
+  "url": "/maintenance/washing-machine-hoses-and-valves",
+  "after": "Water inlet valve: signs and test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-inlet-valve-faults",
+  "alt": "Table of inlet valve signs: fills when off, only hot, only cold, slow, leaks at the back",
+  "caption": "What the valve does when it fails."
+ },
+ {
   "page": "soft-best-water-softener.dc.html",
   "url": "/water-filtration/best-water-softener",
   "after": "Size by numbers, not by “people”",

@@ -2546,5 +2546,261 @@
  "yard-hydrant-problem-table": {
   "title": "Yard hydrant: sign and repair",
   "subtitle": ""
+ },
+ "pipe-noise-decision": {
+  "title": "Match the noise to its cause",
+  "subtitle": ""
+ },
+ "backflow-device-selector": {
+  "title": "Which device do you need?",
+  "subtitle": ""
+ },
+ "backflow-leak-guide": {
+  "title": "Where does the water come out?",
+  "subtitle": ""
+ },
+ "vacuum-breaker-heights": {
+  "title": "Least height above the highest outlet",
+  "subtitle": ""
+ },
+ "vacuum-breaker-leak-decision": {
+  "title": "Is this leak normal?",
+  "subtitle": ""
+ },
+ "sprinkler-zone-decision": {
+  "title": "One zone does not start",
+  "subtitle": ""
+ },
+ "replace-sprinkler-head-steps": {
+  "title": "Change a sprinkler head",
+  "subtitle": ""
+ },
+ "drip-200-rule-bars": {
+  "title": "Most emitters on one 1/2-inch line",
+  "subtitle": ""
+ },
+ "leak-detector-chooser": {
+  "title": "Which leak detector fits?",
+  "subtitle": ""
+ },
+ "leak-detector-test-steps": {
+  "title": "Test it in two minutes",
+  "subtitle": ""
+ },
+ "smart-shutoff-timeline": {
+  "title": "What happens when a hose bursts",
+  "subtitle": ""
+ },
+ "smart-shutoff-cost-bars": {
+  "title": "Moen Flo over three years, device only",
+  "subtitle": ""
+ },
+ "relief-valve-leak-decision": {
+  "title": "What is the valve telling you?",
+  "subtitle": ""
+ },
+ "relief-valve-replacement-steps": {
+  "title": "A proper replacement",
+  "subtitle": ""
+ },
+ "short-hot-water-decision": {
+  "title": "Hot water runs out too soon",
+  "subtitle": ""
+ },
+ "replace-dip-tube-steps": {
+  "title": "Replace a dip tube",
+  "subtitle": ""
+ },
+ "instant-hot-water-chooser": {
+  "title": "Which one fits your sink?",
+  "subtitle": ""
+ },
+ "tankless-kw-by-flow": {
+  "title": "Power for a 60°F rise",
+  "subtitle": ""
+ },
+ "outdoor-tankless-decision": {
+  "title": "Outdoor tankless: yes or no?",
+  "subtitle": ""
+ },
+ "outdoor-tankless-freeze-scale": {
+  "title": "What frost means for an outdoor unit",
+  "subtitle": ""
+ },
+ "outdoor-tankless-drain-steps": {
+  "title": "Power out in a freeze: drain it",
+  "subtitle": ""
+ },
+ "breaker-trip-timing": {
+  "title": "Watch the clock after one reset",
+  "subtitle": ""
+ },
+ "water-heater-breaker-size": {
+  "title": "Current drawn at 240 volts",
+  "subtitle": ""
+ },
+ "clean-humidifier-steps": {
+  "title": "Every third day",
+  "subtitle": ""
+ },
+ "humidifier-vinegar-or-bleach": {
+  "title": "What removes what?",
+  "subtitle": ""
+ },
+ "humidifier-mineral-load": {
+  "title": "Minerals left by 30 gallons",
+  "subtitle": ""
+ },
+ "whole-house-humidifier-output": {
+  "title": "Most output, gallons per day",
+  "subtitle": ""
+ },
+ "indoor-humidity-by-outdoor-temp": {
+  "title": "Highest indoor humidity by outdoor temperature",
+  "subtitle": ""
+ },
+ "whole-house-humidifier-care-steps": {
+  "title": "Fall service",
+  "subtitle": ""
+ },
+ "white-dust-by-water": {
+  "title": "Mineral dust from one gallon",
+  "subtitle": ""
+ },
+ "humidifier-water-chooser": {
+  "title": "Water and machine",
+  "subtitle": ""
+ },
+ "water-cooler-monthly-cost": {
+  "title": "Jugs per month at $7 each",
+  "subtitle": ""
+ },
+ "water-cooler-chooser": {
+  "title": "Which cooler fits?",
+  "subtitle": ""
+ },
+ "clean-water-cooler-steps": {
+  "title": "Clean and sanitize a cooler",
+  "subtitle": ""
+ },
+ "install-faucet-steps": {
+  "title": "Install a kitchen faucet",
+  "subtitle": ""
+ },
+ "floor-drain-decision": {
+  "title": "What is wrong with the floor drain?",
+  "subtitle": ""
+ },
+ "clean-floor-drain-steps": {
+  "title": "Clean a slow floor drain",
+  "subtitle": ""
+ },
+ "fridge-line-material-chooser": {
+  "title": "Which tube for your route?",
+  "subtitle": ""
+ },
+ "install-fridge-line-steps": {
+  "title": "Run a new fridge line",
+  "subtitle": ""
+ },
+ "washer-hose-check": {
+  "title": "Change the hoses now?",
+  "subtitle": ""
+ },
+ "replace-washer-hoses-steps": {
+  "title": "Replace washer hoses",
+  "subtitle": ""
+ },
+ "washer-inlet-valve-faults": {
+  "title": "Inlet valve: sign and meaning",
+  "subtitle": ""
+ },
+ "water-hammer-shock-wave": {
+  "title": "What makes the bang",
+  "subtitle": ""
+ },
+ "hammer-arrestor-locations": {
+  "title": "Put an arrestor at every fast valve",
+  "subtitle": ""
+ },
+ "backflow-siphon-and-pressure": {
+  "title": "Two ways water runs backward",
+  "subtitle": ""
+ },
+ "vacuum-breaker-open-closed": {
+  "title": "Air breaks the suction",
+  "subtitle": ""
+ },
+ "sprinkler-system-layout": {
+  "title": "The way of the water",
+  "subtitle": ""
+ },
+ "drip-system-layout": {
+  "title": "From the faucet to the root",
+  "subtitle": ""
+ },
+ "drip-soil-wetting": {
+  "title": "One emitter in three soils",
+  "subtitle": ""
+ },
+ "leak-sensor-placement": {
+  "title": "Where to put the sensors",
+  "subtitle": ""
+ },
+ "smart-shutoff-position": {
+  "title": "The right order on the pipe",
+  "subtitle": ""
+ },
+ "relief-valve-cutaway": {
+  "title": "Inside a T&P relief valve",
+  "subtitle": ""
+ },
+ "dip-tube-good-broken": {
+  "title": "Whole tube, broken tube",
+  "subtitle": ""
+ },
+ "instant-hot-water-three-types": {
+  "title": "Three machines under the sink",
+  "subtitle": ""
+ },
+ "outdoor-tankless-wall": {
+  "title": "What belongs on the wall",
+  "subtitle": ""
+ },
+ "water-heater-electric-parts": {
+  "title": "Inside an electric water heater",
+  "subtitle": ""
+ },
+ "whole-house-humidifier-flow": {
+  "title": "Bypass humidifier on a furnace",
+  "subtitle": ""
+ },
+ "humidifier-types-how-they-work": {
+  "title": "What each type puts in the air",
+  "subtitle": ""
+ },
+ "water-cooler-types": {
+  "title": "Four kinds of water cooler",
+  "subtitle": ""
+ },
+ "faucet-install-parts": {
+  "title": "Above and below the deck",
+  "subtitle": ""
+ },
+ "faucet-hole-patterns": {
+  "title": "Count the holes from below",
+  "subtitle": ""
+ },
+ "floor-drain-cross-section": {
+  "title": "Below the grate",
+  "subtitle": ""
+ },
+ "fridge-water-line-route": {
+  "title": "From the sink to the fridge",
+  "subtitle": ""
+ },
+ "washer-connections": {
+  "title": "Behind the washing machine",
+  "subtitle": ""
  }
 }

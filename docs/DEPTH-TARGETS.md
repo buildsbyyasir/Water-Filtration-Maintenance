@@ -722,3 +722,10 @@ All 427 pages were opened at 1280 px and 390 px and every picture was looked at.
 Drawings: `specs_b14.py` (20) and `specs_b15.py` (61). Pictures: `zzzz_gap26_images.py`.
 "Illustration" captions removed from older pages; the Editorial Policy and Methodology pages say how pictures are made.
 Next: 46 topics from the Dec 23 keyword list.
+
+## Batch 34 (Dec 23, 2026)
+
+20 new pages: water hammer, backflow, vacuum breakers, sprinklers, drip, leak detectors, smart shutoff, relief valve, dip tube,
+instant hot water, outdoor tankless, heater breaker, three humidifier pages, water coolers, faucet installation, floor drain,
+fridge water line, washer hoses (`gap27_a` to `gap27_x`). Drawings: `specs_b16.py` (42 charts), `specs_b17.py` (22). Pictures: `zzzz_gap27_images.py`.
+`dedupe.py` now also closes box titles with a period. Next: 26 topics from the Dec 23 keyword list.
