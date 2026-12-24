@@ -125,7 +125,11 @@ MORE = {
    H('States that tie inspection to a sale'),
    TB(['State', 'Rule'], [
       ['Massachusetts (Title 5)', 'Inspection within 2 years before sale; if weather prevents it, up to 6 months after with written notice to the buyer; some family transfers exempt'],
-      ['Arizona', 'A qualified inspector inspects within 6 months before transfer and the report goes to the buyer (per an EPA webinar case study)']]),
+      ['Arizona', 'A qualified inspector inspects within 6 months before transfer and the report goes to the buyer (per an EPA webinar case study)'],
+      ['Delaware', 'Tank pumped by a Class F hauler and system checked by a Class H inspector before closing'],
+      ['Iowa', 'Inspection by a certified inspector before the transfer; some transfers are exempt (Iowa Code § 455B.172)'],
+      ['New Mexico', 'System evaluated before the transfer; the report goes to the buyer and to NMED (20.7.3.902 NMAC)'],
+      ['Washington', 'From February 1, 2027: inspection by a third party when the property changes hands (WAC 246-272A-0270)']]),
    P('Massachusetts also offers a state income tax credit for certain Title 5 repair or replacement costs at a principal residence, and some regions run low-interest septic loan programs — Cape Cod’s Aquifund is one.'),
    H('Combine visits to save'),
    P('HomeGuide lists $400–$650 for a well and septic inspection done in the same visit (' + C17 + ').'),

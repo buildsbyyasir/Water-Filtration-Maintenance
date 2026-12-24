@@ -743,3 +743,9 @@ The key-figure color rule in `TplTopic.dc.html` now reads "1 1/2 inches" as one 
 - Text: `source/new-pages/tools_more_a.py` … `tools_more_h.py` (merged by `patch_tools.py` and `patch_bespoke.py`) and `zzmore_b47.py`.
 - 33 new drawings in `scripts/diagrams/specs_b20.py`. New drawing names must not exist yet in `source/diagrams`.
 - Worked cases say openly that the home is made up. No invented customers, visits or test results.
+
+## Batch 37 (Dec 24, 2026): 51 state pages
+- 1,025–1,570 words before, 1,820–2,470 now. Text: `zzmore_states.py` (builder), `state_numbers.py` (published numbers), `state_angles.py` (one section written per state). Charts: `specs_b21.py`.
+- Sources: USGS Circular 1441 (2015), Census 1990 sewage table, Ayotte 2017 arsenic model, USGS NGWMN aquifer table, state septic rules (summary by Septic Fixes, 2026).
+- Corrected: Arizona, Iowa and New Mexico do ask for a septic inspection at a sale; Washington from Feb 1, 2027.
+- EPA lead service line counts by state (2023) were left out, because EPA replaced them in Nov 2025.

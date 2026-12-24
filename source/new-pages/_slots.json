@@ -10080,6 +10080,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Alabama. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-alabama.dc.html",
+  "url": "/states/alabama",
+  "after": "Alabama and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "alabama-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Alabama, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-alaska.dc.html",
   "url": "/states/alaska",
   "after": "Private well testing in Alaska",
@@ -10100,6 +10110,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Alaska. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-alaska.dc.html",
+  "url": "/states/alaska",
+  "after": "Alaska compared with other states",
+  "filled": true,
+  "kind": "diagram",
+  "name": "alaska-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Alaska, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-arizona.dc.html",
   "url": "/states/arizona",
   "after": "Private well testing in Arizona",
@@ -10118,6 +10138,16 @@
   "name": "arizona-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Arizona landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Arizona. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-arizona.dc.html",
+  "url": "/states/arizona",
+  "after": "Arizona and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arizona-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Arizona, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-arkansas.dc.html",
@@ -10150,6 +10180,16 @@
   "caption": "From US Geological Survey and Arkansas state reports. Your own test counts more."
  },
  {
+  "page": "state-arkansas.dc.html",
+  "url": "/states/arkansas",
+  "after": "Arkansas and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "arkansas-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Arkansas, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-california.dc.html",
   "url": "/states/california",
   "after": "Private well testing in California",
@@ -10168,6 +10208,16 @@
   "name": "california-rural-home-private-well",
   "alt": "Rural home with a private well in a typical California landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of California. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-california.dc.html",
+  "url": "/states/california",
+  "after": "California and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "california-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in California, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-colorado.dc.html",
@@ -10190,6 +10240,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Colorado. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-colorado.dc.html",
+  "url": "/states/colorado",
+  "after": "Colorado and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "colorado-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Colorado, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-connecticut.dc.html",
   "url": "/states/connecticut",
   "after": "Private well testing in Connecticut",
@@ -10208,6 +10268,16 @@
   "name": "connecticut-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Connecticut landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Connecticut. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-connecticut.dc.html",
+  "url": "/states/connecticut",
+  "after": "Connecticut and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "connecticut-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Connecticut, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-delaware.dc.html",
@@ -10230,6 +10300,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Delaware. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-delaware.dc.html",
+  "url": "/states/delaware",
+  "after": "Delaware and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "delaware-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Delaware, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-florida.dc.html",
   "url": "/states/florida",
   "after": "Private well testing in Florida",
@@ -10248,6 +10328,16 @@
   "name": "florida-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Florida landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Florida. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-florida.dc.html",
+  "url": "/states/florida",
+  "after": "Florida and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "florida-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Florida, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-georgia.dc.html",
@@ -10270,6 +10360,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Georgia. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-georgia.dc.html",
+  "url": "/states/georgia",
+  "after": "Georgia and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "georgia-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Georgia, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-hawaii.dc.html",
   "url": "/states/hawaii",
   "after": "Private well testing in Hawaii",
@@ -10288,6 +10388,16 @@
   "name": "hawaii-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Hawaii landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Hawaii. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-hawaii.dc.html",
+  "url": "/states/hawaii",
+  "after": "Hawaii compared with other states",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hawaii-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Hawaii, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-idaho.dc.html",
@@ -10310,6 +10420,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Idaho. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-idaho.dc.html",
+  "url": "/states/idaho",
+  "after": "Idaho and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "idaho-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Idaho, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-illinois.dc.html",
   "url": "/states/illinois",
   "after": "Private well testing in Illinois",
@@ -10328,6 +10448,16 @@
   "name": "illinois-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Illinois landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Illinois. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-illinois.dc.html",
+  "url": "/states/illinois",
+  "after": "Illinois and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "illinois-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Illinois, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-indiana.dc.html",
@@ -10350,6 +10480,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Indiana. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-indiana.dc.html",
+  "url": "/states/indiana",
+  "after": "Indiana and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "indiana-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Indiana, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-iowa.dc.html",
   "url": "/states/iowa",
   "after": "Private well testing in Iowa",
@@ -10368,6 +10508,16 @@
   "name": "iowa-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Iowa landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Iowa. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-iowa.dc.html",
+  "url": "/states/iowa",
+  "after": "Iowa and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "iowa-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Iowa, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-kansas.dc.html",
@@ -10390,6 +10540,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Kansas. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-kansas.dc.html",
+  "url": "/states/kansas",
+  "after": "Kansas and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "kansas-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Kansas, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-kentucky.dc.html",
   "url": "/states/kentucky",
   "after": "Private well testing in Kentucky",
@@ -10408,6 +10568,16 @@
   "name": "kentucky-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Kentucky landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Kentucky. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-kentucky.dc.html",
+  "url": "/states/kentucky",
+  "after": "Kentucky and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "kentucky-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Kentucky, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-louisiana.dc.html",
@@ -10430,6 +10600,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Louisiana. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-louisiana.dc.html",
+  "url": "/states/louisiana",
+  "after": "Louisiana and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "louisiana-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Louisiana, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-maine.dc.html",
   "url": "/states/maine",
   "after": "Private well testing in Maine",
@@ -10448,6 +10628,16 @@
   "name": "maine-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Maine landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Maine. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-maine.dc.html",
+  "url": "/states/maine",
+  "after": "Maine and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "maine-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Maine, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-maryland.dc.html",
@@ -10470,6 +10660,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Maryland. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-maryland.dc.html",
+  "url": "/states/maryland",
+  "after": "Maryland and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "maryland-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Maryland, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-massachusetts.dc.html",
   "url": "/states/massachusetts",
   "after": "Private well testing in Massachusetts",
@@ -10488,6 +10688,16 @@
   "name": "massachusetts-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Massachusetts landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Massachusetts. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-massachusetts.dc.html",
+  "url": "/states/massachusetts",
+  "after": "Massachusetts and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "massachusetts-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Massachusetts, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-michigan.dc.html",
@@ -10510,6 +10720,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Michigan. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-michigan.dc.html",
+  "url": "/states/michigan",
+  "after": "Michigan and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "michigan-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Michigan, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-minnesota.dc.html",
   "url": "/states/minnesota",
   "after": "Private well testing in Minnesota",
@@ -10528,6 +10748,16 @@
   "name": "minnesota-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Minnesota landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Minnesota. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-minnesota.dc.html",
+  "url": "/states/minnesota",
+  "after": "Minnesota and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "minnesota-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Minnesota, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-mississippi.dc.html",
@@ -10550,6 +10780,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Mississippi. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-mississippi.dc.html",
+  "url": "/states/mississippi",
+  "after": "Mississippi and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "mississippi-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Mississippi, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-missouri.dc.html",
   "url": "/states/missouri",
   "after": "Private well testing in Missouri",
@@ -10568,6 +10808,16 @@
   "name": "missouri-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Missouri landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Missouri. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-missouri.dc.html",
+  "url": "/states/missouri",
+  "after": "Missouri and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "missouri-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Missouri, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-montana.dc.html",
@@ -10590,6 +10840,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Montana. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-montana.dc.html",
+  "url": "/states/montana",
+  "after": "Montana and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "montana-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Montana, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-nebraska.dc.html",
   "url": "/states/nebraska",
   "after": "Private well testing in Nebraska",
@@ -10608,6 +10868,16 @@
   "name": "nebraska-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Nebraska landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Nebraska. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-nebraska.dc.html",
+  "url": "/states/nebraska",
+  "after": "Nebraska and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "nebraska-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Nebraska, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-nevada.dc.html",
@@ -10630,6 +10900,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Nevada. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-nevada.dc.html",
+  "url": "/states/nevada",
+  "after": "Nevada and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "nevada-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Nevada, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-north-carolina.dc.html",
   "url": "/states/north-carolina",
   "after": "Private well testing in North Carolina",
@@ -10648,6 +10928,16 @@
   "name": "north-carolina-rural-home-private-well",
   "alt": "Rural home with a private well in a typical North Carolina landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of North Carolina. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-north-carolina.dc.html",
+  "url": "/states/north-carolina",
+  "after": "North Carolina and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "north-carolina-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in North Carolina, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-north-dakota.dc.html",
@@ -10670,6 +10960,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of North Dakota. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-north-dakota.dc.html",
+  "url": "/states/north-dakota",
+  "after": "North Dakota and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "north-dakota-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in North Dakota, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-ohio.dc.html",
   "url": "/states/ohio",
   "after": "Private well testing in Ohio",
@@ -10688,6 +10988,16 @@
   "name": "ohio-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Ohio landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Ohio. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-ohio.dc.html",
+  "url": "/states/ohio",
+  "after": "Ohio and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ohio-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Ohio, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-oklahoma.dc.html",
@@ -10710,6 +11020,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Oklahoma. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-oklahoma.dc.html",
+  "url": "/states/oklahoma",
+  "after": "Oklahoma and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "oklahoma-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Oklahoma, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-new-hampshire.dc.html",
   "url": "/states/new-hampshire",
   "after": "Private well testing in New Hampshire",
@@ -10728,6 +11048,16 @@
   "name": "new-hampshire-rural-home-private-well",
   "alt": "Rural home with a private well in a typical New Hampshire landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of New Hampshire. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-new-hampshire.dc.html",
+  "url": "/states/new-hampshire",
+  "after": "New Hampshire and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "new-hampshire-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in New Hampshire, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-new-jersey.dc.html",
@@ -10750,6 +11080,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of New Jersey. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-new-jersey.dc.html",
+  "url": "/states/new-jersey",
+  "after": "New Jersey and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "new-jersey-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in New Jersey, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-new-mexico.dc.html",
   "url": "/states/new-mexico",
   "after": "Private well testing in New Mexico",
@@ -10768,6 +11108,16 @@
   "name": "new-mexico-rural-home-private-well",
   "alt": "Rural home with a private well in a typical New Mexico landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of New Mexico. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-new-mexico.dc.html",
+  "url": "/states/new-mexico",
+  "after": "New Mexico and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "new-mexico-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in New Mexico, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-new-york.dc.html",
@@ -10790,6 +11140,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of New York. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-new-york.dc.html",
+  "url": "/states/new-york",
+  "after": "New York and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "new-york-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in New York, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-oregon.dc.html",
   "url": "/states/oregon",
   "after": "Private well testing in Oregon",
@@ -10808,6 +11168,16 @@
   "name": "oregon-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Oregon landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Oregon. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-oregon.dc.html",
+  "url": "/states/oregon",
+  "after": "Oregon and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "oregon-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Oregon, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-pennsylvania.dc.html",
@@ -10830,6 +11200,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Pennsylvania. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-pennsylvania.dc.html",
+  "url": "/states/pennsylvania",
+  "after": "Pennsylvania and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pennsylvania-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Pennsylvania, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-rhode-island.dc.html",
   "url": "/states/rhode-island",
   "after": "Private well testing in Rhode Island",
@@ -10848,6 +11228,16 @@
   "name": "rhode-island-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Rhode Island landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Rhode Island. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-rhode-island.dc.html",
+  "url": "/states/rhode-island",
+  "after": "Rhode Island and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "rhode-island-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Rhode Island, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-south-carolina.dc.html",
@@ -10870,6 +11260,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of South Carolina. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-south-carolina.dc.html",
+  "url": "/states/south-carolina",
+  "after": "South Carolina and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "south-carolina-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in South Carolina, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-south-dakota.dc.html",
   "url": "/states/south-dakota",
   "after": "Private well testing in South Dakota",
@@ -10888,6 +11288,16 @@
   "name": "south-dakota-rural-home-private-well",
   "alt": "Rural home with a private well in a typical South Dakota landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of South Dakota. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-south-dakota.dc.html",
+  "url": "/states/south-dakota",
+  "after": "South Dakota and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "south-dakota-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in South Dakota, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-tennessee.dc.html",
@@ -10910,6 +11320,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Tennessee. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-tennessee.dc.html",
+  "url": "/states/tennessee",
+  "after": "Tennessee and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tennessee-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Tennessee, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-texas.dc.html",
   "url": "/states/texas",
   "after": "Private well testing in Texas",
@@ -10928,6 +11348,16 @@
   "name": "texas-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Texas landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Texas. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-texas.dc.html",
+  "url": "/states/texas",
+  "after": "Texas and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "texas-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Texas, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-utah.dc.html",
@@ -10950,6 +11380,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Utah. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-utah.dc.html",
+  "url": "/states/utah",
+  "after": "Utah and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "utah-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Utah, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-vermont.dc.html",
   "url": "/states/vermont",
   "after": "Private well testing in Vermont",
@@ -10968,6 +11408,16 @@
   "name": "vermont-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Vermont landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Vermont. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-vermont.dc.html",
+  "url": "/states/vermont",
+  "after": "Vermont and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "vermont-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Vermont, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-virginia.dc.html",
@@ -10990,6 +11440,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Virginia. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-virginia.dc.html",
+  "url": "/states/virginia",
+  "after": "Virginia and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "virginia-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Virginia, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-washington.dc.html",
   "url": "/states/washington",
   "after": "Private well testing in Washington",
@@ -11008,6 +11468,16 @@
   "name": "washington-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Washington landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Washington. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-washington.dc.html",
+  "url": "/states/washington",
+  "after": "Washington and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washington-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Washington, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "state-west-virginia.dc.html",
@@ -11030,6 +11500,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of West Virginia. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-west-virginia.dc.html",
+  "url": "/states/west-virginia",
+  "after": "West Virginia and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "west-virginia-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in West Virginia, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-wisconsin.dc.html",
   "url": "/states/wisconsin",
   "after": "Private well testing in Wisconsin",
@@ -11050,6 +11530,16 @@
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Wisconsin. No people, no logos, no recognizable addresses."
  },
  {
+  "page": "state-wisconsin.dc.html",
+  "url": "/states/wisconsin",
+  "after": "Wisconsin and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "wisconsin-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Wisconsin, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
   "page": "state-wyoming.dc.html",
   "url": "/states/wyoming",
   "after": "Private well testing in Wyoming",
@@ -11068,6 +11558,26 @@
   "name": "wyoming-rural-home-private-well",
   "alt": "Rural home with a private well in a typical Wyoming landscape",
   "brief": "Real-looking photo: home with visible wellhead in a landscape typical of Wyoming. No people, no logos, no recognizable addresses."
+ },
+ {
+  "page": "state-wyoming.dc.html",
+  "url": "/states/wyoming",
+  "after": "Wyoming and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "wyoming-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in Wyoming, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
+ },
+ {
+  "page": "state-district-of-columbia.dc.html",
+  "url": "/states/district-of-columbia",
+  "after": "District of Columbia and its neighbors",
+  "filled": true,
+  "kind": "diagram",
+  "name": "district-of-columbia-private-water-share",
+  "alt": "Bar chart of the share of people with their own water supply in District of Columbia, nearby states and the United States",
+  "caption": "Share of people with their own water supply, 2015. Source: U.S. Geological Survey."
  },
  {
   "page": "FilterFinder.dc.html",

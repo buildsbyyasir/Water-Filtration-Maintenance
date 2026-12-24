@@ -55,7 +55,7 @@ const A116: Attr[] = [["style", { k: 's', v: "padding: 12px 16px; border-bottom:
 const A118: Attr[] = [["style", { k: 'i', p: ["padding: 16px 18px; border-radius: 12px; background: ", ((s: S) => (s.b.bg)), "; border: 1px solid ", ((s: S) => (s.b.border)), "; color: ", ((s: S) => (s.b.fg)), "; font-size: 15px; line-height: 1.6"] }]];
 const A121: Attr[] = [["style", { k: 's', v: "margin: 0; padding: 18px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 10px" }]];
 const A123: Attr[] = [["style", { k: 's', v: "overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 10px" }]];
-const A125: Attr[] = [["src", { k: 'e', f: ((s: S) => (s.b.src)) }], ["alt", { k: 'e', f: ((s: S) => (s.b.alt)) }], ["style", { k: 's', v: "display: block; width: 100%; min-width: 640px; height: auto" }]];
+const A125: Attr[] = [["src", { k: 'e', f: ((s: S) => (s.b.src)) }], ["alt", { k: 'e', f: ((s: S) => (s.b.alt)) }], ["style", { k: 'i', p: ["display: block; width: 100%; min-width: ", ((s: S) => (s.b.minW)), "; height: auto"] }]];
 const A127: Attr[] = [["style", { k: 's', v: "font-size: 14px; line-height: 1.55; color: #475569" }]];
 const A129: Attr[] = [["onsubmit", { k: 's', v: "return false" }], ["style", { k: 's', v: "padding: 20px; border: 1px solid #E2E8F0; border-radius: 12px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px" }]];
 const A131: Attr[] = [["type", { k: 's', v: "text" }], ["name", { k: 's', v: "website" }], ["tabindex", { k: 's', v: "-1" }], ["autocomplete", { k: 's', v: "off" }], ["aria-hidden", { k: 's', v: "true" }], ["style", { k: 's', v: "position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0" }]];

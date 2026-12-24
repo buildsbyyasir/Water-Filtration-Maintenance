@@ -17,6 +17,7 @@ class Component extends DCLogic {
     const plain = t => [{ t, plain: true }];
     let used = 0;
     const figure = t => {
+      if (typeof t === 'string' && t.includes('⟦')) return t.split(/[⟦⟧]/).map((v, i) => i % 2 ? { t: v, key: true, cls: 'wf-key' } : { t: v, plain: true }).filter(x => x.t);
       if (typeof t !== 'string' || used >= 12) return plain(t);
       const m = NUM.exec(t) || MONEY.exec(t);
       if (!m) return plain(t);
@@ -91,6 +92,7 @@ class Component extends DCLogic {
       if (o.isDiy) return Object.assign(o, { rows: b.rows.map(([task, w, why]) => ({ task, who: w, why, bg: (who[w] || who['Manual-guided'])[0], fg: (who[w] || who['Manual-guided'])[1] })) });
       if (o.isCallout) { const t = tone[b.tone] || tone.info; return Object.assign(o, { title: b.title || '', text: b.text, bg: t[0], border: t[1], fg: t[2] }); }
       if (o.isCta) return Object.assign(o, { title: b.title, text: b.text, links: b.links.map((l, i) => ({ label: l.label, href: l.href, cls: i === 0 ? 'wf-btn' : 'wf-btn wf-btn-o' })) });
+      if (o.isDiagram) o.minW = /^\/images\/states\//.test(b.src || '') ? '0' : '640px';  // the whole country fits on a phone
       return Object.assign(o, b);
     });
     const faq = src.faq || [];
