@@ -1,7 +1,7 @@
 # Dec 24, 2026: one more question per calculator and hub page.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tools_more_a import F
+from tools_more_a import F, S
 
 
 def Q(*pairs): return dict(guide=[], faq=F(*pairs))
@@ -50,3 +50,20 @@ WELL_FAQ = F(('Do I need a permit to repair my well?', 'For a new pump often not
 GUIDE = []
 GUIDE_FAQ = F(('Can I drink water with iron in it?', 'In the usual amounts it is a matter of taste and stains. People with hemochromatosis should ask their doctor. Manganese is the one to test when there is a baby in the house.'),
               ('Does boiling remove iron and manganese?', 'It turns some of it into rust that settles. For daily use that is no solution.'))
+
+# Gaps on the pages that rank for these searches (checked Dec 24, 2026): fixture units, and age of the fixtures.
+MORE['tool-septic-size.dc.html']['guide'] += [
+  S('Fixture units: the second count that can make your tank bigger', 'Bedrooms are only half of the rule in some counties. They also add up “fixture units”, a number for each sink, toilet, tub and washer. The larger result wins. Maricopa County, Arizona, publishes this chart:',
+    t=(['Bedrooms', 'Fixture units', 'Smallest tank', 'Design flow a day'], ['3', '21 or less', '1,000 gallons', '450 gallons'], ['3', 'More than 21', '1,250 gallons', '600 gallons'], ['4', '28 or less', '1,250 gallons', '600 gallons'], ['4', 'More than 28', '1,500 gallons', '750 gallons'], ['5', '35 or less', '1,500 gallons', '750 gallons'], ['5', 'More than 35', '2,000 gallons', '900 gallons']),
+    note=('Count the fixtures before you apply.', 'A third bathroom or a second kitchen can lift you into the next line, even when the number of bedrooms stays the same. Ask your county for its own list of fixture units.', 'warn')),
+  S('The same house in three places', 'A house with four bedrooms does not get the same tank everywhere. These are published minimums, checked on Dec 24, 2026.',
+    t=(['Place', '3 bedrooms', '4 bedrooms', 'What else counts'], ['Ventura County, California', '1,000 gallons', '1,200 gallons', 'Fixture units, if they ask for more'], ['Maricopa County, Arizona', '1,000 or 1,250 gallons', '1,250 or 1,500 gallons', 'Fixture units'], ['Nebraska', '1,000 gallons', '1,250 gallons', '250 gallons more for a whirlpool bath'])),
+]
+MORE['tool-septic-size.dc.html']['sources'] = ['Maricopa County — Residential Sizing Charts for Trench, Chamber or Pit Disposal', 'Ventura County Environmental Health — Septic Tank Criteria, Single Family Dwellings', 'University of Nebraska–Lincoln — Septic Tank Design']
+MORE['tool-water-usage.dc.html']['guide'] += [
+  S('How old are your fixtures? It changes the answer', 'The same habits use very different amounts of water in an old and in a new bathroom. Penn State Extension lists the usual flows by age, with 5 flushes and 5 minutes of shower per person. The gallons per day are our arithmetic from its figures.',
+    t=(['Fixture and age', 'Flow', 'Gallons per person a day'], ['Toilet before 1950', '7 gallons a flush', '35'], ['Toilet 1950 to 1980', '5 gallons a flush', '25'], ['Toilet 1980 to 1994', '3.5 to 4.5 gallons a flush', '18 to 23'], ['Toilet after 1994', '1.6 gallons a flush', '8'], ['Shower head before 1980', '4.3 GPM', '22'], ['Shower head 1980 to 1994', '3 GPM', '15'], ['Shower head after 1994', '2.5 GPM', '13'], ['Low-flow shower head', '2 GPM', '10']),
+    note=('One old toilet costs more than any habit.', 'Four people with a toilet from the 1970s flush about 100 gallons a day. With a 1.6-gallon toilet it is 32.', 'info')),
+  S('Why every website gives a different average', 'EPA names 82 gallons per person a day at home. Penn State Extension uses 62 as the average of its state. The Saving Water Partnership near Seattle reports 40 to 60 for single-family homes. All three can be right. Hot, dry places water their lawns, old houses have old toilets, and some figures include leaks and gardens. Compare yourself with your own region, and use a winter bill, because it shows the indoor part.'),
+]
+MORE['tool-water-usage.dc.html']['sources'] = ['Penn State Extension — Water Conservation: How Much Water and Money Can You Save?', 'Saving Water Partnership — Understanding Household Water Use']

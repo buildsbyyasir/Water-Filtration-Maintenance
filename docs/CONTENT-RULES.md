@@ -7,7 +7,7 @@ These add to the earlier rules in this repo; none of the earlier ones is dropped
    and the Editorial Policy page says how pictures are made. ("Water sample" for a lab test is a normal term and stays.)
 2. Before writing, read the pages that rank for the main keyword. List what they cover and what they leave out.
    Cover both: the shared basics and the gap. Never copy their wording.
-3. Important points stand out: a headline with a colored box (`N(...)` callout) and the yellow key sentence (`.wf-key`).
+3. Important points stand out: a headline with a colored box (`N(...)` callout) and the yellow key sentence (`.wf-key`). Calculators, hubs and hand-built pages: list the sentence in `scripts/content-build/keypoints.py`.
    These styles already exist. Do not add new ones and do not change the design.
 4. Clean main keyword in title, H1 and description.
 5. Answer what people really search and need: use the keyword group in the remaining-keywords list as the question list.

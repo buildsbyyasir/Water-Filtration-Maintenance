@@ -64,6 +64,7 @@
 .wf-legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
 .wf-meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 .wf-meta ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;color:#334155}
+.wf-key{color:inherit;font-weight:600;padding:1px 3px;margin:0 -3px;border-radius:4px;background:#FDEFC3;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .wf-guide p{margin:0 0 12px;font-size:15px;line-height:1.65;color:#334155}.wf-guide ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.7;color:#334155}.wf-guide p b{color:#0F2233}
 .wf-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
 .wf-links a{font-size:14.5px;font-weight:600}
@@ -148,7 +149,7 @@
 <sc-for list="{{ c.guide }}" as="gs" hint-placeholder-count="0">
 <section class="wf-card wf-guide" aria-label="{{ gs.h }}">
 <h2>{{ gs.h }}</h2>
-<sc-for list="{{ gs.ps }}" as="pp" hint-placeholder-count="1"><p>{{ pp }}</p></sc-for>
+<sc-for list="{{ gs.ps }}" as="pp" hint-placeholder-count="1"><p><sc-for list="{{ pp.parts }}" as="x" hint-placeholder-count="1"><sc-if value="{{ x.key }}" hint-placeholder-val="{{ false }}"><mark class="wf-key">{{ x.t }}</mark></sc-if><sc-if value="{{ x.plain }}" hint-placeholder-val="{{ true }}">{{ x.t }}</sc-if></sc-for></p></sc-for>
 <sc-if value="{{ gs.hasItems }}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{ gs.items }}" as="it" hint-placeholder-count="3"><li>{{ it }}</li></sc-for></ul></sc-if>
 <sc-if value="{{ gs.hasNote }}" hint-placeholder-val="{{ false }}"><p class="wf-note" style="margin: 14px 0; background: {{ gs.nBg }}; border-color: {{ gs.nBorder }}; color: {{ gs.nFg }}"><b>{{ gs.nTitle }}</b> {{ gs.nText }}</p></sc-if>
 <sc-if value="{{ gs.hasImg }}" hint-placeholder-val="{{ false }}"><figure class="wf-fig"><img src="{{ gs.imgSrc }}" alt="{{ gs.imgAlt }}" loading="lazy" decoding="async"></figure><p class="wf-cap">{{ gs.imgCap }}</p></sc-if>
@@ -311,7 +312,7 @@ class Component extends DCLogic {
       hasTable: !!tb, tb: tb || {},
       guide: (s.guide || []).map(g => {
         const nt = { ok: ['#F0FDF4', '#16A34A', '#14532D'], info: ['#F0F9FF', '#0EA5E9', '#0C4A6E'], warn: ['#FFFBEB', '#F59E0B', '#78350F'] }[g.note ? g.note.tone : 'info'] || ['#F0F9FF', '#0EA5E9', '#0C4A6E'];
-        return { h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0,
+        return { h: g.h, ps: (g.ps || []).map(t => ({ parts: String(t).split(/[⟦⟧]/).map((v, i) => ({ t: v, key: i % 2 === 1, plain: i % 2 === 0 })).filter(v => v.t) })), items: g.items || [], hasItems: (g.items || []).length > 0,
           hasNote: !!g.note, nTitle: g.note ? g.note.title : '', nText: g.note ? g.note.text : '', nBg: nt[0], nBorder: nt[1], nFg: nt[2],
           hasImg: !!g.img, imgSrc: g.img ? g.img.src : '', imgAlt: g.img ? g.img.alt : '', imgCap: g.img ? g.img.cap : '',
           hasTable: !!g.rows, head: g.head || [], rows: (g.rows || []).map(r => ({ cells: r })) };

@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(ROOT, 'source', 'new-pages'))
 from bespoke_guide import BESPOKE as PAGES, FAQ  # noqa: E402
 import glob, importlib  # noqa: E402
+from keypoints import mark  # noqa: E402
 
 
 def add_deeper():
@@ -64,7 +65,7 @@ def esc(t):
     t = html.escape(t, quote=False)
     for tag in ('b', '/b', 'br'):
         t = t.replace('&lt;%s&gt;' % tag, '<%s>' % tag)
-    return t
+    return t.replace('⟦', '<mark class="wf-key">').replace('⟧', '</mark>')
 
 
 def render(page, sections):
@@ -114,7 +115,7 @@ def main():
         if n < 1:
             sys.exit('anchor not found in %s' % page)
         idx = s.index(anchor)
-        s = s[:idx] + render(page, cfg['sections']) + s[idx:]
+        s = s[:idx] + render(page, mark([s for s in cfg['sections']], page[:-8])) + s[idx:]
         open(fp, 'w', encoding='utf-8').write(s)
         pairs = faq_pairs(cfg['sections'])
         if pairs:
