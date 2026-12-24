@@ -61,7 +61,13 @@ class Component extends DCLogic {
       hasImg: !!s.img, imgSrc: s.img ? s.img.src : '', imgAlt: s.img ? s.img.alt : '', imgCap: s.img ? s.img.caption || '' : '',
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCaption: s.diagram ? s.diagram.caption : '',
       clusters: (s.clusters || []).map(c => ({ h: c.h, note: c.note || '', hasNote: !!c.note, links: c.links })),
-      guide: (s.guide || []).map(g => ({ h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0 })),
+      guide: (s.guide || []).map(g => {
+        const nt = { ok: ['#F0FDF4', '#16A34A', '#14532D'], info: ['#F0F9FF', '#0EA5E9', '#0C4A6E'], warn: ['#FFFBEB', '#F59E0B', '#78350F'] }[g.note ? g.note.tone : 'info'] || ['#F0F9FF', '#0EA5E9', '#0C4A6E'];
+        return { h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0,
+          hasNote: !!g.note, nTitle: g.note ? g.note.title : '', nText: g.note ? g.note.text : '', nBg: nt[0], nBorder: nt[1], nFg: nt[2],
+          hasImg: !!g.img, imgSrc: g.img ? g.img.src : '', imgAlt: g.img ? g.img.alt : '', imgCap: g.img ? g.img.cap : '',
+          hasTable: !!g.rows, head: g.head || [], rows: (g.rows || []).map(r => ({ cells: r })) };
+      }),
       faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
       states: STATES.map(n => ({ l: n, v: 'state-' + n.toLowerCase().replace(/ /g, '-') + '.dc.html' })),
       stateTitle: s.stateTitle || '50-State Rules & Resources Directory', stateText: s.stateText || 'Choose a state for its well, septic and drinking-water agencies, permit offices and certified-lab lists.',

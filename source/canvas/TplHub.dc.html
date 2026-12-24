@@ -44,6 +44,13 @@
 @media (max-width:1040px){.wf-hub-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.wf-hub-cols{grid-template-columns:1fr}.wf-pro{grid-template-columns:1fr}.wf-go{width:100%}.wf-go select{flex:1;min-width:0}}
 @media (max-width:520px){.wf-hub-grid4{grid-template-columns:1fr}}
+.wf-note{margin:14px 0 0;padding:12px 14px;border-radius:8px;font-size:14.5px;line-height:1.55;border-left:4px solid}.wf-tbl-wrap{overflow-x:auto;margin:0 -26px -26px;border-top:1px solid #E2E8F0}
+.wf-tbl{width:100%;min-width:640px;border-collapse:collapse;font-size:14.5px}
+.wf-tbl th{text-align:left;padding:13px 16px;background:#F8FAFC;color:#1E293B;font-size:13.5px;font-weight:700;border-bottom:1px solid #E2E8F0}
+.wf-tbl td{padding:13px 16px;border-bottom:1px solid #EEF2F6;color:#334155;vertical-align:top}
+.wf-tbl tr:last-child td{border-bottom:0}
+.wf-tbl td:first-child{font-weight:600;color:#0F2233}
+.wf-tbl-wrap{margin:0 -20px -20px}
 </style>
 </helmet>
 <main id="main" class="wf-page">
@@ -87,6 +94,9 @@
 <h2>{{ gs.h }}</h2>
 <sc-for list="{{ gs.ps }}" as="pp" hint-placeholder-count="1"><p>{{ pp }}</p></sc-for>
 <sc-if value="{{ gs.hasItems }}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{ gs.items }}" as="it" hint-placeholder-count="3"><li>{{ it }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ gs.hasNote }}" hint-placeholder-val="{{ false }}"><p class="wf-note" style="margin: 14px 0; background: {{ gs.nBg }}; border-color: {{ gs.nBorder }}; color: {{ gs.nFg }}"><b>{{ gs.nTitle }}</b> {{ gs.nText }}</p></sc-if>
+<sc-if value="{{ gs.hasImg }}" hint-placeholder-val="{{ false }}"><figure class="wf-fig"><img src="{{ gs.imgSrc }}" alt="{{ gs.imgAlt }}" loading="lazy" decoding="async"></figure><p class="wf-cap">{{ gs.imgCap }}</p></sc-if>
+<sc-if value="{{ gs.hasTable }}" hint-placeholder-val="{{ false }}"><div class="wf-tbl-wrap"><table class="wf-tbl" style="min-width: 480px"><thead><tr><sc-for list="{{ gs.head }}" as="gh" hint-placeholder-count="3"><th scope="col">{{ gh }}</th></sc-for></tr></thead><tbody><sc-for list="{{ gs.rows }}" as="gr" hint-placeholder-count="3"><tr><sc-for list="{{ gr.cells }}" as="gv" hint-placeholder-count="3"><td>{{ gv }}</td></sc-for></tr></sc-for></tbody></table></div></sc-if>
 </section>
 </sc-for>
 <sc-if value="{{ h.hasFaq }}" hint-placeholder-val="{{ false }}">
@@ -172,7 +182,13 @@ class Component extends DCLogic {
       hasImg: !!s.img, imgSrc: s.img ? s.img.src : '', imgAlt: s.img ? s.img.alt : '', imgCap: s.img ? s.img.caption || '' : '',
       hasDiagram: !!s.diagram, dgTitle: s.diagram ? s.diagram.title : '', dgSrc: s.diagram ? s.diagram.src : '', dgAlt: s.diagram ? s.diagram.alt : '', dgCaption: s.diagram ? s.diagram.caption : '',
       clusters: (s.clusters || []).map(c => ({ h: c.h, note: c.note || '', hasNote: !!c.note, links: c.links })),
-      guide: (s.guide || []).map(g => ({ h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0 })),
+      guide: (s.guide || []).map(g => {
+        const nt = { ok: ['#F0FDF4', '#16A34A', '#14532D'], info: ['#F0F9FF', '#0EA5E9', '#0C4A6E'], warn: ['#FFFBEB', '#F59E0B', '#78350F'] }[g.note ? g.note.tone : 'info'] || ['#F0F9FF', '#0EA5E9', '#0C4A6E'];
+        return { h: g.h, ps: g.ps || [], items: g.items || [], hasItems: (g.items || []).length > 0,
+          hasNote: !!g.note, nTitle: g.note ? g.note.title : '', nText: g.note ? g.note.text : '', nBg: nt[0], nBorder: nt[1], nFg: nt[2],
+          hasImg: !!g.img, imgSrc: g.img ? g.img.src : '', imgAlt: g.img ? g.img.alt : '', imgCap: g.img ? g.img.cap : '',
+          hasTable: !!g.rows, head: g.head || [], rows: (g.rows || []).map(r => ({ cells: r })) };
+      }),
       faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
       states: STATES.map(n => ({ l: n, v: 'state-' + n.toLowerCase().replace(/ /g, '-') + '.dc.html' })),
       stateTitle: s.stateTitle || '50-State Rules & Resources Directory', stateText: s.stateText || 'Choose a state for its well, septic and drinking-water agencies, permit offices and certified-lab lists.',

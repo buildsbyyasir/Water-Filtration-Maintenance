@@ -7,6 +7,26 @@
   {
    "q": "Does iron change the size?",
    "a": "Yes. Many dealers add iron compensation; high iron usually needs separate treatment first."
+  },
+  {
+   "q": "What size water softener do I need for a family of 4?",
+   "a": "At 15 grains, 31,500 grains a week. With an efficient salt setting that is about 1.5 cubic feet of resin, sold as 48,000 grains."
+  },
+  {
+   "q": "Is a 40,000-grain softener enough?",
+   "a": "It has about 1.25 cubic feet. At the efficient setting it gives 25,000 grains: enough for a week with four people at 11 grains, or three people at 15."
+  },
+  {
+   "q": "Is it bad to oversize a water softener?",
+   "a": "One size up is fine. Far too large means long rests, channels in the resin and wasted money."
+  },
+  {
+   "q": "How long does a water softener last?",
+   "a": "Ten to fifteen years is a common figure. Chlorine and iron shorten the life of the resin."
+  },
+  {
+   "q": "Do I enter the hardness of the utility or my own test?",
+   "a": "Your own test if you have one. The report of a utility gives a range for the whole area, and the setting has to fit your tap."
   }
  ],
  "ReportAnalyzer": [
@@ -17,6 +37,34 @@
   {
    "q": "Is a result just under the limit okay?",
    "a": "Limits are regulatory lines, not safety guarantees; consider retesting and how often you drink the water."
+  },
+  {
+   "q": "How do I read a well water test report?",
+   "a": "Match each unit first. Then compare the health items with the federal limits, and after that iron, manganese, hardness and pH, which decide the equipment."
+  },
+  {
+   "q": "What does ND mean on a water test?",
+   "a": "Not detected. The amount was below what the lab can measure. The reporting limit beside it tells you how sensitive the test was."
+  },
+  {
+   "q": "Is my water safe if everything is below the limits?",
+   "a": "It meets the limits for what was tested. It says nothing about substances that were not on the list."
+  },
+  {
+   "q": "Who can explain my water test results?",
+   "a": "The lab, your county health department, the state well water program or a university extension office."
+  },
+  {
+   "q": "What does ND mean on a water test?",
+   "a": "Not detected. The lab found less than its reporting limit. It does not mean zero, so look at how low that limit is."
+  },
+  {
+   "q": "Can I compare two labs?",
+   "a": "Yes, if the unit, the method and the way of sampling are the same. Small differences are normal. For a decision that costs much money, repeat the test."
+  },
+  {
+   "q": "Can I send the lab a sample from the refrigerator?",
+   "a": "Take it from the kitchen tap. The filter in the refrigerator changes the result."
   }
  ],
  "SystemBuilder": [
@@ -27,6 +75,34 @@
   {
    "q": "Is this a final design?",
    "a": "No — a licensed installer should confirm sizing, order and certifications for your exact water."
+  },
+  {
+   "q": "In what order should water treatment be installed?",
+   "a": "Sediment, pH correction, iron and sulfur, softener, carbon, fine filter, UV. Reverse osmosis stands at the kitchen sink."
+  },
+  {
+   "q": "Does the softener go before or after the carbon filter?",
+   "a": "On well water usually before the carbon. On city water with much chlorine, carbon in front protects the resin."
+  },
+  {
+   "q": "Can I install a whole-house system myself?",
+   "a": "Cutting into the main line, drains and electricity is plumber’s work in most places. Cartridge changes, salt and tests are yours."
+  },
+  {
+   "q": "How much does a complete well water system cost?",
+   "a": "It depends on the stages. See our cost pages for softeners, whole-house filters and reverse osmosis, with sources and dates."
+  },
+  {
+   "q": "What if I have no lab test yet?",
+   "a": "Stop here and order one. For a well: bacteria, nitrate, iron, manganese, hardness, pH and TDS as a start."
+  },
+  {
+   "q": "Do I need all the stages the tool shows?",
+   "a": "Only those that answer a line in your report. If a problem is a matter of comfort, you can also wait and see."
+  },
+  {
+   "q": "Can one tank do everything?",
+   "a": "Combined units exist and save space. They share one valve and one bed, so check the claim for each substance and the flow."
   }
  ],
  "TankDrawdown": [
@@ -37,6 +113,30 @@
   {
    "q": "Does a bigger tank help?",
    "a": "More drawdown means longer pump runs and fewer starts, which most pumps prefer."
+  },
+  {
+   "q": "How many gallons does a 44-gallon pressure tank hold?",
+   "a": "About 11 usable gallons at a 40/60 setting and 13 at 30/50. The rest is air and water that stays."
+  },
+  {
+   "q": "What size pressure tank do I need for a 10 GPM pump?",
+   "a": "At least 10 gallons of drawdown for a one-minute run. At 40/60 that is a tank of about 39 gallons."
+  },
+  {
+   "q": "What should the air pressure be in a 40/60 tank?",
+   "a": "38 psi, measured with the pump off and no water pressure in the tank. Some makers name another number. Follow the label."
+  },
+  {
+   "q": "How long does a pressure tank last?",
+   "a": "It varies widely with water quality, cycles and the build. Check the air twice a year; the tank tells you when it is worn."
+  },
+  {
+   "q": "Can a pressure tank be too big?",
+   "a": "Not for the pump. A very large tank costs more, takes space and holds water longer, which can matter in a house that stands empty."
+  },
+  {
+   "q": "Should the tank air be set with water in the tank?",
+   "a": "No. Turn off the pump, drain the tank fully, and then measure. With water inside, the gauge shows the water pressure and not the air charge."
   }
  ],
  "ROAnalyzer": [
@@ -47,6 +147,68 @@
   {
    "q": "Why is RO water slow in winter?",
    "a": "Colder feed water lowers membrane output."
+  },
+  {
+   "q": "What TDS should RO water have?",
+   "a": "A tenth or less of your tap water. With 300 ppm at the tap, 15 to 30 ppm is good."
+  },
+  {
+   "q": "How do I know when to change an RO membrane?",
+   "a": "When the rejection falls clearly below its first value, or under about 80 percent, after you have changed the prefilters."
+  },
+  {
+   "q": "Why does my RO system waste so much water?",
+   "a": "The drain water carries the minerals away and keeps the membrane clean. Three to five gallons per gallon was normal for old units. More than that points to a wrong restrictor or a shutoff valve that does not close."
+  },
+  {
+   "q": "Can I use a stronger flow restrictor to save water?",
+   "a": "Do not. The restrictor belongs to the size of the membrane. With too little rinse the membrane scales up."
+  },
+  {
+   "q": "Is 50 ppm TDS from an RO unit bad?",
+   "a": "It depends on the feed. From 1,000 ppm it is 95 percent and good. From 100 ppm it is 50 percent and bad."
+  },
+  {
+   "q": "How often should I test my RO water?",
+   "a": "Twice a year with a TDS meter, and after each filter change. If you use RO against arsenic, nitrate or lead, send a bottle to a lab once a year as well."
+  },
+  {
+   "q": "Does RO water need a booster pump?",
+   "a": "If your pressure is under about 40 psi, or under what the maker asks for, a small pump makes more water and cleaner water."
+  },
+  {
+   "q": "Is 50 ppm good for RO water?",
+   "a": "It depends on the feed. From 500 ppm it is 90 percent rejection. From 100 it is only half."
+  }
+ ],
+ "TroubleAssistant": [
+  {
+   "q": "Why did my water pressure drop suddenly?",
+   "a": "In all taps: a clogged main filter, a valve that is half closed, a failing pressure reducing valve or a pump problem. In one tap: the aerator."
+  },
+  {
+   "q": "Why is my water brown all of a sudden?",
+   "a": "On city water, work on the main or an open hydrant. Run the cold water for some minutes. On a well, a stirred-up well or a pump set too low. If only hot water is brown, flush the heater."
+  },
+  {
+   "q": "How do I know if the problem is my well or my house?",
+   "a": "Read the gauge at the pressure tank. Normal there and weak at the taps means the house. Low there means the well side."
+  },
+  {
+   "q": "When should I stop troubleshooting?",
+   "a": "When you would have to open something electrical, a gas unit or a septic tank, or when the same fault comes back a second time."
+  },
+  {
+   "q": "Is cloudy water dangerous?",
+   "a": "If it clears from the bottom within minutes, it is air. If it stays cloudy, do not drink it until you know the cause."
+  },
+  {
+   "q": "Can this tool replace a plumber?",
+   "a": "No. It helps you to find the likely cause and to describe it. Gas, high voltage, wells and septic tanks belong in the hands of a professional."
+  },
+  {
+   "q": "Is it safe to use the water while I look?",
+   "a": "For washing usually yes. Do not drink it if color, smell or taste changed suddenly, until you know the reason."
   }
  ],
  "CostGuide": [
@@ -75,6 +237,34 @@
   {
    "q": "Who should work on my well pump?",
    "a": "A licensed well or pump contractor — pressure switches and control boxes carry line voltage."
+  },
+  {
+   "q": "How long does a well last?",
+   "a": "A well built with sound casing can serve for decades. The pump is the part that wears, often after about 15 years."
+  },
+  {
+   "q": "How do I find the depth of my well?",
+   "a": "In the well log, which most states keep online. A contractor can also measure it."
+  },
+  {
+   "q": "Is well water free?",
+   "a": "You pay no water bill, but electricity, tests, filters and a new pump now and then. Put a sum aside each month."
+  },
+  {
+   "q": "Can I drink well water without a filter?",
+   "a": "If a recent lab test shows no problem, yes. A filter without a test proves nothing."
+  },
+  {
+   "q": "Can I run a well pump on a generator?",
+   "a": "Often, if the generator can start the motor, which needs several times its running power. An electrician has to install a transfer switch, so that no current flows back into the street."
+  },
+  {
+   "q": "Why does my well water smell after a long absence?",
+   "a": "Water stood in the pipes and the heater. Flush all taps for some minutes. If it comes back daily, test for sulfur and iron bacteria."
+  },
+  {
+   "q": "Do I need a permit to repair my well?",
+   "a": "For a new pump often not, for a new or deeper well nearly always. The rule differs by state, so ask the well program before the work starts."
   }
  ],
  "Guide": [
@@ -85,6 +275,38 @@
   {
    "q": "Can a water softener remove iron?",
    "a": "Some softeners handle low levels of dissolved iron; higher levels usually need a dedicated iron filter first."
+  },
+  {
+   "q": "What level of iron in well water is too high?",
+   "a": "Stains begin above 0.3 mg/L. From about 3 mg/L a simple softener is rarely enough."
+  },
+  {
+   "q": "Is manganese in water dangerous for babies?",
+   "a": "EPA advises against water above 0.3 mg/L for babies under six months for more than ten days. Some states use 0.1 mg/L."
+  },
+  {
+   "q": "Does a refrigerator or pitcher filter remove iron?",
+   "a": "It catches rust particles for a while and clogs quickly. It is not made for dissolved iron."
+  },
+  {
+   "q": "Why did my iron suddenly get worse?",
+   "a": "A lower water table, a new pump, iron bacteria or a filter that missed its backwash. Test the raw water and compare."
+  },
+  {
+   "q": "Does reverse osmosis remove iron and manganese?",
+   "a": "Yes, but iron fouls the membrane. Treat it first and use RO only for drinking water."
+  },
+  {
+   "q": "Why are my toilets orange although I have a softener?",
+   "a": "The iron is probably rust already, or there is more than the resin can hold. Rust passes through and also coats the resin. Test before and after the softener, and think about an iron filter ahead of it."
+  },
+  {
+   "q": "Can I drink water with iron in it?",
+   "a": "In the usual amounts it is a matter of taste and stains. People with hemochromatosis should ask their doctor. Manganese is the one to test when there is a baby in the house."
+  },
+  {
+   "q": "Does boiling remove iron and manganese?",
+   "a": "It turns some of it into rust that settles. For daily use that is no solution."
   }
  ]
 }

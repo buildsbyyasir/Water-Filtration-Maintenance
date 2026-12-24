@@ -3114,5 +3114,137 @@
  "laundry-sink-pump-section": {
   "title": "When the sewer pipe is higher",
   "subtitle": ""
+ },
+ "pipe-speed-10-gpm": {
+  "title": "Water speed at 10 GPM",
+  "subtitle": ""
+ },
+ "friction-loss-10-gpm-100-ft": {
+  "title": "Pressure lost in 100 feet at 10 GPM",
+  "subtitle": ""
+ },
+ "storage-by-well-recovery": {
+  "title": "Storage needed",
+  "subtitle": ""
+ },
+ "drawdown-share-by-switch": {
+  "title": "Usable share of the tank",
+  "subtitle": ""
+ },
+ "pump-starts-per-day": {
+  "title": "Pump starts per day at 300 gallons",
+  "subtitle": ""
+ },
+ "booster-pressure-steps": {
+  "title": "Pressure on the way to the shower",
+  "subtitle": ""
+ },
+ "well-cost-by-depth": {
+  "title": "Complete well, by published price per foot",
+  "subtitle": ""
+ },
+ "septic-size-by-bedrooms": {
+  "title": "Calculated volume for two days",
+  "subtitle": ""
+ },
+ "drain-field-area-by-rate": {
+  "title": "Field area for 450 gallons a day",
+  "subtitle": ""
+ },
+ "water-use-by-activity": {
+  "title": "Gallons per use",
+  "subtitle": ""
+ },
+ "uv-dose-vs-flow": {
+  "title": "Dose at four flow rates",
+  "subtitle": ""
+ },
+ "iron-filter-backwash-by-tank": {
+  "title": "Backwash flow at 10 GPM per square foot",
+  "subtitle": ""
+ },
+ "salt-per-month-by-hardness": {
+  "title": "Salt per month, four people",
+  "subtitle": ""
+ },
+ "softener-real-capacity": {
+  "title": "What “32,000 grains” really gives",
+  "subtitle": ""
+ },
+ "filter-days-by-household": {
+  "title": "Days until 300 gallons are used",
+  "subtitle": ""
+ },
+ "filter-cost-start-vs-years": {
+  "title": "$200 filter, $100 of cartridges a year",
+  "subtitle": ""
+ },
+ "bottled-vs-filter-break-even": {
+  "title": "Money spent, two people",
+  "subtitle": ""
+ },
+ "ro-rejection-scale": {
+  "title": "What your rejection means",
+  "subtitle": ""
+ },
+ "hardness-classes-gpg": {
+  "title": "Hardness classes",
+  "subtitle": ""
+ },
+ "septic-pumping-decision": {
+  "title": "Pump now or wait?",
+  "subtitle": ""
+ },
+ "water-problem-first-questions": {
+  "title": "Where is the fault?",
+  "subtitle": ""
+ },
+ "septic-year-at-a-glance": {
+  "title": "One year with a septic system",
+  "subtitle": ""
+ },
+ "home-water-year": {
+  "title": "Twelve jobs in four seasons",
+  "subtitle": ""
+ },
+ "home-water-risk-order": {
+  "title": "Test in this order",
+  "subtitle": ""
+ },
+ "compare-filters-order": {
+  "title": "Compare in this order",
+  "subtitle": ""
+ },
+ "treatment-train-order": {
+  "title": "The full train",
+  "subtitle": ""
+ },
+ "well-test-water-level": {
+  "title": "Two water levels",
+  "subtitle": ""
+ },
+ "hardness-rock-to-tap": {
+  "title": "Rain is soft, rock decides",
+  "subtitle": ""
+ },
+ "anode-rod-wear-stages": {
+  "title": "Four stages of an anode rod",
+  "subtitle": ""
+ },
+ "well-test-calendar": {
+  "title": "Three lists",
+  "subtitle": ""
+ },
+ "ro-water-temperature-factor": {
+  "title": "50 GPD membrane in cold water",
+  "subtitle": ""
+ },
+ "lab-report-five-steps": {
+  "title": "Read it in this order",
+  "subtitle": ""
+ },
+ "well-pump-head-stack": {
+  "title": "Four parts of total head",
+  "subtitle": ""
  }
 }

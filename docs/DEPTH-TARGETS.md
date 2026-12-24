@@ -737,3 +737,9 @@ laundry sink, shower installation, pipe straps and sealant, pool filter and calc
 Drawings: `specs_b18.py` (53 charts), `specs_b19.py` (25). Pictures: `zzzz_gap28_images.py` (9 new).
 No traceable price was found for dishwasher, ice maker, dispenser and defrost drain repairs, so those pages print none.
 The key-figure color rule in `TplTopic.dc.html` now reads "1 1/2 inches" as one number.
+
+## Batch 36 (Dec 24, 2026): 42 calculators, hubs and short topic pages
+- 32 calculators and tools, 8 section hubs, iron and manganese, distilled/DI/RO: 230–810 words before, about 1,800–1,830 now (tools/wc count).
+- Text: `source/new-pages/tools_more_a.py` … `tools_more_h.py` (merged by `patch_tools.py` and `patch_bespoke.py`) and `zzmore_b47.py`.
+- 33 new drawings in `scripts/diagrams/specs_b20.py`. New drawing names must not exist yet in `source/diagrams`.
+- Worked cases say openly that the home is made up. No invented customers, visits or test results.
