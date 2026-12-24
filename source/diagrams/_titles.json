@@ -2802,5 +2802,317 @@
  "washer-connections": {
   "title": "Behind the washing machine",
   "subtitle": ""
+ },
+ "dishwasher-not-draining-decision": {
+  "title": "Water stays in the dishwasher",
+  "subtitle": ""
+ },
+ "dishwasher-start-decision": {
+  "title": "It will not start or fill",
+  "subtitle": ""
+ },
+ "dishwasher-door-leak-decision": {
+  "title": "Water at the door",
+  "subtitle": ""
+ },
+ "washer-not-draining-decision": {
+  "title": "The washer does not drain",
+  "subtitle": ""
+ },
+ "washer-standpipe-overflow-decision": {
+  "title": "Water shoots out of the wall pipe",
+  "subtitle": ""
+ },
+ "washer-leaking-decision": {
+  "title": "Where does the washer leak?",
+  "subtitle": ""
+ },
+ "washer-smell-decision": {
+  "title": "Follow your nose",
+  "subtitle": ""
+ },
+ "washer-fill-decision": {
+  "title": "No water in the washer",
+  "subtitle": ""
+ },
+ "disposal-not-working-decision": {
+  "title": "Silent or humming?",
+  "subtitle": ""
+ },
+ "disposal-leak-decision": {
+  "title": "Which leak is it?",
+  "subtitle": ""
+ },
+ "disposal-clog-decision": {
+  "title": "Standing water in the sink",
+  "subtitle": ""
+ },
+ "dispenser-decision": {
+  "title": "No water at the fridge door",
+  "subtitle": ""
+ },
+ "ice-maker-decision": {
+  "title": "Look into the mold",
+  "subtitle": ""
+ },
+ "fridge-leak-decision": {
+  "title": "Where is the water?",
+  "subtitle": ""
+ },
+ "well-no-water-decision": {
+  "title": "No water from the well",
+  "subtitle": ""
+ },
+ "thread-sealant-decision": {
+  "title": "Tape, dope or nothing?",
+  "subtitle": ""
+ },
+ "laundry-sink-backup-decision": {
+  "title": "The laundry sink fills up",
+  "subtitle": ""
+ },
+ "dishwasher-reset-steps": {
+  "title": "Reset it without harm",
+  "subtitle": ""
+ },
+ "clean-dishwasher-steps": {
+  "title": "Once a month",
+  "subtitle": ""
+ },
+ "dishwasher-leak-prevention-steps": {
+  "title": "Twice a year",
+  "subtitle": ""
+ },
+ "drain-washer-by-hand-steps": {
+  "title": "Empty it by hand",
+  "subtitle": ""
+ },
+ "replace-washer-drain-hose-steps": {
+  "title": "Change the drain hose",
+  "subtitle": ""
+ },
+ "washer-leak-floor-protection-steps": {
+  "title": "Keep the floor dry",
+  "subtitle": ""
+ },
+ "washer-leak-timing": {
+  "title": "When does it leak?",
+  "subtitle": ""
+ },
+ "washer-monthly-cleaning-steps": {
+  "title": "Ten minutes a month",
+  "subtitle": ""
+ },
+ "free-disposal-jam-steps": {
+  "title": "Free a jam",
+  "subtitle": ""
+ },
+ "reseal-disposal-flange-steps": {
+  "title": "Seal the flange again",
+  "subtitle": ""
+ },
+ "remove-disposal-steps": {
+  "title": "Take out the old unit",
+  "subtitle": ""
+ },
+ "install-disposal-steps": {
+  "title": "Hang the new unit",
+  "subtitle": ""
+ },
+ "ice-maker-reset-steps": {
+  "title": "Reset the ice maker",
+  "subtitle": ""
+ },
+ "clear-defrost-drain-steps": {
+  "title": "Clear the defrost drain",
+  "subtitle": ""
+ },
+ "install-shower-steps": {
+  "title": "The right order",
+  "subtitle": ""
+ },
+ "clean-pool-filter-steps": {
+  "title": "Clean a cartridge",
+  "subtitle": ""
+ },
+ "install-laundry-sink-steps": {
+  "title": "Set a laundry tub",
+  "subtitle": ""
+ },
+ "dishwasher-repair-or-replace": {
+  "title": "Repair it or replace it?",
+  "subtitle": ""
+ },
+ "dishwasher-residue-guide": {
+  "title": "Read the plate",
+  "subtitle": ""
+ },
+ "dishwasher-under-leak-guide": {
+  "title": "Leaks below the tub",
+  "subtitle": ""
+ },
+ "washer-smell-table": {
+  "title": "Three smells",
+  "subtitle": ""
+ },
+ "washer-fill-fault-table": {
+  "title": "Prove it first",
+  "subtitle": ""
+ },
+ "disposal-repair-replace-table": {
+  "title": "Fix or replace?",
+  "subtitle": ""
+ },
+ "disposal-food-list-table": {
+  "title": "What goes in?",
+  "subtitle": ""
+ },
+ "well-emergency-now-or-morning": {
+  "title": "Now or in the morning?",
+  "subtitle": ""
+ },
+ "washer-drain-repair-costs": {
+  "title": "Washer drain repair prices",
+  "subtitle": ""
+ },
+ "washer-fill-time-bars": {
+  "title": "Time to bring in 14 gallons",
+  "subtitle": ""
+ },
+ "disposal-leak-cost-bars": {
+  "title": "What each leak costs",
+  "subtitle": ""
+ },
+ "dispenser-flow-bars": {
+  "title": "Seconds to fill an 8-ounce glass",
+  "subtitle": ""
+ },
+ "fridge-leak-causes-bars": {
+  "title": "Why refrigerators leak",
+  "subtitle": ""
+ },
+ "well-emergency-labor-bars": {
+  "title": "Three hours of labor",
+  "subtitle": ""
+ },
+ "pipe-strap-spacing-bars": {
+  "title": "Longest gap between supports",
+  "subtitle": ""
+ },
+ "shower-cost-bars": {
+  "title": "Published shower prices",
+  "subtitle": ""
+ },
+ "dishwasher-hardness-scale": {
+  "title": "Hard water and your dishwasher",
+  "subtitle": ""
+ },
+ "ice-maker-temperature-scale": {
+  "title": "Freezer temperature and ice",
+  "subtitle": ""
+ },
+ "pool-calcium-hardness-scale": {
+  "title": "Calcium hardness in pool water",
+  "subtitle": ""
+ },
+ "dishwasher-drain-path": {
+  "title": "The way out of the dishwasher",
+  "subtitle": ""
+ },
+ "dishwasher-air-gap-high-loop": {
+  "title": "Two ways to stop backflow",
+  "subtitle": ""
+ },
+ "dishwasher-float-and-fill": {
+  "title": "The float decides",
+  "subtitle": ""
+ },
+ "dishwasher-spray-pattern": {
+  "title": "One pan can shade half the rack",
+  "subtitle": ""
+ },
+ "dishwasher-leak-map": {
+  "title": "Five places to look",
+  "subtitle": ""
+ },
+ "washer-drain-path": {
+  "title": "Tub, filter, pump, hose, wall",
+  "subtitle": ""
+ },
+ "washer-standpipe-dimensions": {
+  "title": "Height, depth and air",
+  "subtitle": ""
+ },
+ "washer-leak-map": {
+  "title": "Six places above one puddle",
+  "subtitle": ""
+ },
+ "washer-smell-sources": {
+  "title": "Where smell hides in a washer",
+  "subtitle": ""
+ },
+ "washer-inlet-screen": {
+  "title": "Screen in the port, washer in the hose",
+  "subtitle": ""
+ },
+ "disposal-reset-and-hex": {
+  "title": "Look at it from below",
+  "subtitle": ""
+ },
+ "disposal-leak-map": {
+  "title": "Top, side or bottom",
+  "subtitle": ""
+ },
+ "disposal-parts-exploded": {
+  "title": "From the sink down",
+  "subtitle": ""
+ },
+ "disposal-clog-zones": {
+  "title": "Three places for a clog",
+  "subtitle": ""
+ },
+ "plunge-double-sink": {
+  "title": "Close the other ways first",
+  "subtitle": ""
+ },
+ "fridge-door-line": {
+  "title": "Water on its way to the door",
+  "subtitle": ""
+ },
+ "ice-maker-cycle": {
+  "title": "Fill, freeze, drop, repeat",
+  "subtitle": ""
+ },
+ "fridge-defrost-path": {
+  "title": "Where the melted frost goes",
+  "subtitle": ""
+ },
+ "pipe-strap-types": {
+  "title": "Six ways to hold a pipe",
+  "subtitle": ""
+ },
+ "wrap-thread-tape": {
+  "title": "Clockwise, first thread bare",
+  "subtitle": ""
+ },
+ "shower-rough-in-dimensions": {
+  "title": "Heights from the finished floor",
+  "subtitle": ""
+ },
+ "shower-pan-layers": {
+  "title": "What lies under the tile",
+  "subtitle": ""
+ },
+ "pool-filter-pressure-gauge": {
+  "title": "Two marks on one gauge",
+  "subtitle": ""
+ },
+ "laundry-sink-washer-layout": {
+  "title": "One drain, two traps",
+  "subtitle": ""
+ },
+ "laundry-sink-pump-section": {
+  "title": "When the sewer pipe is higher",
+  "subtitle": ""
  }
 }

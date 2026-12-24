@@ -2090,6 +2090,786 @@
   "caption": "What the valve does when it fails."
  },
  {
+  "page": "home-dishwasher-not-draining.dc.html",
+  "url": "/maintenance/dishwasher-not-draining",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-drain-path",
+  "alt": "Drawing of the dishwasher drain path from the filter and pump through the high loop to the garbage disposal and trap",
+  "caption": "The water passes seven places on its way out. A blockage at any one of them leaves the tub full."
+ },
+ {
+  "page": "home-dishwasher-not-draining.dc.html",
+  "url": "/maintenance/dishwasher-not-draining",
+  "after": "3. Open the air gap",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-air-gap-high-loop",
+  "alt": "Two drawings side by side: a dishwasher hose with a high loop under the counter and a hose with an air gap beside the faucet",
+  "caption": "Left, a high loop. Right, an air gap. Both keep dirty sink water out of the dishwasher."
+ },
+ {
+  "page": "home-dishwasher-not-draining.dc.html",
+  "url": "/maintenance/dishwasher-not-draining",
+  "after": "6. Listen to the drain pump",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-not-draining-decision",
+  "alt": "Decision chart for a dishwasher that does not drain",
+  "caption": "Four questions. Most people stop at the first or second."
+ },
+ {
+  "page": "home-dishwasher-not-starting.dc.html",
+  "url": "/maintenance/dishwasher-not-filling-or-starting",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-start-decision",
+  "alt": "Decision chart for a dishwasher that does not start or fill",
+  "caption": "Start with the lights. They tell you which half of this page you need."
+ },
+ {
+  "page": "home-dishwasher-not-starting.dc.html",
+  "url": "/maintenance/dishwasher-not-filling-or-starting",
+  "after": "Lights on, but it will not start",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-reset-steps",
+  "alt": "Steps to reset a dishwasher safely",
+  "caption": "A reset clears a confused control. It does not repair a part."
+ },
+ {
+  "page": "home-dishwasher-not-starting.dc.html",
+  "url": "/maintenance/dishwasher-not-filling-or-starting",
+  "after": "It hums but gets no water",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-float-and-fill",
+  "alt": "Drawing of the dishwasher float in the down and up position with the inlet valve open and shut",
+  "caption": "Float down, water flows. Float up, the valve shuts. A stuck float looks like a dead valve."
+ },
+ {
+  "page": "home-dishwasher-not-starting.dc.html",
+  "url": "/maintenance/dishwasher-not-filling-or-starting",
+  "after": "How long should a dishwasher last?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-repair-or-replace",
+  "alt": "Table that shows which dishwasher faults to repair and which point to a new machine",
+  "caption": "Age decides as much as the part does."
+ },
+ {
+  "page": "home-dishwasher-not-cleaning.dc.html",
+  "url": "/maintenance/dishwasher-not-cleaning-dishes",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-residue-guide",
+  "alt": "Table that matches grit, white film, rainbow haze, soap and rust on dishes to their causes",
+  "caption": "Read the plate. It tells you which part of the machine to look at."
+ },
+ {
+  "page": "home-dishwasher-not-cleaning.dc.html",
+  "url": "/maintenance/dishwasher-not-cleaning-dishes",
+  "after": "How to clean a dishwasher",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clean-dishwasher-steps",
+  "alt": "Steps for a monthly dishwasher cleaning",
+  "caption": "Fifteen minutes of work and one empty cycle."
+ },
+ {
+  "page": "home-dishwasher-not-cleaning.dc.html",
+  "url": "/maintenance/dishwasher-not-cleaning-dishes",
+  "after": "Spray arms: the part most people never check",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-spray-pattern",
+  "alt": "Drawing of the spray from the lower and upper arms with a tall pan that blocks one side",
+  "caption": "A pan at the wrong place makes a dry shadow. Everything behind it stays dirty."
+ },
+ {
+  "page": "home-dishwasher-not-cleaning.dc.html",
+  "url": "/maintenance/dishwasher-not-cleaning-dishes",
+  "after": "Water: hot enough, soft enough, strong enough",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-hardness-scale",
+  "alt": "Scale of water hardness with advice for dishwasher detergent and rinse aid",
+  "caption": "The harder the water, the more the detergent has to do."
+ },
+ {
+  "page": "home-dishwasher-leaking.dc.html",
+  "url": "/maintenance/dishwasher-leaking",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-leak-map",
+  "alt": "Drawing of a dishwasher with five numbered places where it can leak",
+  "caption": "Five places. Where the first drop shows tells you which one."
+ },
+ {
+  "page": "home-dishwasher-leaking.dc.html",
+  "url": "/maintenance/dishwasher-leaking",
+  "after": "Leaking from the bottom of the door",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-door-leak-decision",
+  "alt": "Decision chart for a dishwasher that leaks at the door",
+  "caption": "Try the free checks before you buy a seal."
+ },
+ {
+  "page": "home-dishwasher-leaking.dc.html",
+  "url": "/maintenance/dishwasher-leaking",
+  "after": "Leaking from underneath",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-under-leak-guide",
+  "alt": "Table of dishwasher leaks underneath: part, sign and fix",
+  "caption": "Center means pump. Front corner means valve or elbow. Side cabinet means hose."
+ },
+ {
+  "page": "home-dishwasher-leaking.dc.html",
+  "url": "/maintenance/dishwasher-leaking",
+  "after": "Repair or replace?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dishwasher-leak-prevention-steps",
+  "alt": "Steps that prevent a dishwasher leak",
+  "caption": "Two minutes in spring, two in fall."
+ },
+ {
+  "page": "home-washer-not-draining.dc.html",
+  "url": "/maintenance/washing-machine-not-draining",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-drain-path",
+  "alt": "Drawing of the washer drain path from the tub through the pump filter, pump and hose to the standpipe",
+  "caption": "Tub, filter, pump, hose, standpipe. Work along this line and you will meet the clog."
+ },
+ {
+  "page": "home-washer-not-draining.dc.html",
+  "url": "/maintenance/washing-machine-not-draining",
+  "after": "How to drain a washing machine by hand",
+  "filled": true,
+  "kind": "diagram",
+  "name": "drain-washer-by-hand-steps",
+  "alt": "Steps to drain a washing machine by hand",
+  "caption": "Slowly is the trick. The filter cap opens a little, not all at once."
+ },
+ {
+  "page": "home-washer-not-draining.dc.html",
+  "url": "/maintenance/washing-machine-not-draining",
+  "after": "When the standpipe is the clog",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-not-draining-decision",
+  "alt": "Decision chart for a washing machine that does not drain",
+  "caption": "The bucket test splits the search in half."
+ },
+ {
+  "page": "home-washer-not-draining.dc.html",
+  "url": "/maintenance/washing-machine-not-draining",
+  "after": "What a repair costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-drain-repair-costs",
+  "alt": "Bar chart of published washer drain repair prices",
+  "caption": "High end of each published range."
+ },
+ {
+  "page": "home-washer-drain-hose.dc.html",
+  "url": "/maintenance/washer-drain-hose-and-standpipe",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-standpipe-dimensions",
+  "alt": "Drawing of a washer standpipe with trap, height above the trap, hose depth and air space",
+  "caption": "The measurements that inspectors look at. Height is measured from the trap weir, not from the floor."
+ },
+ {
+  "page": "home-washer-drain-hose.dc.html",
+  "url": "/maintenance/washer-drain-hose-and-standpipe",
+  "after": "Why the standpipe overflows",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-standpipe-overflow-decision",
+  "alt": "Decision chart for a standpipe that overflows",
+  "caption": "Look at the other drains before you put an auger in this one."
+ },
+ {
+  "page": "home-washer-drain-hose.dc.html",
+  "url": "/maintenance/washer-drain-hose-and-standpipe",
+  "after": "Replace the drain hose",
+  "filled": true,
+  "kind": "diagram",
+  "name": "replace-washer-drain-hose-steps",
+  "alt": "Steps to replace a washing machine drain hose",
+  "caption": "The clips on the back are part of the job. They hold the high bend."
+ },
+ {
+  "page": "home-washer-leaking.dc.html",
+  "url": "/maintenance/washing-machine-leaking",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-leak-map",
+  "alt": "Drawing of a washer from the side with six numbered leak points",
+  "caption": "Six places. The floor under all of them gets wet in the same spot, so look higher."
+ },
+ {
+  "page": "home-washer-leaking.dc.html",
+  "url": "/maintenance/washing-machine-leaking",
+  "after": "The timing test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-leak-timing",
+  "alt": "Timeline of a wash cycle with the parts that can leak in each phase",
+  "caption": "Four phases, four groups of parts."
+ },
+ {
+  "page": "home-washer-leaking.dc.html",
+  "url": "/maintenance/washing-machine-leaking",
+  "after": "Drain hose and standpipe",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-leaking-decision",
+  "alt": "Decision chart for a washing machine that leaks",
+  "caption": "Start at the wall and end at the pump."
+ },
+ {
+  "page": "home-washer-leaking.dc.html",
+  "url": "/maintenance/washing-machine-leaking",
+  "after": "What it costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-leak-floor-protection-steps",
+  "alt": "Steps that protect the floor under a washer",
+  "caption": "A pan catches drips. A closed valve stops a burst."
+ },
+ {
+  "page": "home-washer-smells.dc.html",
+  "url": "/maintenance/washing-machine-smells-like-rotten-eggs",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-smell-decision",
+  "alt": "Decision chart that separates water, drain and drum smells in a washer",
+  "caption": "Sniff in three places: the faucet, the standpipe and the drum."
+ },
+ {
+  "page": "home-washer-smells.dc.html",
+  "url": "/maintenance/washing-machine-smells-like-rotten-eggs",
+  "after": "Rotten eggs: is it the machine?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-smell-sources",
+  "alt": "Drawing of a front loader with the places where smell collects: seal, drawer, outer tub, filter and hose",
+  "caption": "Five hiding places. The filter at the bottom front is the one most people miss."
+ },
+ {
+  "page": "home-washer-smells.dc.html",
+  "url": "/maintenance/washing-machine-smells-like-rotten-eggs",
+  "after": "Sewage smell: look at the drain",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-smell-table",
+  "alt": "Table of three smells, their source, the proof and the fix",
+  "caption": "Name the smell and prove the source before you buy a cleaner."
+ },
+ {
+  "page": "home-washer-smells.dc.html",
+  "url": "/maintenance/washing-machine-smells-like-rotten-eggs",
+  "after": "Mildew: habits that keep it away",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-monthly-cleaning-steps",
+  "alt": "Steps for a monthly washer cleaning",
+  "caption": "About ten minutes of work, plus the cycle."
+ },
+ {
+  "page": "home-washer-not-filling.dc.html",
+  "url": "/maintenance/washer-not-filling-with-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-fill-decision",
+  "alt": "Decision chart for a washer that takes no water",
+  "caption": "Outside first, inside second."
+ },
+ {
+  "page": "home-washer-not-filling.dc.html",
+  "url": "/maintenance/washer-not-filling-with-water",
+  "after": "Clean the inlet screens",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-inlet-screen",
+  "alt": "Drawing of the back of a washer with hot and cold ports, the mesh screen and the hose with its washer",
+  "caption": "The screen sits in the port, the rubber washer sits in the hose. Both have to go back."
+ },
+ {
+  "page": "home-washer-not-filling.dc.html",
+  "url": "/maintenance/washer-not-filling-with-water",
+  "after": "Measure the flow and the pressure",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-fill-time-bars",
+  "alt": "Bar chart of the time to bring in 14 gallons at different flows",
+  "caption": "Our arithmetic for 14 gallons in one wash. The machine takes them in two or three portions."
+ },
+ {
+  "page": "home-washer-not-filling.dc.html",
+  "url": "/maintenance/washer-not-filling-with-water",
+  "after": "Lid lock, door lock and level sensor",
+  "filled": true,
+  "kind": "diagram",
+  "name": "washer-fill-fault-table",
+  "alt": "Table of washer fill faults, the proof and the part",
+  "caption": "Prove the fault before you order the part."
+ },
+ {
+  "page": "home-disposal-not-working.dc.html",
+  "url": "/maintenance/garbage-disposal-not-working",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-reset-and-hex",
+  "alt": "Drawing of the underside of a garbage disposal with the reset button and the hex socket",
+  "caption": "Both parts you need are on the underside. The button sticks out a little when it has tripped."
+ },
+ {
+  "page": "home-disposal-not-working.dc.html",
+  "url": "/maintenance/garbage-disposal-not-working",
+  "after": "Where the reset button is, and how to use it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-not-working-decision",
+  "alt": "Decision chart for a disposal that is silent or hums",
+  "caption": "Two branches: silence and hum."
+ },
+ {
+  "page": "home-disposal-not-working.dc.html",
+  "url": "/maintenance/garbage-disposal-not-working",
+  "after": "It hums: free the jam",
+  "filled": true,
+  "kind": "diagram",
+  "name": "free-disposal-jam-steps",
+  "alt": "Steps to free a jammed garbage disposal",
+  "caption": "Off, turn, look, take out, reset."
+ },
+ {
+  "page": "home-disposal-not-working.dc.html",
+  "url": "/maintenance/garbage-disposal-not-working",
+  "after": "Is the motor gone?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-repair-replace-table",
+  "alt": "Table: which disposal faults to repair and which to replace",
+  "caption": "Three faults are free to fix. Two mean a new unit."
+ },
+ {
+  "page": "home-disposal-leaking.dc.html",
+  "url": "/maintenance/garbage-disposal-leaking",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-leak-map",
+  "alt": "Drawing of a garbage disposal with leaks at the sink flange, side connections and bottom",
+  "caption": "The drop hangs at the bottom in all three cases. Look for the highest wet spot."
+ },
+ {
+  "page": "home-disposal-leaking.dc.html",
+  "url": "/maintenance/garbage-disposal-leaking",
+  "after": "Leaking from the bottom: why it cannot be repaired",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-leak-decision",
+  "alt": "Decision chart for a leaking garbage disposal",
+  "caption": "Test the flange first, then the sides, then the bottom."
+ },
+ {
+  "page": "home-disposal-leaking.dc.html",
+  "url": "/maintenance/garbage-disposal-leaking",
+  "after": "Leaking at the side",
+  "filled": true,
+  "kind": "diagram",
+  "name": "reseal-disposal-flange-steps",
+  "alt": "Steps to seal a disposal flange again",
+  "caption": "Old putty is the usual reason why a new seal leaks. Scrape it all off."
+ },
+ {
+  "page": "home-disposal-leaking.dc.html",
+  "url": "/maintenance/garbage-disposal-leaking",
+  "after": "What it costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-leak-cost-bars",
+  "alt": "Bar chart of published prices for disposal leak repairs",
+  "caption": "High end of each published figure."
+ },
+ {
+  "page": "home-disposal-install.dc.html",
+  "url": "/maintenance/how-to-install-a-garbage-disposal",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-parts-exploded",
+  "alt": "Drawing of the parts of a disposal mount from the sink flange down to the unit in their order",
+  "caption": "The order from top to bottom. Lay the parts out like this before you crawl under the sink."
+ },
+ {
+  "page": "home-disposal-install.dc.html",
+  "url": "/maintenance/how-to-install-a-garbage-disposal",
+  "after": "Remove the old garbage disposal",
+  "filled": true,
+  "kind": "diagram",
+  "name": "remove-disposal-steps",
+  "alt": "Steps to remove an old garbage disposal",
+  "caption": "The unit is heavier than it looks because water is still inside."
+ },
+ {
+  "page": "home-disposal-install.dc.html",
+  "url": "/maintenance/how-to-install-a-garbage-disposal",
+  "after": "Install the new one",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-disposal-steps",
+  "alt": "Steps to install a new garbage disposal",
+  "caption": "Plug knocked out? Check this step twice."
+ },
+ {
+  "page": "home-disposal-clogged.dc.html",
+  "url": "/maintenance/how-to-unclog-a-garbage-disposal",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-clog-zones",
+  "alt": "Drawing of a double sink with a disposal and three numbered places where clogs form",
+  "caption": "Three zones: chamber, trap, wall pipe. The other sink bowl tells you which one."
+ },
+ {
+  "page": "home-disposal-clogged.dc.html",
+  "url": "/maintenance/how-to-unclog-a-garbage-disposal",
+  "after": "Step 2: plunge it properly",
+  "filled": true,
+  "kind": "diagram",
+  "name": "plunge-double-sink",
+  "alt": "Drawing of plunging a double sink with the second drain closed and the dishwasher hose clamped",
+  "caption": "Without the stopper and the clamp, the pressure escapes and nothing moves."
+ },
+ {
+  "page": "home-disposal-clogged.dc.html",
+  "url": "/maintenance/how-to-unclog-a-garbage-disposal",
+  "after": "Step 4: auger into the wall",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-clog-decision",
+  "alt": "Decision chart for a clogged garbage disposal",
+  "caption": "Four steps from easy to wet. Most clogs are gone after step three."
+ },
+ {
+  "page": "home-disposal-clogged.dc.html",
+  "url": "/maintenance/how-to-unclog-a-garbage-disposal",
+  "after": "What must not go into it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "disposal-food-list-table",
+  "alt": "Table: what may go into a disposal, what only in small amounts and what never",
+  "caption": "A disposal makes food small. It does not make it vanish."
+ },
+ {
+  "page": "home-fridge-dispenser.dc.html",
+  "url": "/maintenance/refrigerator-water-dispenser-not-working",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dispenser-decision",
+  "alt": "Decision chart for a refrigerator water dispenser that does not work",
+  "caption": "The ice maker is your best clue. It uses the same supply but not the same last piece of tube."
+ },
+ {
+  "page": "home-fridge-dispenser.dc.html",
+  "url": "/maintenance/refrigerator-water-dispenser-not-working",
+  "after": "Frozen line in the door",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-door-line",
+  "alt": "Drawing of the water path in a side-by-side refrigerator: valve, filter, tank and tube through the freezer door",
+  "caption": "The last foot of tube sits in the freezer door. That is where it freezes."
+ },
+ {
+  "page": "home-fridge-dispenser.dc.html",
+  "url": "/maintenance/refrigerator-water-dispenser-not-working",
+  "after": "Slow water: measure it",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dispenser-flow-bars",
+  "alt": "Bar chart of the time to fill an 8-ounce glass at three flow rates",
+  "caption": "Our arithmetic from the 3/4-cup rule. More than about 13 seconds for a glass is slow."
+ },
+ {
+  "page": "home-ice-maker.dc.html",
+  "url": "/maintenance/ice-maker-not-working",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ice-maker-cycle",
+  "alt": "Drawing of an ice maker with the fill tube, mold, arm and bin, and the four steps of its cycle",
+  "caption": "Fill, freeze, drop, repeat. The arm stops everything when the bin is full."
+ },
+ {
+  "page": "home-ice-maker.dc.html",
+  "url": "/maintenance/ice-maker-not-working",
+  "after": "The four things it needs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ice-maker-decision",
+  "alt": "Decision chart for an ice maker that makes no ice",
+  "caption": "Look into the mold. Empty, wet and frozen point to three different faults."
+ },
+ {
+  "page": "home-ice-maker.dc.html",
+  "url": "/maintenance/ice-maker-not-working",
+  "after": "Thaw a frozen fill tube",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ice-maker-reset-steps",
+  "alt": "Steps to reset an ice maker",
+  "caption": "Every brand hides the button in another place. The order of the steps is the same."
+ },
+ {
+  "page": "home-ice-maker.dc.html",
+  "url": "/maintenance/ice-maker-not-working",
+  "after": "Freezer too warm: the usual reasons",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ice-maker-temperature-scale",
+  "alt": "Scale of freezer temperatures and what the ice maker does",
+  "caption": "Between 0 and 5°F it works at its best."
+ },
+ {
+  "page": "home-fridge-leaking.dc.html",
+  "url": "/maintenance/refrigerator-leaking-water",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-defrost-path",
+  "alt": "Drawing of the defrost water path from the coil through the drain tube to the pan under the refrigerator",
+  "caption": "Frost melts, runs down a small tube and dries up in a pan by the compressor. A clog sends it into the food compartment."
+ },
+ {
+  "page": "home-fridge-leaking.dc.html",
+  "url": "/maintenance/refrigerator-leaking-water",
+  "after": "Where is the water?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-leak-decision",
+  "alt": "Decision chart for a refrigerator that leaks water",
+  "caption": "First question: does your fridge have a water line at all?"
+ },
+ {
+  "page": "home-fridge-leaking.dc.html",
+  "url": "/maintenance/refrigerator-leaking-water",
+  "after": "Unclog the defrost drain",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clear-defrost-drain-steps",
+  "alt": "Steps to clear a refrigerator defrost drain",
+  "caption": "Warm water, patience, no sharp tools."
+ },
+ {
+  "page": "home-fridge-leaking.dc.html",
+  "url": "/maintenance/refrigerator-leaking-water",
+  "after": "Water without a leak: condensation",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fridge-leak-causes-bars",
+  "alt": "Bar chart of refrigerator leak causes in Sears Home Services visits",
+  "caption": "Published by Sears Home Services for its own repair visits."
+ },
+ {
+  "page": "well-emergency-service.dc.html",
+  "url": "/well-water/emergency-well-pump-service",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-no-water-decision",
+  "alt": "Decision chart for a well with no water: breaker, gauge, switch, leak",
+  "caption": "Five questions you can answer without opening anything electrical."
+ },
+ {
+  "page": "well-emergency-service.dc.html",
+  "url": "/well-water/emergency-well-pump-service",
+  "after": "Did the well run dry?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-emergency-now-or-morning",
+  "alt": "Table: which well faults need a night call and which can wait until morning",
+  "caption": "A night call costs about twice the labor of a day call."
+ },
+ {
+  "page": "well-emergency-service.dc.html",
+  "url": "/well-water/emergency-well-pump-service",
+  "after": "What emergency well service costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-emergency-labor-bars",
+  "alt": "Bar chart of well pump labor cost for a three-hour visit by day and after hours",
+  "caption": "Our arithmetic for three hours of labor at the published hourly figures, without the visit fee and parts."
+ },
+ {
+  "page": "home-pipe-straps.dc.html",
+  "url": "/maintenance/pipe-straps-and-thread-sealant",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pipe-strap-spacing-bars",
+  "alt": "Bar chart of the largest distance between horizontal pipe supports by material",
+  "caption": "The longest gap the code allows. Add a strap at each bend and near each valve."
+ },
+ {
+  "page": "home-pipe-straps.dc.html",
+  "url": "/maintenance/pipe-straps-and-thread-sealant",
+  "after": "Why pipes need straps",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pipe-strap-types",
+  "alt": "Drawing of six pipe supports: two-hole strap, one-hole strap, J-hook, bell hanger, clevis hanger and riser clamp",
+  "caption": "Six supports for home pipes and where each belongs."
+ },
+ {
+  "page": "home-pipe-straps.dc.html",
+  "url": "/maintenance/pipe-straps-and-thread-sealant",
+  "after": "Thread sealant: tape, dope or nothing?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "thread-sealant-decision",
+  "alt": "Decision chart: which fittings need thread tape or pipe dope and which need none",
+  "caption": "Look at how the fitting seals: on the thread, or on a ring."
+ },
+ {
+  "page": "home-pipe-straps.dc.html",
+  "url": "/maintenance/pipe-straps-and-thread-sealant",
+  "after": "How to wrap the tape",
+  "filled": true,
+  "kind": "diagram",
+  "name": "wrap-thread-tape",
+  "alt": "Drawing of a male thread with tape wrapped clockwise and the first thread left free",
+  "caption": "Clockwise when you look at the end of the pipe. First thread stays bare."
+ },
+ {
+  "page": "home-shower-installation.dc.html",
+  "url": "/maintenance/how-to-install-a-shower",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-rough-in-dimensions",
+  "alt": "Drawing of a shower wall with the heights of the valve, shower arm and drain and the slope of the floor",
+  "caption": "Usual heights from the finished floor. Adjust the arm to the tallest person in the house."
+ },
+ {
+  "page": "home-shower-installation.dc.html",
+  "url": "/maintenance/how-to-install-a-shower",
+  "after": "Plan a new shower: the numbers",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-shower-steps",
+  "alt": "Steps to install a new shower stall in the right order",
+  "caption": "Drain first, tile last. The flood test comes before anything that would hide a leak."
+ },
+ {
+  "page": "home-shower-installation.dc.html",
+  "url": "/maintenance/how-to-install-a-shower",
+  "after": "The flood test",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-pan-layers",
+  "alt": "Drawing of the layers of a tiled shower floor: subfloor, sloped bed, liner, weep holes, mortar and tile",
+  "caption": "The liner is what keeps your ceiling dry. Tile and grout let water through."
+ },
+ {
+  "page": "home-shower-installation.dc.html",
+  "url": "/maintenance/how-to-install-a-shower",
+  "after": "What a shower costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "shower-cost-bars",
+  "alt": "Bar chart of published shower installation prices",
+  "caption": "Average or high figure of each source for the project named."
+ },
+ {
+  "page": "home-pool-water.dc.html",
+  "url": "/maintenance/pool-filter-cleaning-and-calcium-hardness",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pool-filter-pressure-gauge",
+  "alt": "Drawing of a pool filter gauge with the clean mark and the cleaning mark 8 to 10 psi higher",
+  "caption": "Two marks on the glass: clean, and time to clean."
+ },
+ {
+  "page": "home-pool-water.dc.html",
+  "url": "/maintenance/pool-filter-cleaning-and-calcium-hardness",
+  "after": "Clean a DE filter",
+  "filled": true,
+  "kind": "diagram",
+  "name": "clean-pool-filter-steps",
+  "alt": "Steps to clean a pool cartridge filter",
+  "caption": "The air valve comes before the clamp. Always."
+ },
+ {
+  "page": "home-pool-water.dc.html",
+  "url": "/maintenance/pool-filter-cleaning-and-calcium-hardness",
+  "after": "Calcium hardness: the range",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pool-calcium-hardness-scale",
+  "alt": "Scale of pool calcium hardness from corrosive to scale forming",
+  "caption": "Test once a month. It changes slowly."
+ },
+ {
+  "page": "home-laundry-sink.dc.html",
+  "url": "/maintenance/laundry-sink-and-utility-sink",
+  "after": "",
+  "filled": true,
+  "kind": "diagram",
+  "name": "laundry-sink-washer-layout",
+  "alt": "Drawing of a washer and a laundry sink with separate traps on one 2-inch drain and a vent",
+  "caption": "Washer and sink may share the drain pipe. Each needs its own trap."
+ },
+ {
+  "page": "home-laundry-sink.dc.html",
+  "url": "/maintenance/laundry-sink-and-utility-sink",
+  "after": "What has to be there",
+  "filled": true,
+  "kind": "diagram",
+  "name": "install-laundry-sink-steps",
+  "alt": "Steps to install a freestanding laundry sink",
+  "caption": "Set the sink dry first. Then cut pipes."
+ },
+ {
+  "page": "home-laundry-sink.dc.html",
+  "url": "/maintenance/laundry-sink-and-utility-sink",
+  "after": "The sink fills up when the washer drains",
+  "filled": true,
+  "kind": "diagram",
+  "name": "laundry-sink-backup-decision",
+  "alt": "Decision chart for a laundry sink that fills when the washer drains",
+  "caption": "One question first: does it also happen without the washer?"
+ },
+ {
+  "page": "home-laundry-sink.dc.html",
+  "url": "/maintenance/laundry-sink-and-utility-sink",
+  "after": "Laundry sink pump for the basement",
+  "filled": true,
+  "kind": "diagram",
+  "name": "laundry-sink-pump-section",
+  "alt": "Drawing of a laundry sink pump box under a sink with inlet, float, check valve, discharge pipe and vent",
+  "caption": "Inlet, float, pump, check valve, vent. The box must be able to breathe."
+ },
+ {
   "page": "soft-best-water-softener.dc.html",
   "url": "/water-filtration/best-water-softener",
   "after": "Size by numbers, not by “people”",

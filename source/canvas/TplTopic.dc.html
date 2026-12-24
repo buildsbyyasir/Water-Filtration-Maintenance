@@ -116,7 +116,7 @@ class Component extends DCLogic {
     let n = 0;
     // Key points: the direct answer is marked, and one important figure per paragraph is set in color.
     const UNIT = '(?:mg/L|µg/L|ppm|ppb|ppt|NTU|gpg|grains per gallon|psi|gpm|gallons?(?: per (?:minute|day|hour|person))?|GPD|°F|percent|feet|ft|inch(?:es)?|minutes?|hours?|days?|weeks?|months?|years?|microns?|pCi/L|pounds?|lb|amps?|volts?|watts?)';
-    const NUM = new RegExp('(?:(?:about|at least|under|over|above|below|every|up to|within|less than|more than) )?\\$?[<>≤≥~]?(?:\\d+(?:-\\d+)?/\\d+|\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:(?:\\s?[–-]\\s?|\\s(?:to|and|or)\\s)\\$?(?:\\d+(?:-\\d+)?/\\d+|\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)?(?:\\s?%(?![\\w])|[\\s-]' + UNIT + '(?![\\w/]))');
+    const NUM = new RegExp('(?:(?:about|at least|under|over|above|below|every|up to|within|less than|more than) )?\\$?[<>≤≥~]?(?:(?:\\d+[ -])?\\d+/\\d+|\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:(?:\\s?[–-]\\s?|\\s(?:to|and|or)\\s)\\$?(?:(?:\\d+[ -])?\\d+/\\d+|\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)?(?:\\s?%(?![\\w])|[\\s-]' + UNIT + '(?![\\w/]))');
     const MONEY = /\$(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:\s?(?:–|-|to)\s?\$?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)?/;
     const cut = (t, i, len, cls) => [{ t: t.slice(0, i), plain: true }, { t: t.slice(i, i + len), key: true, cls }, { t: t.slice(i + len), plain: true }].filter(x => x.t);
     const plain = t => [{ t, plain: true }];

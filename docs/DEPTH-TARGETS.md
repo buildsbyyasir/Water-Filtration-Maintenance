@@ -729,3 +729,11 @@ Next: 46 topics from the Dec 23 keyword list.
 instant hot water, outdoor tankless, heater breaker, three humidifier pages, water coolers, faucet installation, floor drain,
 fridge water line, washer hoses (`gap27_a` to `gap27_x`). Drawings: `specs_b16.py` (42 charts), `specs_b17.py` (22). Pictures: `zzzz_gap27_images.py`.
 `dedupe.py` now also closes box titles with a period. Next: 26 topics from the Dec 23 keyword list.
+
+## Batch 35 (Dec 24, 2026)
+
+21 new pages, the last topics of the Dec 23 keyword list: 4 dishwasher, 5 washing machine, 4 garbage disposal, 3 refrigerator,
+laundry sink, shower installation, pipe straps and sealant, pool filter and calcium hardness, emergency well pump service (`gap28_a` to `gap28_x`).
+Drawings: `specs_b18.py` (53 charts), `specs_b19.py` (25). Pictures: `zzzz_gap28_images.py` (9 new).
+No traceable price was found for dishwasher, ice maker, dispenser and defrost drain repairs, so those pages print none.
+The key-figure color rule in `TplTopic.dc.html` now reads "1 1/2 inches" as one number.
