@@ -749,3 +749,6 @@ The key-figure color rule in `TplTopic.dc.html` now reads "1 1/2 inches" as one 
 - Sources: USGS Circular 1441 (2015), Census 1990 sewage table, Ayotte 2017 arsenic model, USGS NGWMN aquifer table, state septic rules (summary by Septic Fixes, 2026).
 - Corrected: Arizona, Iowa and New Mexico do ask for a septic inspection at a sale; Washington from Feb 1, 2027.
 - EPA lead service line counts by state (2023) were left out, because EPA replaced them in Nov 2025.
+
+## Batch 38 (Dec 24, 2026): pages crawled but not indexed
+Search Console listed 24 pages as "Crawled - currently not indexed". Two were deepened earlier the same day. The other 22 went from about 925-1,510 words to 1,800 and more: sections from `source/new-pages/zzmore_b48a.py`, `b`, `c`, one bar chart each (`b48_charts.py`, `scripts/diagrams/specs_b22.py`), one yellow key sentence each, new questions and named sources.

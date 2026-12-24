@@ -140,6 +140,56 @@
   "caption": "Start with the pipe in the street, not with a filter."
  },
  {
+  "page": "brand-ge-whole-house.dc.html",
+  "url": "/products/brands/ge-whole-house-water-filter",
+  "after": "All six GE cartridges side by side",
+  "filled": true,
+  "kind": "diagram",
+  "name": "ge-cartridge-capacity-chart",
+  "alt": "Bar chart of GE cartridge capacities: FXHTC 30,000 gallons, FXHSC 24,000, FXWSC, FXWPC and FXUSC 16,000, FXWTC 700",
+  "caption": "All of them also have a three-month limit."
+ },
+ {
+  "page": "filt-spin-down.dc.html",
+  "url": "/water-filtration/spin-down-water-filters",
+  "after": "Mesh chart with real things",
+  "filled": true,
+  "kind": "diagram",
+  "name": "spin-down-mesh-in-microns",
+  "alt": "Bar chart: 30 mesh about 595 microns, 60 mesh 250, 100 mesh 150, 140 mesh 105, 250 mesh 60",
+  "caption": "A higher mesh number means a smaller hole."
+ },
+ {
+  "page": "brand-grundfos-recirc.dc.html",
+  "url": "/maintenance/grundfos-recirculation-pumps",
+  "after": "How much water does the wait really cost?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "hot-water-wait-by-distance",
+  "alt": "Bar chart: wait at 1.5 gallons a minute through three-quarter-inch copper pipe: 25, 50, 80 and 100 seconds for 25, 50, 80 and 100 feet",
+  "caption": "Distance decides how much a pump can save you."
+ },
+ {
+  "page": "home-pvc-fittings.dc.html",
+  "url": "/maintenance/pvc-pipe-fittings",
+  "after": "Schedule 40 and Schedule 80",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pvc-strength-by-temperature",
+  "alt": "Bar chart: PVC keeps 100 percent of its pressure rating at 73 degrees, 62 at 100, 40 at 120 and 22 at 140",
+  "caption": "PVC is for cold water."
+ },
+ {
+  "page": "home-boiler-expansion.dc.html",
+  "url": "/maintenance/boiler-expansion-tank",
+  "after": "How large should the tank be? A worked table",
+  "filled": true,
+  "kind": "diagram",
+  "name": "boiler-tank-size-by-water",
+  "alt": "Bar chart: 10 gallons of system water need a 1.2 gallon tank, 20 need 2.3, 40 need 4.6, 60 need 7, 100 need 11.6",
+  "caption": "More water in the system, larger tank."
+ },
+ {
   "page": "well-cistern.dc.html",
   "url": "/well-water/what-is-a-cistern",
   "after": "",
@@ -200,6 +250,16 @@
   "caption": "The wait is the treatment. Drinking early is the most common mistake."
  },
  {
+  "page": "filt-purification-tablets.dc.html",
+  "url": "/water-filtration/water-purification-tablets",
+  "after": "What a liter costs",
+  "filled": true,
+  "kind": "diagram",
+  "name": "water-tablets-cost-per-liter",
+  "alt": "Bar chart: chlorine tablets about 12 cents a liter, chlorine dioxide tablets about 50 cents",
+  "caption": "Chlorine dioxide costs more and covers more germs."
+ },
+ {
   "page": "wq-types-of-water.dc.html",
   "url": "/water-quality/types-of-water",
   "after": "",
@@ -218,6 +278,16 @@
   "name": "which-water-for-which-job",
   "alt": "Table matching drinking, baby formula, CPAP, car battery, steam iron, aquarium, plants and coffee to suitable water types",
   "caption": "Follow the appliance manual or your doctor’s advice first."
+ },
+ {
+  "page": "wq-types-of-water.dc.html",
+  "url": "/water-quality/types-of-water",
+  "after": "Fresh, brackish and salt water",
+  "filled": true,
+  "kind": "diagram",
+  "name": "dissolved-solids-by-water-type",
+  "alt": "Bar chart: fresh water up to 1,000 parts per million, slightly saline 3,000, moderately saline 10,000, sea water 35,000",
+  "caption": "Sea water holds 35 times the limit for fresh water."
  },
  {
   "page": "filt-water-faucet.dc.html",
@@ -320,6 +390,16 @@
   "caption": "The same lamp has several flow ratings. Compare only ratings at the same dose and UVT."
  },
  {
+  "page": "filt-commercial-uv.dc.html",
+  "url": "/water-filtration/commercial-uv-water-treatment",
+  "after": "How much UV does each germ need?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "uv-dose-by-germ",
+  "alt": "Bar chart: 22 millijoules per square centimeter for Cryptosporidium and Giardia, 186 for viruses, compared with 40 for a Class A unit",
+  "caption": "A Class A unit is strong against cysts and not made for a four-log virus claim."
+ },
+ {
   "page": "wq-ro-water-healthy.dc.html",
   "url": "/water-quality/is-reverse-osmosis-water-good-for-you",
   "after": "",
@@ -360,6 +440,16 @@
   "caption": "Four simple checks before anyone pulls the pump."
  },
  {
+  "page": "well-check-valve.dc.html",
+  "url": "/well-water/well-pump-check-valve",
+  "after": "How much water hangs on the valve?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pressure-on-check-valve-by-depth",
+  "alt": "Bar chart: 43 psi at 100 feet, 87 at 200, 130 at 300 and 217 at 500 feet",
+  "caption": "The deeper the valve, the more it has to hold."
+ },
+ {
   "page": "sep-small-tanks.dc.html",
   "url": "/septic/small-septic-tanks",
   "after": "",
@@ -378,6 +468,16 @@
   "name": "small-septic-tank-holding-time",
   "alt": "Formula comparing holding time in a 500 gallon and a 1,000 gallon septic tank at 200 gallons per day",
   "caption": "Half the tank means half the settling time, before any sludge has built up."
+ },
+ {
+  "page": "sep-small-tanks.dc.html",
+  "url": "/septic/small-septic-tanks",
+  "after": "How often must a small tank be pumped?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "small-tank-pumping-years",
+  "alt": "Bar chart for four people: 500 gallon tank 1.0 year, 750 gallon 1.8, 1,000 gallon 2.6, 1,500 gallon 4.2 years",
+  "caption": "Twice the tank means more than twice the time."
  },
  {
   "page": "brand-amana-filter.dc.html",
@@ -440,6 +540,16 @@
   "caption": "Reduction is a percentage, so the starting level matters."
  },
  {
+  "page": "filt-fluoride.dc.html",
+  "url": "/water-filtration/how-to-remove-fluoride-from-water",
+  "after": "Work out what is left in your glass",
+  "filled": true,
+  "kind": "diagram",
+  "name": "fluoride-left-after-treatment",
+  "alt": "Bar chart: a well with 4 mg/L keeps 4 with a carbon pitcher, 0.76 after 81 percent removal and 0.20 after 95 percent",
+  "caption": "The same well, three results."
+ },
+ {
   "page": "tr-chemicals.dc.html",
   "url": "/treatment/water-treatment-chemicals",
   "after": "",
@@ -458,6 +568,16 @@
   "name": "chemical-feed-system-layout",
   "alt": "Well line with a chemical feed pump and solution tank, contact tank, filter and house",
   "caption": "A feed pump runs only when the well pump runs, so the dose follows the flow."
+ },
+ {
+  "page": "tr-chemicals.dc.html",
+  "url": "/treatment/water-treatment-chemicals",
+  "after": "pH changes the strength of chlorine",
+  "filled": true,
+  "kind": "diagram",
+  "name": "chlorine-strength-by-ph",
+  "alt": "Bar chart: about 90 percent at pH 6.5, 75 at 7, 50 at 7.5, 25 at 8 and 10 at 8.5",
+  "caption": "The same dose is weaker in alkaline water."
  },
  {
   "page": "home-propane-tank-heaters.dc.html",
@@ -540,6 +660,16 @@
   "caption": "Use the lowest limit printed for your own model."
  },
  {
+  "page": "filt-tankless-heater.dc.html",
+  "url": "/water-filtration/water-filter-for-tankless-water-heater",
+  "after": "How much scale could form in a year?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-minerals-per-year",
+  "alt": "Bar chart: 10 pounds at 4 grains, 18 at 7, 31 at 12 and 52 at 20 grains of hardness",
+  "caption": "Only part of it sticks, but the passages are thin."
+ },
+ {
   "page": "wq-drink-softened-water.dc.html",
   "url": "/water-quality/can-you-drink-softened-water",
   "after": "",
@@ -558,6 +688,16 @@
   "name": "softened-water-drinking-choices",
   "alt": "Kitchen plumbing with an unsoftened cold tap, softened hot water and an RO tap",
   "caption": "Three ways to keep a low-sodium drinking tap in a softened home."
+ },
+ {
+  "page": "wq-drink-softened-water.dc.html",
+  "url": "/water-quality/can-you-drink-softened-water",
+  "after": "Compare it with food",
+  "filled": true,
+  "kind": "diagram",
+  "name": "sodium-softened-water-and-food",
+  "alt": "Bar chart: quart of softened water at 15 grains about 115 milligrams, slice of bread about 150, cup of milk 100, can of soup 1,200",
+  "caption": "Water is a small part of the salt in a day."
  },
  {
   "page": "filt-3-stage.dc.html",
@@ -580,6 +720,16 @@
   "caption": "Multiply each cartridge’s price by the changes in a year. Replace the figures with your own."
  },
  {
+  "page": "filt-3-stage.dc.html",
+  "url": "/water-filtration/3-stage-water-filter",
+  "after": "What a set of cartridges costs in a year",
+  "filled": true,
+  "kind": "diagram",
+  "name": "three-stage-yearly-cartridge-cost",
+  "alt": "Bar chart of a worked example: sediment 40 dollars, carbon 60 dollars, special cartridge 80 dollars a year",
+  "caption": "Put your own prices into the same sum."
+ },
+ {
   "page": "filt-micron-ratings.dc.html",
   "url": "/water-filtration/micron-ratings",
   "after": "",
@@ -600,6 +750,16 @@
   "caption": "Figures from University of Nebraska–Lincoln Extension."
  },
  {
+  "page": "filt-micron-ratings.dc.html",
+  "url": "/water-filtration/micron-ratings",
+  "after": "How small is a micron?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "particle-sizes-under-100-microns",
+  "alt": "Bar chart: human hair about 70 microns, smallest visible dot 40, Giardia about 10, Cryptosporidium about 5, bacteria about 1",
+  "caption": "Everything below the second bar is invisible to you."
+ },
+ {
   "page": "soft-drain-line.dc.html",
   "url": "/water-filtration/water-softener-drain-line",
   "after": "",
@@ -618,6 +778,16 @@
   "name": "softener-two-drain-lines",
   "alt": "Table comparing the valve drain line, which is under pressure, with the brine tank overflow, which flows by gravity",
   "caption": "Never join these two lines together."
+ },
+ {
+  "page": "soft-drain-line.dc.html",
+  "url": "/water-filtration/water-softener-drain-line",
+  "after": "How much water comes out, and how fast?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-backwash-by-tank",
+  "alt": "Bar chart: backwash about 1.7 gallons a minute for an 8-inch tank, 2.2 for 9, 2.7 for 10, 3.9 for 12 and 5.3 for 14",
+  "caption": "The drain has to keep up with this flow."
  },
  {
   "page": "wq-well-vs-city.dc.html",
@@ -2918,6 +3088,16 @@
   "name": "tank-tankless-payback",
   "alt": "Table showing payback years for a tankless heater by extra price and yearly saving",
   "caption": "Our arithmetic: extra price divided by yearly saving."
+ },
+ {
+  "page": "home-tank-vs-tankless.dc.html",
+  "url": "/maintenance/tank-vs-tankless-water-heater",
+  "after": "How many showers at once?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "tankless-flow-by-inlet-temperature",
+  "alt": "Bar chart: 6.7 gallons a minute with 70 degree inlet water, 5.2 with 55 and 4.5 with 45",
+  "caption": "The colder the inlet, the less hot water per minute."
  },
  {
   "page": "home-propane-tankless.dc.html",
@@ -5240,6 +5420,16 @@
   "caption": "Decide which of these four you really want to fix."
  },
  {
+  "page": "filt-hard-water-treatment.dc.html",
+  "url": "/water-filtration/how-to-treat-hard-water",
+  "after": "Size and salt: what a softener needs in your home",
+  "filled": true,
+  "kind": "diagram",
+  "name": "softener-salt-per-year-by-home",
+  "alt": "Bar chart: 140 pounds for two people at 10 grains, 270 for four at 10, 410 for four at 15, 820 for six at 20",
+  "caption": "People and grains decide the salt bill."
+ },
+ {
   "page": "sep-alternative-systems.dc.html",
   "url": "/septic/alternative-septic-systems",
   "after": "System types",
@@ -6018,6 +6208,16 @@
   "name": "low-pressure-bucket-test",
   "alt": "Formula for the bucket test: gallons collected times 60 divided by seconds gives gallons per minute, with an example",
   "caption": "A bucket and a phone timer are enough."
+ },
+ {
+  "page": "prob-low-water-pressure.dc.html",
+  "url": "/problems/low-water-pressure",
+  "after": "How much a thin pipe takes away",
+  "filled": true,
+  "kind": "diagram",
+  "name": "pressure-loss-by-pipe-size",
+  "alt": "Bar chart: 44 psi lost in half-inch copper, 7 in three-quarter inch and 2 in one inch pipe",
+  "caption": "One size larger makes a very large difference."
  },
  {
   "page": "filt-resin.dc.html",
@@ -7158,6 +7358,16 @@
   "name": "septic-type-by-soil-and-space",
   "alt": "Table matching soil depth, groundwater, space, slope and climate with common septic system types",
   "caption": "A soil test and the county decide. This table shows why they decide as they do."
+ },
+ {
+  "page": "sep-types-of-systems.dc.html",
+  "url": "/septic/types-of-septic-systems",
+  "after": "All types with price, strong point and weak point",
+  "filled": true,
+  "kind": "diagram",
+  "name": "septic-system-cost-by-type-high-end",
+  "alt": "Bar chart of upper prices: conventional 8,000 dollars, chamber 12,000, evapotranspiration 15,000, drip 18,000, aerobic unit and mound 20,000",
+  "caption": "Soil decides the type, and the type decides the price."
  },
  {
   "page": "sep-find-tank.dc.html",
@@ -9048,6 +9258,16 @@
   "name": "shock-or-not-decision",
   "alt": "Decision chart for whether to shock chlorinate a well: E. coli, damaged cap, dug well, arsenic area, recent flood, after repair",
   "caption": "Find the hole first. Chlorine closes nothing."
+ },
+ {
+  "page": "well-shock-chlorination.dc.html",
+  "url": "/well-water/shock-chlorination",
+  "after": "How much water stands in your well?",
+  "filled": true,
+  "kind": "diagram",
+  "name": "well-water-per-100-feet",
+  "alt": "Bar chart: 65 gallons in 4-inch casing, 102 in 5-inch, 147 in 6-inch and 261 in 8-inch",
+  "caption": "The width counts more than most people think."
  },
  {
   "page": "prob-water-filter-leak.dc.html",

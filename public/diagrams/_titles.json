@@ -3450,5 +3450,93 @@
  "wyoming-private-water-share": {
   "title": "People with their own water supply",
   "subtitle": ""
+ },
+ "water-tablets-cost-per-liter": {
+  "title": "Cost to treat one liter",
+  "subtitle": ""
+ },
+ "fluoride-left-after-treatment": {
+  "title": "Fluoride left from a 4 mg/L well",
+  "subtitle": ""
+ },
+ "hot-water-wait-by-distance": {
+  "title": "Seconds until hot water arrives",
+  "subtitle": ""
+ },
+ "particle-sizes-under-100-microns": {
+  "title": "Sizes in microns",
+  "subtitle": ""
+ },
+ "spin-down-mesh-in-microns": {
+  "title": "Hole size of common screens",
+  "subtitle": ""
+ },
+ "three-stage-yearly-cartridge-cost": {
+  "title": "Where the $180 a year goes",
+  "subtitle": ""
+ },
+ "pvc-strength-by-temperature": {
+  "title": "Strength left in warm PVC pipe",
+  "subtitle": ""
+ },
+ "sodium-softened-water-and-food": {
+  "title": "Sodium in food and in a quart of water",
+  "subtitle": ""
+ },
+ "ge-cartridge-capacity-chart": {
+  "title": "Gallons in GE’s chart",
+  "subtitle": ""
+ },
+ "softener-backwash-by-tank": {
+  "title": "Backwash flow by tank width",
+  "subtitle": ""
+ },
+ "boiler-tank-size-by-water": {
+  "title": "Tank size by water in the system",
+  "subtitle": ""
+ },
+ "chlorine-strength-by-ph": {
+  "title": "Share of chlorine in its strong form",
+  "subtitle": ""
+ },
+ "uv-dose-by-germ": {
+  "title": "UV dose for 99.99 percent",
+  "subtitle": ""
+ },
+ "tankless-flow-by-inlet-temperature": {
+  "title": "Hot water from one 180,000 BTU unit",
+  "subtitle": ""
+ },
+ "pressure-on-check-valve-by-depth": {
+  "title": "Pressure from the water column",
+  "subtitle": ""
+ },
+ "tankless-minerals-per-year": {
+  "title": "Minerals through the heater in a year",
+  "subtitle": ""
+ },
+ "small-tank-pumping-years": {
+  "title": "Years between pumpings, four people",
+  "subtitle": ""
+ },
+ "pressure-loss-by-pipe-size": {
+  "title": "Pressure lost in 100 feet at 8 gpm",
+  "subtitle": ""
+ },
+ "softener-salt-per-year-by-home": {
+  "title": "Salt in a year",
+  "subtitle": ""
+ },
+ "well-water-per-100-feet": {
+  "title": "Water in 100 feet of casing",
+  "subtitle": ""
+ },
+ "dissolved-solids-by-water-type": {
+  "title": "Dissolved solids at the upper end",
+  "subtitle": ""
+ },
+ "septic-system-cost-by-type-high-end": {
+  "title": "Installed price, upper end",
+  "subtitle": ""
  }
 }
