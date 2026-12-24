@@ -154,6 +154,7 @@ more('home-pvc-fittings', [
   H('Schedule 40 and Schedule 80'),
   P('Both have the same outside size, so both fit the same fittings. Schedule 80 has a thicker wall, is usually gray, and holds more pressure. Its bore is smaller, so it carries less water. Use it where threads are cut or where pipe can be hit. For a buried garden line, Schedule 40 is the normal choice.'),
   T(['Size', 'Schedule 40, psi at 73°F', 'Schedule 80, psi at 73°F'], ['1/2 inch', '600', '850'], ['3/4 inch', '480', '690'], ['1 inch', '450', '630'], ['1-1/2 inch', '330', '470'], ['2 inch', '280', '400']),
+  P('These numbers are for plain pipe. Fittings carry less, about 60 percent of the pipe’s figure in common engineering tables, and cutting threads into Schedule 80 pipe halves its rating. Plan with the weakest part of the line.'),
   N('Heat takes the strength away.', 'At 100°F PVC keeps about 62 percent of its rating, at 120°F about 40 percent, and at 140°F about 22 percent. A pipe in a hot attic is much weaker than its label.', 'warn'),
   H('How long must the glue dry?'),
   P('Two times count: the set time, until you may move the joint, and the cure time, until you may turn on the water. Cold, damp air and large pipe make both longer. The can has a table. As a picture of the scale: small pipe in warm weather needs minutes to set and some hours to cure, and the same joint near freezing may need a day or two.'),
