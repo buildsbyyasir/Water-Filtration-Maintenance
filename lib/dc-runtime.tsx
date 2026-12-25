@@ -46,11 +46,11 @@ export function txt(v: Val, s: Scope): string {
 }
 
 export function link(h: string): string {
-  const m = /^([A-Za-z0-9_-]+\.dc\.html)(#.*)?$/.exec(h);
+  const m = /^([A-Za-z0-9_-]+\.dc\.html)(\?[^#]*)?(#.*)?$/.exec(h);
   if (!m) return h;
   const u = LINK[m[1]];
-  if (!u || u.includes('[')) return '/' + (m[2] || '');
-  return u + (m[2] || '');
+  if (!u || u.includes('[')) return '/' + (m[3] || '');
+  return u + (m[2] || '') + (m[3] || '');
 }
 const src = (s: string) => SRC[s] || s;
 

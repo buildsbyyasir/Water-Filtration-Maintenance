@@ -53,7 +53,7 @@ const A86: Attr[] = [["style", { k: 's', v: "padding: 20px; border-radius: 12px;
 const A88: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 22px; font-weight: 800; color: #78350F" }]];
 const A90: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 15px; line-height: 1.6; color: #78350F" }]];
 const A92: Attr[] = [["style", { k: 's', v: "display: flex; flex-wrap: wrap; gap: 10px" }]];
-const A94: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none" }]];
+const A94: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html?need=lab" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none" }]];
 const A96: Attr[] = [["href", { k: 's', v: "ReportAnalyzer.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D97706; color: #78350F; font-weight: 600; text-decoration: none" }]];
 const A98: Attr[] = [["style", { k: 's', v: "padding: 20px; border-radius: 12px; background: #ECFDF5; border: 1px solid #A7F3D0; display: flex; flex-direction: column; gap: 8px" }]];
 const A100: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 22px; font-weight: 800; color: #065F46" }]];
@@ -81,7 +81,7 @@ const A151: Attr[] = [["style", { k: 's', v: "padding: 16px; border-radius: 12px
 const A153: Attr[] = [["style", { k: 's', v: "font-size: 14px; color: #334155" }]];
 const A155: Attr[] = [["style", { k: 's', v: "display: flex; flex-wrap: wrap; gap: 10px" }]];
 const A157: Attr[] = [["href", { k: 's', v: "hub-products.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none" }]];
-const A159: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none" }]];
+const A159: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html?need=treatment" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none" }]];
 const A161: Attr[] = [["style", { k: 's', v: "display: flex; justify-content: space-between; gap: 10px; padding-top: 6px; border-top: 1px solid #E2E8F0" }]];
 const A163: Attr[] = [["type", { k: 's', v: "button" }], ["onClick", { k: 'e', f: ((s: S) => (s.back)) }], ["disabled", { k: 'e', f: ((s: S) => (s.atStart)) }], ["style", { k: 's', v: "min-height: 46px; padding: 0 18px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #1F4E5F; font-weight: 600; cursor: pointer" }]];
 const A165: Attr[] = [["type", { k: 's', v: "button" }], ["onClick", { k: 'e', f: ((s: S) => (s.next)) }], ["disabled", { k: 'e', f: ((s: S) => (s.atEnd)) }], ["style", { k: 's', v: "min-height: 46px; padding: 0 22px; border: 0; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; cursor: pointer" }]];

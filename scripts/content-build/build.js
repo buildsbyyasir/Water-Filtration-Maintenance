@@ -46,11 +46,11 @@ LINK['BuyingGuide.dc.html'] = '/products/whole-house-water-filters';
 for (const [n, k] of [['DiagramTrain','train'],['DiagramRO','ro'],['DiagramTank','tank'],['DiagramSeptic','septic'],['DiagramSoftener','softener'],['DiagramWell','well'],['DiagramDrainField','drainfield'],['DiagramUV','uv']]) LINK[n + '.dc.html'] = '/diagrams/' + DIAG[k] + '.svg';
 const unmapped = new Set();
 function link(h) {
-  const m = /^([A-Za-z0-9_-]+\.dc\.html)(#.*)?$/.exec(h);
+  const m = /^([A-Za-z0-9_-]+\.dc\.html)(\?[^#]*)?(#.*)?$/.exec(h);
   if (!m) return h;
   const u = LINK[m[1]];
-  if (!u || u.includes('[')) { unmapped.add(m[1]); return '/' + (m[2] || ''); }
-  return u + (m[2] || '');
+  if (!u || u.includes('[')) { unmapped.add(m[1]); return '/' + (m[3] || ''); }
+  return u + (m[2] || '') + (m[3] || '');
 }
 function src(s) { return SRC[s] || s; }
 
@@ -177,7 +177,7 @@ for (const [file, m] of Object.entries(manifest)) {
     const regJs = '{' + names.map(n => JSON.stringify(n) + ':{ast:' + JSON.stringify(REG[n].ast) + ',defaults:' + JSON.stringify(REG[n].defaults) +
       ',factory:' + (SOURCES[n] ? 'function(DCLogic){' + SOURCES[n] + '\n;return Component;}' : 'null') + '}').join(',') + '}';
     const js = runtime + '\n(function(){var L=' + LINKJSON + ',S=' + SRCJSON + ';' +
-      'function link(h){var m=/^([A-Za-z0-9_-]+\\.dc\\.html)(#.*)?$/.exec(h);if(!m)return h;var u=L[m[1]];if(!u||u.indexOf("[")>=0)return "/"+(m[2]||"");return u+(m[2]||"");}' +
+      'function link(h){var m=/^([A-Za-z0-9_-]+\\.dc\\.html)(\\?[^#]*)?(#.*)?$/.exec(h);if(!m)return h;var u=L[m[1]];if(!u||u.indexOf("[")>=0)return "/"+(m[3]||"");return u+(m[2]||"")+(m[3]||"");}' +
       'function src(s){return S[s]||s;}' +
       'function go(){DCBoot(' + JSON.stringify(name) + ',' + regJs + ',{link:link,src:src});}' +
       'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();\n';

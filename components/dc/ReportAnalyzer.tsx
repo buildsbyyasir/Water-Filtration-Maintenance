@@ -96,7 +96,7 @@ const A177: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 18px; font-w
 const A179: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 14px; line-height: 1.6; color: #475569" }]];
 const A181: Attr[] = [["style", { k: 's', v: "display: flex; flex-wrap: wrap; gap: 10px" }]];
 const A183: Attr[] = [["href", { k: 's', v: "SystemBuilder.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; font-size: 14px; text-decoration: none" }]];
-const A185: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px; text-decoration: none" }]];
+const A185: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html?need=lab" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; font-size: 14px; text-decoration: none" }]];
 const A187: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 12.5px; color: #64748B" }]];
 const A189: Attr[] = [["data-wfm-guide", { k: 's', v: "1" }], ["aria-labelledby", { k: 's', v: "wg1-h" }], ["style", { k: 's', v: "padding: 22px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; display: flex; flex-direction: column; gap: 12px" }]];
 const A191: Attr[] = [["id", { k: 's', v: "wg1-h" }], ["style", { k: 's', v: "margin: 0; font-size: 18px; font-weight: 700; color: #0F172A" }]];

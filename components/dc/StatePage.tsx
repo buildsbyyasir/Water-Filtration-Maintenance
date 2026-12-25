@@ -85,7 +85,7 @@ const A153: Attr[] = [["style", { k: 's', v: "font-family: 'JetBrains Mono', mon
 const A155: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 12px; color: #64748B" }]];
 const A157: Attr[] = [["style", { k: 's', v: "padding: 20px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; display: flex; flex-direction: column; gap: 10px" }]];
 const A159: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 16px; font-weight: 800" }]];
-const A161: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }]];
+const A161: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html?need=lab" }]];
 const A163: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }]];
 const A165: Attr[] = [["href", { k: 's', v: "ToolsHub.dc.html" }]];
 /** Renders StatePage with the given props, continuing the page's render context. */

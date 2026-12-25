@@ -108,7 +108,7 @@ const A218: Attr[] = [["style", { k: 's', v: "margin: 0; font-size: 15px; line-h
 const A220: Attr[] = [["style", { k: 's', v: "display: flex; flex-wrap: wrap; gap: 10px" }]];
 const A222: Attr[] = [["href", { k: 's', v: "SystemBuilder.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; background: #1F4E5F; color: #FFFFFF; font-weight: 700; text-decoration: none" }]];
 const A224: Attr[] = [["href", { k: 's', v: "ToolsHub.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none" }]];
-const A226: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none" }]];
+const A226: Attr[] = [["href", { k: 's', v: "LocalLookup.dc.html?need=treatment" }], ["style", { k: 's', v: "display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none" }]];
 const A228: Attr[] = [["style", { k: 's', v: "margin: 0; padding: 14px 16px; border-radius: 10px; background: #F1F5F9; font-size: 13.5px; line-height: 1.6; color: #334155" }]];
 /** Renders BuyingGuide with the given props, continuing the page's render context. */
 export function render(props: Scope, ctx: Ctx): ReactNode {

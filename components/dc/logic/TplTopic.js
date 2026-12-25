@@ -104,7 +104,7 @@ class Component extends DCLogic {
       hasEmergency: !!src.emergency, em: src.emergency || { steps: [], doNot: '' },
       blocks, toc, faq, hasFaq: faq.length > 0, sources: src.sources || [],
       tools: src.tools || [], guides: src.guides || [],
-      proTitle: src.proTitle || 'Find a qualified local professional', proCta: src.proCta || 'Get local service quotes', proHref: /^contact/i.test(src.proCta || '') ? 'trust-contact.dc.html' : /certified lab/i.test(src.proCta || '') ? 'wq-find-lab.dc.html' : 'LocalLookup.dc.html'
+      proTitle: src.proTitle || 'Find a qualified local professional', proCta: src.proCta || 'Get local service quotes', proHref: /^contact/i.test(src.proCta || '') ? 'trust-contact.dc.html' : /certified lab/i.test(src.proCta || '') ? 'wq-find-lab.dc.html' : 'LocalLookup.dc.html' + (/septic/i.test(src.proTitle || '') ? '?need=septic' : /well|pump/i.test(src.proTitle || '') ? '?need=well' : /treatment|installer/i.test(src.proTitle || '') ? '?need=treatment' : '')
     } };
   }
 }

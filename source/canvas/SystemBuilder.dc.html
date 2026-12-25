@@ -71,7 +71,7 @@ input,select,button{font:inherit}
 <div style="padding: 20px; border-radius: 12px; background: #FFFBEB; border: 1px solid #FDE68A; display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0; font-size: 22px; font-weight: 800; color: #78350F">Start with a water test</h2>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #78350F">{{ testAdvice }}</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Find a state-certified lab</a><a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D97706; color: #78350F; font-weight: 600; text-decoration: none">Already have results? Analyze them</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="LocalLookup.dc.html?need=lab" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Find a state-certified lab</a><a href="ReportAnalyzer.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D97706; color: #78350F; font-weight: 600; text-decoration: none">Already have results? Analyze them</a></div>
 </div>
 </sc-if>
 <sc-if value="{{ noTrain }}" hint-placeholder-val="{{ false }}">
@@ -104,7 +104,7 @@ input,select,button{font:inherit}
 </div>
 <div style="padding: 16px; border-radius: 12px; border: 1px solid #E2E8F0; background: #F8FAFC; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: space-between">
 <span style="font-size: 14px; color: #334155">Next: compare certified products for each stage, or get an installer to confirm the design.</span>
-<span style="display: flex; flex-wrap: wrap; gap: 10px"><a href="hub-products.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Compare equipment</a><a href="LocalLookup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Get installer quotes</a></span>
+<span style="display: flex; flex-wrap: wrap; gap: 10px"><a href="hub-products.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #E8A33D; color: #1E293B; font-weight: 700; text-decoration: none">Compare equipment</a><a href="LocalLookup.dc.html?need=treatment" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #CBD5E1; color: #1F4E5F; font-weight: 600; text-decoration: none">Get installer quotes</a></span>
 </div>
 </sc-if>
 </sc-if>
