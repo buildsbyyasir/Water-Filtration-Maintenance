@@ -2293,8 +2293,8 @@
  },
  "state-delaware.dc.html": {
   "url": "/states/delaware",
-  "meta_title": "Delaware Well Water, Testing & Septic Resources",
-  "meta_description": "Official Delaware drinking water, certified lab and septic programs from EPA state listings, checked Dec 2026 — plus private well basics.",
+  "meta_title": "Delaware Water Testing & Treatment: Wells, Labs, Septic",
+  "meta_description": "Official Delaware water testing labs, well and septic programs from EPA state listings, plus how to choose home water treatment after a test.",
   "h1": "Delaware Well Water, Water Testing and Septic Resources",
   "primary_keyword": "delaware well water testing",
   "volume": null,
@@ -2473,8 +2473,8 @@
  },
  "state-maryland.dc.html": {
   "url": "/states/maryland",
-  "meta_title": "Maryland Well Water, Testing & Septic Resources",
-  "meta_description": "Official Maryland drinking water, certified lab and septic programs from EPA state listings, checked Dec 2026 — plus private well basics.",
+  "meta_title": "Maryland Water Testing & Treatment: Wells, Labs, Septic",
+  "meta_description": "Official Maryland water testing labs, well and septic programs from EPA state listings, plus how to choose home water treatment after a test.",
   "h1": "Maryland Well Water, Water Testing and Septic Resources",
   "primary_keyword": "maryland well water testing",
   "volume": null,
@@ -2758,8 +2758,8 @@
  },
  "state-rhode-island.dc.html": {
   "url": "/states/rhode-island",
-  "meta_title": "Rhode Island Well Water, Testing & Septic Resources",
-  "meta_description": "Official Rhode Island drinking water, certified lab and septic programs from EPA state listings, checked Dec 2026 — plus private well basics.",
+  "meta_title": "Rhode Island Water Testing & Treatment: Wells, Labs, Septic",
+  "meta_description": "Official Rhode Island water testing labs, well and septic programs from EPA state listings, plus how to choose home water treatment after a test.",
   "h1": "Rhode Island Well Water, Water Testing and Septic Resources",
   "primary_keyword": "rhode island well water testing",
   "volume": null,
@@ -2773,8 +2773,8 @@
  },
  "state-south-carolina.dc.html": {
   "url": "/states/south-carolina",
-  "meta_title": "South Carolina Well Water, Testing & Septic Resources",
-  "meta_description": "Official South Carolina drinking water, certified lab and septic programs from EPA state listings, checked Dec 2026 — plus private well basics.",
+  "meta_title": "South Carolina Water Testing & Treatment: Wells, Labs, Septic",
+  "meta_description": "Official South Carolina water testing labs, well and septic programs from EPA state listings, plus how to choose home water treatment after a test.",
   "h1": "South Carolina Well Water, Water Testing and Septic Resources",
   "primary_keyword": "south carolina well water testing",
   "volume": null,
@@ -3616,8 +3616,8 @@
  },
  "filt-point-of-use-types.dc.html": {
   "url": "/water-filtration/best-water-filtration-system-for-home",
-  "meta_title": "Best Water Filtration System for Home: How to Choose (2026)",
-  "meta_description": "How to choose the best home water filtration system: test first, match technology to contaminant, verify NSF certification, size it, compare 5-year cost.",
+  "meta_title": "Best Water Filtration System for Home: Best Pick by Problem",
+  "meta_description": "Chlorine taste? Carbon. Lead or PFAS? Certified carbon block or RO. Nitrate? RO. Well bacteria? UV. Match the system to your water test, then check NSF.",
   "h1": "Best Water Filtration System for Your Home: A Five-Step Way to Choose",
   "primary_keyword": "best water filtration system for home",
   "volume": 49500,
@@ -3713,7 +3713,7 @@
  "tr-deionization.dc.html": {
   "url": "/treatment/deionized-water",
   "meta_title": "Deionized (DI) Water: How DI Systems Work & Maintenance",
-  "meta_description": "How deionization works (two-bed and mixed-bed resin), how pure DI water gets, how to maintain a DI water system, DI vs RO vs distilled, and drinking safety.",
+  "meta_description": "How deionization works, DI system maintenance and tank exchange service, DI water in pharmaceutical and lab work, DI vs RO vs distilled, and drinking safety.",
   "h1": "Deionized (DI) Water: How Deionization Works and Where It Is Used",
   "primary_keyword": "di water",
   "volume": 14800,
@@ -4107,7 +4107,7 @@
  },
  "filt-gravity.dc.html": {
   "url": "/water-filtration/gravity-water-filters",
-  "meta_title": "Gravity Water Filters: How They Work and What to Check",
+  "meta_title": "Gravity Water Filtration: How Gravity Filters Work",
   "meta_description": "How gravity water filters work, certified vs self-tested claims, filter element types, flow and capacity, cleaning and priming elements, and emergency use.",
   "h1": "Gravity Water Filters: How They Work and Which Certifications Matter",
   "primary_keyword": "gravity water filter",
@@ -5007,7 +5007,7 @@
  },
  "well-tank-replacement.dc.html": {
   "url": "/well-water/replacing-a-well-pressure-tank",
-  "meta_title": "Well Tank Replacement: Signs & Steps",
+  "meta_title": "Well Pressure Tank Replacement: Signs, Sizing & Steps",
   "meta_description": "Signs a well pressure (bladder) tank has failed, how to confirm it, sizing a replacement by drawdown, precharge setting and why the job is often done by a pro.",
   "h1": "Replacing a Well Pressure Tank (Bladder or Diaphragm Tank)",
   "primary_keyword": "well tank replacement",
