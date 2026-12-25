@@ -114,6 +114,8 @@
 <div class="wf-rows"><div class="wf-row"><span>People per 1,000 gal</span><span>4</span></div><div class="wf-row"><span>Since last pumping</span><span>3 years</span></div><div class="wf-row"><span>Inspection</span><span>due now</span></div></div>
 <p role="note" class="wf-note" style="background: #FEF2F2; border-color: #DC2626; color: #991B1B"><b>Overdue for a check.</b> Schedule an inspection and likely pumping.</p><p role="note" class="wf-note" style="background: #F0F9FF; border-color: #0284C7; color: #0C4A6E"><b>How pros decide:</b> EPA says a tank needs pumping if the scum bottom is within 6 inches of the outlet or the sludge top is within 12 inches of it.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>Occupancy ratio = 4 ÷ (1000 ÷ 1,000) = 4</li><li>Window from ratio, shortened by 1 year with a garbage disposal</li><li>EPA: inspect at least every 3 years; pump typically every 3–5 years</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="6">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Planning estimate only. Alternative and aerobic systems often have service contracts with their own schedules.</p>
@@ -121,6 +123,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Tank capacity” in gal.</li><li>Fill in “People in household”.</li><li>Fill in “Years since last pumping” in yrs.</li><li>Tick “Garbage disposal in use” if it applies.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>1,000-gallon tank, two people</h3>
+<p><b>Inputs:</b> Tank capacity: 1000 gal · People in household: 2 · Years since last pumping: 3 yrs</p>
+<p><b>Result:</b> Suggested review window: every 4–5 years · Pump when inspection shows it is needed — that measurement overrides this estimate.</p>
+<ol><li>Occupancy ratio = 2 ÷ (1000 ÷ 1,000) = 2</li><li>Window from ratio, shortened by 1 year with a garbage disposal</li><li>EPA: inspect at least every 3 years; pump typically every 3–5 years</li></ol>
+<p class="wf-cap">Within the suggested window. Keep EPA’s three-year inspection rhythm.</p>
+</div><div style="margin: 0 0 18px">
+<h3>1,250-gallon tank, five people, garbage disposal</h3>
+<p><b>Inputs:</b> Tank capacity: 1250 gal · People in household: 5 · Years since last pumping: 3 yrs · Garbage disposal in use: yes</p>
+<p><b>Result:</b> Suggested review window: every 1–2 years · Pump when inspection shows it is needed — that measurement overrides this estimate.</p>
+<ol><li>Occupancy ratio = 5 ÷ (1250 ÷ 1,000) = 4</li><li>Window from ratio, shortened by 1 year with a garbage disposal</li><li>EPA: inspect at least every 3 years; pump typically every 3–5 years</li></ol>
+<p class="wf-cap">Overdue for a check. Schedule an inspection and likely pumping.</p>
+</div><div style="margin: 0 0 18px">
+<h3>750-gallon tank, four people</h3>
+<p><b>Inputs:</b> Tank capacity: 750 gal · People in household: 4 · Years since last pumping: 3 yrs</p>
+<p><b>Result:</b> Suggested review window: every 1–2 years · Pump when inspection shows it is needed — that measurement overrides this estimate.</p>
+<ol><li>Occupancy ratio = 4 ÷ (750 ÷ 1,000) = 5.33</li><li>Window from ratio, shortened by 1 year with a garbage disposal</li><li>EPA: inspect at least every 3 years; pump typically every 3–5 years</li></ol>
+<p class="wf-cap">Overdue for a check. Schedule an inspection and likely pumping.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -135,6 +166,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p>A 1,000-gallon tank with 4 people has an occupancy ratio of 4 ÷ (1,000 ÷ 1,000) = 4, which falls in the 2–3 year planning band. With a garbage disposal, the band shortens to 1–2 years.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Treating the estimate as a fixed schedule instead of measuring the sludge and scum.</li><li>Counting only the people living there and forgetting frequent guests or a home business.</li><li>Adding septic additives in place of pumping.</li></ul>
 
 
 
@@ -303,6 +343,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Occupancy ratio = people ÷ (tank gallons ÷ 1,000)</li><li>Bands: ≤2 → 4–5 yrs; ≤3 → 3–4; ≤4 → 2–3; more → 1–2</li><li>Garbage disposal shortens the window by one year</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>The occupancy bands are a planning heuristic within EPA’s typical 3–5-year range, not a published standard. Actual timing comes from measured sludge and scum.</li><li>Planning estimate only. Alternative and aerobic systems often have service contracts with their own schedules.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

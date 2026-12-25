@@ -123,6 +123,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Design flow</span><span>450 gal/day</span></div><div class="wf-row"><span>Detention time</span><span>2 days</span></div><div class="wf-row"><span>Code minimum entered</span><span>not entered</span></div></div>
 <p role="note" class="wf-note" style="background: #FEF2F2; border-color: #DC2626; color: #991B1B"><b>Not a permit-ready design.</b> Tank size, compartments and drain field are set by state and local code and a site evaluation.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>Design flow = 3 bedrooms × 150 gal/day = 450</li><li>Volume = design flow × 2 days × 1 = 900 gal</li><li>Result = larger of volume and code minimum</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="7">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Planning estimate only. Your local authority and a licensed designer decide the final size.</p>
@@ -130,6 +132,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Bedrooms”.</li><li>Fill in “Design flow per bedroom” in gal/day.</li><li>Fill in “Detention time” in days.</li><li>Fill in “Code multiplier (e.g. garbage disposal)” in ×.</li><li>Fill in “Code minimum tank size (if known)” in gal.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>Two-bedroom house</h3>
+<p><b>Inputs:</b> Bedrooms: 2 · Design flow per bedroom: 150 gal/day · Detention time: 2 days · Code multiplier (e.g. garbage disposal): 1.0 ×</p>
+<p><b>Result:</b> Preliminary tank capacity: 600 gal · Next common tank size: 750 gal. Confirm with your local health department or licensed designer.</p>
+<ol><li>Design flow = 2 bedrooms × 150 gal/day = 300</li><li>Volume = design flow × 2 days × 1 = 600 gal</li><li>Result = larger of volume and code minimum</li></ol>
+<p class="wf-cap">Not a permit-ready design. Tank size, compartments and drain field are set by state and local code and a site evaluation.</p>
+</div><div style="margin: 0 0 18px">
+<h3>Four-bedroom house</h3>
+<p><b>Inputs:</b> Bedrooms: 4 · Design flow per bedroom: 150 gal/day · Detention time: 2 days · Code multiplier (e.g. garbage disposal): 1.0 ×</p>
+<p><b>Result:</b> Preliminary tank capacity: 1,200 gal · Next common tank size: 1,250 gal. Confirm with your local health department or licensed designer.</p>
+<ol><li>Design flow = 4 bedrooms × 150 gal/day = 600</li><li>Volume = design flow × 2 days × 1 = 1,200 gal</li><li>Result = larger of volume and code minimum</li></ol>
+<p class="wf-cap">Not a permit-ready design. Tank size, compartments and drain field are set by state and local code and a site evaluation.</p>
+</div><div style="margin: 0 0 18px">
+<h3>Five bedrooms, garbage disposal multiplier 1.5, code minimum 1,250 gal</h3>
+<p><b>Inputs:</b> Bedrooms: 5 · Design flow per bedroom: 150 gal/day · Detention time: 2 days · Code multiplier (e.g. garbage disposal): 1.5 × · Code minimum tank size (if known): 1250 gal</p>
+<p><b>Result:</b> Preliminary tank capacity: 2,250 gal · Next common tank size: 2,500 gal. Confirm with your local health department or licensed designer.</p>
+<ol><li>Design flow = 5 bedrooms × 150 gal/day = 750</li><li>Volume = design flow × 2 days × 1.5 = 2,250 gal</li><li>Result = larger of volume and code minimum</li></ol>
+<p class="wf-cap">Not a permit-ready design. Tank size, compartments and drain field are set by state and local code and a site evaluation.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -144,6 +175,15 @@
 <h2>How sizing works</h2>
 <p>Codes start from bedrooms because they predict how many people a home can hold. The calculator multiplies bedrooms by a flow per bedroom, then applies detention time and compares the result with the code minimum.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Using the number of people instead of bedrooms, when most codes size by bedrooms.</li><li>Forgetting a garbage disposal or other multiplier your code requires.</li><li>Ignoring the state or county minimum, which often decides the final size.</li></ul>
 
 
 
@@ -321,6 +361,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Design flow = bedrooms × flow per bedroom</li><li>Volume = design flow × detention days × multiplier</li><li>Result = larger of the volume and the code minimum</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Design flow per bedroom (150 gal/day here) and detention time (2 days here) are common starting values: many state codes set their own values and minimum tank sizes. Enter your code’s numbers.</li><li>Planning estimate only. Your local authority and a licensed designer decide the final size.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

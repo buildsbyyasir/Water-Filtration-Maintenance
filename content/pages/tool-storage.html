@@ -123,6 +123,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Well supplies during peak</span><span>60 gal</span></div><div class="wf-row"><span>Peak shortfall</span><span>240 gal</span></div><div class="wf-row"><span>Max daily well supply</span><span>720 gal</span></div></div>
 
 <div class="wf-how"><p>How this was calculated</p><ol><li>Supply during peak = 0.5 GPM × 60 × 2 h = 60 gal</li><li>Shortfall = max(0, 300 − 60) = 240 gal</li><li>Storage = shortfall + reserve = 240 gal</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="7">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Preliminary estimate. It does not guarantee against running a well dry; pump controls, booster pumps and cistern sanitation need professional design.</p>
@@ -130,6 +132,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Well recovery rate” in GPM.</li><li>Fill in “Daily household demand” in gal.</li><li>Fill in “Peak period length” in hours.</li><li>Fill in “Water used during that peak” in gal.</li><li>Fill in “Extra reserve you want” in gal.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>Well that gives 0.5 GPM, busy two-hour morning</h3>
+<p><b>Inputs:</b> Well recovery rate: 0.5 GPM · Daily household demand: 300 gal · Peak period length: 2 hours · Water used during that peak: 300 gal · Extra reserve you want: 0 gal</p>
+<p><b>Result:</b> Storage needed for the peak: 240 gal · A 300-gallon tank covers this with at least 25% margin. Final size depends on pump controls and local practice.</p>
+<ol><li>Supply during peak = 0.5 GPM × 60 × 2 h = 60 gal</li><li>Shortfall = max(0, 300 − 60) = 240 gal</li><li>Storage = shortfall + reserve = 240 gal</li></ol>
+
+</div><div style="margin: 0 0 18px">
+<h3>Well that gives 1 GPM, three-hour peak, 100 gal reserve</h3>
+<p><b>Inputs:</b> Well recovery rate: 1 GPM · Daily household demand: 400 gal · Peak period length: 3 hours · Water used during that peak: 250 gal · Extra reserve you want: 100 gal</p>
+<p><b>Result:</b> Storage needed for the peak: 170 gal · A 300-gallon tank covers this with at least 25% margin. Final size depends on pump controls and local practice.</p>
+<ol><li>Supply during peak = 1 GPM × 60 × 3 h = 180 gal</li><li>Shortfall = max(0, 250 − 180) = 70 gal</li><li>Storage = shortfall + reserve = 170 gal</li></ol>
+
+</div><div style="margin: 0 0 18px">
+<h3>Well that gives 0.25 GPM, small household</h3>
+<p><b>Inputs:</b> Well recovery rate: 0.25 GPM · Daily household demand: 250 gal · Peak period length: 2 hours · Water used during that peak: 200 gal · Extra reserve you want: 50 gal</p>
+<p><b>Result:</b> Storage needed for the peak: 220 gal · A 300-gallon tank covers this with at least 25% margin. Final size depends on pump controls and local practice.</p>
+<ol><li>Supply during peak = 0.25 GPM × 60 × 2 h = 30 gal</li><li>Shortfall = max(0, 200 − 30) = 170 gal</li><li>Storage = shortfall + reserve = 220 gal</li></ol>
+
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -144,6 +175,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p>A well recovering 2 gpm supplies 2 × 60 × 2 = 240 gallons over a 2-hour peak. If the household uses 400 gallons in that window, the shortfall is 160 gallons; add a 100-gallon reserve for 260 gallons of storage.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Using the well's flow on the first day of a pump test instead of its sustained recovery.</li><li>Sizing for the daily total when the real problem is the morning peak.</li><li>Leaving no reserve for a pump that is cycling off to protect itself.</li></ul>
 
 
 
@@ -312,6 +352,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Supply during peak = recovery GPM × 60 × peak hours</li><li>Shortfall = peak use − supply (not below 0)</li><li>Storage = shortfall + reserve; daily supply = recovery × 1,440</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Recovery rate should come from a measured well yield test. The 25% margin and tank sizes are planning conveniences, not standards.</li><li>Preliminary estimate. It does not guarantee against running a well dry; pump controls, booster pumps and cistern sanitation need professional design.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

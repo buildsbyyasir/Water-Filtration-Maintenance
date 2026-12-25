@@ -123,6 +123,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Pressure head</span><span>139 ft</span></div><div class="wf-row"><span>Lift + elevation</span><span>130 ft</span></div><div class="wf-row"><span>Water horsepower</span><span>0.72 hp</span></div></div>
 <p role="note" class="wf-note" style="background: #FFFBEB; border-color: #E8A33D; color: #92400E"><b>Not motor horsepower.</b> Water horsepower ignores pump and motor efficiency. Motor size comes from the manufacturer’s curve — never from well depth alone.</p><p role="note" class="wf-note" style="background: #F0F9FF; border-color: #0284C7; color: #0C4A6E"><b>Pump type:</b> A submersible pump is the usual choice at this depth; deep-well jet pumps are used in some shallower deep wells.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>Pressure head = 60 psi × 2.31 = 138.6 ft</li><li>TDH = 120 + 10 + 15 + 138.6 = 283.6 ft</li><li>Water hp = GPM × TDH ÷ 3,960 = 0.72</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="7">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Preliminary framework only. Final pump model and horsepower must come from manufacturer pump curves and a qualified well professional.</p>
@@ -130,6 +132,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Pumping water level” in ft.</li><li>Fill in “Elevation from wellhead to pressure tank” in ft.</li><li>Fill in “Friction loss in pipe” in ft.</li><li>Fill in “Pressure switch cut-out” in psi.</li><li>Fill in “Required flow” in GPM.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>Water at 60 ft, 30/50 switch, 8 GPM</h3>
+<p><b>Inputs:</b> Pumping water level: 60 ft · Elevation from wellhead to pressure tank: 5 ft · Friction loss in pipe: 10 ft · Pressure switch cut-out: 50 psi · Required flow: 8 GPM</p>
+<p><b>Result:</b> Total dynamic head (TDH): 191 ft at 8 GPM · Select a pump whose manufacturer curve delivers at least this flow at this head, near its best-efficiency range.</p>
+<ol><li>Pressure head = 50 psi × 2.31 = 115.5 ft</li><li>TDH = 60 + 5 + 10 + 115.5 = 190.5 ft</li><li>Water hp = GPM × TDH ÷ 3,960 = 0.38</li></ol>
+<p class="wf-cap">Not motor horsepower. Water horsepower ignores pump and motor efficiency. Motor size comes from the manufacturer’s curve — never from well depth alone.</p>
+</div><div style="margin: 0 0 18px">
+<h3>Water at 120 ft, 40/60 switch, 10 GPM</h3>
+<p><b>Inputs:</b> Pumping water level: 120 ft · Elevation from wellhead to pressure tank: 10 ft · Friction loss in pipe: 15 ft · Pressure switch cut-out: 60 psi · Required flow: 10 GPM</p>
+<p><b>Result:</b> Total dynamic head (TDH): 284 ft at 10 GPM · Select a pump whose manufacturer curve delivers at least this flow at this head, near its best-efficiency range.</p>
+<ol><li>Pressure head = 60 psi × 2.31 = 138.6 ft</li><li>TDH = 120 + 10 + 15 + 138.6 = 283.6 ft</li><li>Water hp = GPM × TDH ÷ 3,960 = 0.72</li></ol>
+<p class="wf-cap">Not motor horsepower. Water horsepower ignores pump and motor efficiency. Motor size comes from the manufacturer’s curve — never from well depth alone.</p>
+</div><div style="margin: 0 0 18px">
+<h3>Deep well, water at 250 ft, 12 GPM</h3>
+<p><b>Inputs:</b> Pumping water level: 250 ft · Elevation from wellhead to pressure tank: 15 ft · Friction loss in pipe: 20 ft · Pressure switch cut-out: 60 psi · Required flow: 12 GPM</p>
+<p><b>Result:</b> Total dynamic head (TDH): 424 ft at 12 GPM · Select a pump whose manufacturer curve delivers at least this flow at this head, near its best-efficiency range.</p>
+<ol><li>Pressure head = 60 psi × 2.31 = 138.6 ft</li><li>TDH = 250 + 15 + 20 + 138.6 = 423.6 ft</li><li>Water hp = GPM × TDH ÷ 3,960 = 1.28</li></ol>
+<p class="wf-cap">Not motor horsepower. Water horsepower ignores pump and motor efficiency. Motor size comes from the manufacturer’s curve — never from well depth alone.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -144,6 +175,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p><mark class="wf-key">Pumping water level 100 ft + 10 ft rise to the tank + 15 ft friction + 50 psi × 2.31 (115.5 ft) gives total dynamic head ≈ 240.5 ft.</mark> At 10 GPM, water horsepower = 10 × 240.5 ÷ 3,960 ≈ 0.61 hp before efficiency.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Using the well depth instead of the pumping water level.</li><li>Forgetting to convert pressure to feet of head (1 psi = 2.31 ft).</li><li>Choosing a pump by horsepower alone without checking its curve at your flow and head.</li></ul>
 
 
 
@@ -285,6 +325,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>TDH = pumping water level + elevation to tank + friction loss + pressure head</li><li>Pressure head (ft) = psi × 2.31</li><li>Water horsepower = GPM × TDH ÷ 3,960</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Pressure head = psi × 2.31 ft. Friction loss is entered from the head loss calculator. Required flow should cover your peak demand (see the peak flow calculator).</li><li>Preliminary framework only. Final pump model and horsepower must come from manufacturer pump curves and a qualified well professional.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

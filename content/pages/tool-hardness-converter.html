@@ -96,6 +96,8 @@
 <div class="wf-rows"><div class="wf-row"><span>gpg</span><span>15</span></div><div class="wf-row"><span>mg/L or ppm as CaCO₃</span><span>256.5</span></div><div class="wf-row"><span>mmol/L</span><span>2.56</span></div><div class="wf-row"><span>°dH</span><span>14.37</span></div></div>
 <p role="note" class="wf-note" style="background: #F0F9FF; border-color: #0284C7; color: #0C4A6E"><b>Not a health measure:</b> there is no federal drinking-water limit for hardness. It affects scale, soap use and appliances.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>1 gpg = 17.1 mg/L as CaCO₃</li><li>1 mmol/L = 100.09 mg/L as CaCO₃</li><li>1 °dH = 17.848 mg/L as CaCO₃</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="4">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Classification depends on the scale used; WQA and USGS draw the lines differently.</p>
@@ -103,6 +105,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Hardness value”.</li><li>Choose “Unit”.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>A lab report that reads 250 mg/L</h3>
+<p><b>Inputs:</b> Hardness value: 250 · Unit: mg/L as CaCO₃</p>
+<p><b>Result:</b> Hardness: 14.6 gpg = 250 mg/L · WQA class: Very hard · USGS class: Very hard</p>
+<ol><li>1 gpg = 17.1 mg/L as CaCO₃</li><li>1 mmol/L = 100.09 mg/L as CaCO₃</li><li>1 °dH = 17.848 mg/L as CaCO₃</li></ol>
+<p class="wf-cap">Not a health measure: there is no federal drinking-water limit for hardness. It affects scale, soap use and appliances.</p>
+</div><div style="margin: 0 0 18px">
+<h3>A softener setting of 8 gpg</h3>
+<p><b>Inputs:</b> Hardness value: 8 · Unit: grains per gallon (gpg)</p>
+<p><b>Result:</b> Hardness: 8 gpg = 137 mg/L · WQA class: Hard · USGS class: Hard</p>
+<ol><li>1 gpg = 17.1 mg/L as CaCO₃</li><li>1 mmol/L = 100.09 mg/L as CaCO₃</li><li>1 °dH = 17.848 mg/L as CaCO₃</li></ol>
+<p class="wf-cap">Not a health measure: there is no federal drinking-water limit for hardness. It affects scale, soap use and appliances.</p>
+</div><div style="margin: 0 0 18px">
+<h3>A European test strip that reads 12 °dH</h3>
+<p><b>Inputs:</b> Hardness value: 12 · Unit: German degrees (°dH)</p>
+<p><b>Result:</b> Hardness: 12.5 gpg = 214 mg/L · WQA class: Very hard · USGS class: Very hard</p>
+<ol><li>1 gpg = 17.1 mg/L as CaCO₃</li><li>1 mmol/L = 100.09 mg/L as CaCO₃</li><li>1 °dH = 17.848 mg/L as CaCO₃</li></ol>
+<p class="wf-cap">Not a health measure: there is no federal drinking-water limit for hardness. It affects scale, soap use and appliances.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -117,6 +148,15 @@
 <h2>Quick conversions</h2>
 
 <ul><li>1 grain per gallon (gpg) ≈ 17.1 mg/L as calcium carbonate.</li><li>mg/L and ppm are treated as equal for drinking water.</li><li>Example (our arithmetic): 171 mg/L ÷ 17.1 = 10 gpg.</li></ul>
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Mixing up mg/L as calcium carbonate with mg/L of calcium alone; they differ by a factor of about 2.5.</li><li>Reading a test strip in °dH as if it were grains per gallon.</li><li>Entering a softened-water reading when you want to size a softener for raw water.</li></ul>
 
 
 
@@ -294,6 +334,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>mg/L and ppm are treated as equal for drinking water</li><li>WQA scale: soft &lt; 1 gpg; slightly hard 1–3.5; moderately hard 3.5–7; hard 7–10.5; very hard &gt; 10.5</li><li>USGS scale: soft 0–60 mg/L; moderately hard 61–120; hard 121–180; very hard &gt; 180</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Values are expressed as calcium carbonate (CaCO₃) equivalents, which is how most labs and test strips report total hardness.</li><li>Classification depends on the scale used; WQA and USGS draw the lines differently.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

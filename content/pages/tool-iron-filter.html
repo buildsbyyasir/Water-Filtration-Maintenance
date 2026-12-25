@@ -141,6 +141,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Bed area</span><span>1.07 ft²</span></div><div class="wf-row"><span>Service capacity</span><span>5.3 GPM</span></div><div class="wf-row"><span>Backwash flow needed</span><span>12.8 GPM</span></div></div>
 <p role="note" class="wf-note" style="background: #FEF2F2; border-color: #DC2626; color: #991B1B"><b>Backwash flow too high for your well.</b> The tank needs 12.8 GPM to backwash but the pump supplies 10 GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.</p><p role="note" class="wf-note" style="background: #ECFDF5; border-color: #16A34A; color: #065F46"><b>Iron and manganese 3 mg/L —</b> within the range extension guides give for an oxidizing filter (up to about 15 mg/L combined).</p><p role="note" class="wf-note" style="background: #F0F9FF; border-color: #0284C7; color: #0C4A6E"><b>Hydrogen sulfide 1 mg/L —</b> check that the media’s data sheet lists a limit above this figure; not every iron media is rated for sulfur.</p><p role="note" class="wf-note" style="background: #F0F9FF; border-color: #0284C7; color: #0C4A6E"><b>Check pH:</b> your pH is 7.2. Confirm it is inside the working range on the media’s data sheet.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>Area = π × (d ÷ 12)² ÷ 4</li><li>Smallest tank where area × service rate ≥ peak flow</li><li>Backwash flow = area × backwash rate; compare with well output</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="9">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Preliminary sizing. Media choice depends on iron, manganese, H₂S, pH, oxygen and iron bacteria — have a professional confirm.</p>
@@ -148,6 +150,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Peak flow” in GPM.</li><li>Fill in “Media service rate (data sheet)” in GPM/ft².</li><li>Fill in “Media backwash rate (data sheet)” in GPM/ft².</li><li>Fill in “Well pump output” in GPM.</li><li>Fill in “Iron + manganese” in mg/L.</li><li>Fill in “Hydrogen sulfide” in mg/L.</li><li>Fill in “pH”.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>5 GPM peak, well gives 10 GPM</h3>
+<p><b>Inputs:</b> Peak flow: 5 GPM · Media service rate (data sheet): 5 GPM/ft² · Media backwash rate (data sheet): 12 GPM/ft² · Well pump output: 10 GPM · Iron + manganese: 3 mg/L · Hydrogen sulfide: 1 mg/L · pH: 7.2</p>
+<p><b>Result:</b> Minimum tank diameter: 14-inch tank · Bed area 1.07 ft² · service capacity 5.3 GPM · backwash 12.8 GPM</p>
+<ol><li>Area = π × (d ÷ 12)² ÷ 4</li><li>Smallest tank where area × service rate ≥ peak flow</li><li>Backwash flow = area × backwash rate; compare with well output</li></ol>
+<p class="wf-cap">Backwash flow too high for your well. The tank needs 12.8 GPM to backwash but the pump supplies 10 GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.</p>
+</div><div style="margin: 0 0 18px">
+<h3>6.5 GPM peak, well gives 9 GPM</h3>
+<p><b>Inputs:</b> Peak flow: 6.5 GPM · Media service rate (data sheet): 5 GPM/ft² · Media backwash rate (data sheet): 12 GPM/ft² · Well pump output: 9 GPM · Iron + manganese: 3 mg/L · Hydrogen sulfide: 1 mg/L · pH: 7.2</p>
+<p><b>Result:</b> Minimum tank diameter: 16-inch tank · Bed area 1.40 ft² · service capacity 7.0 GPM · backwash 16.8 GPM</p>
+<ol><li>Area = π × (d ÷ 12)² ÷ 4</li><li>Smallest tank where area × service rate ≥ peak flow</li><li>Backwash flow = area × backwash rate; compare with well output</li></ol>
+<p class="wf-cap">Backwash flow too high for your well. The tank needs 16.8 GPM to backwash but the pump supplies 9 GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.</p>
+</div><div style="margin: 0 0 18px">
+<h3>4 GPM peak, iron 8 mg/L, sulfur 3 mg/L, pH 6.6</h3>
+<p><b>Inputs:</b> Peak flow: 4 GPM · Media service rate (data sheet): 5 GPM/ft² · Media backwash rate (data sheet): 12 GPM/ft² · Well pump output: 10 GPM · Iron + manganese: 8 mg/L · Hydrogen sulfide: 3 mg/L · pH: 6.6</p>
+<p><b>Result:</b> Minimum tank diameter: 13-inch tank · Bed area 0.92 ft² · service capacity 4.6 GPM · backwash 11.1 GPM</p>
+<ol><li>Area = π × (d ÷ 12)² ÷ 4</li><li>Smallest tank where area × service rate ≥ peak flow</li><li>Backwash flow = area × backwash rate; compare with well output</li></ol>
+<p class="wf-cap">Backwash flow too high for your well. The tank needs 11.1 GPM to backwash but the pump supplies 10 GPM. Consider a different media, a smaller tank with lower peak flow, or a backwash-storage design.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -162,6 +193,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p>A 10-inch tank has a bed area of π × (10 ÷ 12)² ÷ 4 ≈ 0.55 ft². If the media maker lists a service rate of 5 gpm/ft², the tank serves about 0.55 × 5 ≈ 2.7 gpm — check that against your peak flow. Use the media’s published rates, not these round numbers.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Sizing the tank for service flow and forgetting the backwash flow the well must supply.</li><li>Using media data from one product with the limits of another.</li><li>Ignoring pH, which changes how well many iron media work.</li></ul>
 
 
 
@@ -303,6 +343,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Bed area = π (d/12)² ÷ 4</li><li>Service capacity = area × service rate ≥ peak flow</li><li>Backwash flow = area × backwash rate ≤ well output</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Service and backwash rates are starting inputs — replace them with the values on your chosen media’s data sheet. Tank sizes are common nominal diameters.</li><li>Preliminary sizing. Media choice depends on iron, manganese, H₂S, pH, oxygen and iron bacteria — have a professional confirm.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

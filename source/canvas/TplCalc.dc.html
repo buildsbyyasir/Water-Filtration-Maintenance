@@ -108,6 +108,8 @@
 <sc-if value="{{ c.hasTiles }}" hint-placeholder-val="{{ true }}"><div class="wf-rows"><sc-for list="{{ c.tiles }}" as="t" hint-placeholder-count="4"><div class="wf-row"><span>{{ t.label }}</span><span>{{ t.value }}</span></div></sc-for></div></sc-if>
 <sc-for list="{{ c.notes }}" as="n" hint-placeholder-count="1"><p role="note" class="wf-note" style="background: {{ n.bg }}; border-color: {{ n.border }}; color: {{ n.fg }}"><b>{{ n.title }}</b> {{ n.text }}</p></sc-for>
 <sc-if value="{{ c.hasSteps }}" hint-placeholder-val="{{ true }}"><div class="wf-how"><p>How this was calculated</p><ol><sc-for list="{{ c.steps }}" as="s" hint-placeholder-count="3"><li>{{ s }}</li></sc-for></ol></div></sc-if>
+<div data-wf-actions style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" onClick="{{ c.reset }}">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 </sc-if>
 <sc-if value="{{ c.bad }}" hint-placeholder-val="{{ false }}"><div role="{{ c.badRole }}" class="wf-alert" style="{{ c.badStyle }}"><b>{{ c.badTitle }}</b> {{ c.error }}</div></sc-if>
 <p class="wf-limit">{{ c.limit }}</p>
@@ -115,6 +117,23 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="trust-affiliate-disclosure.dc.html">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><sc-for list="{{ c.useSteps }}" as="u" hint-placeholder-count="3"><li>{{ u }}</li></sc-for></ol>
+</section>
+<sc-if value="{{ c.hasExamples }}" hint-placeholder-val="{{ false }}">
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<sc-for list="{{ c.examples }}" as="ex" hint-placeholder-count="3"><div style="margin: 0 0 18px">
+<h3>{{ ex.title }}</h3>
+<p><b>Inputs:</b> {{ ex.inputs }}</p>
+<p><b>Result:</b> {{ ex.result }}<sc-if value="{{ ex.sub }}" hint-placeholder-val="{{ false }}"> · {{ ex.sub }}</sc-if></p>
+<sc-if value="{{ ex.hasSteps }}" hint-placeholder-val="{{ true }}"><ol><sc-for list="{{ ex.steps }}" as="es" hint-placeholder-count="3"><li>{{ es }}</li></sc-for></ol></sc-if>
+<sc-if value="{{ ex.note }}" hint-placeholder-val="{{ false }}"><p class="wf-cap">{{ ex.note }}</p></sc-if>
+</div></sc-for>
+</section>
+</sc-if>
 <sc-if value="{{ c.hasChart }}" hint-placeholder-val="{{ false }}">
 <section class="wf-card" aria-label="Chart">
 <h2>{{ c.ch.title }}</h2>
@@ -166,6 +185,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><sc-for list="{{ c.method }}" as="m" hint-placeholder-count="3"><li>{{ m }}</li></sc-for></ul>
+<h3>Assumptions and limitations</h3>
+<ul><sc-if value="{{ c.hasAssume }}" hint-placeholder-val="{{ true }}"><li>{{ c.assume }}</li></sc-if><li>{{ c.limit }}</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<sc-if value="{{ c.reviewed }}" hint-placeholder-val="{{ false }}"><p class="wf-cap"><b>Last reviewed:</b> {{ c.reviewed }}. Formula and worked examples checked against the calculator output on this date.</p></sc-if>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>
@@ -318,7 +340,10 @@ class Component extends DCLogic {
           hasTable: !!g.rows, head: g.head || [], rows: (g.rows || []).map(r => ({ cells: r })) };
       }),
       faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
-      method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault()
+      method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault(),
+      reset: s.reset || (() => {}), reviewed: s.reviewed || '',
+      useSteps: (s.fields || []).map(f => f.type === 'select' ? 'Choose “' + f.label + '”.' : f.type === 'check' ? 'Tick “' + f.label + '” if it applies.' : f.type === 'date' ? 'Pick the date for “' + f.label + '”.' : 'Fill in “' + f.label + '”' + (f.unit ? ' in ' + f.unit : '') + '.').concat(['Read the result and the “How this was calculated” steps under it. They update as you type.', 'Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.']),
+      examples: (s.examples || []).map(e => Object.assign({}, e, { hasSteps: (e.steps || []).length > 0 })), hasExamples: (s.examples || []).length > 0
     } };
   }
 }

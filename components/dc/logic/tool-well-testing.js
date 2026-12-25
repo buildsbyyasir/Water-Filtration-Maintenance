@@ -29,7 +29,19 @@ class Component extends DCLogic {
     r = { ok: true, fields, headLabel: 'Tests to discuss with a certified lab', headValue: (off.length + ctx.length) + ' items', headSub: s.never ? 'You have not tested in the last year — start with the four annual tests.' : 'Keep the four annual tests, plus the context items below.',
       tiles: [{ label: 'Official (CDC) items', value: String(off.length) }, { label: 'Context-based items', value: String(ctx.length) }], notes };
 
-    return { calc: Object.assign({}, META, r) };
+    const out = Object.assign({}, META, r, { reset: () => this.setState(Object.assign({}, DEF)) });
+    if (typeof EX !== 'undefined' && !this.noEx) {
+      out.reviewed = REVIEWED;
+      out.examples = EX.map(([title, set]) => {
+        const c = new Component(this.props); c.noEx = true; c.state = Object.assign({}, DEF, set);
+        const v = c.renderVals().calc;
+        const val = (f) => f.type === 'check' ? 'yes' : f.type === 'select' ? (((f.options || []).find(o => o.v === f.value) || {}).l || f.value) : f.value + (f.unit ? ' ' + f.unit : '');
+        const ins = (v.fields || []).filter(f => f.type === 'check' ? f.checked : (f.value !== '' && f.value != null)).map(f => f.label + ': ' + val(f));
+        const n = (v.notes || [])[0];
+        return { title, inputs: ins.join(' · '), result: v.ok ? v.headLabel + ': ' + v.headValue : (v.error || ''), sub: v.ok ? (v.headSub || '') : '', steps: v.ok ? (v.steps || []) : [], note: n ? ((n.title ? n.title + ' ' : '') + n.text) : '' };
+      });
+    }
+    return { calc: out };
   }
 }
 

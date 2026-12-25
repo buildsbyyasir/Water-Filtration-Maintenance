@@ -114,6 +114,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Boost head</span><span>61 ft</span></div><div class="wf-row"><span>Elevation loss</span><span>6.5 psi</span></div><div class="wf-row"><span>Water horsepower</span><span>0.12 hp</span></div></div>
 <p role="note" class="wf-note" style="background: #FFFBEB; border-color: #E8A33D; color: #92400E"><b>Codes and utilities:</b> some utilities restrict booster pumps on service lines and may require backflow protection; well systems may need storage. Check with your utility and a licensed plumber.</p>
 <div class="wf-how"><p>How this was calculated</p><ol><li>Boost = 50 − 30 + 0.433 × 15 = 26.5 psi</li><li>Head = 26.5 × 2.31 = 61.2 ft</li><li>Water hp = 8 × 61.2 ÷ 3,960 = 0.12</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="6">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Preliminary sizing; final selection uses manufacturer pump curves.</p>
@@ -121,6 +123,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Incoming pressure (measured)” in psi.</li><li>Fill in “Target pressure at fixtures” in psi.</li><li>Fill in “Rise to highest fixture” in ft.</li><li>Fill in “Peak flow needed” in GPM.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>30 psi in, 50 psi wanted, 15 ft rise</h3>
+<p><b>Inputs:</b> Incoming pressure (measured): 30 psi · Target pressure at fixtures: 50 psi · Rise to highest fixture: 15 ft · Peak flow needed: 8 GPM</p>
+<p><b>Result:</b> Boost needed: 26.5 psi at 8 GPM · Choose a booster whose pump curve adds at least 61 ft of head at this flow.</p>
+<ol><li>Boost = 50 − 30 + 0.433 × 15 = 26.5 psi</li><li>Head = 26.5 × 2.31 = 61.2 ft</li><li>Water hp = 8 × 61.2 ÷ 3,960 = 0.12</li></ol>
+<p class="wf-cap">Codes and utilities: some utilities restrict booster pumps on service lines and may require backflow protection; well systems may need storage. Check with your utility and a licensed plumber.</p>
+</div><div style="margin: 0 0 18px">
+<h3>20 psi in, 45 psi wanted, 25 ft rise</h3>
+<p><b>Inputs:</b> Incoming pressure (measured): 20 psi · Target pressure at fixtures: 45 psi · Rise to highest fixture: 25 ft · Peak flow needed: 6 GPM</p>
+<p><b>Result:</b> Boost needed: 35.8 psi at 6 GPM · Choose a booster whose pump curve adds at least 83 ft of head at this flow.</p>
+<ol><li>Boost = 45 − 20 + 0.433 × 25 = 35.8 psi</li><li>Head = 35.8 × 2.31 = 82.8 ft</li><li>Water hp = 6 × 82.8 ÷ 3,960 = 0.13</li></ol>
+<p class="wf-cap">Codes and utilities: some utilities restrict booster pumps on service lines and may require backflow protection; well systems may need storage. Check with your utility and a licensed plumber.</p>
+</div><div style="margin: 0 0 18px">
+<h3>40 psi in, 55 psi wanted, 10 GPM</h3>
+<p><b>Inputs:</b> Incoming pressure (measured): 40 psi · Target pressure at fixtures: 55 psi · Rise to highest fixture: 10 ft · Peak flow needed: 10 GPM</p>
+<p><b>Result:</b> Boost needed: 19.3 psi at 10 GPM · Choose a booster whose pump curve adds at least 45 ft of head at this flow.</p>
+<ol><li>Boost = 55 − 40 + 0.433 × 10 = 19.3 psi</li><li>Head = 19.3 × 2.31 = 44.7 ft</li><li>Water hp = 10 × 44.7 ÷ 3,960 = 0.11</li></ol>
+<p class="wf-cap">Codes and utilities: some utilities restrict booster pumps on service lines and may require backflow protection; well systems may need storage. Check with your utility and a licensed plumber.</p>
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -135,6 +166,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p><mark class="wf-key">Incoming 40 psi, target 60 psi, highest fixture 10 ft above the meter: boost = 60 − 40 + 0.433 × 10 = 24.3 psi.</mark> Head = 24.3 × 2.31 ≈ 56 ft. At 10 GPM, water horsepower = 10 × 56 ÷ 3,960 ≈ 0.14 hp before pump and motor efficiency.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Measuring pressure while no water is running, which hides the drop at peak flow.</li><li>Forgetting the rise to the highest fixture.</li><li>Boosting above 80 psi, which many plumbing codes limit.</li></ul>
 
 
 
@@ -285,6 +325,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Boost psi = target − incoming + 0.433 × elevation (ft)</li><li>Head ft = psi × 2.31</li><li>Water hp = GPM × head ÷ 3,960</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Measure incoming pressure with a gauge while water is flowing if possible. Target pressure is your choice, commonly 40–60 psi.</li><li>Preliminary sizing; final selection uses manufacturer pump curves.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>

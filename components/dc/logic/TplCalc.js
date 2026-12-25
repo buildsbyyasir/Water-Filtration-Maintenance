@@ -142,7 +142,10 @@ class Component extends DCLogic {
           hasTable: !!g.rows, head: g.head || [], rows: (g.rows || []).map(r => ({ cells: r })) };
       }),
       faq: s.faq || [], hasFaq: (s.faq || []).length > 0,
-      method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault()
+      method: s.method || [], sources: s.sources || [], related: s.related || [], noSubmit: (e) => e.preventDefault(),
+      reset: s.reset || (() => {}), reviewed: s.reviewed || '',
+      useSteps: (s.fields || []).map(f => f.type === 'select' ? 'Choose “' + f.label + '”.' : f.type === 'check' ? 'Tick “' + f.label + '” if it applies.' : f.type === 'date' ? 'Pick the date for “' + f.label + '”.' : 'Fill in “' + f.label + '”' + (f.unit ? ' in ' + f.unit : '') + '.').concat(['Read the result and the “How this was calculated” steps under it. They update as you type.', 'Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.']),
+      examples: (s.examples || []).map(e => Object.assign({}, e, { hasSteps: (e.steps || []).length > 0 })), hasExamples: (s.examples || []).length > 0
     } };
   }
 }

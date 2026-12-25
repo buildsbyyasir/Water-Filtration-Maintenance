@@ -150,6 +150,8 @@
 <div class="wf-rows"><div class="wf-row"><span>Static (elevation)</span><span>8.7 psi</span></div><div class="wf-row"><span>Friction</span><span>9.1 psi</span></div><div class="wf-row"><span>Equivalent length</span><span>112 ft</span></div><div class="wf-row"><span>Friction per 100 ft</span><span>8.1 psi</span></div></div>
 
 <div class="wf-how"><p>How this was calculated</p><ol><li>Static = 0.433 psi/ft × 20 ft = 8.66 psi</li><li>Equivalent length = 100 + 6 × 2 = 112 ft</li><li>Hazen-Williams: P = 4.52 Q^1.85 ÷ (C^1.85 d^4.87) = 0.081 psi/ft</li><li>Friction = 0.081 × 112 = 9.07 psi</li></ol></div>
+<div data-wf-actions="" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px"><button type="button" class="wf-btn wf-btn-o" data-dc-click="10">Reset</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="copy">Copy results</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="print">Print</button><button type="button" class="wf-btn wf-btn-o" data-wf-act="pdf">Download PDF</button></div>
+<p data-wf-act-msg="" role="status" class="wf-cap" style="margin: 4px 0 0; min-height: 1em"></p>
 
 
 <p class="wf-limit">Estimate only. Fitting losses vary by type and size; equipment such as filters and meters adds its own pressure drop.</p>
@@ -157,6 +159,35 @@
 <p class="wf-disc">Disclosure: product and quote links may be affiliate or referral links; we may earn a fee at no extra cost to you. Results never depend on them. <a href="/affiliate-disclosure">How we make money</a></p>
 </section>
 </div>
+<section class="wf-card wf-guide" aria-label="How to use this calculator">
+<h2>How to use this calculator</h2>
+<ol><li>Fill in “Elevation gain” in ft.</li><li>Fill in “Pipe length” in ft.</li><li>Fill in “Number of fittings”.</li><li>Fill in “Equivalent length per fitting” in ft.</li><li>Choose “Pipe inside diameter”.</li><li>Choose “Pipe material (C factor)”.</li><li>Fill in “Flow rate” in GPM.</li><li>Fill in “Starting pressure (optional)” in psi.</li><li>Read the result and the “How this was calculated” steps under it. They update as you type.</li><li>Use Copy results, Print or Download PDF to keep the numbers, and Reset to start again.</li></ol>
+</section>
+
+<section class="wf-card wf-guide" aria-label="Worked examples">
+<h2>Worked examples, run through this calculator</h2>
+<p>Each case below is calculated live by the same formula as the calculator above, so the numbers always match what it shows.</p>
+<div style="margin: 0 0 18px">
+<h3>100 ft of 3/4-inch pipe at 8 GPM</h3>
+<p><b>Inputs:</b> Elevation gain: 20 ft · Pipe length: 100 ft · Number of fittings: 6 · Equivalent length per fitting: 2 ft · Pipe inside diameter: 3/4 in · Pipe material (C factor): PEX / PVC (C 150) · Flow rate: 8 GPM · Starting pressure (optional): 50 psi</p>
+<p><b>Result:</b> Total pressure loss: 17.7 psi · Estimated pressure at the outlet: 32.3 psi (from 50 psi)</p>
+<ol><li>Static = 0.433 psi/ft × 20 ft = 8.66 psi</li><li>Equivalent length = 100 + 6 × 2 = 112 ft</li><li>Hazen-Williams: P = 4.52 Q^1.85 ÷ (C^1.85 d^4.87) = 0.081 psi/ft</li><li>Friction = 0.081 × 112 = 9.07 psi</li></ol>
+
+</div><div style="margin: 0 0 18px">
+<h3>The same run in 1-inch pipe</h3>
+<p><b>Inputs:</b> Elevation gain: 20 ft · Pipe length: 100 ft · Number of fittings: 6 · Equivalent length per fitting: 2 ft · Pipe inside diameter: 1 in · Pipe material (C factor): PEX / PVC (C 150) · Flow rate: 8 GPM · Starting pressure (optional): 50 psi</p>
+<p><b>Result:</b> Total pressure loss: 10.9 psi · Estimated pressure at the outlet: 39.1 psi (from 50 psi)</p>
+<ol><li>Static = 0.433 psi/ft × 20 ft = 8.66 psi</li><li>Equivalent length = 100 + 6 × 2 = 112 ft</li><li>Hazen-Williams: P = 4.52 Q^1.85 ÷ (C^1.85 d^4.87) = 0.02 psi/ft</li><li>Friction = 0.02 × 112 = 2.24 psi</li></ol>
+
+</div><div style="margin: 0 0 18px">
+<h3>300 ft uphill to a barn, 1-inch pipe at 10 GPM</h3>
+<p><b>Inputs:</b> Elevation gain: 40 ft · Pipe length: 300 ft · Number of fittings: 8 · Equivalent length per fitting: 2 ft · Pipe inside diameter: 1 in · Pipe material (C factor): Copper (C 140) · Flow rate: 10 GPM · Starting pressure (optional): 60 psi</p>
+<p><b>Result:</b> Total pressure loss: 28.1 psi · Estimated pressure at the outlet: 31.9 psi (from 60 psi)</p>
+<ol><li>Static = 0.433 psi/ft × 40 ft = 17.32 psi</li><li>Equivalent length = 300 + 8 × 2 = 316 ft</li><li>Hazen-Williams: P = 4.52 Q^1.85 ÷ (C^1.85 d^4.87) = 0.0343 psi/ft</li><li>Friction = 0.0343 × 316 = 10.83 psi</li></ol>
+
+</div>
+</section>
+
 
 
 <section class="wf-card" aria-label="Diagram">
@@ -171,6 +202,15 @@
 <h2>Worked example (our arithmetic)</h2>
 <p><mark class="wf-key">Lifting water 20 ft costs 0.433 × 20 ≈ 8.7 psi of static pressure before any friction loss.</mark> Long runs, small pipe and many fittings add friction on top.</p>
 
+
+
+
+</section>
+
+<section class="wf-card wf-guide" aria-label="Common mistakes">
+<h2>Common mistakes</h2>
+
+<ul><li>Using the nominal pipe size instead of the inside diameter.</li><li>Leaving out fittings and valves, which can add many feet of equivalent length.</li><li>Forgetting the height to the highest fixture, which costs 0.433 psi per foot.</li></ul>
 
 
 
@@ -330,6 +370,9 @@
 <section class="wf-card" aria-label="Methodology">
 <h2>Methodology &amp; formula</h2>
 <ul><li>Static loss = 0.433 × elevation (ft)</li><li>Hazen-Williams (psi per ft) = 4.52 × Q^1.85 ÷ (C^1.85 × d^4.87)</li><li>Total = static + friction × (length + fittings × equivalent length)</li></ul>
+<h3>Assumptions and limitations</h3>
+<ul><li>Static head uses 0.433 psi per foot of water. Friction uses the Hazen-Williams equation for water at ordinary temperatures. Inside diameters are nominal; actual ID varies by pipe type.</li><li>Estimate only. Fitting losses vary by type and size; equipment such as filters and meters adds its own pressure drop.</li><li>Results are rounded for display; the steps show the rounded figures used at each stage.</li></ul>
+<p class="wf-cap"><b>Last reviewed:</b> December 25, 2026. Formula and worked examples checked against the calculator output on this date.</p>
 </section>
 <section class="wf-card" aria-label="Sources">
 <h2>Sources &amp; related guides</h2>
